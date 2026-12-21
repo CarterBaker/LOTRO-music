@@ -1,0 +1,59 @@
+X: 8
+T: Ecstasy of Gold (10 parts) (1:59) - Basic Drum
+%%part-name Basic Drum
+C: Ennio Morricone
+Z: Raymiond of Gladden
+M: 4/4
+Q: 82
+K: C maj
+
++ffff+ a8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z6 +ff+ ^F/ F/ +fff+ F/ F/ |
++ffff+ [^F8a8] |
+z8 |
+% Bar 10 (0:26)
+z8 |
+z8 |
+z8 |
+z8 |
+z2 +fff+ [F,^C^FA] [F,CFA] +ffff+ [^A,-FAca-] +mf+ [A,/-F/a/-] [A,/-F/a/-] +ff+ [A,-Fa-] +mf+ [A,/-F/a/-] [A,/-F/a/-] |
++ff+ [^A,-^Fa-] +mf+ [A,/-F/a/-] [A,/-F/a/-] +ff+ [A,-Fa-] +mf+ [A,/-F/a/-] [A,/F/a/] +ff+ F +mf+ F/ F/ +ff+ F +mf+ F/ F/ |
++ff+ ^F +mf+ F/ F/ +ff+ F +mf+ F/ F/ +ff+ F +mf+ F/ F/ +ff+ F +mf+ F/ F/ |
++ff+ ^F +mf+ F/ F/ +ff+ F +mf+ F/ F/ +ff+ F +mf+ F/ F/ +ff+ F +mf+ F/ F/ |
++ff+ ^F +mf+ F/ F/ +ff+ F +mf+ F/ F/ +ff+ F +mf+ F/ F/ +ff+ F +mf+ F/ F/ |
++ff+ ^F +mf+ F/ F/ +ff+ F +ffff+ [F/a/-] +mf+ [F/a/] +ffff+ [Fa-] +mf+ [F/a/-] [F/a/-] +ff+ [Fa-] +mf+ [F/a/-] [F/a/-] |
+% Bar 20 (0:55)
++ff+ [^Fa-] +mf+ [F/a/-] [F/a/-] +ff+ [Fa-] +mf+ [F/a/-] [F/a/] +ff+ F +mf+ F/ F/ +ff+ F +mf+ F/ F/ |
++ff+ ^F +mf+ F/ F/ +ff+ F +mf+ F/ F/ +ff+ F +mf+ F/ F/ +ff+ F +mf+ F/ F/ |
++ff+ ^F +mf+ F/ F/ +ff+ F +mf+ F/ F/ +ff+ F +mf+ F/ F/ +ff+ F +mf+ F/ F/ |
++ff+ ^F +mf+ F/ F/ +ff+ F +mf+ F/ F/ +ff+ F F/ F/ F F/ F/ |
+^F F/ F/ F F/ F/ F F/ F/ +fff+ [F,^CFA] [F,CFA] |
++ffff+ [^A,-^FAca-] +mf+ [A,/-F/a/-] [A,/-F/a/-] +ff+ [A,-Fa-] +mf+ [A,/-F/a/-] [A,/-F/a/-] +ff+ [A,-Fa-] +mf+ [A,/-F/a/-] [A,/-F/a/-] +ff+ [A,-Fa-] +mf+
+	[A,/-F/a/-] [A,/F/a/] |
++ff+ ^F +mf+ F/ F/ +ff+ F +mf+ F/ F/ +ff+ F +mf+ F/ F/ +ff+ F +mf+ F/ F/ |
++ff+ ^F +mf+ F/ F/ +ff+ F +mf+ F/ F/ +ff+ F +mf+ F/ F/ +ff+ F +mf+ F/ F/ |
++ff+ ^F8 |
++fff+ ^C8 |
+% Bar 30 (1:24)
++mp+ [E,//^C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] +mf+ [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//]
+	[E,//C//] [E,//C//] [E,//C//] +f+ [E,//C//] [E,//C//] +ff+ [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] +fff+ [E,//C//] [E,//C//] [E,//C//]
+	[E,//C//] [E,//C//] [E,//C//] |
+[E,//^C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//] [E,//C//]
+	[E,4C4A4c4] |
++mp+ c/ c/ c/ +mf+ c/ +ff+ c/ +fff+ c/ c/ c/ [^A,-^FA] +ff+ [A,/-F/] [A,/F/] F F/ F/ |
+^F F/ F/ F +fff+ [^A,/-F/] +ff+ [A,/F/] +fff+ [A,-F] +ff+ [A,/-F/] [A,/F/] F F/ F/ |
+^F F/ F/ F +fff+ [^A,/-F/] +ff+ [A,/F/] +fff+ [A,-F] +ff+ [A,/-F/] [A,/F/] F F/ F/ |
+^F F/ F/ F +fff+ [^A,/-F/] +ff+ [A,/F/] +fff+ [A,-F] +ff+ [A,/-F/] [A,/F/] F F/ F/ |
+^F F/ F/ F +fff+ [^A,/-F/] +ff+ [A,/F/] +fff+ [A,-FA] +ff+ [A,/-F/] [A,/F/] F F/ F/ |
+^F F/ F/ F +fff+ [^A,/-F/] +ff+ [A,/F/] +fff+ [A,-F] +ff+ [A,/-F/] [A,/F/] F F/ F/ |
+^F F/ F/ F +fff+ [^A,/-F/] +ff+ [A,/F/] +fff+ [A,-F] +ff+ [A,/-F/] [A,/F/] F F/ F/ |
+^F F/ F/ F +fff+ [^A,/-F/] +ff+ [A,/F/] +fff+ [A,-F] +ff+ [A,/-F/] [A,/F/] F F/ F/ |
+% Bar 40 (1:54)
+^F F/ F/ F +fff+ [^A,/-F/] +ff+ [A,/F/] +fff+ [A,-F] +ff+ [A,/-F/] [A,/F/] F F/ F/ |
+^F F/ F/ F +fff+ [^A,/-F/] +ff+ [A,/F/] +fff+ [A,2-F2A2c2] [z2A,2-] |
+[z8^A,4] |]

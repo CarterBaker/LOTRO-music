@@ -1,0 +1,89 @@
+%abc-2.1
+%%song-title       scatter
+%%song-duration    1:02
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 4
+T: Scatter (2:05) - Basic Flute
+%%part-name Basic Flute
+Z: Kaoss of Gladden
+M: 6/8
+Q: 190
+K: C maj
+
+%%Q: 189
++f+ z190/63 |
+%%Q: 190
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+% Bar 10 (0:08)
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+% Bar 20 (0:18)
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+% Bar 30 (0:27)
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+E/ A/ A/ E/ A/ A/ |
+B/ A/ B/ G A/ |
+B/ e/ e/ e/ d/ B/ |
+d/ B/ A/ G/ E/ D/ |
+E/ A/ A/ E/ A/ A/ |
+% Bar 40 (0:36)
+B/ A/ B/ G A/ |
+B/ e/ e/ e/ d/ B/ |
+d/ B/ A/ A G/ |
+E/ A/ A/ E/ A/ A/ |
+B/ A/ B/ G A/ |
+B/ e/ e/ e/ d/ B/ |
+d/ B/ A/ G/ E/ D/ |
+E/ A/ A/ E/ A/ A/ |
+B/ A/ B/ G A/ |
+B/ e/ e/ e/ d/ B/ |
+% Bar 50 (0:46)
+d/ B/ A/ A d/ |
+e/ a/ a/ a/ g/ e/ |
+d/ B/ A/ G A/ |
+B/ e/ e/ e/ d/ B/ |
+d/ e/ ^f/ g/ f/ g/ |
+e/ a/ a/ a/ g/ e/ |
+d/ B/ A/ G A/ |
+B/ e/ e/ e/ d/ B/ |
+d/ B/ A/ A d/ |
+e/ a/ a/ a/ g/ e/ |
+% Bar 60 (0:55)
+d/ B/ A/ G A/ |
+B/ e/ e/ e/ d/ B/ |
+d/ e/ ^f/ g/ f/ g/ |
+e/ a/ a/ a/ g/ e/ |
+d/ B/ A/ G A/ |
+B/ e/ e/ e/ d/ B/ |
+d/ B/ A/ A3/2 |]
+

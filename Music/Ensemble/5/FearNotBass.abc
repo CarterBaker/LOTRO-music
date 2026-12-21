@@ -1,0 +1,135 @@
+X: 3
+T: Fear Not This Night (3:07) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+C: Jeremy Soule
+Z: Helefrey of Gladden
+M: 3/4
+Q: 106
+K: C maj
+L: 1/8
+
+%%Q: 105
++fff+ B106/105 ^f106/105 b106/105 f106/105 B106/105 d106/105 |
+G106/105 d106/105 g106/105 d106/105 G106/105 b106/105 |
+A106/105 e106/105 a106/105 e106/105 A106/105 e106/105 |
+E106/105 B106/105 e106/105 B106/105 E106/105 b106/105 |
+B106/105 ^f106/105 b106/105 f106/105 B106/105 d106/105 |
+G106/105 d106/105 g106/105 d106/105 G106/105 b106/105 |
+A106/105 e106/105 a106/105 e106/105 A106/105 e106/105 |
+E106/105 B106/105 e106/105 B106/105 E106/105 b106/105 |
+B106/105 ^f106/105 b106/105 f106/105 B106/105 d106/105 |
+% Bar 10 (0:15)
+G106/105 d106/105 g106/105 d106/105 G106/105 b106/105 |
+A106/105 e106/105 a106/105 e106/105 A106/105 e106/105 |
+E106/105 B106/105 e106/105 B106/105 E106/105 b106/105 |
+B106/105 ^f106/105 b106/105 f106/105 B106/105 d106/105 |
+G106/105 d106/105 g106/105 d106/105 G106/105 b106/105 |
+A106/105 e106/105 a106/105 e106/105 A106/105 e106/105 |
+E106/105 B106/105 e106/105 B106/105 E106/105 b106/105 |
+%%Q: 106
+B ^f b f B d |
+G d g d G b |
+A e a e A e |
+% Bar 20 (0:32)
+E B e B E b |
+B ^f b f B d |
+G d g d G b |
+A e a e A e |
+E B e B E b |
+E B e B E b |
+B ^f b f B d |
+A e a e A e |
+E B e B E b |
+G d g d G b |
+% Bar 30 (0:49)
+B ^f b f B d |
+A e a e A e |
+E B e B E b |
+B ^f b f B d |
+G d g d G b |
+A e a e A e |
+E B e B E b |
+B ^f b f B d |
+G d g d G b |
+A e a e A e |
+% Bar 40 (1:06)
+E B e B E b |
+G d g d G b |
+B ^f b f B d |
+A e a e A e |
+A e a e A e |
+G d g d G b |
+B ^f b f B d |
+A e a e A e |
+A e a e A e |
+G d g d G b |
+% Bar 50 (1:23)
+B ^f b f B d |
+A e a e A e |
+A e a e A e |
+G d g d G b |
+B ^f b f B d |
+A e a e A e |
+A e a e A e |
+E B e B E b |
+B ^f b f B d |
+G d g d G b- |
+% Bar 60 (1:40)
+b/3 A e a e A e2/3- |
+e/3 E B e B E b2/3- |
+b/3 B ^f b f B d2/3- |
+d/3 G d g d G b2/3- |
+b/3 A e a e A e2/3- |
+e/3 E B e B E4/3 b/3- |
+b2/3 B ^f b f B d/3- |
+d2/3 G d g d G b/3- |
+b2/3 A e a e A e/3- |
+e2/3 E B e B E b/3- |
+% Bar 70 (1:57)
+b2/3 B ^f b f B d/3- |
+d2/3 G d g d G b/3- |
+b2/3 A e a e A e/3- |
+e2/3 E B e B E b/3- |
+b2/3 E B e B E b/3- |
+b2/3 B ^f b f B d/3- |
+d2/3 A e a e A e/3- |
+e2/3 E B e B E b/3- |
+b2/3 G d g d G b/3- |
+b2/3 B ^f b f B d/3- |
+% Bar 80 (2:14)
+d2/3 A e a e A e/3- |
+e2/3 E B e B E b/3- |
+b2/3 B ^f b f B d/3- |
+d2/3 G d g d G b/3- |
+b2/3 A e a e A e/3- |
+e2/3 E B e B E b/3- |
+b2/3 B ^f b f B d/3- |
+d2/3 G d g d G b/3- |
+b2/3 A e a e A e/3- |
+e2/3 E B e B E b/3- |
+% Bar 90 (2:31)
+b2/3 G d g d G b/3- |
+b2/3 B ^f b f B d/3- |
+d2/3 A e a e A e/3- |
+e2/3 A e a e A e/3- |
+e2/3 G d g d G b/3- |
+b2/3 B ^f b f B d/3- |
+d2/3 A e a e A e/3- |
+e2/3 A e a e A e/3- |
+e2/3 G d g d G b/3- |
+b2/3 B ^f b f B d/3- |
+% Bar 100 (2:48)
+d2/3 A e a e A e/3- |
+e2/3 A e a e A e/3- |
+e2/3 G d g d G b/3- |
+b2/3 B ^f b f B d/3- |
+d2/3 A e a e A e/3- |
+e2/3 A e a e A e/3- |
+e2/3 G d g b d g/3- |
+g2/3 B ^f b d f d/3- |
+d2/3 A e a ^c e c/3- |
+^c2/3 A e a c e c/3- |
+% Bar 110 (3:05)
+^c2/3 a e A10/3- |
+A2/3 z/3 |]

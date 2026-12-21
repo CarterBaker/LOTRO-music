@@ -1,0 +1,72 @@
+%abc-2.1
+%%song-title       Oran
+%%song-duration    2:49
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: Oran (2:49) - Basic Theorbo
+%%part-name Basic Theorbo
+M: 12/8
+Q: 110
+K: C maj
+
++ff+ z6 |
+G,6 |
++fff+ D3 +ff+ ^D- D2 |
+^A,3 +fff+ A,- A,2 |
+^A,3 +ff+ ^D- D2 |
+^D3 +fff+ ^A,- A,2 |
++ff+ F3 F- F2 |
+D3 +fff+ ^D- D2 |
+D3 +ff+ ^D- D2 |
+% Bar 10 (0:29)
+^D3 +fff+ =D- D2 |
+D3 +ff+ ^D- D- D/- D3/8 z/8 |
+D3 +fff+ G,- G,2 |
+G,3 +ff+ ^D- D2 |
+^A,3 +fff+ A,- A,2 |
+^A,3 +ff+ ^D- D2 |
+^D3 +fff+ ^A,- A,2 |
+F3 +ff+ F- F- F/- F3/8 z/8 |
+D3 ^D- D2 |
++fff+ D3 +ff+ ^D- D2 |
+% Bar 20 (1:02)
+^D3 +fff+ =D- D2 |
+D3 +ff+ ^D- D2 |
+D3 +fff+ G,- G,2 |
+G,3 +ff+ ^D- D2 |
+^A,3 +fff+ A,- A,2 |
+^A,3 +ff+ ^D- D2 |
+^D3 +fff+ ^A,- A,2 |
+F3 +ff+ F- F2 |
+D3 ^D- D2 |
++fff+ D3 +ff+ ^D- D2 |
+% Bar 30 (1:34)
+^D3 +fff+ =D- D2 |
+D3 +ff+ ^D- D2 |
+D3 +fff+ G,- G,2 |
+G,3 +ff+ ^D- D2 |
+^D ^A,- A, +fff+ A,- A,2 |
+^A,3 +ff+ ^D- D2 |
+^D3 +fff+ ^A,- A,2 |
+F3 +ff+ F- F2 |
+D3 +fff+ ^D- D2 |
+D3 +ff+ ^D- D2 |
+% Bar 40 (2:07)
+^D3 +fff+ =D- D2 |
+D3 +ff+ ^D- D2 |
+D3 +fff+ G,- G,2 |
+G,3 +ff+ ^D- D2 |
+^D ^A,- A, +fff+ A,- A,2 |
+^A,3 +ff+ ^D- D2 |
+^D3 +fff+ ^A,- A,2 |
+F3 +ff+ F- F2 |
+D3 +fff+ ^D- D2 |
+D3 +ff+ ^D- D- D/- D3/8 z/8 |
+% Bar 50 (2:40)
+^D3 =D- D2 |
++fff+ D3 ^D- D2 |
+D3 G,- G,2- |
+G,3 z z2 |]
+

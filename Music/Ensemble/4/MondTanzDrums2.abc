@@ -1,0 +1,111 @@
+X: 18
+T: Mond Tanz (2:44) - Basic Drum 2
+%%part-name Basic Drum 2
+C: Blackmore's Night
+Z: Raymiond of Gladden
+M: 4/4
+Q: 130
+K: C maj
+
++mf+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:16)
+z8 |
+z8 |
+z4
+	%%Q: 156
+	z10/3 |
+z20/3 |
+z5
+	%%Q: 90
+	z26/9 |
+z104/9 |
+z104/9 |
+%%Q: 130
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:36)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+% Bar 30 (0:54)
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+% Bar 40 (1:13)
+^A2 ^d2 ^A,4 |
+^A,4 A,4 |
+^A,4 ^A3/2 ^d/ A, d |
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A,2 A,2 |
+% Bar 50 (1:31)
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ +fff+ [^A,F] +mf+ d A +fff+ [FA] [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A A +fff+ [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A +fff+ [FA] [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A A +fff+ [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A +fff+ [FA] [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A A +fff+ [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A +fff+ [FA] [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A A +fff+ [A,-F] A, |
+% Bar 60 (1:50)
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A +fff+ [FA] [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A A +fff+ [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A A +fff+ [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A A +fff+ [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A A +fff+ [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A A +fff+ [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A3/2 d/ +fff+ [A,F] +mf+ d |
+^A +fff+ [FA] [^A,-F] A, +mf+ A3/2 ^d/ +fff+ [A,F] +mf+ d |
+^A A +fff+ [^A,-F] A, +mf+ A3/2 ^d/ +fff+ [A,F] +mf+ d |
+^A +fff+ [FA] [^A,-F] A, +mf+ A A +fff+ [A,-F] A, |
+% Bar 70 (2:08)
++mf+ ^A A +fff+ [^A,-F] A, +mf+ A3/2 ^d/ +fff+ [A,F] +mf+ d |
+^A +fff+ [FA] [^A,-F] A, +mf+ A3/2 ^d/ +fff+ [A,F] +mf+ d |
+^A A +fff+ [^A,-F] A, +mf+ A3/2 ^d/ +fff+ [A,F] +mf+ d |
+^A +fff+ [FA] [^A,-F] A, [F-A] +mf+ [FA] +fff+ [A,2F2] |
++mf+ ^A A +fff+ [^A,-F] A, +mf+ A A +fff+ [A,-F] A, |
++mf+ ^A A +fff+ [^A,-F] A, +mf+ A A +fff+ [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A +fff+ [FA] [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A A +fff+ [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A +fff+ [FA] [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A A +fff+ [A,-F] A, |
+% Bar 80 (2:26)
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A +fff+ [FA] [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A A +fff+ [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A +fff+ [FA] [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A A +fff+ [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A +fff+ [FA] [A,-F] A, |
++mf+ ^A3/2 ^d/ +fff+ [^A,F] +mf+ d A A +fff+ [A,-F] A, |
++mf+ ^A,/ A,/ A,/ A,/ +fff+ [A,/F/-] +mf+ [A,/F/] A,/ A,/ A,/ A,/ +fff+ [A,/F/-] +mf+ [A,/F/] +fff+ [A,/F/-] +mf+ [A,/F/] A,/ A,/ |
+^A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+^A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ +fff+ [A,2F2] |
+z8 |]

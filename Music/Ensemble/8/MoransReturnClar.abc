@@ -1,0 +1,147 @@
+X: 91
+T: Moran's Return (4:27) - Basic Clarinet (7)
+%%part-name Basic Clarinet (7)
+%%made-for Basic Clarinet
+C: The Whistlebinkies (MIDI by Valorye MacSiolesean)
+Z: Raymiond of Sting
+M: 4/4
+Q: 89
+K: C maj
+L: 1/8
+
++ffff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+%%Q: 80
+z267/40
+	%%Q: 89
+	z2 |
+% Bar 10 (0:25)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4
+	%%Q: 80
+	z89/40
+	%%Q: 89
+	z2 |
+z8 |
+z8 |
+% Bar 20 (0:52)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4
+	%%Q: 80
+	z89/20 |
+%%Q: 89
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:19)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:46)
+z8 |
+%%Q: 80
+z267/40
+	%%Q: 89
+	z2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+%%Q: 80
+z89/10 |
+% Bar 50 (2:14)
+%%Q: 89
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (2:41)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4
+	%%Q: 80
+	z89/20 |
+%%Q: 89
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (3:08)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (3:35)
+z8 |
+z6 g f |
+[^d//-g//] d7/4 d =d [d//^d//] d7/4 d f |
+^A// g3/4 f ^d =d [c//-g//] c7/4 A g |
+[F//c//-] c7/4 f2 [F//f//-] f7/4 ^d// f3/4 g |
+f// ^g3/4 =g f ^d [f//-g//] f7/4 g// d3/4 f |
+[f//g//] g7/4 ^g =g [^d//f//] f7/4 g f |
+G// ^d3/4 f g// d3/4 c [F//^A//-] A7/4 d f |
+^A// g3/4 f g// ^d3/4 =d ^d// [=d//^d//-] d/ c A g |
+[f//g//] f7/4 ^d2 [d//-g//] d7/4 g f |
+% Bar 90 (4:02)
+[^d//-g//] d7/4 d =d [d//^d//] d7/4 d f |
+^A// g3/4 f ^d =d [c//-g//] c7/4 A g |
+[F//c//-] c7/4 f2 [F//f//-] f7/4 ^d// f3/4 g |
+f// ^g3/4 =g f ^d [f//-g//] f7/4 g// d3/4 f |
+[f//g//] g7/4 ^g =g [^d//f//] f7/4 g f |
+G// ^d3/4 f g// d3/4 c [F//^A//-] A7/4 d f |
+^A// g3/4 f g// ^d3/4 =d
+	%%Q: 80
+	^d89/320 [=d89/320^d89/320-] d89/160 c89/80 A89/80 g89/80 |
+%%Q: 69
+[f89/276g89/276] f89/92-
+	%%Q: 50
+	f89/50 ^d89/25
+	%%Q: 80
+	z267/80
+	%%Q: 40
+	z89/80
+	%%Q: 30
+	z89/60 |
+z89/15 |]

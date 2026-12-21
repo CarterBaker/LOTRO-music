@@ -1,0 +1,140 @@
+X: 3
+T: Blue Da-Ba-Dee (3:39) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+C: Eiffel65
+Z: Raymiond of Gladden
+M: 4/4
+Q: 129
+K: C maj
+L: 1/8
+
++ff+ z8 |
+G,4 F,4 |
+^D,4 C,4 |
+G,4 F,4 |
+^D,4 C,4 |
+G,4 F,4 |
+^D,4 C,4 |
+G,4 F,3 ^D,- |
+^D,8 |
+% Bar 10 (0:16)
+G,4 F,4 |
+^D,4 C,4 |
+G,4 F,4 |
+^D,4 C,4 |
+G,4 F,4 |
+^D,4 C,4 |
+G,4 F,3 ^D,- |
+^D,8 |
+z8 |
+z +fff+ G, z G, z G, z G, |
+% Bar 20 (0:35)
+z G, z G, z G, z G, |
+z G, z G, z G, z G, |
+z G, z G, z G, z G, |
+z G, z G, z G, z G, |
+z G, z G, z G, z G, |
+z G, z G, z G, z G, |
+z G, z G, z G, z G, |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+% Bar 30 (0:53)
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+% Bar 40 (1:12)
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z ^D, z D, z D, z D, |
+z ^D, z D, z D, z D, |
+z D, z D, z F, z F, |
+z G, z G, z ^A, ^A [A,D] |
+z D, z D, z F, z F, |
+z G, z G, z ^A, ^A [A,D] |
+z D, z D, z F, z F, |
+% Bar 50 (1:31)
+z G, z G, z ^A, ^A [A,D] |
+z D, z D, z F, z F, |
+z G, z G, z ^A, ^A [A,D] |
+z D, z D, z F, z F, |
+z G, z G, z ^A, ^A [A,D] |
+z D, z D, z F, z F, |
+z G, z G, z ^A, ^A [A,D] |
+z D, z D, z F, z F, |
+z G, z G, z ^A, ^A [A,D] |
+z D, z D, z F, z F, |
+% Bar 60 (1:49)
+z8 |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+% Bar 70 (2:08)
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+% Bar 80 (2:26)
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z ^D, z D, z D, z D, |
+z D, z D, z F, z F, |
+z G, z G, z ^A, ^A [A,D] |
+z D, z D, z F, z F, |
+z G, z G, z ^A, ^A [A,D] |
+% Bar 90 (2:45)
+z D, z D, z F, z F, |
+z G, z G, z ^A, ^A [A,D] |
+z D, z D, z F, z F, |
+z G, z G, z ^A, ^A [A,D] |
+z D, z D, z F, z F, |
+z G, z G, z ^A, ^A [A,D] |
+z D, z D, z F, z F, |
+z G, z G, z ^A, ^A [A,D] |
+z D, z D, z F, z F, |
+z G, z G, z ^A, ^A [A,D] |
+% Bar 100 (3:04)
+z D, z D, z F, z F, |
+z8 |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+% Bar 110 (3:22)
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z ^D, z D, z C z C |
+z G, z G, z F, z F, |
+z8 |
+z8 |]

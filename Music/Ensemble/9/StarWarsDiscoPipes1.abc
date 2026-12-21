@@ -1,0 +1,117 @@
+%abc-2.1
+%%song-title       Meco STAR WARS
+%%song-duration    2:47
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 9
+T: Meco STAR WARS (2:47) - Pipes1
+%%part-name Basic Bagpipes 1
+Z: Kaoss of Gladden
+M: 4/4
+Q: 123
+K: C maj
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:17)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:37)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:56)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:16)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:35)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:55)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[D/F/A/] z/ [F/A/d/] z/ [D/F/A/] z/ +fff+ [F/A/d/] z/ +ff+ [D/F/A/] [F//A//-d//-] [A//d//] z/ [D3/4F3/4A3/4-] A// +f+ [D//E//^G//-] +mf+ [F//-G//] +ff+ [D/F/A/]
+	z/ |
++f+ [D/F/A/] [^C//-E//-^G//] [C//E//] [D//F//-A//] F// +ff+ [=C/E/=G/] z/ +f+ [B,//-^D//-^F//] [B,//D//] [C/E/G/] +ff+ [^A,//-^C//-F//] [A,//C//]
+	[=A,3/2=C3/2=F3/2] [F,3/2-A,3/2=D3/2-] [F,/D/] z/ |
+[D/F/A/] z/ [F/A/d/] z/ +f+ [D//-F//-A//] [D//F//] z/ +ff+ [F/A/d/] z/ [D/A/] [F//A//-d//-] [A//d//] z/ [D3/4-F3/4A3/4-] [D//A//] +f+ [^C/E/^G/] +ff+ [D/F/A/]
+	z/ |
+% Bar 70 (2:14)
++f+ [B,//D//G//] z3/4 +ff+ [B,-D-G-] [B,//-D//-G//] [B,//D//] +mf+ [^A,//^C//^F//] +f+ D//- +ff+ [B,//D//G//-] G// z/ +fff+ [G/c/e/] +mf+ [=F^A-d-] [A//d//] z//
+	+ff+ [E/G/c/] +f+ [DFA-] A// z// |
++ff+ [D/F/A/] z/ [F//-A//-d//] [F//A//] z/ [D//-F//A//] D// z/ [F/A/d/] z/ [D/A/] [F//A//-d//-] [A//d//] z/ [D/-F/A/-] [D/A/] +f+ [^C//-^G//-] +mp+ [C//E//G//]
+	+ff+ [D/F/A/] z/ |
++f+ [D//-F//-A//] [D//F//] [^C//-E//-^G//] [C//E//] +ff+ [D//F//A//] z// +f+ [=C/E/=G/] z/ +ff+ [B,//-^D//-^F//] [B,//D//] +f+ [C//-E//-G//] [C//E//] +ff+
+	[^A,//-^C//-F//] [A,//C//] [=C-=F-] [C//-F//] C// [=A,//=D//-] +mp+ [F,-D] F,//- +ff+ [F,//^G,//-^g//-] [G,//g//] +mp+ [=G,/=g/] |
++ff+ [F/f/] +f+ d//- +mf+ [D//d//] +f+ [F/f/] +mf+ [G/g/] +f+ [^G/^g/] +mf+ [=G/=g/] +f+ [F/f/] z// [D//d//] [F/-f/] [F//G//-g//-] [G//g//] z/ [F/f/] [G/g/]
+	+ff+ [F/f/] +f+ [D/d/] z/ |
+[A,3/4A3/4] [^A,//^A//] +ff+ [C/-c/-] +f+ [C//c//d//-] +mf+ [D//d//] +f+ [E3/4e3/4] [F//f//] [G/g/] z/ +ff+ [=A/a/] +f+ [c/c'/] +ff+ d/ [c//c'//] z// [^G/^g/]
+	+mf+ [F/f/] +f+ [=G/=g/] D//- [D//d//] |
+z +mf+ [d//-f//a//] d// z/ +mp+ [d//f//a//] z3/4 [d//f//a//] z3/4 [d//f//a//] z3/4 [d//f//a//] z3/4 [d//-f//a//] d// +p+ ^c/ +mp+ [d/f/a/] z/ |
++p+ [dg-^a-] [g/a/] +mp+ [d/f/-^g/] f// z23/4 |
+z [d//f//a//] z3/4 [d//f//a//] z3/4 [d//f//-a//] f// z/ [d//f//a//-] a// z/ [d/f/a/] z/ [d//-f//a//] d// +p+ ^c/ +mp+ [d/f/a/] z/ |
+[dg-^a-] [g//-a//] g// [d/f/^g/-] g// z23/4 |
+z8 |
+% Bar 80 (2:34)
++f+ [d//f//^g//] z// +mf+ [d//f//g//] z17/4 +mp+ [d-f-g-] [d-f-g-] [d//f//g//] z3/4 |
+z8 |
+z8 |
+z [d//f//a//] z3/4 [d//f//a//] z3/4 [d//f//a//] z3/4 [d//-f//a//] d// z/ [d//f//a//] z3/4 [d//f//a//] z// +p+ ^c// z// +mp+ [d//-f//-a//] [d//f//] z/ |
++mf+ [dg-^a-] [g/a/] +mp+ [d/f/^g/] z2 z4 |
+z [d//f//a//] z3/4 [d//f//a//-] a// z/ [d//f//a//] z3/4 [d//f//a//] z3/4 [d//f//-a//] f// z/ [d//-f//a//] d// +p+ ^c/ +mp+ [d/f/a/] z/ |
+[dg-^a-] [g/a/] [d/f/^g/] z2 z4 |]
+

@@ -1,0 +1,140 @@
+X: 3
+T: Tahroja Paperilla (3:55) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+C: Eppu Normaali
+Z: Helefrey of Gladden
+M: 4/4
+Q: 120
+K: C maj
+L: 1/8
+
++fff+ [E,E] z2 [E,E] z4 |
+[E,E] z2 [E,E] z4 |
+[E,E] z2 [E,E] z4 |
+[E,E] z2 [E,E] z4 |
+[E,E] z2 [E,E] z2 [G,2G2] |
+[A,A] z2 [A,A] z2 [G,2G2] |
+[^F,^F] z2 [F,F] z4 |
+[B,B] z2 [B,B] z4 |
+[E,E] z2 [E,E] z2 [G,2G2] |
+% Bar 10 (0:18)
+[A,A] z2 [A,A] z2 [G,2G2] |
+[^F,^F] z2 [F,F] z4 |
+[B,B] z2 [B,B] z4 |
+[Cc] z2 [D3d3] z2 |
+[G,G] z2 [E,3E3] z2 |
+[Cc] z2 [Cc] z4 |
+[B,B] z2 [B,B] z4 |
+[E,E] z2 [E,E] z4 |
+[E,E] z2 [E,E] z4 |
+[E,E] z2 [E,E] z2 [G,2G2] |
+% Bar 20 (0:38)
+[A,A] z2 [A,A] z2 [G,2G2] |
+[^F,^F] z2 [F,F] z4 |
+[B,B] z2 [B,B] z4 |
+[E,E] z2 [E,E] z2 [G,2G2] |
+[A,A] z2 [A,A] z2 [G,2G2] |
+[^F,^F] z2 [F,F] z4 |
+[B,B] z2 [B,B] z4 |
+[Cc] z2 [D3d3] z2 |
+[G,G] z2 [E,3E3] z2 |
+[Cc] z2 [Cc] z4 |
+% Bar 30 (0:58)
+[Cc] z2 [Cc] z4 |
+[B,B] z2 [B,B] z4 |
+[B,B] z2 [B,B] z4 |
+C3 G, A, B, C E |
+D3 B, C B, A, B, |
+G,3 A, B, A, G, B, |
+E,3 ^F, G, B, A, G, |
+C3 G, A, B, C A, |
+B,3 ^F, A, B, G, F, |
+E,3 ^F, G, B, D B, |
+% Bar 40 (1:18)
+D3 A, B, D A, B, |
+C3 G, A, B, C E |
+D3 B, C B, A, B, |
+G,3 A, B, A, G, B, |
+E,3 ^F, G, B, A, G, |
+C3 G, A, B, C A, |
+B,3 ^F, A, B, G, F, |
+E,3 ^F, G, B, D B, |
+D3 A, B, D A, B, |
+C3 G, A, B, C A, |
+% Bar 50 (1:38)
+B,3 ^F, A, B, G, F, |
+B,3 ^F, A, B, G, F, |
+[E,E] z2 [E,E] z4 |
+[E,E] z2 [E,E] z4 |
+[E,E] z2 [E,E] z4 |
+[E,E] z2 [E,E] z4 |
+[E,E] z2 [E,E] z2 [G,2G2] |
+[A,A] z2 [A,A] z2 [G,2G2] |
+[^F,^F] z2 [F,F] z4 |
+[B,B] z2 [B,B] z4 |
+% Bar 60 (1:58)
+[E,E] z2 [E,E] z2 [G,2G2] |
+[A,A] z2 [A,A] z2 [G,2G2] |
+[^F,^F] z2 [F,F] z4 |
+[B,B] z2 [B,B] z4 |
+[Cc] z2 [Dd] z4 |
+[G,G] z2 [E,E] z4 |
+[Cc] z2 [Cc] z4 |
+[B,B] z2 [B,B] z4 |
+[E,E] z2 [E,E] z4 |
+[E,E] z2 [E,E] z2 [G,2G2] |
+% Bar 70 (2:18)
+[A,A] z2 [A,A] z2 [G,2G2] |
+[^F,^F] z2 [F,F] z4 |
+[B,B] z2 [B,B] z4 |
+[E,E] z2 [E,E] z2 [G,2G2] |
+[A,A] z2 [A,A] z2 [G,2G2] |
+[^F,^F] z2 [F,F] z4 |
+[B,B] z2 [B,B] z4 |
+[Cc] z2 [D3d3] z2 |
+[G,G] z2 [E,3E3] z2 |
+[Cc] z2 [Cc] z4 |
+% Bar 80 (2:38)
+[Cc] z2 [Cc] z4 |
+[B,B] z2 [B,B] z4 |
+[B,B] z2 [B,B] z4 |
+C3 G, A, B, C E |
+D3 B, C B, A, B, |
+G,3 A, B, A, G, B, |
+E,3 ^F, G, B, A, G, |
+C3 G, A, B, C A, |
+B,3 ^F, A, B, G, F, |
+E,3 ^F, G, B, D B, |
+% Bar 90 (2:58)
+D3 A, B, D A, B, |
+C3 G, A, B, C E |
+D3 B, C B, A, B, |
+G,3 A, B, A, G, B, |
+E,3 ^F, G, B, A, G, |
+C3 G, A, B, C A, |
+B,3 ^F, A, B, G, F, |
+E,3 ^F, G, B, D B, |
+D3 A, B, D A, B, |
+C3 G, A, B, C E |
+% Bar 100 (3:18)
+D3 B, C B, A, B, |
+G,3 A, B, A, G, B, |
+E,3 ^F, G, B, A, G, |
+C3 G, A, B, C A, |
+B,3 ^F, A, B, G, F, |
+E,3 ^F, G, B, D B, |
+D3 A, B, D A, B, |
+C3 G, A, B, C E |
+D3 B, C B, A, B, |
+G,3 A, B, A, G, B, |
+% Bar 110 (3:38)
+E,3 ^F, G, B, A, G, |
+C3 G, A, B, C A, |
+B,3 ^F, A, B, G, F, |
+E,3 ^F, G, B, D B, |
+D3 A, B, D A, B, |
+C3 G, A, B, C A, |
+B,3 ^F, A, B, G, F, |
+B,3 ^F, A, B, G, F, |
+[E,E] z4 |]

@@ -1,0 +1,159 @@
+%abc-2.1
+%%song-title       Nightwish_-_Tutankhamen
+%%song-duration    5:03
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v3.1.5
+%%export-timestamp 2024-04-05 10:10:37
+%%swing-rhythm true
+%%mix-timings true
+%%abc-version 2.1
+
+X: 3
+T: Nightwish_-_Tutankhamen (5:03) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+Z: Turinthi of Gladden
+M: 4/4
+Q: 100
+K: C maj
+L: 1/8
+
++ff+ ^C,8- |
+^C,4 A,4 |
+^C,8- |
+^C,4 A,4 |
+E,8- |
+E,6 z2 |
+E,8- |
+E,6 z2 |
+^C,8- |
+% Bar 10 (0:21)
+^C,4 A,4 |
+^C,8- |
+^C,4 A,4 |
+E,8- |
+E,6 z2 |
+E,8- |
+E,6 z2 |
+^C, C, C, C, C, C, C, C, |
+^C, C, C, C, C, C, C, C, |
+^C, C, C, C, C, C, C, C, |
+% Bar 20 (0:45)
+^C, C, C, C, =C,/ C,/ C, C,/ C,/ C, |
+E, E, E, E, E, E, E, E, |
+E, E, E, E, E, E, E, E, |
+E, E, E, E, E, E, E, E, |
+E, E, E, E, F,/ F,/ F, F,/ F,/ F, |
+^C, C, C, C, C, C, C, C, |
+^C, C, C, C, C, C, C, C, |
+^C, C, C, C, C, C, C, C, |
+^C, C, C, C, =C,/ C,/ C, C,/ C,/ C, |
+E, E, E, E, E, E, E, E, |
+% Bar 30 (1:09)
+E, E, E, E, E, E, E, E, |
+E, E, E, E, E, E, E, E, |
+E, E, E, E, F,/ F,/ F, F,/ F,/ F, |
+D,7 D, |
+^D,3 D, =D,/ ^D,/ =D,3 |
+z2 D,5 D, |
+C,3 C, D,4 |
+D,7 D, |
+^D,3 D, =D,/ ^D,/ =D,3 |
+z2 D,5 D, |
+% Bar 40 (1:33)
+C,3 C, D,4 |
+z G,/ G,/ G,2 G,/ G,/ G,2 F, |
+G,4 ^G,/ G,/ G, G,/ G,/ G, |
+z G,/ G,/ G,2 G,/ G,/ G,2 F, |
+G,4 ^A,2 F,2 |
+z G,/ G,/ G,2 G,/ G,/ G,2 F, |
+G,4 ^G,/ G,/ G, G,/ G,/ G, |
+z G,/ G,/ G,2 G,/ G,/ G,2 F, |
+G,4 ^A,2 F,2 |
+^C, C, C, C, C, C, C, C, |
+% Bar 50 (1:57)
+^C, C, C, C, C, C, C, C, |
+^C, C, C, C, C, C, C, C, |
+^C, C, C, C, =C,/ C,/ C, C,/ C,/ C, |
+E, E, E, E, E, E, E, E, |
+E, E, E, E, E, E, E, E, |
+E, E, E, E, E, E, E, E, |
+E, E, E, E, F,/ F,/ F, F,/ F,/ F, |
+^C, C, C, C, C, C, C, C, |
+^C, C, C, C, C, C, C, C, |
+^C, C, C, C, C, C, C, C, |
+% Bar 60 (2:21)
+^C, C, C, C, =C,/ C,/ C, C,/ C,/ C, |
+E, E, E, E, E, E, E, E, |
+E, E, E, E, E, E, E, E, |
+E, E, E, E, E, E, E, E, |
+E, E, E, E, F,/ F,/ F, F,/ F,/ F, |
+D,7 D, |
+^D,3 D, =D,/ ^D,/ =D,3 |
+z2 D,5 D, |
+C,3 C, D,4 |
+z G,/ G,/ G,2 G,/ G,/ G,2 F, |
+% Bar 70 (2:45)
+G,4 ^G,/ G,/ G, G,/ G,/ G, |
+z G,/ G,/ G,2 G,/ G,/ G,2 F, |
+G,4 ^A,2 F,2 |
+z G,/ G,/ G,2 G,/ G,/ G,2 F, |
+G,4 ^G,/ G,/ G, G,/ G,/ G, |
+z G,/ G,/ G,2 G,/ G,/ G,2 F, |
+G,4 ^A,2 F,2 |
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ F, ^G, |
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ F,/ E,/ D, |
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ F, ^G, |
+% Bar 80 (3:09)
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ F,/ E,/ D, |
+^C, C,/ C,/ C, C,/ C,/ C, C,/ C,/ D, F, |
+^C, C,/ C,/ C, C,/ C,/ C, C,/ C,/ D,/ +mf+ C,/ +ff+ B, |
+^C, C,/ C,/ C, C,/ C,/ C, C,/ C,/ D, F, |
+^C, C,/ C,/ C, C,/ C,/ C, C,/ C,/ D,/ +mf+ C,/ +ff+ B, |
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ F, ^G, |
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ F,/ E,/ D, |
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ F, ^G, |
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ F,/ E,/ D, |
+^C, C,/ C,/ C, C,/ C,/ C, C,/ C,/ D, F, |
+% Bar 90 (3:33)
+^C, C,/ C,/ C, C,/ C,/ C, C,/ C,/ D,/ +mf+ C,/ +ff+ B, |
+^C, C,/ C,/ C, C,/ C,/ C, C,/ C,/ D, F, |
+^C, C,/ C,/ C, C,/ C,/ C, C,/ C,/ D,/ +mf+ C,/ +ff+ B, |
+D,7 D, |
+^D,3 D, =D,/ ^D,/ =D,3 |
+z2 D,5 D, |
+C,3 C, D,4 |
+D,7 D, |
+^D,3 D, =D,/ ^D,/ =D,3 |
+z2 D,5 D, |
+% Bar 100 (3:57)
+C,3 C, D,4 |
+z G,/ G,/ G,2 G,/ G,/ G,2 F, |
+G,4 ^G,/ G,/ G, G,/ G,/ G, |
+z G,/ G,/ G,2 G,/ G,/ G,2 F, |
+G,4 ^A,2 F,2 |
+z G,/ G,/ G,2 G,/ G,/ G,2 F, |
+G,4 ^G,/ G,/ G, G,/ G,/ G, |
+z G,/ G,/ G,2 G,/ G,/ G,2 F, |
+G,4 ^A,2 F,2 |
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ |
+% Bar 110 (4:21)
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ |
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ F, ^G, |
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ F,/ E,/ D, |
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ F, ^G, |
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ F,/ E,/ D, |
+^C, C,/ C,/ C, C,/ C,/ C, C,/ C,/ D, F, |
+^C, C,/ C,/ C, C,/ C,/ C, C,/ C,/ D,/ +mf+ C,/ +ff+ B, |
+^C, C,/ C,/ C, C,/ C,/ C, C,/ C,/ D, F, |
+^C, C,/ C,/ C, C,/ C,/ C, C,/ C,/ D,/ +mf+ C,/ +ff+ B, |
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ F, ^G, |
+% Bar 120 (4:45)
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ F,/ E,/ D, |
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ F, ^G, |
+E, E,/ E,/ E, E,/ E,/ E, E,/ E,/ F,/ E,/ D, |
+^C, C,/ C,/ C, C,/ C,/ C, C,/ C,/ D, F, |
+^C, C,/ C,/ C, C,/ C,/ C, C,/ C,/ D,/ +mf+ C,/ +ff+ B, |
+^C, C,/ C,/ C, C,/ C,/ C, C,/ C,/ D, F, |
+^C, C,/ C,/ C, C,/ C,/ C, C,/ C,/ D,/ +mf+ C,/ +fff+ B, |
+z8 |]

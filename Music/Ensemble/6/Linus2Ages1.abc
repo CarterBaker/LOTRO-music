@@ -1,0 +1,142 @@
+X: 11
+T: Great Pumpkin Charlie Brown (2:52) - Lute of Ages 1 (rhythm)
+%%part-name Lute of Ages 1
+Z: Forte Maestro
+M: 4/4
+Q: 168
+K: C maj
+
++f+ ^G,- [G,/^D/-] D/ ^G G, D G2- [G,/-G/] G,/- |
+^G, ^D F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G2 G,- |
+^G,- [G,/^D/-] D/ F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G F D |
+^G, ^D F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G2 G,- |
+^G,- [G,/^D/-] D/ F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G F D |
+% Bar 10 (0:12)
+^G, ^D F G, D F2 B,- |
+B,- [^F,/-B,/] F,/ [B,B-] [B,B] F, B,2 B,- |
+B,- [^F,/-B,/] F,/ ^G, B, F, G,2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G F D |
+^G, ^D F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G2 G,- |
+^G,- [G,/^D/-] D/ F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G F D |
+^G, ^D F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G2 G,- |
+% Bar 20 (0:27)
+^G,- [G,/^D/-] D/ F G, D F2 B,- |
+B,- [^F,/-B,/] F,/ B, B, F, B, ^G, F, |
+B, ^F, ^G, B, F, G,2 G,- |
+^G, ^D, G, G, D, G,2 G,- |
+^G, ^D, F, G, D, F,2 [G,^G^g] |
+[^C,^c^g] [C,cg] [C,cg] [^D,^d=g] z4 |
+z4 z3 [^G,^G^g] |
+[^C,^c^g] [C,cg] [C,cg] [^D,^d=g] z4 |
+z4 z3 [^G,^G^g] |
+[^C,^c^g] [C,cg] [C,cg] [^D,^d=g] z4 |
+% Bar 30 (0:41)
+z4 z3 ^d |
+^G, ^D ^G G, D G2 G,- |
+^G,- [G,/^D/-] D/ F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G F D |
+^G, ^D F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G2 G,- |
+^G,- [G,/^D/-] D/ F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G F D |
+^G, ^D F G, D F2 B,- |
+B,- [^F,/-B,/] F,/ B, B, F, B,2 B,- |
+% Bar 40 (0:55)
+B,- [^F,/-B,/] F,/ ^G, B, F, G,2 G,- |
+^G,- [^D,/-G,/] D,/ G, G, D, G, F, D, |
+^G, ^D, F, G, D, F2 B,- |
+B,- [^F,/-B,/] F,/ B, B, F, B,2 B,- |
+B,- [^F,/-B,/] F,/ ^G, B, F, G,2 G,- |
+^G,- [^D,/-G,/] D,/ G, G, D, G, F, D, |
+^G, ^D, F, G, D, F,2 G,- |
+^G,8- |
+^G,4 z4 |
+z8 |
+% Bar 50 (1:10)
+z8 |
+z8 |
+E8 |
+F8 |
+^D8 |
+^D8 |
+^D8 |
+^D8 |
+^C4- C3 z/ C/- |
+^C8 |
+% Bar 60 (1:24)
+C8 |
+^C8 |
+D8 |
+^D8 |
+^G,- [G,-^D] [G,/^G/-] G/ G, D G F D |
+^G, ^D F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G2 G,- |
+^G,- [G,/^D/-] D/ F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G F D |
+^G, ^D F G, D F2 B,- |
+% Bar 70 (1:38)
+B,- [^F,/-B,/] F,/ B, B, F, B,2 B,- |
+B,- [^F,/-B,/] F,/ ^G, B, F, G,2 G,- |
+^G,- [^D,/-G,/] D,/ G, G, D, G, F, D, |
+^G, ^D, F, G, D, F2 B,- |
+B,- [^F,/-B,/] F,/ B, B, F, B,2 B,- |
+B,- [^F,/-B,/] F,/ ^G, B, F, G,2 G,- |
+^G,- [^D,/-G,/] D,/ G, G, D, G, F, D, |
+^G, ^D, F, G, D, F,2 G,- |
+^G,8 |
+[G/^A/] z15/2 |
+% Bar 80 (1:52)
+[^A/^c/] z3 [A/c/] z4 |
+z4 [B/^c/] z7/2 |
+[B/^c/] z3 [B/c/] z4 |
+z4 [^G/c/] z7/2 |
+z4 [^A/^c/] z7/2 |
+z4 z3/2 [G/^c/] z2 |
+[G/^c/] z3 [G/c/] z4 |
+[G/^c/] z3 [G/c/] z4 |
+z3/2 [G/^c/] z2 [G/c/] z7/2 |
+[^G/^c/] z3 [G/c/] z4 |
+% Bar 90 (2:07)
+[F/^A/] z3 [F/A/] z4 |
+[E/c/] z3 [E/c/] z4 |
+[^C/F/] z3 [C/F/] z4 |
+[D/A/] z3 [D/A/] z4 |
+[^D/^A/] z5/2 [DA] z3/2 [D/A/] z2 |
+^G,- [G,/^D/-] D/ ^G G, D G F D |
+^G, ^D F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G2 G,- |
+^G,- [G,/^D/-] D/ F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G F D |
+% Bar 100 (2:21)
+^G, ^D F G, D F2 B,- |
+B,- [^F,/-B,/] F,/ B, B, F, B,2 B,- |
+B,- [^F,/-B,/] F,/ ^G, B, F, G,2 G,- |
+^G,- [^D,/-G,/] D,/ G, G, D, G, F, D, |
+^G, ^D, F, G, D, F2 B,- |
+B, ^F, B, B, F, B,2 B,- |
+B, ^F, ^G, B, F, G,2 G,- |
+^G,- [^D,/-G,/] D,/ G, G, D, G, F, D, |
+^G, ^D, F, G, D, F,2 G,- |
+^G, ^D ^G G, D G2- [G,/-G/] G,/- |
+% Bar 110 (2:35)
+^G, ^D F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G2 G,- |
+^G,- [G,/^D/-] D/ F G, D F2 G,- |
+^G,3/2 z13/2 |
+z8 |
+^G,- [G,/^D/-] D/ ^G G, D G2- [G,/-G/] G,/- |
+^G, ^D F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G2 G,- |
+^G,- [G,/^D/-] D/ F G, D F2 G,- |
+^G,- [G,/^D/-] D/ ^G G, D G2- [G,/-G/] G,/- |
+% Bar 120 (2:50)
+^G, ^D F G, D F2 G,- |
+^G,8- |
+^G,4 z4 |]

@@ -1,0 +1,421 @@
+%abc-2.1
+%%song-title       Nightwish_-_The Poet and the Pendulum
+%%song-duration    13:34
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 8
+T: Nightwish_-_The Poet and the Pendulum (13:34) - Basic Drum
+%%part-name Basic Drum
+Z: Turinthi of Gladden
+M: 4/4
+Q: 150
+K: C maj
+
+%%Q: 75
++fff+ z16 |
+z16 |
+z16 |
+z16 |
+z16 |
+z16 |
+z16 |
+z16 |
+z16 |
+% Bar 10 (0:28)
+z16 |
+z16 |
+z16 |
+z16 |
+z16 |
+z16 |
+z16 |
+z16 |
+z16 |
+z16 |
+% Bar 20 (1:00)
+z16 |
+z16 |
+z16 |
+z16 |
+z16 |
+%%Q: 150
+[^C^G^d] z2 [CGd] [CGd] z2 [CGd] |
+z4 z3 [^C^G^d] |
+[^C^G^d] z2 [CGd] [CGd] z2 [CGd] |
+z4 z3 [^C^G^d] |
+[^C^G^d] z G [Cd] [CGd] z G [Cd] |
+% Bar 30 (1:24)
+^G z G z G z G [^C^d] |
+[^C^G^d] z G [Cd] [CGd] z G [Cd] |
+z E E ^G [B,^d] G [B,a] G |
++ff+ [^G2A2] [E2G2A2] [G2A2] [E2G2A2] |
+[^G2A2] [E2G2A2] [G2A2] [E2G2A2] |
+[^G2A2] [E2G2A2] [G2A2] [E2G2A2] |
+[^G2A2] [E2G2A2] [G2A2] [E2G2A2] |
+[^G2A2] [E2G2A2] [G2A2] [E2G2A2] |
+[^G2A2] [E2G2A2] [G2A2] [E2G2A2] |
+[^G2A2] [E2G2A2] [G2A2] [E2G2A2] |
+% Bar 40 (1:40)
+[^G2A2] [E2G2A2] [G2A2] [E2G2A2] |
+[^G/A/] +f+ G/ G/ G/ +ff+ [E/G/A/] +f+ G/ G/ G/ +ff+ [G/A/] +f+ G/ G/ G/ +ff+ [E/G/A/] +f+ G/ G/ G/ |
++ff+ [^G/A/] +f+ G/ G/ G/ +ff+ [E/G/A/] +f+ G/ G/ G/ +ff+ [G/A/] +f+ G/ G/ G/ +ff+ [E/G/A/] +f+ G/ G/ G/ |
++ff+ [^G/A/] +f+ G/ G/ G/ +ff+ [E/G/A/] +f+ G/ G/ G/ +ff+ [G/A/] +f+ G/ G/ G/ +ff+ [E/G/A/] +f+ G/ G/ G/ |
++ff+ [^G/A/] +f+ G/ G/ G/ +ff+ [E/G/A/] +f+ G/ G/ G/ +ff+ [G/A/] +f+ G/ G/ G/ +ff+ [E/G/A/] +f+ G/ G/ G/ |
++ff+ [^G/A/] +f+ G/ G/ G/ +ff+ [E/G/A/] +f+ G/ G/ G/ +ff+ [G/A/] +f+ G/ G/ G/ +ff+ [E/G/A/] +f+ G/ G/ G/ |
++ff+ [^G/A/] +f+ G/ G/ G/ +ff+ [E/G/A/] +f+ G/ G/ G/ +ff+ [G/A/] +f+ G/ G/ G/ +ff+ [E/G/A/] +f+ G/ G/ G/ |
++ff+ [^G/A/] +f+ G/ G/ G/ +ff+ [E/G/A/] +f+ G/ G/ G/ +ff+ [G/A/] +f+ G/ G/ G/ +ff+ [E/G/A/] +f+ G/ G/ G/ |
+^G [EA] [EA] G [EA] G [EA] G |
++fff+ ^G2 E2 G2 E2 |
+% Bar 50 (1:56)
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+% Bar 60 (2:12)
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G G [EA] [EA] z G [EA] E/ E/ |
+[^C^G^d] G E2 G G E2 |
+% Bar 70 (2:28)
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+% Bar 80 (2:44)
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G4 E4 |
+^G2 G2 E4 |
+^G4 E4 |
+^G2 G2 E4 |
+^G2 E2 G2 E2 |
+% Bar 90 (3:00)
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G [EA] [EA] G [EA] G [EA] G |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+% Bar 100 (3:16)
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+% Bar 110 (3:32)
+^G2 E2 G2 E2 |
+^G2 E2 G2 E2 |
+^G G [EA] [EA] z G [EA] E/ E/ |
+[^C^G^d] G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+% Bar 120 (3:48)
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+^G G E2 G G E2 |
+% Bar 130 (4:04)
+[^C^d] [E^GA] z [Cd] [G2A2] [G2A2] |
+[^G2A2] z2 z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+%%Q: 55
+z240/11 |
+z240/11 |
+z240/11 |
+z240/11 |
+% Bar 140 (4:31)
+z240/11 |
+z240/11 |
+z240/11 |
+z240/11 |
+z240/11 |
+z240/11 |
+z240/11 |
+^G15/11 G15/11 z15/11 G15/11 z15/11 G15/11 G15/11 z15/11 G30/11 G30/11 ^D60/11 |
+^G15/11 G15/11 z15/11 G15/11 z15/11 G15/11 G15/11 z15/11 G30/11 G30/11 E60/11 |
+^G15/11 G15/11 z15/11 G15/11 z15/11 G15/11 G15/11 z15/11 G30/11 G30/11 ^D60/11 |
+% Bar 150 (5:15)
+^G15/11 G15/11 z15/11 G15/11 z15/11 G15/11 G15/11 z15/11 G30/11 G30/11 E60/11 |
+^G15/11 G15/11 z15/11 G15/11 z15/11 G15/11 G15/11 z15/11 G30/11 G30/11 ^D60/11 |
+^G15/11 G15/11 z15/11 G15/11 z15/11 G15/11 G15/11 z15/11 G30/11 G30/11 E60/11 |
+^G15/11 G15/11 z15/11 G15/11 z15/11 G15/11 G15/11 z15/11 G30/11 G30/11 ^D60/11 |
+^G15/11 G15/11 z15/11 G15/11 z15/11 G15/11 G15/11 z15/11 G30/11 G30/11 E60/11 |
+^G15/11 G15/11 z15/11 G15/11 z15/11 G15/11 G15/11 z15/11 G30/11 G15/11 G15/11 E15/11 G15/11 E15/11 E15/11 |
+^G60/11 E45/11 G15/11 z30/11 G30/11 E60/11 |
+^G60/11 E45/11 G15/11 z30/11 G30/11 E60/11 |
+^G60/11 E45/11 G15/11 z30/11 G30/11 E60/11 |
+^G60/11 E45/11 G15/11 z30/11 G30/11 E60/11 |
+% Bar 160 (5:59)
+^G60/11 E45/11 G15/11 z30/11 G30/11 E60/11 |
+^G60/11 E45/11 G15/11 E30/11 ^d30/11 B,15/11 B,15/11 a15/11 a15/11 |
+%%Q: 110
+z120/11 |
+z120/11 |
+z120/11 |
+z120/11 |
+z120/11 |
+z120/11 |
+z120/11 |
+z120/11 |
+% Bar 170 (6:25)
+z120/11 |
+z120/11 |
+z120/11 |
+z120/11 |
+z120/11 |
+z120/11 |
+z120/11 |
+z120/11 |
+z120/11 |
+z120/11 |
+% Bar 180 (6:47)
+z120/11 |
+z120/11 |
+z120/11 |
+z120/11 |
+z120/11 |
+z60/11
+	%%Q: 150
+	[G,2B,2^C2^G2^d2] z2 |
+z6 [^C2^G2^d2] |
+z4 [^C2^G2^d2] z2 |
+z6 [^C2^G2^d2] |
+z4 [^C2^G2^d2] z2 |
+% Bar 190 (7:06)
+z6 [^C^G^d] [CGd] |
+z4 [^C^G^d] [CGd] z2 |
+z6 [^C^G^d] [CGd] |
+z4 [^C^G^d] [CGd] B, B,/ B,/ |
+a a ^G2 E2 G2 |
+E2 ^G2 E2 G2 |
+E2 ^G2 E2 G2 |
+E2 ^G2 E2 G2 |
+E2 ^G2 E2 G2 |
+E2 ^G2 E2 G2 |
+% Bar 200 (7:22)
+E2 ^G2 E2 G2 |
+E ^G [EA] G [EA] G [EA] G |
+E E ^G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ [E/G/A/] G/ G/ G/ [E/G/A/] G/ G/ G/ [E/G/A/] G/ G/ G/ |
+[E/^G/A/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+% Bar 210 (7:38)
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ [E/G/A/] G/ G/ G/ [E/G/A/] G/ G/ G/ [E/G/A/] G/ G/ G/ |
+[E/^G/A/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ [E/G/A/] G/ G/ G/ [E/G/A/] G/ G/ G/ [E/G/A/] G/ G/ G/ |
+[E/^G/A/] G/ G/ G/ [E/G/A/] G/ G/ G/ [E/G/A/] G/ G/ G/ [E/G/A/] G/ G/ G/ |
+% Bar 220 (7:54)
+[E/^G/A/] G/ G/ G/ G G G G E G |
+^G E G E G G E G |
+^G G G G G G E G |
+^G E G E G G E G |
+^G G G G G G E G |
+^G E G E G G E G |
+^G G G G G G E G |
+^G E G E G G E G |
+^G G z G/ G/ G/ G/ G/ G/ [E2G2A2] |
+^G/ G/ G/ G/ G/ G/ G/ G/ [G2A2] G G |
+% Bar 230 (8:10)
+[E^G] G z G/ G/ G/ G/ G/ G/ [E2G2A2] |
+^G/ G/ G/ G/ G/ G/ G/ G/ [G2A2] G G |
+[E^G] G z G/ G/ G/ G/ G/ G/ [E2G2A2] |
+^G/ G/ G/ G/ G/ G/ G/ G/ [G2A2] G G |
+[E^G] G G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G G G G E G |
+^G E G E G G E G |
+^G G G G G G E G |
+^G E G E G G E G |
+% Bar 240 (8:26)
+^G G G G G G E G |
+^G E G E G G E G |
+^G G G G G G E G |
+^G E G E G G E G |
+^G G +f+ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+% Bar 250 (8:42)
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ +fff+ [E/G/A/] G/ G/ G/ [E/G/A/] G/ G/ G/ [E/G/A/] G/ G/ G/ |
+[E/^G/A/] G/ G/ G/ +f+ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+% Bar 260 (8:58)
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ G/ G/ G/ G/ [E/G/] G/ G/ G/ G/ G/ G/ G/ |
+[E/^G/] G/ G/ G/ +fff+ G G E2 G G |
+E2 [^C^d] [E^GA] z [Cd] [G2A2] |
+% Bar 270 (9:14)
+[^G2A2] [B,2^C2G2A2^d2] +f+ [B,2C2d2] [B,2C2d2] |
+z2 [B,2^C2^d2] [B,2C2d2] [B,2C2d2] |
+z2 [B,2^C2^d2] [B,2C2d2] [B,2C2d2] |
+z2 [B,2^C2^d2] [B,2C2d2] [B,2C2d2] |
+z2 [B,2^C2^d2] [B,2C2d2] [B,2C2d2] |
+z2 [B,2^C2^d2] [B,2C2d2] [B,2C2d2] |
+z2 [B,2^C2^d2] [B,2C2d2] [B,2C2d2] |
+z2 [B,2^C2^d2] [B,2C2d2] [B,2C2d2] |
+z2 [B,2^C2^d2] [B,2C2d2] [B,2C2d2] |
+z2 [B,2^C2^d2] [B,2C2d2] [B,2C2d2] |
+% Bar 280 (9:30)
+z2 [B,2^C2^d2] [B,2C2d2] [B,2C2d2] |
+z2 [B,2^C2^d2] [B,2C2d2] [B,2C2d2] |
+z2 [B,2^C2^d2] [B,2C2d2] [B,2C2d2] |
+z2 [B,2^C2^d2] [B,2C2d2] [B,2C2d2] |
+z2 [B,2^C2^d2] [B,2C2d2] [B,2C2d2] |
+z2 [B,2^C2^d2] [B,2C2d2] [B,2C2d2] |
+z2 [B,^C^d] [B,Cd] z4 |
+z2 +fff+ [G,2-B,2-^C2-^d2-a2-] [G,4-B,4-C4-d4-a4-] |
+[G,6B,6^C6^d6a6]
+	%%Q: 80
+	z15/4 |
+z45/4
+	%%Q: 77
+	z300/77 |
+% Bar 290 (9:48)
+z900/77
+	%%Q: 74
+	z150/37 |
+z600/37 |
+z450/37 +f+ ^G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+% Bar 300 (10:20)
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E75/74 +mf+ ^d75/74 B,75/74 a75/74 +f+ G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+% Bar 310 (10:52)
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+% Bar 320 (11:25)
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 G75/74 E75/74 z75/74 G75/74 E75/74 G75/74 E75/74 E75/74 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+% Bar 330 (11:57)
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+E225/74 ^G75/74 z75/37 G75/37 E150/37 G150/37 |
+% Bar 340 (12:30)
+E225/74 ^G75/74 z75/37 G75/37 E75/74 +mf+ ^d75/74 B,75/74 a75/74 z150/37 |
+z600/37 |
+z600/37 |
+z600/37 |
+z600/37 |
+z600/37 |
+z600/37 |
+z600/37 |
+z600/37 |
+z600/37 |
+% Bar 350 (13:02)
+z600/37 |
+z600/37 |
+z600/37 |
+z600/37 |
+z600/37 |
+z450/37
+	%%Q: 35
+	z60/7 |
+z240/7 |
+z240/7 |]

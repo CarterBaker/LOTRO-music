@@ -1,0 +1,86 @@
+X: 12
+T: Weight of the World (3:38) - Basic Harp 2
+%%part-name Basic Harp 2
+C: Keiichi Okabe
+Z: Raymiond of Gladden
+M: 4/4
+Q: 76
+K: C maj
+
++ff+ [A,4-A4-] [A,2-A2-] [A,3/2A3/2] z/ |
+[F,4-F4-] [F,2-F2-] [F,3/2F3/2] z/ |
+[A,4-A4-] [A,2-A2-] [A,3/2A3/2] z/ |
+[F,4-F4-] [F,2-F2-] [F,3/2F3/2] z/ |
+A/ e/ a/ e/ c'/ e/ A/ e/ A/ e/ a/ e/ c'/ e/ A/ e/ |
+F/ c/ f/ c/ a/ c/ F/ c/ F/ c/ f/ c/ a/ c/ F/ c/ |
+A/ e/ a/ e/ c'/ e/ A/ e/ A/ e/ a/ e/ c'/ e/ A/ e/ |
+F/ c/ f/ c/ a/ c/ F/ c/ F/ c/ f/ c/ a/ c/ F/ c/ |
+A/ e/ a/ e/ c'/ e/ A/ e/ A/ e/ a/ e/ c'/ e/ A/ e/ |
+% Bar 10 (0:28)
+F/ c/ f/ c/ a/ c/ F/ c/ F/ c/ f/ c/ a/ c/ F/ c/ |
+c/ g/ c'/ g/ e/ g/ c/ g/ c/ g/ c'/ g/ e/ g/ c/ g/ |
+G/ d/ g/ d/ b/ d/ G/ d/ G/ d/ g/ d/ b/ d/ G/ d/ |
+A/ e/ a/ e/ c'/ e/ A/ e/ A/ e/ a/ e/ c'/ e/ A/ e/ |
+F/ c/ f/ c/ a/ c/ F/ c/ F/ c/ f/ c/ a/ c/ F/ c/ |
+c/ g/ c'/ g/ e/ g/ c/ g/ c/ g/ c'/ g/ e/ g/ c/ g/ |
+G/ d/ g/ d/ b/ d/ G/ d/ G/ d/ g/ d/ b/ d/ G/ d/ |
+A/ e/ a/ c'/ e2 B/ g/ b/ d9/4 z// |
+C/ G/ c/ e/ g2 F/ c/ f/ a/ c'2 |
+D/ A/ d/ f/ a2 G/ d/ g/ c'/ e2 |
+% Bar 20 (1:00)
+C/ G/ c/ e/ g/ c/ e/ g/ c'/ g/ e/ c/ G/ C/ G/ c/ |
+A/ e/ a/ c'/ e2 B/ g/ b/ d9/4 z// |
+C/ G/ c/ e/ g2 F/ c/ f/ a/ c'2 |
+^G/ ^d/ ^g/ d/ c'/ d/ G/ d/ [G2-d2-g2-] [G-d-g-] [G3/4d3/4g3/4] z// |
+[G4-g4-] [G2-g2-] [G3/2g3/2] z/ |
+[E4-e4-] [E-e-] [E3/4e3/4] z// +fff+ [E,//E//] [E,//E//] [E,//E//] [E,//E//] [E,//E//] [E,//E//] [E,//E//] [E,//E//] |
++ffff+ [A,3/4A3/4] z// +fff+ A/ e/ a/ c'/- [e/-c'/-] [e//a//-c'//] a// c'/ e/ a/ e/ c'/ a/ e/ A/ |
++ffff+ [F,3/4F3/4] z// +fff+ F/ c/ f/ a/- [a/-c'/] [f//-a//] f// a/ c'/ f/ c'/ a/ f/ c/ F/ |
++ffff+ [C,3/4C3/4] z// +fff+ C/ G/ c/ e/ g/ c/ e/ g/ c'/ g/ e/ c/ G/ C/ |
++ffff+ [G,3/4G3/4] z// +fff+ G/ d/ g/ b/ d/- [d//g//-] g// b/ d/ g/- [d/g/] b/ g/ d/ G/ |
+% Bar 30 (1:31)
++ffff+ [A,3/4A3/4] z// +fff+ A/ e/ a/ c'/ e/ a/ c'/ e/ a/ e/ c'/ a/ e/ A/ |
++ffff+ [F,3/4F3/4] z// +fff+ F/ c/ f/ a/- [a/-c'/] [f//-a//] f// a/ c'/ f/ c'/ a/ f/ c/ F/ |
++ffff+ [C,3/4C3/4] z// +fff+ C/ G/ c/ e/ g/ c/ e/ g/ c'/ g/ e/ c/ G/ C/ |
++ffff+ [G,3/4G3/4] z// +fff+ G/ d/ g/ b/ d/ g/ b/ d/ g/- [d/g/-] [g/b/] g/- [d/g/-] [G//-g//] G// |
++ffff+ [A,3/4A3/4] z// +fff+ A/ e/ a/ c'/- [e/-c'/-] [e//a//-c'//] a// c'/ e/ a/ e/ c'/ a/ e/ A/ |
++ffff+ [F,3/4F3/4] z// +fff+ F/ c/ f/ a/ c'/ f/ a/ c'/ f/ c'/ a/ f/ c/ F/ |
+[G,4-G4-] [G,2-G2-] [G,3/2G3/2] z/ |
+[A,4-A4-] [A,2-A2-] [A,3/2A3/2] z/ |
+A/ e/ a/ e/ c'/ e/ A/ e/ A/ e/ a/ e/ c'/ e/ A/ e/ |
+F/ c/ f/ c/ a/ c/ F/ c/ F/ c/ f/ c/ a/ c/ F/ c/ |
+% Bar 40 (2:03)
+A/ e/ a/ e/ c'/ e/ A/ e/ A/ e/ a/ e/ c'/ e/ A/ e/ |
+F/ c/ f/ c/ a/ c/ F/ c/ F/ c/ f/ c/ a/ c/ F/ c/ |
++ff+ [A,A] A/ e/ a/ e/ c'/ e/ A/ e/ a/ e/ c'/ e/ A/ e/ |
+[F,F] F/ c/ f/ c/ a/ c/ F/ c/ f/ c/ a/ c/ F/ c/ |
+[Cc] c/ g/ c'/ g/ e/ g/ c/ g/ c'/ g/ e/ g/ c/ g/ |
+[G,4-G4-] [G,2-G2-] [G,3/2G3/2] z/ |
+[A,A] A/ e/ a/ e/ c'/ e/ A/ e/ a/ e/ c'/ e/ A/ e/ |
+[F,F] F/ c/ f/ c/ a/ c/ F/ c/ f/ c/ a/ c/ F/ c/ |
+[Cc] c/ g/ c'/ g/ e/ g/ c/ g/ c'/ g/ e/ g/ c/ g/ |
+[G,G] G/ d/ g/ d/ b/ d/ G/ d/ g/ d/ b/ d/ G/ d/ |
+% Bar 50 (2:34)
+A/ e/ a/ c'/ e2 B/ g/ b/ d9/4 z// |
+C/ G/ c/ e/ g2 F/ c/ f/ a/ c'2 |
+D/ A/ d/ f/ a2 G/ d/ g/ c'/ e2 |
+C/ G/ c/ e/ g/ c/ e/ g/ c'/ g/ e/ c/ G/ C/ G/ c/ |
+A/ e/ a/ c'/ e2 B/ g/ b/ d9/4 z// |
+C/ G/ c/ e/ g2 F/ c/ f/ a/ c'2 |
+^G/ ^d/ ^g/ d/ c'/ d/ G/ d/ [G2-d2-g2-] [G-d-g-] [G3/4d3/4g3/4] z// |
+[G4-g4-] [G2-g2-] [G3/2g3/2] z/ |
+[E4-e4-] [E-e-] [E3/4e3/4] z// [E,//E//] [E,//E//] [E,//E//] [E,//E//] [E,//E//] [E,//E//] [E,//E//] [E,//E//] |
++ffff+ [A,3/4A3/4] z// +fff+ A/ e/ a/ c'/- [e/-c'/-] [e//a//-c'//] a// c'/ e/ a/ e/ c'/ a/ e/ A/ |
+% Bar 60 (3:06)
++ffff+ [F,3/4F3/4] z// +fff+ F/ c/ f/ a/- [a/-c'/] [f//-a//] f// a/ c'/ f/ c'/ a/ f/ c/ F/ |
++ffff+ [C,3/4C3/4] z// +fff+ C/ G/ c/ e/ g/ c/ e/ g/ c'/ g/ e/ c/ G/ C/ |
++ffff+ [G,3/4G3/4] z// +fff+ G/ d/ g/ b/ d/- [d//g//-] g// b/ d/ g/- [d/g/] b/ g/ d/ G/ |
++ffff+ [A,3/4A3/4] z// +fff+ A/ e/ a/ c'/ e/ a/ c'/ e/ a/ e/ c'/ a/ e/ A/ |
++ffff+ [F,3/4F3/4] z// +fff+ F/ c/ f/ a/- [a/-c'/] [f//-a//] f// a/ c'/ f/ c'/ a/ f/ c/ F/ |
++ffff+ [C,3/4C3/4] z// +fff+ C/ G/ c/ e/ g/ c/ e/ g/ c'/ g/ e/ c/ G/ C/ |
++ffff+ [G,3/4G3/4] z// +fff+ G/ d/ g/ b/ d/ g/ b/ d/ g/- [d/g/-] [g/b/] g/- [d/g/-] [G//-g//] G// |
++ffff+ [A,3/4A3/4] z// +fff+ A/ e/ a/ c'/- [e/-c'/-] [e//a//-c'//] a// c'/ e/ a/ e/ c'/ a/ e/ A/ |
++ffff+ [F,3/4F3/4] z// +fff+ F/ c/ f/ a/ c'/ f/ a/ c'/ f/ c'/ a/ f/ c/ F/ |
+[G,4-G4-] [G,2-G2-] [G,3/2G3/2] z/ |
+% Bar 70 (3:37)
+[A,4-A4-] [A,2-A2-] [A,3/2A3/2] z/ |]

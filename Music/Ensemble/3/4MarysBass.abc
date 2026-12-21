@@ -1,0 +1,24 @@
+X:1
+T:Four  Marys (1:48) Theorbo
+Z:Transcribed by LotRO MIDI Player:http://lotro.acasylum.com/midi
+%  Original file:4marys.mid
+%  Transpose:5
+L:1/4
+Q:120
+K:C
++ff+
+z3 G [Bd] [Bd] G [Bd] [Bd] [ce] z/2 D/2 E/2 ^F/2 G [Bd] [Bd] G [Bd]
+[Bd] G [Bd] [Bd] D [Ac] [Ac] D [Ac] [Ac] G [ec] [ce] d [d^f] [d^f] d
+[dg] [dg] e [eg] [eg] G [Bd] [Bd] D [Ac] [Ac] D [Bd] [Bd] G [Bd] [Bd]
+G [Bd] [Bd] G [Bd] [Bd] [ce] z/2 D/2 E/2 ^F/2 G [Bd] [Bd] G [Bd] [Bd]
+G [Bd] [Bd] D [Ac] [Ac] D [Ac] [Ac] G [ec] [ce] d [d^f] [d^f] d [dg]
+[dg] e [eg] [eg] G [Bd] [Bd] D [Ac] [Ac] D [Bd] [Bd] G [Bd] [Bd] G
+[Bd] [Bd] G [Bd] [Bd] [ce] z/2 D/2 E/2 ^F/2 G [Bd] [Bd] G [Bd] [Bd] G
+[Bd] [Bd] D [Ac] [Ac] D [Ac] [Ac] G [ec] [ce] d [d^f] [d^f] d [dg]
+[dg] e [eg] [eg] G [Bd] [Bd] D [Ac] [Ac] D [Bd] [Bd] G [Bd] [Bd] A
+[^ce] [^ce] A [^ce] [^ce] [d^f] z/2 E/2 ^F/2 ^G/2 A [^ce] [^ce] A
+[^ce] [^ce] A [^ce] [^ce] E [Bd] [Bd] E [Bd] [Bd] A [^fd] [d^f] e
+[e^g] [e^g] e [ea] [ea] ^f [^fa] [^fa] A [^ce] [^ce] E [Bd] [Bd] E
+[^ce] [^ce] A [^ce] [^ce] A [^fd] [d^f] e [e^g] [e^g] e [ea] [ea] ^f
+[^fa] [^fa] A [^ce] [^c9/8e9/8] E [B9/8d9/8] [B9/8d9/8] E9/8
+[^c5/4e5/4] [^c9/8e9/8] 

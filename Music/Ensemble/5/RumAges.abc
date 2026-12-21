@@ -1,0 +1,121 @@
+X: 11
+T: Rum - [lute of ages] (3:24)
+%%part-name lute of ages
+C: Alestorm
+Z: Keli
+M: 4/4
+Q: 120
+K: C maj
+
++f+ ^A, A,/ ^C/ =C/ ^G,/ A, A,/ ^C/ =C/ G,/ A, A,/ ^C/ |
+C/ ^G,/ ^A,/ ^D/ D/ D/ D/ D/ A, A,/ ^C/ =C/ G,/ A, |
+^A,/ ^C/ =C/ ^G,/ F/ ^D/ ^C/ D/ C/ =C/ ^C/ =C/ A,/ C/ A,/ =A,/ |
+^A, A,/ ^C/ =C/ ^G,/ A, A,/ ^C/ =C/ G,/ A, A,/ ^C/ |
+C/ ^G,/ ^A,/ ^D/ D/ D/ D/ D/ A, A,/ ^C/ =C/ G,/ A, |
+^A,/ ^C/ =C/ ^G,/ ^C,3/2 G,3/2 A,3/2 F,3/2 |
+F ^A,/ F/ A,/ A,/ F A,/ F/ A,/ A,/ F A,/ F/ |
+^A,/ A,/ F/ ^D,/ D,/ D,/ D,/ D,/ F A,/ F/ A,/ A,/ F |
+^A,/ F/ A,/ A,/ ^G,/ ^C,/ C,/ ^D/ G,/ G,/ F/ A,/ A,/ C/ F,/ F,/ |
+% Bar 10 (0:18)
+F ^A,/ F/ A,/ A,/ F A,/ F/ A,/ A,/ F A,/ F/ |
+^A,/ A,/ F/ ^D,/ D,/ D,/ D,/ D,/ F A,/ F/ A,/ A,/ F |
+^A,/ F/ A,/ A,/ F, ^D, F, A,3/2 z3/2 |
+^A,6 ^C2- |
+^C4 ^G,4- |
+^G,2 ^D,2- D,4 |
+^A,6 ^C2- |
+^C4 F,4- |
+F,2 F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ |
+^A,6 ^C2- |
+% Bar 20 (0:38)
+^C4 ^G,4- |
+^G,2 ^D,2- D,4 |
+^A,6 ^C2- |
+^C4 F,4- |
+F,2 F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ |
+^C3/2 ^F,/ F,/ F,/ ^G,3/2 ^C,/ C,/ C,/ ^D, D, |
+^D, F,- F,2 ^C3/2 ^F,/ F,/ F,/ ^G,- |
+^G,/ ^C,/ C,/ C,/ ^D3/2 ^D,/ D,/ D,/ D,3/2 D,/ D,/ D,/ |
+^F,3/2 z9/2 ^G,3/2 z/ |
+z4 F,3/2 F,3/2 z |
+% Bar 30 (0:58)
+z2 F,3/2 F,3/2 F,/ F,/ F,/ F,/ F,/ F,/ |
+F ^A,/ F/ A,/ A,/ F A,/ F/ A,/ A,/ F A,/ F/ |
+^A,/ A,/ F/ ^D,/ D,/ D,/ D,/ A,/ F A,/ F/ A,/ A,/ F |
+^A,/ F/ A,/ A,/ ^G,/ ^C,/ C,/ ^D/ G,/ G,/ F/ A,/ A,/ C/ F,/ F,/ |
+F ^A,/ F/ A,/ A,/ F A,/ F/ A,/ A,/ F A,/ F/ |
+^A,/ A,/ F/ ^D,/ D,/ D,/ D,/ D,/ F A,/ F/ A,/ A,/ F |
+^A,/ F/ A,/ A,/ F, ^D, F, A,3/2 z3/2 |
+F ^A,/ F/ A,/ A,/ F A,/ F/ A,/ A,/ F A,/ F/ |
+^A,/ A,/ F/ ^D,/ D,/ D,/ D,/ D,/ F A,/ F/ A,/ A,/ F |
+^A,/ F/ A,/ A,/ ^G,/ ^C,/ C,/ ^D/ G,/ G,/ F/ A,/ A,/ C/ F,/ F,/ |
+% Bar 40 (1:18)
+F ^A,/ F/ A,/ A,/ F A,/ F/ A,/ A,/ F A,/ F/ |
+^A,/ A,/ F/ ^D,/ D,/ D,/ D,/ D,/ F A,/ F/ A,/ A,/ F |
+^A,/ F/ A,/ A,/ F, ^D, F, A,3/2 z3/2 |
+^A,6 ^C2- |
+^C4 ^G,4- |
+^G,2 ^D,2- D,4 |
+^A,6 ^C2- |
+^C4 F,4- |
+F,2 F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ |
+^A,6 ^C2- |
+% Bar 50 (1:38)
+^C4 ^G,4- |
+^G,2 ^D,2- D,4 |
+^A,6 ^C2- |
+^C4 F,4- |
+F,2 F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ |
+^C3/2 ^F,/ F,/ F,/ ^G,3/2 ^C,/ C,/ C,/ ^D, D, |
+^D, F,- F,2 ^C3/2 ^F,/ F,/ F,/ ^G,- |
+^G,/ ^C,/ C,/ C,/ ^D3/2 ^D,/ D,/ D,/ D,3/2 D,/ D,/ D,/ |
+^F,3/2 z9/2 ^G,3/2 z/ |
+z4 F,3/2 z3/2 F,- |
+% Bar 60 (1:58)
+F,/ z3/2 F,3/2 F,3/2 F,/ F,/ F,/ F,/ F,/ F,/ |
+F ^A,/ F/ A,/ A,/ F A,/ F/ A,/ A,/ F A,/ F/ |
+^A,/ A,/ F/ ^D,/ D,/ D,/ D,/ D,/ F A,/ F/ A,/ A,/ F |
+^A,/ F/ A,/ A,/ ^G,/ ^C,/ C,/ ^D/ G,/ G,/ F/ A,/ A,/ C/ F,/ F,/ |
+F ^A,/ F/ A,/ A,/ F A,/ F/ A,/ A,/ F A,/ F/ |
+^A,/ A,/ F/ ^D,/ D,/ D,/ D,/ D,/ F A,/ F/ A,/ A,/ F |
+^A,/ F/ A,/ A,/ F, ^D, F, A,3/2 z3/2 |
+F ^A,/ F/ A,/ A,/ F A,/ F/ A,/ A,/ F A,/ F/ |
+^A,/ A,/ F/ ^D,/ D,/ D,/ D,/ D,/ F A,/ F/ A,/ A,/ F |
+^A,/ F/ A,/ A,/ ^G,/ ^C,/ C,/ ^D/ G,/ G,/ F/ A,/ A,/ C/ F,/ F,/ |
+% Bar 70 (2:18)
+F ^A,/ F/ A,/ A,/ F A,/ F/ A,/ A,/ F A,/ F/ |
+^A,/ A,/ F/ ^D,/ D,/ D,/ D,/ D,/ F A,/ F/ A,/ A,/ F |
+^A,/ F/ A,/ A,/ ^C/ C C C/ ^D/ D D D/ |
+C F,/ F,/ F,/ F,/ C C ^A, C F,/ F,/ |
+F,/ F,/ C3/2 ^A,3/2 C F,/ F,/ F,/ F,/ C |
+C ^A, C F,/ F,/ F,/ F,/ A,3/2 A,3/2 |
+C F,/ F,/ F,/ F,/ C C ^A, C F,/ F,/ |
+F,/ F,/ C3/2 ^A,3/2 C F,/ F,/ F,/ F,/ C |
+C ^A, C F,/ F,/ F,/ F,/ A,3/2 A,3/2 |
+^D ^G,/ G,/ G,/ G,/ D D ^C D G,/ G,/ |
+% Bar 80 (2:38)
+^G,/ G,/ ^D3/2 ^C3/2 D G,/ G,/ G,/ G,/ D |
+^D ^C D ^G,/ G,/ G,/ G,/ C3/2 G,3/2 |
+^D ^G,/ G,/ G,/ G,/ D D ^C D G,/ G,/ |
+^G,/ G,/ ^D3/2 ^C3/2 D G,/ G,/ G,/ G,/ D |
+^D ^C E, ^D, =D, ^C, =C, ^F, |
+^A, A,/ ^C/ =C/ ^G,/ A, A,/ ^C/ =C/ G,/ A, A,/ ^C/ |
+C/ ^G,/ ^A,/ ^D/ D/ D/ D/ D/ A, A,/ ^C/ =C/ G,/ A, |
+^A,/ ^C/ =C/ ^G,/ F/ ^D/ ^C/ D/ C/ =C/ ^C/ =C/ A,/ C/ A,/ =A,/ |
+^A, A,/ ^C/ =C/ ^G,/ A, A,/ ^C/ =C/ G,/ A, A,/ ^C/ |
+C/ ^G,/ ^A,/ ^D/ D/ D/ D/ D/ A, A,/ ^C/ =C/ G,/ A, |
+% Bar 90 (2:58)
+^A,/ ^C/ =C/ ^G,/ ^C,3/2 G,3/2 A,3/2 F,3/2 |
+F ^A,/ F/ A,/ A,/ F A,/ F/ A,/ A,/ F A,/ F/ |
+^A,/ A,/ F/ ^D,/ D,/ D,/ D,/ D,/ F A,/ F/ A,/ A,/ F |
+^A,/ F/ A,/ A,/ ^G,/ ^C,/ C,/ ^D/ G,/ G,/ F/ A,/ A,/ C/ F,/ F,/ |
+F ^A,/ F/ A,/ A,/ F A,/ F/ A,/ A,/ F A,/ F/ |
+^A,/ A,/ F/ ^D,/ D,/ D,/ D,/ D,/ F A,/ F/ A,/ A,/ F |
+^A,/ F/ A,/ A,/ F, ^D, F, A,3/2 z3/2 |
+F ^A,/ F/ A,/ A,/ F A,/ F/ A,/ A,/ F A,/ F/ |
+^A,/ A,/ F/ ^D,/ D,/ D,/ D,/ D,/ F A,/ F/ A,/ A,/ F |
+^A,/ F/ A,/ A,/ ^G,/ ^C,/ C,/ ^D/ G,/ G,/ F/ A,/ A,/ C/ F,/ F,/ |
+% Bar 100 (3:18)
+F ^A,/ F/ A,/ A,/ F A,/ F/ A,/ A,/ F A,/ F/ |
+^A,/ A,/ F/ ^D,/ D,/ D,/ D,/ D,/ F A,/ F/ A,/ A,/ F |
+^A,/ F/ A,/ A,/ F, ^D, F, F,/ F,/ F,/ A,3/2 |]

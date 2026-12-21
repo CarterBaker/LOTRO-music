@@ -1,0 +1,98 @@
+%abc-2.1
+%%song-title       WhatsGoingOn
+%%song-composer    Evan
+%%song-duration    4:11
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 10
+T: WhatsGoingOn (4:11) - Lute of Ages
+%%part-name Lute of Ages
+C: Evan
+M: 4/4
+Q: 67
+K: C maj
+
++ppp+ z8 |
+z8 |
+z [E/A/^c/e/] +pp+ [E/A/c/e/] [EAce] +p+ [E/A/c/e/] [E/A/c/e/] +mp+ [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] +mf+ [EABe] [E/A/B/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] +f+ [EAce] +mf+ [EABe] [E/A/B/e/] |
++f+ [^FBd^f] [F/B/d/f/] [F/B/d/f/] [FBdf] [F/B/d/f/] +mf+ [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] +f+ [FBdf] +mf+ [FBde] [F/B/d/e/] |
++f+ [^FAd^f] +mf+ [F/A/d/f/] [F/A/d/f/] +f+ [FAdf] +mf+ [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] +f+ [FAdg] +mf+ [FAdf] [F/A/d/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] +f+ [EAce] +mf+ [EABe] [E/A/B/e/] |
++f+ [^FBd^f] [F/B/d/f/] [F/B/d/f/] [FBdf] [F/B/d/f/] +mf+ [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] +f+ [FBdf] +mf+ [FBde] [F/B/d/e/] |
+% Bar 10 (0:32)
++f+ [^FAd^f] +mf+ [F/A/d/f/] [F/A/d/f/] +f+ [FAdf] +mf+ [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] +f+ [FAdg] +mf+ [FAdf] [F/A/d/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] +f+ [EAce] +mf+ [EABe] [E/A/B/e/] |
++f+ [^FBd^f] [F/B/d/f/] [F/B/d/f/] [FBdf] [F/B/d/f/] +mf+ [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] +f+ [FBdf] +mf+ [FBde] [F/B/d/e/] |
++f+ [^FAd^f] +mf+ [F/A/d/f/] [F/A/d/f/] +f+ [FAdf] +mf+ [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] +f+ [FAdg] +mf+ [FAdf] [F/A/d/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
++f+ [EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
+[^FBd^f] [F/B/d/f/] [F/B/d/f/] [FBdf] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [FBdf] [FBde] [F/B/d/e/] |
+[^FAd^f] [F/A/d/f/] [F/A/d/f/] [FAdf] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [FAdg] [FAdf] [F/A/d/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
+% Bar 20 (1:08)
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
+[^FBd^f] [F/B/d/f/] [F/B/d/f/] [FBdf] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [FBdf] [FBde] [F/B/d/e/] |
+[^FAd^f] [F/A/d/f/] [F/A/d/f/] [FAdf] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [FAdg] [FAdf] [F/A/d/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] +ff+ [EAce] +f+ [EABe] [E/A/B/e/] |
++ff+ [^FBd^f] [F/B/d/f/] [F/B/d/f/] [FBdf] [F/B/d/f/] +f+ [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] +ff+ [FBdf] +f+ [FBde] [F/B/d/e/] |
++ff+ [^FAd^f] +f+ [F/A/d/f/] [F/A/d/f/] +ff+ [FAdf] +f+ [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] +ff+ [FAdg] +f+ [FAdf] [F/A/d/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] +ff+ [EAce] +f+ [EABe] [E/A/B/e/] |
++ff+ [^FBd^f] [F/B/d/f/] [F/B/d/f/] [FBdf] [F/B/d/f/] +f+ [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] +ff+ [FBdf] +f+ [FBde] [F/B/d/e/] |
+% Bar 30 (1:43)
++ff+ [^FAd^f] +f+ [F/A/d/f/] [F/A/d/f/] +ff+ [FAdf] +f+ [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] +ff+ [FAdg] +f+ [FAdf] [F/A/d/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
++mf+ [EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] +f+ [EAce] +mf+ [EABe] [E/A/B/e/] |
++f+ [^FBd^f] [F/B/d/f/] [F/B/d/f/] [FBdf] [F/B/d/f/] +mf+ [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] +f+ [FBdf] +mf+ [FBde] [F/B/d/e/] |
++f+ [^FAd^f] +mf+ [F/A/d/f/] [F/A/d/f/] +f+ [FAdf] +mf+ [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] +f+ [FAdg] +mf+ [FAdf] [F/A/d/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] +f+ [EAce] +mf+ [EABe] [E/A/B/e/] |
++f+ [^FBd^f] [F/B/d/f/] [F/B/d/f/] [FBdf] [F/B/d/f/] +mf+ [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] +f+ [FBdf] +mf+ [FBde] [F/B/d/e/] |
++f+ [^FAd^f] +mf+ [F/A/d/f/] [F/A/d/f/] +f+ [FAdf] +mf+ [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] +f+ [FAdg] +mf+ [FAdf] [F/A/d/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
+% Bar 40 (2:19)
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] +f+ [EAce] +mf+ [EABe] [E/A/B/e/] |
++f+ [^FBd^f] [F/B/d/f/] [F/B/d/f/] [FBdf] [F/B/d/f/] +mf+ [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] +f+ [FBdf] +mf+ [FBde] [F/B/d/e/] |
++f+ [^FAd^f] +mf+ [F/A/d/f/] [F/A/d/f/] +f+ [FAdf] +mf+ [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] +f+ [FAdg] +mf+ [FAdf] [F/A/d/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
++f+ [EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
+[^FBd^f] [F/B/d/f/] [F/B/d/f/] [FBdf] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [FBdf] [FBde] [F/B/d/e/] |
+[^FAd^f] [F/A/d/f/] [F/A/d/f/] [FAdf] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [FAdg] [FAdf] [F/A/d/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
+[^FBd^f] [F/B/d/f/] [F/B/d/f/] [FBdf] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [FBdf] [FBde] [F/B/d/e/] |
+% Bar 50 (2:55)
+[^FAd^f] [F/A/d/f/] [F/A/d/f/] [FAdf] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [FAdg] [FAdf] [F/A/d/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] +ff+ [EAce] +f+ [EABe] [E/A/B/e/] |
++ff+ [^FBd^f] [F/B/d/f/] [F/B/d/f/] [FBdf] [F/B/d/f/] +f+ [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] +ff+ [FBdf] +f+ [FBde] [F/B/d/e/] |
++ff+ [^FAd^f] +f+ [F/A/d/f/] [F/A/d/f/] +ff+ [FAdf] +f+ [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] +ff+ [FAdg] +f+ [FAdf] [F/A/d/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] +ff+ [EAce] +f+ [EABe] [E/A/B/e/] |
++ff+ [^FBd^f] [F/B/d/f/] [F/B/d/f/] [FBdf] [F/B/d/f/] +f+ [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] +ff+ [FBdf] +f+ [FBde] [F/B/d/e/] |
++ff+ [^FAd^f] +f+ [F/A/d/f/] [F/A/d/f/] +ff+ [FAdf] +f+ [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] +ff+ [FAdg] +f+ [FAdf] [F/A/d/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
+% Bar 60 (3:31)
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] +ff+ [EAce] +f+ [EABe] [E/A/B/e/] |
++ff+ [^FBd^f] [F/B/d/f/] [F/B/d/f/] [FBdf] [F/B/d/f/] +f+ [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] +ff+ [FBdf] +f+ [FBde] [F/B/d/e/] |
++ff+ [^FAd^f] +f+ [F/A/d/f/] [F/A/d/f/] +ff+ [FAdf] +f+ [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] +ff+ [FAdg] +f+ [FAdf] [F/A/d/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [EAce] [EABe] [E/A/B/e/] |
+[EA^ce] [E/A/c/e/] [E/A/c/e/] [EAce] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] [E/A/c/e/] +ff+ [EAce] +f+ [EABe] [E/A/B/e/] |
++ff+ [^FBd^f] [F/B/d/f/] [F/B/d/f/] [FBdf] [F/B/d/f/] +f+ [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] [F/B/d/f/] +ff+ [FBdf] +f+ [FBde] [F/B/d/e/] |
++ff+ [^FAd^f] +f+ [F/A/d/f/] [F/A/d/f/] +ff+ [FAdf] +f+ [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] [F/A/d/f/] +ff+ [FAdg] +f+ [FAdf] [F/A/d/e/] |
+[EA^ce] +mf+ [E/A/c/e/] z// [E//A//c//e//] [EAce] [E/A/c/e/] z// [E//A//c//e//] [E/A/c/e/] z// [E//A//c//e//] [E/A/c/e/] z// +f+ [E3/4A3/4c3/4e3/4] z// +mf+
+	[E//A//B//e//] [E/A/B/e/] z// [E//A//B//e//] |
++f+ [EA^ce] +mf+ [E/A/c/e/] z// [E//A//c//e//] [EAce] [E/A/c/e/] z// [E//A//c//e//] [E/A/c/e/] z// [E//A//c//e//] [E/A/c/e/] z// +f+ [E3/4A3/4c3/4e3/4] z// +mf+
+	[E//A//B//e//] [E/A/B/e/] z// [E//A//B//e//] |
++f+ [^FBd^f] [F/B/d/f/] z// [F//B//d//f//] [FBdf] [F/B/d/f/] z// +mf+ [F//B//d//f//] [F/B/d/f/] z// [F//B//d//f//] [F/B/d/f/] z// +f+ [F3/4B3/4d3/4f3/4] z//
+	+mf+ [F//B//d//e//] [F/B/d/e/] z// [F//B//d//e//] |
+% Bar 70 (4:07)
++f+ [^FAd^f] +mf+ [F/A/d/f/] z// [F//A//d//f//] +f+ [FAdf] +mf+ [F/A/d/f/] z// [F//A//d//f//] [F/A/d/f/] z// [F//A//d//f//] [F/A/d/f/] z// +f+
+	[F3/4A3/4d3/4g3/4] z// +mf+ [F//A//d//f//] [F/A/d/e/] z// [F//A//d//e//] |
+[A,//-E//-A//-^c//-] [A,15/4-E15/4-A15/4-c15/4-e15/4-] [A,2-E2-A2-c2-e2-] [A,3/4E3/4A3/4c3/4-e3/4-] [c//e//] z |]
+

@@ -1,0 +1,128 @@
+X: 71
+T: GhostCapeHorn_Multi6 [Clarinet] (2:10)
+%%part-name Clarinet
+Z: Arranged by Fin
+M: 4/4
+Q: 175
+K: C maj
+
++fff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:12)
+z8 |
+E2 ^F G F2 G A |
+G A B2 A2 G A |
+B2 E E E4 |
+^F E D2 D3- [B,D] |
+E2 ^F G F2 G A |
+G A B2 A2 G A |
+B2 E2 E4 |
+^F E D2 E4 |
+z8 |
+% Bar 20 (0:26)
+B2 B B B3 B |
+A- [GA] ^F2 F2 F G |
+A2 A2 G ^F E D |
+E2 A,2 A,2 z2 |
+E2 ^F G F2 G A |
+G A B2 A2 G A |
+B2 E2 E4 |
+^F E D2 E4- |
+E4 z4 |
+^d2 d d3 d2 |
+% Bar 30 (0:39)
+e2 e e5 |
+^f2 f f5 |
+g2 g g5 |
+^f2 f f5 |
+e2 e z4 e |
+%%Q: 171
+^d175/342-
+	%%Q: 164
+	d175/328-
+	%%Q: 158
+	d175/316-
+	%%Q: 151
+	d175/302-
+	%%Q: 150
+	d7/6 d7/6 c7/2 c7/6 |
+B7 z7/3 |
+z14/3 B,7/3 E7/3- |
+E7/6- [E7/6^F7/6] ^G7/3 B7/3 B7/3 |
+^c7/3 A7/3 ^C14/3 |
+% Bar 40 (0:54)
+z14/3 B,7/3 B,7/3 |
+^D7/3 ^F7/3 A7/3 B7/3 |
+^c7/3 B7/3- B7/3 ^F7/6 ^G7/6 |
+A7/3 ^G7/3 ^F7/3 F7/3- |
+^F7/3 F7/6 ^G7/6 A7/3 B7/3 |
+^c7/3 B7/3- B7/3 A7/6 ^G7/6 |
+E7/3 E7/3 ^C7/3 B,7/3- |
+B,7/3 E7/6 ^F7/6 ^G7/3 A7/3 |
+B7/3 ^c7/3 B7/2- [^G7/6B7/6] |
+^F7/3 E7/3 F7/3 ^G7/3- |
+% Bar 50 (1:10)
+^G7/3 ^C7/6 C7/6 ^F7/3 F7/3 |
+^F7/6 F7/6 E7/3 ^C7/3 C7/6 B,7/6 |
+^C7 B,7/3- |
+B,28/3- |
+B,28/3 |
+%%Q: 175
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:25)
+z8 |
+z8 |
+z8 |
+z8 |
+E2 ^F G F2 G A |
+G A B2 A2 G A |
+B2 E E E4 |
+^F E D2 D3- [B,D] |
+E2 ^F G F2 G A |
+G A B2 A2 G A |
+% Bar 70 (1:39)
+B2 E2 E4 |
+^F E D2 E4 |
+z8 |
+B2 B B B3 B |
+A- [GA] ^F2 F2 F G |
+A2 A2 G ^F E D |
+E2 A,2 A,2 z2 |
+E2 ^F G F2 G A |
+G A B2 A2 G A |
+B2 E2 E4 |
+% Bar 80 (1:52)
+^F E D2 E4- |
+E4 z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+%%Q: 170
+z35/68
+	%%Q: 163
+	z175/326
+	%%Q: 156
+	z175/312
+	%%Q: 149
+	z175/298
+	%%Q: 148
+	z175/74 z175/37 |
+% Bar 90 (2:06)
+z350/37 |
+z350/37 |
+z350/37 |]

@@ -1,0 +1,114 @@
+%abc-2.1
+%%song-title       She Moved Through the Fair
+%%song-composer    Barry Taylor
+%%song-duration    2:22
+%%song-transcriber Kellinore of Gladden
+%%abc-creator Maestro v4.1.3
+%%export-timestamp 2025-09-26 22:30:38
+%%swing-rhythm false
+%%mix-timings true
+%%organic             false
+%%organic-multi-stage false
+%%skip-silence-at-start true
+%%delete-minimal-notes false
+%%abc-version 2.1
+
+X: 1
+T: She Moved Through the Fair (2:22) - Lute of Ages
+%%part-name Lute of Ages
+%%made-for Lute of Ages
+C: Barry Taylor
+Z: Kellinore of Gladden
+M: 3/4
+Q: 100
+K: C maj
+L: 1/8
+
++mp+ z6 |
+[C,-C-] [C,-C-c-] [C,-C-G-c-] [C,-C-E-Gc] [C,-C-Ec] [C,CG-] |
+[D,-D-G] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fc-] [D,DA-c] |
+[C,-C-A] [C,-C-d-] [C,-C-A-d] [C,-C-^F-A] [C,-C-Fd-] [C,CA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+% Bar 10 (0:17)
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+% Bar 20 (0:35)
+[D,-D-A] [D,-D-c-] [D,-D-G-c-] [D,-D-E-Gc] [D,-D-Ec] [D,DG-] |
+[D,-D-G] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fc-] [D,DA-c] |
+[C,-C-A] [C,-C-d-] [C,-C-A-d] [C,-C-^F-A] [C,-C-Fd-] [C,CA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[C,-C-A] [C,-C-c-] [C,-C-G-c-] [C,-C-E-Gc] [C,-C-Ec] [C,CG-] |
+[D,-D-G] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+% Bar 30 (0:53)
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fc-] [D,DA-c] |
+[C,-C-A] [C,-C-d-] [C,-C-A-d] [C,-C-^F-A] [C,-C-Fd-] [C,CA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+% Bar 40 (1:11)
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-c-] [D,-D-G-c-] [D,-D-E-Gc] [D,-D-Ec] [D,DG-] |
+[D,-D-G] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fc-] [D,DA-c] |
+[C,-C-A] [C,-C-d-] [C,-C-A-d] [C,-C-^F-A] [C,-C-Fd-] [C,CA-d] |
+% Bar 50 (1:29)
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[C,-C-A] [C,-C-c-] [C,-C-G-c-] [C,-C-E-Gc] [C,-C-Ec] [C,CG-] |
+[D,-D-G] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fc-] [D,DA-c] |
+[C,-C-A] [C,-C-d-] [C,-C-A-d] [C,-C-^F-A] [C,-C-Fd-] [C,CA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+% Bar 60 (1:47)
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+% Bar 70 (2:05)
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-c-] [D,-D-G-c-] [D,-D-E-Gc] [D,-D-Ec] [D,DG-] |
+[D,-D-G] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fc-] [D,DA-c] |
+[C,-C-A] [C,-C-d-] [C,-C-A-d] [C,-C-^F-A] [C,-C-Fd-] [C,CA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,D-Fd-] [A,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,-D-A] [D,-D-d-] [D,-D-A-d] [D,-D-^F-A] [D,-D-Fd-] [D,DA-d] |
+[D,4D4A4] |]
+
+

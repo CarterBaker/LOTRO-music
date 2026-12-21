@@ -1,0 +1,31 @@
+X: 1
+T: enya-storms in africa harp(3:60)
+Z: Transcribed by LotRO MIDI Player: http://lotro.acasylum.com/midi
+%  Original file: enya-storms_in_africa 1.0.mid
+%  Arangement by Florea - Elendilmir
+%  Transpose: 0
+L: 1/4
+Q: 104
+K: C
+
+z55/4 z25/4 ^C,55/4 ^C,9/4 ^C,55/4 ^C,9/4 ^C,2 ^F,2 ^G,2 ^C,2 ^C,2
+^F,2 ^G,2 ^C,2 ^C,2 ^F,2 ^G,2 ^C,2 ^C,2 ^F,2 ^G,2 ^C,8 ^F,2 ^G,2 ^A,4
+^F,2 ^G,2 ^C,4 ^F,2 ^G,2 ^A,4 ^F,2 ^G,2 ^C,8 [^C,2f2] [^F,2^f2]
+[^G,2^g2] [^C,2=f2] [^C,2f2] [^F,2^f2] [^G,2^d2] [^C,2=f2] [^C,2f2]
+[^F,2^f2] [^G,2^g2] [^C,2=f2] [^C,2f2] [^F,2^f2] [^G,2^d2]
+[^C,8^c8=f8] [^F,2^c4^f4] ^G,2 [^A,4^a4=f4] [^F,2^f4^c4] ^G,2
+[^C,4^g4=f4] [^F,2^f4^c4] ^G,2 [^A,4^a4=f4] [^F,2^f4^c4] ^G,2
+[^C,8^g8=f8] [^C,2^c2f2] [^F,2^f2^d2] [^G,2^d2c'2] [^C,2^c2=f2]
+[^C,2^c2f2] [^F,2^d2^f2] [^G,2c'2^d2] [^C,2^c2=f2] [^C,2^c2f2]
+[^F,2^f2^d2] [^G,2c'2^d2] [^C,2^c2=f2] [^C,2^c2f2] [^F,2^f2^d2]
+[^G,2c'2^d2] [^C,8^c8=f8] [^F,2^c2^a2] [^G,2^d2c'2] [^A,4^c4f4]
+[^F,2^c2^a2] [^G,2^d2c'2] [^C,4^c4^g4] [^F,2^c2^a2] [^G,2c'2^d2]
+[^A,4^c4f4] [^F,2^a2^c2] [^G,2c'2^d2] [^C,8^g8f8^c8] [^C,2^c2f2]
+[^F,2^f2^d2] [^G,2^d2c'2] [^C,2^c2=f2] [^C,2^c2f2] [^F,2^d2^f2]
+[^G,2c'2^d2] [^C,2^c2=f2] [^C,2^c2f2] [^F,2^f2^d2] [^G,2^d2c'2]
+[^C,2^c2=f2] [^C,2^c2f2] [^F,2^d2^f2] [^G,2c'2^d2] [^c2=f2]
+[^C,2^c2f2] [^F,2^f2^d2] [^G,2^d2c'2] [^C,2^c2=f2] [^C,2^c2f2]
+[^F,2^d2^f2] [^G,2c'2^d2] [^C,2^c2=f2] [^C,2^c2f2] [^F,2^f2^d2]
+[^G,2^d2c'2] [^C,2^c2=f2] [^C,2^c2f2] [^F,2^d2^f2] [^G,2=f2^g2]
+[^C,9^g55/4^c55/4f55/4] z [^C,6z15/4] [f/4^c/4^g/4] z4 ^C,6 z2 ^C,6
+z2 ^C,6 z2 ^C,6 z2 ^C,6 z2 ^C,6 z2 ^C,6 z2 ^C,6 

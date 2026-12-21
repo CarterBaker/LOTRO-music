@@ -1,0 +1,74 @@
+X: 71
+T: HBO Theme 1983 (v2) (1:54) - Brusque Bassoon (4)
+%%part-name Brusque Bassoon (4)
+%%made-for Brusque Bassoon
+C: Ferdinand Jay Smith III
+Z: Raymiond of Sting
+M: 4/4
+Q: 120
+K: C maj
+L: 1/8
+
++mp+ z8 |
+B, B B, B B, B B, B |
+B, B B, B B, B B, B |
+B, B B, B B, B B, B |
+B, B B, B B, B B, B |
+B, B B, B B, B B, B |
++p+ [B,15/4B15/4] z// [A,15/4A15/4] z// |
++mp+ [^F,15/4^F15/4] z// B,15/4 z// |
+[E,2E2] [E,2E2] [E,2E2] [E,2E2] |
+% Bar 10 (0:18)
+[E,2E2] [E,2E2] [E,2E2] [E,2E2] |
+[A,2A2] [A,2A2] [A,2A2] [A,2A2] |
+[A,2A2] [A,2A2] [A,2A2] [A,2A2] |
+[E,2E2] [E,2E2] [E,2E2] [E,2E2] |
+[E,2E2] [E,2E2] [E,2E2] [E,2E2] |
+[A,2A2] [A,2A2] [A,2A2] [A,2A2] |
+[A,2A2] [A,2A2] [A,2A2] [A,2A2] |
+[E,2E2] [E,2E2] [E,2E2] [E,2E2] |
+[E,2E2] [E,2E2] [E,2E2] [E,2E2] |
+A,2 A,2 A,2 A,2 |
+% Bar 20 (0:38)
+A,2 A,2 A,2 A,2 |
+A,8- |
+A,5- A,/3 z2/3 z2 |
++f+ E,3/2 E,/ G, E, z4 |
+E,3/2 E,/ G, A, G, E, z2 |
+E,3/2 E,/ G, E, z4 |
+E,3/2 E,/ G, A, G, E, z2 |
+E,3/2 E,/ G, E, z4 |
+E,3/2 E,/ G, A, G, E, z2 |
+A,3/2 A,/ C A, z4 |
+% Bar 30 (0:58)
+B,3/2 B,/ D E D B, z2 |
+E,3/2 E,/ G, E, z4 |
+E,3/2 E,/ G, A, G, E, z2 |
+A,3/2 A,/ C A, z4 |
+B,3/2 B,/ D E D B, z2 |
++p+ [C,2C2] [C,2C2] [C,2C2] [C,2C2] |
+[D,2D2] [D,2D2] [D,2D2] [D,2D2] |
+[E,2E2] [E,2E2] [E,2E2] [E,2E2] |
+[C,2C2] [C,2C2] [C,2C2] [C,2C2] |
+[C,2C2] [C,2C2] [C,2C2] [C,2C2] |
+% Bar 40 (1:18)
+[D,2D2] [D,2D2] [D,2D2] [D,2D2] |
+A,2 A,2 A,2 A,2 |
++mf+ B,/ B,/ z2 B,/ B,/ z4 |
++p+ [E,2E2] [E,2E2] [E,2E2] [E,2E2] |
+[E,2E2] [G,G] [A,A] [G,G] [E,E] z2 |
++mp+ [E,2E2] [E,2E2] [E,2E2] [E,2E2] |
+[E,2E2] [E,2E2] [E,2E2] [E,2E2] |
+[A,2A2] [A,2A2] [A,2A2] [A,2A2] |
+[A,2A2] [A,2A2] [A,2A2] [A,2A2] |
+[E,2E2] [E,2E2] [E,2E2] [E,2E2] |
+% Bar 50 (1:38)
+[E,2E2] [E,2E2] [E,2E2] [E,2E2] |
+[A,2A2] [A,2A2] [A,2A2] [A,2A2] |
+[A,2A2] [A,2A2] [A,2A2] [A,2A2] |
+[E,2E2] [E,2E2] [E,2E2] [E,2E2] |
+[E,2E2] [E,2E2] [E,2E2] [E,2E2] |
+A,2 A,2 A,2 A,2 |
+A,2 A,2 A,2 A,2 |
++p+ A,15/4 z// +mf+ A, z3 |
+z8 |]

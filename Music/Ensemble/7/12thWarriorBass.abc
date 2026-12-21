@@ -1,0 +1,182 @@
+X: 31
+T: 12thWarrior_Multi7 [Theorbo] (4:21)
+%%part-name Theorbo
+Z: Arranged by Fin
+M: 4/4
+Q: 120
+K: C maj
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:18)
+z3/2
+	%%Q: 45
+	z4/3 z16/3 z32/3 |
+%%Q: 40
+z9/2
+	%%Q: 60
+	z z4 z8 |
+z8 z4 z
+	%%Q: 55
+	z12/11 z24/11 |
+%%Q: 120
+C/ C/ c/ C/ c/ c/ C/ c/ C/ C/ c/ C/ c/ c/ C/ c/ |
+C/ C/ c/ C/ c/ c/ C/ c/ C/ C/ c/ C/ c/ c/ C/ c/ |
+C/ C/ c/ C/ c/ c/ C/ c/ C/ C/ c/ C/ c/ c/ C/ c/ |
+C/ C/ c/ C/ c/ c/ C/ c/ C/ C/ c/ C/ c/ c/ C/ c/ |
+C/ C/ c/ C/ c/ c/ C/ c/ C/ C/ c/ C/ c/ c/ C/ c/ |
+C/ C/ c/ C/ c/ c/ C/ c/ C/ C/ c/ C/ c/ c/ C/ c/ |
+C/ C/ c/ C/ c/ c/ C/ c/ C/ C/ c/ C/ c/ c/ C/ c/ |
+% Bar 20 (0:45)
+C/ C/ c/ C/ c/ c/ C/ c/ C/ C/ c/ C/ c/ c/ C/ c/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+G, G/ G/ G, G/ G/ G, G/ G/ G, G/ G/ |
+^D ^d/ d/ D d/ d/ D d/ d/ D d/ d/ |
+F f/ f/ F f/ f/ F/ +mp+ f/ +f+ f/ f/ F/ +mp+ f/ +f+ f/ f/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+^G, ^G/ G/ G, G/ G/ G, G/ G/ G, G/ G/ |
+^A, ^A/ A/ A, A/ A/ A, A/ A/ A, A/ A/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+% Bar 30 (1:05)
+^G, ^G/ G/ G, G/ G/ G, G/ G/ G, G/ G/ |
+^A, ^A/ A/ A, A/ A/ A, A/ A/ A, A/ A/ |
+^A, ^A/ A/ A, A/ A/ A, A/ A/ A, A/ A/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+^G, ^G/ G/ G, G/ G/ G, G/ G/ G, G/ G/ |
+^A, ^A/ A/ A, A/ A/ A, A/ A/ A, A/ A/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+^G, ^G/ G/ G, G/ G/ G, G/ G/ G, G/ G/ |
+^A, ^A/ A/ A, A/ A/ A, A/ A/ A, A/ A/ |
+% Bar 40 (1:25)
+^A, ^A/ A/ A, A/ A/ A, A/ A/ A, A/ A/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+^G, ^G/ G/ G, G/ G/ G, G/ G/ G, G/ G/ |
+^A, ^A/ A/ A, A/ A/ A, A/ A/ A, A/ A/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+C/- +p+ [C/-c/] C/ +f+ c/ C c/ c/ z c/ c/ C/ +p+ c/ z/ +f+ c/ |
+C/- +mp+ [C/-c/] C/ +f+ c/ C c/ c/ z c/ c/ C/ +mp+ c/ z/ +f+ c/ |
+^A,/- [A,/-^A/] A,/ A/ A, A/ A/ z A/ A/ A,/ +p+ A/ +f+ A/ A/ |
+[^A,/-^A/] +mp+ [A,/A/] +f+ A/ z/ A, A/ A/ A,/- +mp+ [A,/-A/] A,/ +f+ A/ A, A/ A/ |
+C/- +mp+ [C/-c/] C/ +f+ c/ C c/ c/ z c/ c/ C/ +mp+ c/ z/ +f+ c/ |
+% Bar 50 (1:45)
+C/- +mp+ [C/-c/] C/ +f+ c/ C c/ c/ z c/ c/ C/ +mp+ c/ z/ +f+ c/ |
+^A,/- [A,/-^A/] A,/ A/ A, A/ A/ z A/ A/ A,/ +mp+ A/ +f+ A/ A/ |
++ff+ ^A, +f+ ^A/ A/ A, A/ A/ A,3/2 A/ A, A/ A/ |
+C8- |
+C z z2 z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (2:05)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:25)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (2:45)
+z8 |
+z8 |
+z8 |
+z4 z2 z3/2
+	%%Q: 180
+	z/3 |
+z8/3 z4/3 z/3
+	%%Q: 60
+	z z2 |
+z16 |
+z16 |
+z16 |
+z16 |
+z16 |
+% Bar 90 (3:14)
+z16 |
+z4 z
+	%%Q: 55
+	z12/11
+	%%Q: 60
+	z
+	%%Q: 51
+	z20/17
+	%%Q: 48
+	z5/4
+	%%Q: 45
+	z4/3
+	%%Q: 42
+	z10/7
+	%%Q: 40
+	z3/2
+	%%Q: 37
+	z60/37
+	%%Q: 36
+	z5/3
+	%%Q: 32
+	z15/8
+	%%Q: 30
+	z2 |
+%%Q: 48
+z10
+	%%Q: 120
+	z F/ F/ G/ G/ ^A/ A/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+^G, ^G/ G/ G, G/ G/ G, G/ G/ G, G/ G/ |
+^A, ^A/ A/ A, A/ A/ A, A/ A/ A, A/ A/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+^G, ^G/ G/ G, G/ G/ G, G/ G/ G, G/ G/ |
+^A, ^A/ A/ A, A/ A/ A, A/ A/ A, A/ A/ |
+% Bar 100 (3:41)
+^A, ^A/ A/ A, A/ A/ A, A/ A/ A, A/ A/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+^G, ^G/ G/ G, G/ G/ G, G/ G/ G, G/ G/ |
+^A, ^A/ A/ A, A/ A/ A, A/ A/ A, A/ A/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+^G, ^G/ G/ G, G/ G/ G, G/ G/ G, G/ G/ |
+^A, ^A/ A/ A, A/ A/ A, A/ A/ A, A/ A/ |
+^A, ^A/ A/ A, A/ A/ A, A/ A/ A, A/ A/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+% Bar 110 (4:01)
+^G, ^G/ G/ G, G/ G/ G, G/ G/ G, G/ G/ |
+^A, ^A/ A/ A, A/ A/ A, A/ A/ A, A/ A/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+C c/ c/ C c/ c/ C c/ c/ C c/ c/ |
+^G, ^G/ G/ G, G/ G/ G, G/ G/ G, G/ G/ |
+%%Q: 102
+^A,20/17 ^A10/17 A10/17 A,20/17 A10/17 A10/17 A,20/17 A10/17 A10/17 A,20/17
+	%%Q: 80
+	A3/4 A3/4 |
+^A,3/2 ^A3/4 A3/4 A,3/2 A3/4 A3/4
+	%%Q: 60
+	A,2 A A A,2 A A- |
+^A2
+	%%Q: 120
+	C- C2- C4- |
+C8 |
+z8 |]

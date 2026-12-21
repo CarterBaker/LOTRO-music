@@ -1,0 +1,64 @@
+%abc-2.1
+%%song-title       Eileen Aroon
+%%song-composer    Barry Taylor
+%%song-duration    1:27
+%%song-transcriber Kellinore of Gladden
+%%abc-creator Maestro v4.1.3
+%%export-timestamp 2025-06-29 08:23:50
+%%swing-rhythm false
+%%mix-timings false
+%%organic             true
+%%organic-multi-stage false
+%%skip-silence-at-start true
+%%delete-minimal-notes false
+%%abc-version 2.1
+
+X: 4
+T: Eileen Aroon (1:27) - Basic Flute
+%%part-name Basic Flute
+%%made-for Basic Flute
+C: Barry Taylor
+Z: Kellinore of Gladden
+M: 3/4
+Q: 100
+K: C maj
+L: 1/8
+
++f+ z13/48 ^A, =A, G,2 D,2 G,3 F, |
+%  (0:04)
+^A,2 D,2 ^D,2 F, D, =D,6 A, =A, |
+%  (0:08)
+G,2 D,2 G,3 F, ^A,2 D,2 ^D,2 F, |
+%  (0:13)
+^D, =D,6 ^A,2 F,2 D,2 G,3 ^D, D,2 |
+%  (0:19)
+F,2 ^A,2 ^F,2 G,3 ^D, A,2 =D,2 ^D,2 |
+%  (0:23)
+G,2 G,3 F, ^A,2 D,2 ^D,2 F, D, |
+%  (0:28)
+^A,6 +ffff+ [F,-A,] +f+ [F,=A,] +ffff+ G,2 [D,2A,2] [G,3^A,3] [F,C] [A,2D2] |
+%  (0:33)
+[D,2F,2] [^D,2G,2] [F,A,-] +f+ [D,A,] +ffff+ [=D,6^A,6] [F,-A,] +f+ [F,=A,] +ffff+ G,2 |
+%  (0:38)
+[D,2A,2] [G,3^A,3] [F,C] [A,2D2] [D,2F,2] [^D,2G,2] [F,=A,-] +f+ [D,A,] |
+%  (0:42)
++ffff+ [D,6^A,6] [A,2D2] [F,2D2] [D,2D2] [G,3^D3] [^D,G,] [D,2G,2] [F,2=D2] |
+%  (0:48)
+[^A,2D2] [^F,2C2] [G,3A,3] [^D,G,] [=F,2A,2] [=D,2F2] [^D,-^D] [D,=D] |
+%  (0:52)
+[G,-C] [G,^A,] [G,3A,3] [F,C] [A,2D2] [D,2F,2] [^D,2G,2] [F,=A,-] |
+%  (0:56)
++f+ [^D,A,] +ffff+ ^A,6 [^F,-B,] +f+ [F,A,] +ffff+ ^G,2 [D,2A,2] [G,3B,3] [F,^C] |
+%  (1:01)
+[B,2^D2] [^D,2^F,2] [E,2^G,2] [F,^A,-] +f+ [E,A,] +ffff+ [D,6B,6] [F,-B,] +f+ [F,A,] |
+%  (1:06)
++ffff+ ^G,2 [^D,2^A,2] [G,3B,3] [^F,^C] [B,2^D2] [D,2F,2] [E,2G,2] [F,A,-] |
+%  (1:10)
++f+ [E,^A,] +ffff+ [^D,6B,6] [B,2^D2] [^F,2D2] [D,2D2] [^G,3E3] [E,G,] [E,2G,2] |
+%  (1:16)
+[^F,2^D2] [B,2D2] [G,2^C2] [^G,3B,3] [E,G,] [F,2B,2] [^D,2^F2] [E,-E] |
+%  (1:21)
+[E,^D] [^G,-^C] [G,B,] [G,3B,3] [^F,C] [B,2D2] [^D,2F,2] [E,2G,2] |
+%  (1:25)
+[^F,^A,-] +f+ [E,A,] +ffff+ [^D,287/48B,287/48] |]
+

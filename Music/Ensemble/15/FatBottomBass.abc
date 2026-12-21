@@ -1,0 +1,91 @@
+X: 31
+T: FatBottomGirls_Multi8 [Theorbo] (3:16)
+%%part-name Theorbo
+C: Queen
+Z: Arranged by Fin
+M: 4/4
+Q: 90
+K: C maj
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+D,/ z3/2 D,/ z3/2 D,/ z3/2 D,/ z3/2 |
+% Bar 10 (0:24)
+D,/ z3/2 D,/ z3/2 D,/ z3/2 D,/ z3/2 |
+D,/ z3/2 D,/ z3/2 D,/ z3/2 D,/ z3/2 |
+D,/ z3/2 D,/ z3/2 D,/ z3/2 D,/ z3/2 |
+D,/ z3/2 D,/ z3/2 D,/ z3/2 D,/ z3/2 |
++mf+ A,/ z3/2 A,/ z3/2 A,/ z3/2 A,/ z3/2 |
++f+ D,/ z3/2 D,/ z3/2 D,/ z3/2 D,/ z3/2 |
+G,/ z3/2 G,/ z3/2 G,/ z3/2 G,/ z3/2 |
+D,/ z3/2 D,/ z3/2 A,/ z3/2 A,/ z3/2 |
+D,/ z15/2 |
+D,/ z3/2 D,/ z3/2 D,/ z3/2 D,/ z3/2 |
+% Bar 20 (0:50)
+D,/ z13/2 D// +mf+ C// [G,//A,//] [E,//F,//] |
++ff+ D,/ z D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// +ff+ D,3/4 z3/4 D,// z// +f+ C/ A,/ G,/ A,/ |
++ff+ D, z/ D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// +f+ C/ A,/ +ff+ =F,/ ^F,/ D, z |
+D,/ z D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// +ff+ D,3/4 z3/4 D,// z// +f+ C3/4 z// B,3/4 z// |
++ff+ A,/ z +f+ A,// +mf+ [E//G//] +f+ A// +mf+ G// +mp+ ^F// [E//=F//] ^D// [^C//=D//] =C// z// +ff+ A,3/4 z3/4 A,// z// +f+ E/ F/ D |
++ff+ D,/ z D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// +ff+ D,3/4 z3/4 D,// z// +f+ C/ A,/ G,/ A,/ |
++ff+ G,/ z G,// z// G/ +mf+ [E//F//] ^D// [^C//=D//] +mp+ =C// [^A,//B,//] z// +ff+ G,3/4 z3/4 G,// z// +f+ F D |
++ff+ D,/ z D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// +ff+ A,3/4 z3/4 A,// z// +f+ G,/ A,/ =F,/ G,/ |
++ff+ D,3/4- +mp+ [D,//-e//] D,7 |
++ff+ D,- D,// z// D,// z// D/ +f+ D,//- +mp+ [D,//e//] z +ff+ D,3/4- +mp+ [D,//-e//] D,// z// +ff+ D,// z// D/ +mf+ [B,//C//] [^A,//e//] [^G,//=A,//] +mp+ =G,//
+	[F,//^F,//] z// |
+% Bar 30 (1:17)
++ff+ C- C// z// C// z// C/ +f+ C/ z +ff+ B,- B,// z// B,// z// E,/ F,/ D,3/4 z// |
++f+ D- D// z// +ff+ D,// z// D/ +f+ D,/ z +ff+ D,- D,// z// D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// |
++ff+ C- C// z// C// z// C3/4 z// +f+ B,3/4 z// +ff+ A,- A,// z// A,// z// E,/ F,/ D,3/4 z// |
++f+ D- D// z// +ff+ D,// z// D/ +f+ D,5/4 z// +ff+ D,- D,// z// D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// |
++ff+ G,- G,// z// G,// z// G,/ +f+ G,/ z +ff+ G,- G,// z// G,// z// E,/ F,/ D,3/4 z// |
++f+ D- D// z// +ff+ D,// z// D/ A,/ +f+ B,/ C/ +ff+ A,- A,// z// A,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// |
++f+ D- D// z// +ff+ D,// z// D/ A,/ +f+ F, +ff+ G,- G,// z// G,// z// E,/ F,/ D, |
++f+ D- D// z// +ff+ D,// z// D/ A,/ +f+ C +ff+ A,- A,// z// A,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// |
++ff+ D,8 |
+z8 |
+% Bar 40 (1:44)
+z8 |
+z8 |
+z8 |
+z4 D,3/4 z3/4 D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// |
++ff+ D,3/4 z3/4 D,// z// +f+ C/ A,/ G,/ A,/ +ff+ D, z/ D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// |
++f+ C B,3/4 z// +ff+ A, F,/ ^F,/ D,3/4 z3/4 D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [=F,//^F,//] z// |
++ff+ D,3/4 z3/4 D,// z// +f+ C3/4 z// B,3/4 z// +ff+ A,/ z +f+ A,// +mf+ [E//G//] +f+ A// +mf+ G// +mp+ ^F// [E//=F//] ^D// [^C//=D//] =C// z// |
++ff+ A,3/4 z3/4 A,// z// +f+ E/ F/ D +ff+ D,/ z D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// |
++ff+ D,3/4 z3/4 D,// z// +f+ C/ A,/ G,/ A,/ +ff+ G,/ z G,// z// G/ +mf+ [E//F//] ^D// [^C//=D//] +mp+ =C// [^A,//B,//] z// |
++ff+ G,3/4 z3/4 G,// z// +f+ F D +ff+ D,/ z D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// |
+% Bar 50 (2:10)
++ff+ A,3/4 z3/4 A,// z// +f+ G,/ A,/ F,/ G,/ +ff+ D,4- |
+D,4 D,- D,// z// D,// z// D/ +f+ D,/ z |
++ff+ D,- D,// z// D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// +ff+ C- C// z// C// z// C/ +f+ C/ z |
++ff+ B,- B,// z// B,// z// E,/ F,/ D,3/4 z// +f+ D- D// z// +ff+ D,// z// D/ +f+ D,/ z |
++ff+ D,- D,// z// D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// +ff+ C- C// z// C// z// C3/4 z// +f+ B,3/4 z// |
++ff+ A,- A,// z// A,// z// E,/ F,/ D,3/4 z// +f+ D- D// z// +ff+ D,// z// D/ +f+ D,5/4 z// |
++ff+ D,- D,// z// D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// +ff+ G,- G,// z// G,// z// G,/ +f+ G,/ z |
++ff+ G,- G,// z// G,// z// E,/ F,/ D,3/4 z// +f+ D- D// z// +ff+ D,// z// D/ A,/ +f+ B,/ C/ |
++ff+ A,- A,// z// A,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// +f+ D- D// z// +ff+ D// z// D,3/4 z// +f+ G,- |
+G,- G,// z// +ff+ G,// z// E,/ F,/ D, +f+ D- D// z// +ff+ D,// z// D/ A,/ +f+ C |
+% Bar 60 (2:37)
++ff+ A,- A,// z// A,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// +ff+ D,4- |
+D,4 z4 |
++f+ D- D// z// +ff+ D,// z// D/ D,/ z/ +f+ D,// z// +ff+ D,3/4 z3/4 D,// z// +f+ C/ A,/ G,/ A,/ |
++ff+ D, z/ D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// +f+ C B,3/4 z// +ff+ A, =F,/ ^F,/ |
+D,3/4 z3/4 D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// +ff+ D,3/4 z3/4 D,// z// +f+ C A,3/4 z// |
+D- D// z// +ff+ D,// z// D/ D,/ z/ +f+ D,// z// +ff+ D,3/4 z3/4 D,// z// +f+ C/ A,/ G,/ A,/ |
++ff+ D, z/ D,// z// D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// +ff+ D,3/4 z3/4 D,// z// +f+ C/ A,/ G,/ A,/ |
+D- D// z// +ff+ D,// z// D/ D,/ z/ +f+ D,// z// +ff+ D,3/4 z3/4 D,// z// +f+ C/ A,/ G,/ A,/ |
++ff+ D, z/ D,// z// +f+ D/ +mf+ [B,//C//] ^A,// [^G,//=A,//] +mp+ =G,// [F,//^F,//] z// +f+ C +mf+ B,3/4 z// +f+ A, =F,/ ^F,/ |
+D,3/4 z3/4 D,// z// +mf+ D/ +mp+ [B,//C//] ^A,// [^G,//=A,//] =G,// +p+ [F,//^F,//] z// +mf+ D,3/4 z3/4 D,// z// +mp+ C A,3/4 z// |
+% Bar 70 (3:04)
+D- D// z// +mf+ D,// z// +mp+ D/ +mf+ D,/ z/ +p+ D,// z// +mp+ D,3/4 z3/4 D,// z// +p+ C/ A,/ G,/ A,/ |
++mp+ D, z/ D,// z// +p+ D/ +pp+ [B,//C//] ^A,// [^G,//=A,//] =G,// [F,//^F,//] z// +p+ D,3/4 z3/4 D,// z// +pp+ C/ A,/ G,/ A,/ |
+D- D// z// D,// z// D/ D,/ z/ +ppp+ D,// z// +pp+ D,3/4 z3/4 D,// z// +ppp+ C/ A,/ G,/ A,/ |
+D, z/ D,// z// D/ [B,//C//] ^A,// [^G,//=A,//] +pppp+ =G,// [F,//^F,//] z// +ppp+ D,3/4 z3/4 D,// z// +pppp+ C/ A,/ G,/ A,/ |
+D,4 z4 |]

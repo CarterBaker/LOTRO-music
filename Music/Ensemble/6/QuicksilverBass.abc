@@ -1,0 +1,161 @@
+%abc-2.1
+%%song-title       Dj Quicksilver - Bellissimadj Quicksilver
+%%song-duration    3:52
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: Dj Quicksilver - Bellissimadj Quicksilver (3:52) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Kaoss of Gladden
+M: 4/4
+Q: 137
+K: C maj
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:15)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:33)
+^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
+% Bar 30 (0:50)
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++fff+ ^D,8- |
+^D,8- |
+^D,8 |
+z8 |
+% Bar 40 (1:08)
+C,8- |
+C,8- |
+C,8 |
+z8 |
+^G,8- |
+^G,4- G,2- G,3/2 z/ |
+^G,8- |
+^G,4- G,2- G,3/2 z/ |
+^D,8 |
++ff+ ^D,4- D,2- D,3/2 z/ |
+% Bar 50 (1:25)
++fff+ ^D,4 D,2- D,3/2 z/ |
+^D,3/2 z/ D,3/2 z/ D,3/2 z/ D,3/2 z/ |
+z8 |
++ff+ ^D,/ z/ +fff+ ^D +ff+ D,/ z/ D +fff+ D,/ z/ +f+ D +ff+ D,/ z/ +f+ D |
++fff+ ^D,/ z/ +ff+ ^D +f+ D,/ z/ +ff+ D D,/ z/ D D, +f+ D |
++ff+ ^D,/ z/ ^D D,/ z/ D D,/ z/ D +f+ D,/ z/ +fff+ D |
++ff+ ^D,/ z/ ^D +f+ D,/ z/ +ff+ D D, D D,/ z/ D |
++fff+ C, +ff+ C C, +fff+ C +ff+ C, +fff+ C +ff+ C, +fff+ C |
++ff+ C, C +f+ C, +fff+ C +mf+ C,/ z/ +fff+ C +mf+ C, +fff+ C |
++f+ C, +fff+ C +f+ C, +fff+ C +f+ C, +fff+ C +mf+ C, +fff+ C |
+% Bar 60 (1:43)
++mf+ C, +fff+ C +f+ C, +ff+ C +f+ C,/ z/ +ff+ C C,/ z/ +fff+ C |
+^G, +ff+ ^G G, +fff+ G G, +ff+ G +f+ G,/ z/ +fff+ G |
++f+ ^G, +fff+ ^G +ff+ G, G G,/ z/ +fff+ G +ff+ G,/ z/ G |
+^G,/ z/ +fff+ ^G +ff+ G,/ z/ G G,/ z/ +fff+ G +ff+ G,/ z/ +fff+ G |
++ff+ ^G,/ z/ ^G +fff+ G,/ z/ G +ff+ G,/ z/ G +fff+ G,/ z/ G |
++ff+ ^D/ z/ D/ z/ +fff+ D/ z/ D/ z/ D/ z/ D/ z/ D/ z/ +ff+ D/ z/ |
+^D/ z/ +fff+ D/ z/ D/ z/ D/ z/ D/ z/ D/ z/ D/ z/ +ff+ D/ z/ |
++fff+ ^D, +ff+ ^D +fff+ D,/ z/ D +ff+ D,/ z/ D +fff+ D, D |
++ff+ ^D, +fff+ ^D D,/ z/ +ff+ D +fff+ D, D D, D/ z/ |
++ff+ ^D,/ z/ +fff+ ^D +ff+ D,/ z/ D +fff+ D,/ z/ +f+ D +ff+ D,/ z/ +f+ D |
+% Bar 70 (2:00)
++fff+ ^D,/ z/ +ff+ ^D +f+ D,/ z/ +ff+ D D,/ z/ D D, +f+ D |
++ff+ ^D,/ z/ ^D D,/ z/ D D,/ z/ D +f+ D,/ z/ +fff+ D |
++ff+ ^D,/ z/ ^D +f+ D,/ z/ +ff+ D D, D D,/ z/ D |
++fff+ C, +ff+ C C, +fff+ C +ff+ C, +fff+ C +ff+ C, +fff+ C |
++ff+ C, C +f+ C, +fff+ C +mf+ C,/ z/ +fff+ C +mf+ C, +fff+ C |
++f+ C, +fff+ C +f+ C, +fff+ C +f+ C, +fff+ C +mf+ C, +fff+ C |
++mf+ C, +fff+ C +f+ C, +ff+ C +f+ C,/ z/ +ff+ C C,/ z/ +fff+ C |
+^G, +ff+ ^G G, +fff+ G G, +ff+ G +f+ G,/ z/ +fff+ G |
++f+ ^G, +fff+ ^G +ff+ G, G G,/ z/ +fff+ G +ff+ G,/ z/ G |
+^G,/ z/ +fff+ ^G +ff+ G,/ z/ G G,/ z/ +fff+ G +ff+ G,/ z/ +fff+ G |
+% Bar 80 (2:18)
++ff+ ^G,/ z/ ^G +fff+ G,/ z/ G +ff+ G,/ z/ G +fff+ G,/ z/ G |
++ff+ ^D/ z/ D/ z/ +fff+ D/ z/ D/ z/ D/ z/ D/ z/ D/ z/ +ff+ D/ z/ |
+^D/ z/ +fff+ D/ z/ D/ z/ D/ z/ D/ z/ D/ z/ D/ z/ +ff+ D/ z/ |
++fff+ ^D, +ff+ ^D +fff+ D,/ z/ D +ff+ D,/ z/ D +fff+ D, D |
++ff+ ^D, +fff+ ^D D,/ z/ +ff+ D +fff+ D, D D, D/ z/ |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
+% Bar 90 (2:35)
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
+% Bar 100 (2:53)
++ff+ ^D, ^D +mf+ D, +fff+ D +mf+ D, +ff+ D +mf+ D, +f+ D |
++ff+ ^D,/ z/ +fff+ ^D +ff+ D,/ z/ D +fff+ D,/ z/ +f+ D +ff+ D,/ z/ +f+ D |
++fff+ ^D,/ z/ +ff+ ^D +f+ D,/ z/ +ff+ D D,/ z/ D D, +f+ D |
++ff+ ^D,/ z/ ^D D,/ z/ D D,/ z/ D +f+ D,/ z/ +fff+ D |
++ff+ ^D,/ z/ ^D +f+ D,/ z/ +ff+ D D, D D,/ z/ D |
++fff+ C, +ff+ C C, +fff+ C +ff+ C, +fff+ C +ff+ C, +fff+ C |
++ff+ C, C +f+ C, +fff+ C +mf+ C,/ z/ +fff+ C +mf+ C, +fff+ C |
++f+ C, +fff+ C +f+ C, +fff+ C +f+ C, +fff+ C +mf+ C, +fff+ C |
++mf+ C, +fff+ C +f+ C, +ff+ C +f+ C,/ z/ +ff+ C C,/ z/ +fff+ C |
+^G, +ff+ ^G G, +fff+ G G, +ff+ G +f+ G,/ z/ +fff+ G |
+% Bar 110 (3:10)
++f+ ^G, +fff+ ^G +ff+ G, G G,/ z/ +fff+ G +ff+ G,/ z/ G |
+^G,/ z/ +fff+ ^G +ff+ G,/ z/ G G,/ z/ +fff+ G +ff+ G,/ z/ +fff+ G |
++ff+ ^G,/ z/ ^G +fff+ G,/ z/ G +ff+ G,/ z/ G +fff+ G,/ z/ G |
++ff+ ^D/ z/ D/ z/ +fff+ D/ z/ D/ z/ D/ z/ D/ z/ D/ z/ +ff+ D/ z/ |
+^D/ z/ +fff+ D/ z/ D/ z/ D/ z/ D/ z/ D/ z/ D/ z/ +ff+ D/ z/ |
++fff+ ^D, +ff+ ^D +fff+ D,/ z/ D +ff+ D,/ z/ D +fff+ D, D |
++ff+ ^D, +fff+ ^D D,/ z/ +ff+ D +fff+ D, D D, D/ z/ |
+^D,8- |
+^D,8- |
+^D,8 |
+% Bar 120 (3:28)
+z8 |
+C,8- |
+C,8- |
+C,8 |
+z8 |
+^G,8- |
+^G,4- G,2- G,3/2 z/ |
+^G,8- |
+^G,4- G,2- G,3/2 z/ |
+^D,8- |
+% Bar 130 (3:45)
+^D,8- |
+^D,8 |
++ff+ ^D,3/2 z/ D,2 D,3/2 z/ D,3/2 z/ |
++fff+ ^D,3/2 z13/2 |]
+

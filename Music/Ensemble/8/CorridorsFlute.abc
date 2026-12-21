@@ -1,0 +1,114 @@
+X: 4
+T: Corridors of Time (2:54) - Basic Flute
+%%part-name Basic Flute
+%%made-for Basic Flute
+C: Chrono Trigger OST (MIDI by kesmo)
+Z: Raymiond of Gladden
+M: 4/4
+Q: 116
+K: C maj
+L: 1/8
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+[^F,A,] z2 [F,3A,3] [F,A,] [F,/A,/] [F,/A,/] |
+[^F,A,] z2 [F,3A,3] [F,A,] [F,A,] |
+[^G,B,] z2 [G,3B,3] [G,2B,2] |
+[^F,A,] z2 [F,3A,3] +f+ [F,A,] +fff+ [F,/^C/] +f+ [F,/A,/] |
++fff+ ^G3/2 G3/2 ^F F4- |
+% Bar 10 (0:18)
+^F3 F/ ^G/ A3/2 B3/2 A/ G/ |
+^F3/2 F3/2 E E4- |
+E4 z3 ^C |
+^G3/2 G3/2 ^F F4- |
+^F3 F ^G3/2 A3/2 B |
+B3/2 ^c3/2 c5- |
+^c2 z c e3/2 c3/2 A- |
+A6 z2 |
+z3 A ^F2 ^c2 |
+B3/2 ^c3/2 ^G5/2 z/ ^F E- |
+% Bar 20 (0:39)
+E6 z E |
+^F A, D E F3/2 ^G3/2 A |
+^G B, E ^F G3/2 A3/2 G |
+^G13/2 z/ ^F |
+^F8 |
+z8 |
++f+ B,4 E4 |
+^G8 |
+A4 ^G2 E2 |
+^C8 |
+% Bar 30 (0:59)
+z4 B,2 E2 |
+B,4 A,4 |
+^G,4 ^F,2 z F,- |
+^F,8 |
+B,4 E4 |
+^G8 |
+A4 ^G2 E2 |
+^C8 |
+z4 +fff+ [E,4E4] |
+[^F,8^F8] |
+% Bar 40 (1:20)
+[^F,8^F8] |
++ff+ [^F,A,] z2 [F,3A,3] [F,A,] [F,/A,/] [F,/A,/] |
+[^F,A,] z2 [F,3A,3] [F,A,] [F,A,] |
+[^G,B,] z2 [G,3B,3] [G,2B,2] |
+[^F,A,] z3 ^f11/4 z// +fff+ ^c |
+^g3/2 g3/2 ^f f4- |
+^f2- f2/3 z/3 f/ ^g/ a3/2 b3/2 a/ g/ |
+^f3/2 f3/2 ^g e4- |
+e7/2 z7/2 ^c |
+^g5/4 z// g5/4 z// ^f f3 f- |
+% Bar 50 (1:41)
+^f11/4 z// f ^g3/2 a3/2 b |
+b3/2 ^c3/2 c e4- |
+e- e2/3 z/3 z6 |
+z8 |
+z3 ^c e3/2 c3/2 A |
+z8 |
+z3 [^CA] [A,2^F2] [E2^c2] |
+[B,3/2B3/2] [E3/2^c3/2] [B,5/2^G5/2] z/ [A,^F] [^G,-E-] |
+[^G,6E6] z [Ee] |
+[^F^f] [A,A] [Dd] [Ee] [F3/2f3/2] [^G3/2^g3/2] [Aa] |
+% Bar 60 (2:02)
+[^G^g] [B,B] [Ee] [^F^f] [G3/2g3/2] [A3/2a3/2] [Gg] |
+[^G13/2^g13/2] z/ [^F^f] |
+[^F8^f8] |
+z8 |
++f+ B,4 E4 |
+^G8 |
++ff+ A4 ^G2 E2 |
+^C8- |
+^C4 B,2 E2 |
+B,4 A,4 |
+% Bar 70 (2:22)
+^G,4 ^F,2 z F,- |
+^F,8 |
+B,4 E4 |
+^G8 |
+A4 ^G2 E2 |
+^C8 |
+z4 E4 |
+^F8 |
+z4
+	%%Q: 104
+	z58/13 |
+%%Q: 100
+z116/25
+	%%Q: 93
+	z464/93 |
+% Bar 80 (2:43)
+%%Q: 85
+z464/85
+	%%Q: 75
+	z464/75 |
+%%Q: 64
+z29/8
+	%%Q: 56
+	z87/7 |
+z29/7
+	%%Q: 50
+	z348/25 |]

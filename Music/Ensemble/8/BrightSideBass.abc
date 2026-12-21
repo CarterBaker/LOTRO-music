@@ -1,0 +1,124 @@
+X: 3
+T: BrightSideOfLife (3:28) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+Z: Lisseren of Deja Vu
+M: 4/4
+Q: 119
+K: C maj
+L: 1/8
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:18)
+z8 |
+z8 |
+z8 |
+G9/4 z G/ z// E9/4 z +f+ E/ z// |
++ff+ A9/4 z +f+ A3/4 +ff+ D9/4 z D/ z// |
+G9/4 z G3/4 E9/4 z +mf+ E/ z// |
++ff+ A5/2 z3/4 A/ z// D5/4 z3/4 D3/2 z/ |
+G9/4 z G/ z// E9/4 z E/ z// |
+A5/2 z3/4 A3/4 D5/2 z3/4 +f+ D/ z// |
++ff+ G5/2 z3/4 G/ z// +f+ E5/2 z3/4 E/ z// |
+% Bar 20 (0:38)
++ff+ A5/2 z3/4 D3/4 z5/4 +f+ D/ z// +ff+ E z// +f+ ^F/ z// |
++ff+ A5/2 z3/4 A/ z// D5/2 z3/4 D/ z// |
+G11/4 z/ G/ z// E5/2 z3/4 +f+ E/ z// |
++ff+ A5/2 z3/4 A/ z// +f+ D7/4 z// +ff+ ^F3/2 z/ |
++f+ G3/2 z/ +ff+ ^F3/2 z/ +f+ E7/4 z// +ff+ D7/4 z// |
+A5/2 z3/4 +f+ A3/4 +ff+ ^F5/2 z3/4 F/ z// |
+G11/4 z/ G/ z// E11/4 z/ +f+ E/ z// |
++ff+ A5/2 z3/4 A z A/ z// G z// +f+ E/ z// |
++ff+ D5/4 +f+ d3/4 +ff+ ^D7/4 z// +f+ E7/4 z// +ff+ ^F5/4 z3/4 |
+G9/4 z G/ z// E9/4 z +f+ E/ z// |
+% Bar 30 (0:58)
++ff+ A9/4 z +f+ A3/4 +ff+ D9/4 z D/ z// |
+G9/4 z G3/4 E9/4 z +mf+ E/ z// |
++ff+ A5/2 z3/4 A/ z// D5/4 z3/4 D3/2 z/ |
+G9/4 z G/ z// E9/4 z E/ z// |
+A5/2 z3/4 A3/4 D5/2 z3/4 +f+ D/ z// |
++ff+ G5/2 z3/4 G/ z// +f+ E5/2 z3/4 E/ z// |
++ff+ A5/2 z3/4 D3/4 z5/4 +f+ D/ z// +ff+ E z// +f+ A/ z// |
++ff+ A5/2 z3/4 A/ z// D5/2 z3/4 D/ z// |
+G11/4 z/ G/ z// E5/2 z3/4 +f+ E/ z// |
++ff+ A5/2 z3/4 A/ z// +f+ D7/4 z// +ff+ ^F3/2 z/ |
+% Bar 40 (1:18)
++f+ G3/2 z/ +ff+ ^F3/2 z/ +f+ E7/4 z// +ff+ D7/4 z// |
+A5/2 z3/4 +f+ A3/4 +ff+ ^F5/2 z3/4 F/ z// |
+G11/4 z/ G/ z// E11/4 z/ +f+ E/ z// |
++ff+ A5/2 z3/4 A z A/ z// G z// +f+ E/ z// |
++ff+ D5/4 +f+ d3/4 +ff+ ^D7/4 z// +f+ E7/4 z// +ff+ ^F5/4 z3/4 |
+G9/4 z G/ z// E9/4 z +f+ E/ z// |
++ff+ A9/4 z +f+ A3/4 +ff+ D9/4 z D/ z// |
+G9/4 z G3/4 E9/4 z +mf+ E/ z// |
++ff+ A5/2 z3/4 A/ z// D5/4 z3/4 D3/2 z/ |
+G9/4 z G/ z// E9/4 z E/ z// |
+% Bar 50 (1:38)
+A5/2 z3/4 A3/4 D5/2 z3/4 +f+ D/ z// |
++ff+ G5/2 z3/4 G/ z// +f+ E5/2 z3/4 E/ z// |
++ff+ A5/2 z3/4 D3/4 z5/4 +f+ D/ z// +ff+ E z// +f+ A/ z// |
++ff+ A5/2 z3/4 A/ z// D5/2 z3/4 D/ z// |
+G11/4 z/ G/ z// E5/2 z3/4 +f+ E/ z// |
++ff+ A5/2 z3/4 A/ z// +f+ D7/4 z// +ff+ ^F3/2 z/ |
++f+ G3/2 z/ +ff+ ^F3/2 z/ +f+ E7/4 z// +ff+ D7/4 z// |
+A5/2 z3/4 +f+ A3/4 +ff+ ^F5/2 z3/4 F/ z// |
+G11/4 z/ G/ z// E11/4 z/ +f+ E/ z// |
++ff+ A5/2 z3/4 A z A/ z// G z// +f+ E/ z// |
+% Bar 60 (1:58)
++ff+ D5/4 +f+ d3/4 +ff+ ^D7/4 z// +f+ E7/4 z// +ff+ ^F5/4 z3/4 |
+G9/4 z G/ z// E9/4 z +f+ E/ z// |
++ff+ A9/4 z +f+ A3/4 +ff+ D9/4 z D/ z// |
+G9/4 z G3/4 E9/4 z +mf+ E/ z// |
++ff+ A5/2 z3/4 A/ z// D5/4 z3/4 D3/2 z/ |
+G9/4 z G/ z// E9/4 z E/ z// |
+A5/2 z3/4 A3/4 D5/2 z3/4 +f+ D/ z// |
++ff+ G5/2 z3/4 G/ z// +f+ E5/2 z3/4 E/ z// |
++ff+ A5/2 z3/4 D3/4 z5/4 +f+ D/ z// +ff+ E z// +f+ A/ z// |
++ff+ A9/4 z A/ z// ^F9/4 z +f+ F/ z// |
+% Bar 70 (2:19)
++ff+ B9/4 z +f+ B3/4 +ff+ E9/4 z E/ z// |
+A9/4 z A3/4 ^F9/4 z +mf+ F/ z// |
++ff+ B5/2 z3/4 B/ z// E5/4 z3/4 E3/2 z/ |
+A9/4 z A/ z// ^F9/4 z F/ z// |
+B5/2 z3/4 B3/4 E5/2 z3/4 +f+ E/ z// |
++ff+ A5/2 z3/4 A/ z// +f+ ^F5/2 z3/4 F/ z// |
++ff+ B5/2 z3/4 E3/4 z5/4 +f+ E/ z// +ff+ ^F z// +f+ B/ z// |
++ff+ A9/4 z A/ z// ^F9/4 z +f+ F/ z// |
++ff+ B9/4 z +f+ B3/4 +ff+ E9/4 z E/ z// |
+A9/4 z A3/4 ^F9/4 z +mf+ F/ z// |
+% Bar 80 (2:39)
++ff+ B5/2 z3/4 B/ z// E5/4 z3/4 E3/2 z/ |
+A9/4 z A/ z// ^F9/4 z F/ z// |
+B5/2 z3/4 B3/4 E5/2 z3/4 +f+ E/ z// |
++ff+ A5/2 z3/4 A/ z// +f+ ^F5/2 z3/4 F/ z// |
++ff+ B5/2 z3/4 E3/4 z5/4 +f+ E/ z// +ff+ ^F z// +f+ B/ z// |
++ff+ A9/4 z A/ z// ^F9/4 z +f+ F/ z// |
++ff+ B9/4 z +f+ B3/4 +ff+ E9/4 z E/ z// |
+A9/4 z A3/4 ^F9/4 z +mf+ F/ z// |
++ff+ B5/2 z3/4 B/ z// E5/4 z3/4 E3/2 z/ |
+A9/4 z A/ z// ^F9/4 z F/ z// |
+% Bar 90 (2:59)
+B5/2 z3/4 B3/4 E5/2 z3/4 +f+ E/ z// |
++ff+ A5/2 z3/4 A/ z// +f+ ^F5/2 z3/4 F/ z// |
++ff+ B5/2 z3/4 E3/4 z5/4 +f+ E/ z// +ff+ ^F z// +f+ B/ z// |
++ff+ A9/4 z A/ z// ^F9/4 z +f+ F/ z// |
++ff+ B9/4 z +f+ B3/4 +ff+ E9/4 z E/ z// |
+A9/4 z A3/4 ^F9/4 z +mf+ F/ z// |
++ff+ B5/2 z3/4 B/ z// E5/4 z3/4 E3/2 z/ |
+A9/4 z A/ z// ^F9/4 z F/ z// |
+B5/2 z3/4 B3/4 E5/2 z3/4 +f+ E/ z// |
++ff+ A5/2 z3/4 A/ z// +f+ ^F5/2 z3/4 F/ z// |
+% Bar 100 (3:19)
++ff+ B5/2 z3/4 E3/4 z5/4 +f+ E/ z// +ff+ ^F z// +f+ B/ z// |
++ff+ A9/4 z A/ z// ^F9/4 z +f+ F/ z// |
++ff+ A9/4 z A/ z// ^F9/4 z +f+ F/ z// |
++ff+ D9/4 z D/ z// E7/4 z// +f+ ^G/ z3/2 |
++ff+ A3/2 z7/2 |]

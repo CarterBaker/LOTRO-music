@@ -1,0 +1,135 @@
+X: 111
+T: Dragonsong (5:40) - Basic Horn (7)
+%%part-name Basic Horn (7)
+%%made-for Basic Horn
+C: Nobuo Uematsu (MIDI by kesmo)
+Z: Raymiond of Sting
+M: 4/4
+Q: 75
+K: C maj
+L: 1/8
+
+%%Q: 71
++ff+ z600/71 |
+z600/71 |
+z600/71 |
+z600/71 |
+z600/71 |
+z600/71 |
+z600/71 |
+z600/71 |
+z600/71 |
+% Bar 10 (0:31)
+%%Q: 75
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (1:03)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:35)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (2:07)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (2:39)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+^G6 G ^A |
+B4 B2 ^A2 |
+^c3 ^A A2 [^F2c2] |
+B2 ^A2 B2 ^d2 |
+% Bar 60 (3:11)
+^g3 z5 |
+z4 ^G2 ^c2 |
+^A4 A ^F A ^c |
+^d4 ^G2 B2 |
+^d3 [B3/4d3/4] [B//d//] [B2d2] ^G ^A |
+B B B B e2 ^f2 |
+^c3 ^f3 c2 |
+^d2 ^c2 d2 ^f2 |
+^g4 E ^G B ^f |
+e4 z4 |
+% Bar 70 (3:43)
+z8 |
+z5 ^d/ d/ ^g d/ ^f/ |
+^g8 |
+z5 ^G/ G/ ^c B/ c/ |
+^d8 |
+z8 |
+B4 ^A4 |
+^G4 ^F4 |
+F4 ^G4 |
+G8 |
+% Bar 80 (4:15)
+G4 ^A4 |
+^A4 =A4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (4:47)
+z8 |
+z11/2 ^d// d// d2 |
+z8 |
+z11/2 f// f// f2 |
+z11/2 ^g// g// g2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 100 (5:19)
+z8 |
+z8 |
+z8 |
+z8 |
+z2
+	%%Q: 69
+	z50/23
+	%%Q: 65
+	z30/13
+	%%Q: 60
+	z5/2 |
+%%Q: 55
+z120/11 |]

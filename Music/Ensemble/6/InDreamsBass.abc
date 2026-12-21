@@ -1,0 +1,55 @@
+X: 31
+T: In Dreams Theorbo (1:48)
+%%part-name Theorbo
+C: Howard Shore
+Z: Beorbrand of Landroval
+M: 4/4
+Q: 91
+K: C maj
+
++fff+ z2 [D6-d6-^f6-a6-] |
+[D2d2-^f2-a2-] [D6-d6-f6-a6-] |
+[D2d2^f2a2] [G4-d4-g4-b4] [G2-d2-g2-] |
+[G2d2g2] [D4d4^f4a4] [E2-^c2-e2-a2-] |
+[E2^c2e2a2] [D6-d6-^f6-a6-] |
+[D8-d8-^f8-a8-] |
+[D2d2^f2a2] [G-d-g-] [G4-d4-g4-b4] [G-d-g-] |
+[G3/2d3/2g3/2] z [A11/2-^c11/2e11/2-a11/2] |
+[A-de] [Ae] [D2-d2-^f2a2] [D2d2a2] [^F2-^c2-f2-a2-] |
+% Bar 10 (0:23)
+[^F2^c2e2^f2a2] [G4d4g4b4] [F2-f2a2-] |
+[^F-^f-a] [Ffa] [G2-d2g2-b2] [G2d2g2] [A2-^c2-a2] |
+[A2^c2a2] [^F4d4^f4a4] [E2-c2-e2-a2-] |
+[E-^c-dea-] [Ecea] [D2-d2-^f2a2] [D2d2a2] [^F2-c2-f2-a2-] |
+[^F2^c2e2^f2a2] [G4d4g4b4] [F2-f2a2-] |
+[^F-^f-a] [Ffa] [G4d4g4b4] [F2-d2-f2-b2] |
+[^F-d-^fa-] [Fdfa] [E4^c4e4a4] [e2-g2-c'2-] |
+[e2g2c'2] [D4d4^f4b4] [E2-^c2e2-a2] |
+[E-deg-] [Eeg] [^F4d4^f4b4] [E-^c-e-^g-] [E-c-e-fg-] |
+[E-^ce-^g-b] [Eceg] [G4d4=g4] [A2-c2e2a2] |
+% Bar 20 (0:50)
+[A2a2] [D4d4^f4a4] [E2-^c2-e2-a2-] |
+[E2^c2e2a2] [D4d4^f4b4] [E2-c2e2-a2] |
+[E-de] [Ee] [G4d4^f4g4b4] [^F-d-fb-] [F-d-f-b] |
+[^F-d-^f-b-] [F^cdfb] [G4d4g4] [A2-e2-a2-] |
+[A-ea-] [A/-d/a/-] [A/e/a/] [B4^f4b4] [G2-d2-g2-] |
+[G2d2g2] [D4d4^f4a4] [F2-=f2-a2-c'2-] |
+[F-fac'] [F/-c'/] [F/c'/] [D3d3-^f3-a3-] [D/d/-f/-a/-] [D/d/-f/-a/-] [D2-d2-f2-a2-] |
+[D-d^fa] [D/-g/] [D/a/] [d3-=f3-^a3-] [d/-f/-=a/^a/-] [d/f/g/a/] [c2-f2-=a2-] |
+[c-f-a-] [c/-f/-g/a/] [c/f/a/] [d4e4g4a4] [d2f2^a2] |
+[e2g2c'2] [D4d4^f4a4] [F2-=f2-a2-c'2-] |
+% Bar 30 (1:16)
+[F-f-a-c'] [F/-f/-a/-c'/] [F/f/a/c'/] [D3d3-] [D/d/-] [D/d/-] [D2-d2] |
+D- [D/-g/] [D/a/] [d3-f3-^a3-] [d/-f/-=a/^a/] [d/f/a/] [e2g2-c'2-] |
+[e-g-c'-] [e^fgc'] [E2-e2-^g2b2] [E2e2b2] [^G2-^d2-g2-b2-] |
+[^G2^d2^f2^g2b2] [A4^c4e4a4] [G2-e2g2b2-] |
+[^G-^g-b] [Ggb] [A4^c4-e4a4] [B-c^d-^f-b-] [B-def-b-] |
+[B-^d-^f-b] [Bdfb] [^G4e4^g4b4] [^F2-d2f2-b2] |
+[^F-e^f] [Ff] [E2-e2-^g2b2] [E2e2b2] [^G2-^d2-g2-b2-] |
+[^G2^d2^f2^g2b2] [A4^c4e4a4] [G2-e2g2b2-] |
+[^G-^g-b] [Ggb] [A4^c4e4a4] [G-ce-g-] [G-ce-g-] |
+[^G-e-^gb-] [Gegb] [^F6-^d6-^f6b6-] |
+% Bar 40 (1:42)
+[^F2-^d2-^f2-b2-] [F2-d2e2f2-b2-] [F2d2f2b2] [E2-e2-^g2-b2-] |
+[E8-e8-^g8-b8-] |
+[E2e2^g2b2] z6 |]

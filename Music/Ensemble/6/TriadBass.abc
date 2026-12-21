@@ -1,0 +1,20 @@
+X: 1
+T: Triad (St. Patrick, Cú Chulainn, Oisin)-theorbo (Enya) (4:24)
+Z: Transcribed by LotRO MIDI Player: http://lotro.acasylum.com/midi
+%  Original file: triad.mid
+%  Transpose: -5
+L: 1/4
+Q: 120
+K: C
+
+z16 z16 z16 z16 z16 z16 z16 z16 z16 z16 z16 z16 z16 z16 z16 z16 z16
+z16 z16 z16 z16 z16 z16 z16 z16 z127/8 D7/4 [G,7/4z13/8] [C15/8z7/4]
+[F,15/8z7/4] ^A,7/4 G,7/4 C7/4 z7/4 [D15/8z7/4] G,7/4 [C15/8z7/4]
+[F,7/4z13/8] [^A,15/8z7/4] [=A,15/8z7/4] G,13/8 z15/8 [D15/8z7/4]
+[G,15/8z7/4] C7/4 F,13/8 z/8 [^A,15/8z7/4] G,7/4 C11/4 z3/4
+[D15/8z7/4] [G,7/4z13/8] [C2z7/4] F,7/4 [^A,15/8z7/4] =A,7/4 D21/8
+z7/8 [D15/8z7/4] G,7/4 C7/4 F,7/4 ^A,7/4 G,7/4 C19/8 z9/8 [D7/4z13/8]
+[G,15/8z13/8] [C9/4z15/8] [F,15/8z7/4] ^A,7/4 =A,7/4 D2 z11/8
+[D15/8z7/4] G,15/8 C13/8 F,7/4 [^A,15/8z7/4] G,7/4 C11/4 z3/4
+[D15/8z7/4] [G,15/8z13/8] [C2z7/4] [F,15/8z7/4] [^A,15/8z7/4] =A,15/8
+D19/4 

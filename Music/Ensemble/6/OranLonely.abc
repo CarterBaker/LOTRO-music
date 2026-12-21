@@ -1,0 +1,72 @@
+%abc-2.1
+%%song-title       Oran
+%%song-duration    2:51
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 9
+T: Oran (2:51) - Lonely Mountain Fiddle
+%%part-name Lonely Mountain Fiddle
+M: 12/8
+Q: 110
+K: C maj
+
++p+ z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 10 (0:29)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 20 (1:02)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 30 (1:34)
+z6 |
+z6 |
+z6 |
+[D3G3d3] [^D-G-^d-] [D2G2d2] |
++mp+ [^DG^d] [^A,-F-=d-] [A,Fd] +p+ [A,-F-d-] [A,-F-d-] [A,/-F/-d/-] [A,3/8F3/8d3/8] z/8 |
+[D3G3d3] [^D-G-^d-] [D2G2d2] |
++mp+ [^D3G3^d3] +p+ [^A,-F-=d-] [A,-F-d-] [A,/-F/-d/-] [A,3/8F3/8d3/8] z/8 |
+[^A,3F3d3] [C-F-^d-] [C2F2d2] |
++mp+ [D3F3d3] +p+ [^D-G-^d-] [D-G-d-] [D/-G/-d/-] [D3/8G3/8d3/8] z/8 |
+[D3G3d3] [^D-G-^d-] [D2G2d2] |
+% Bar 40 (2:07)
++mp+ [^D3G3^d3] +p+ [=D-G-=d-] [D-G-d-] [D/-G/-d/-] [D3/8G3/8d3/8] z/8 |
+[D3G3d3] [^D-G-^d-] [D2G2d2] |
++mp+ [D3G3d3] +p+ [D-G-d-] [D-G-d-] [D/-G/-d/-] [D3/8G3/8d3/8] z/8 |
+[D3G3d3] [^D-G-^d-] [D2G2d2] |
++mp+ [^DG^d] [^A,-F-=d-] [A,Fd] +p+ [A,-F-d-] [A,-F-d-] [A,/-F/-d/-] [A,3/8F3/8d3/8] z/8 |
+[D3G3d3] [^D-G-^d-] [D2G2d2] |
++mp+ [^D3G3^d3] +p+ [^A,-F-=d-] [A,-F-d-] [A,/-F/-d/-] [A,3/8F3/8d3/8] z/8 |
+[^A,3F3d3] [C-F-^d-] [C2F2d2] |
++mp+ [D3F3d3] +p+ [^D-G-^d-] [D-G-d-] [D/-G/-d/-] [D3/8G3/8d3/8] z/8 |
+[D3G3d3] [^D-G-^d-] [D2G2d2] |
+% Bar 50 (2:40)
++mp+ [^D3G3^d3] +p+ [=D-G-=d-] [D-G-d-] [D/-G/-d/-] [D3/8G3/8d3/8] z/8 |
+[D3G3d3] [^D-G-^d-] [D2G2d2] |
++mp+ [D3G3d3] [D-G-d-] [D2-G2-d2-] |
+[D3G3d3] z z2 |]
+

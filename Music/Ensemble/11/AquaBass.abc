@@ -1,0 +1,38 @@
+% Information fields
+X:1 % Reference Number
+T:Aqua Harp (bass) % Song title
+C:Composer: Animusic % Composer
+N:Remarks: % Notes
+Q:1/4=90 % Tempo
+M:4/4 % Meter
+L:1/8 % Default note length
+K:Eb % Key
+%ABC Tune Notation
+
+z8 | z8 | z8 | z8 | z8 | z8 |
+z8   | C1c7 | F1c7 | C1c7 |
+F1c7 | C1c7 | F1c7 | C1c7 |
+F1c7 | D1d7 | =E1=e7 | G,1G7 |
+
+C1G1c5z1 | D1d7 | =E1=e7 | G,1G7 |
+C1c7 | F A c f a f c2- |c3 A z f a f | F A c f a f c2 |
+z A3 C f2 z | F A c f ^g f c2- |c3 A z f a f |F A c f a f c2 |
+z A3 C f2 z | C1c7 | F1c7 | C1c7 |
+F1c7 | C1c7 | F1c7 | C1c7 |
+
+F1c7 | D1d7 | =E1=e7 | G,1G7 |
+C1G1c5z1 | D1d7 | =E1=e7 | G,1G7 |
+
+C1c7 | F A c f a f c2- |c3 A z f a f | F A c f a f c2 |
+z A3 C f2 z | F A c f ^g f c2- |c3 A z f a f |F A c f a f c2 |
+z A3 C f2 z | C1c7 | F1c7 | C1c7 |
+F1c7 | C1c7 | F1c7 | C1c7 |
+
+F1c7 | D1d7 | =E1=e7 | G,1G7 |
+C1G1c5z1 | D1d7 | =E1=e7 | G,1G7 |
+
+C1c7 | F A c f a f c2- |c3 A z f a f | F A c f a f c2 |
+z A3 C f2 z | F A c f ^g f c2- |c3 A z f a f |
+
+ C1c1G1g1c1c'1g1z1|z8 |z4 F4-|F8 |]
+%End of file

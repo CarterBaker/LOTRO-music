@@ -1,0 +1,58 @@
+X: 3
+T: Ice Age (1:25) - Basic Theorbo (6)
+%%part-name Basic Theorbo (6)
+%%made-for Basic Theorbo
+C: ZERO_ (from OnlineSequencer.net)
+Z: Raymiond of Gladden
+M: 4/4
+Q: 120
+K: C maj
+L: 1/8
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+^G,8 |
+^F,8 |
+E,8 |
+^D,8 |
+^G,8- |
+% Bar 10 (0:18)
+^G,8 |
+^F,8- |
+^F,8 |
+^G,8- |
+^G,8 |
+B,8- |
+B,8 |
+^G,8- |
+^G,8 |
+^F,8- |
+% Bar 20 (0:38)
+^F,8 |
+^G,8- |
+^G,8 |
+B,8- |
+B,8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[^G,^G] z/ [G,/-G/-] [G,/3G/3] z2/3 [G,G] [G,G] z/ [G,/-G/-] [G,/3G/3] z2/3 [G,G] |
+% Bar 30 (0:58)
+[^F,^F] z/ [F,/-F/-] [F,/3F/3] z2/3 [F,F] [F,F] z/ [F,/-F/-] [F,/3F/3] z2/3 [F,F] |
+[E,E] z/ [E,/-E/-] [E,/3E/3] z2/3 [E,E] [E,E] z/ [E,/-E/-] [E,/3E/3] z2/3 [E,E] |
+[^D,^D] z/ [D,/-D/-] [D,/3D/3] z2/3 [D,D] [D,D] z/ [D,/-D/-] [D,/3D/3] z2/3 [D,D] |
+z8 |
+^G,8 |
+^F,8 |
+E,8 |
+^D,8 |
+^G,8 |
+^F,8 |
+% Bar 40 (1:18)
+E,8 |
+^D,8 |
+z8 |
+z8 |]

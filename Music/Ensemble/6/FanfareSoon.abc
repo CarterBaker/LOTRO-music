@@ -1,0 +1,149 @@
+%abc-2.1
+%%song-title       Track 1
+%%song-duration    8:40
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 7
+T: Fanfare for the Common Man (8:40) - Basic Bassoon
+%%part-name Basic Bassoon
+Z: Kaoss of Gladden
+M: 4/4
+Q: 56
+K: C maj
+
++ff+ %%z8 |
+%%z8 |
+%%z8 |
+%%z8 |
+%%z8 |
+%%z8 |
+%%z8 |
+z8 |
+z8 |
+% Bar 10 (0:38)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (1:21)
+z4 z2 z z3/4 G//- |
+G// z/8 +f+ c/8 z/ z/8 +ff+ g15/4 z/8 +f+ c/ g/ f2- |
+f2- f- f/- f3/8 z3/8 a3/2 z/8 f11/8 z/8 c5/8- |
+c/- c3/8 z/8 +ff+ G- G2- G2- G- G/8 a7/8- |
+a/ z// +f+ c'11/8 z/8 c'11/8 z// b11/8 z/8 +ff+ g11/8 z// e- |
+e3/8 z/8 +f+ G/- G- G2- G2- G/- G/8 z/8 F/ +ff+ A// z/ |
++f+ c- c// z/8 c/8 z/8 e// g11/4 z3/8 +ff+ F/ +f+ A// z/ +ff+ c5/4 z/8 +f+ c/8 z/8 +ff+ e/8 |
+z/8 g11/8 z/8 e/ z3/8 +f+ c3/8 z3/8 C3 z7/4 |
+z8 |
+z8 |
+% Bar 30 (2:04)
+z4 z z3/4 c3/8 z/8 e3/8 z/8 g5/4- |
+g z3/8 c3/8 z/8 +ff+ g// z// f11/4 z3/8 +f+ a/- a z/8 f7/8- |
+f3/8 z// +ff+ c3/2 +f+ G47/8 |
+z3/8 +ff+ a3/2 z/8 c'- c'3/8 z/8 +f+ c'/- c' z/8 b11/8 z/8 +ff+ g11/8- |
+g/8 z/8 +f+ e5/4 z// +ff+ G49/8 z/8 |
++f+ ^a3/2 z/8 =a3/2 z/8 g3/2 z/8 f3/2 z/8 g// z/ +ff+ g3/4- |
+g- g/- g/8 z27/8 ^a3/2 z/8 +f+ =a11/8- |
+a/8 z/8 g3/2 z/8 f3/2 z/8 +ff+ e/- e z/8 f/ z// +f+ f/ z13/8 |
+z8 |
+z8 |
+% Bar 40 (2:47)
+G// c// +ff+ g// z5/8 c// g// +f+ f23/8 z5/8 +ff+ a3/2 z/8 b- |
+b/ z/8 a3/2 z/8 +f+ g3/2 z/8 f3/2 z/8 +ff+ e// z5/8 +f+ e13/8- |
+e2- e- e/- e/8 z3/8 a3/2 z/8 +ff+ b3/2 z/8 a3/4- |
+a3/4 z/8 +f+ g3/2 z/8 f/- f z/8 e// z/ +ff+ e25/8- |
+e2- e// z3/8 +f+ ^a/ +ff+ f// z5/8 a2- a- a3/8 z/8 +f+ g/- |
+g/- g3/8 z// ^a/ f// z/ a7/2 z/8 +ff+ g3/2 z/8 +f+ b3/8- |
+b/8 z9/8 +ff+ b37/8 z/8 +f+ B// z3/8 ^d// z/ ^f5/8- |
+^f2- f3/4 z/8 +ff+ d3/2 z/8 b/ z z/8 b15/8- |
+b2- b/- b3/8 z41/8 |
+z8 |
+% Bar 50 (3:30)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (4:12)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (4:55)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (5:38)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (6:21)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 100 (7:04)
+z8 |
+z8 |
+z8 |
+z4 z/8 +f+ c3/8 z/8 e3/8 z/8 g9/4 z3/8 c//- |
+c/8 z/8 +ff+ g// z// f11/4 z3/8 +f+ a23/8 z// f- |
+f- f/- f/8 z/ +ff+ c23/8 z// +f+ G11/4- |
+G2- G- G/8 z3/8 +ff+ a/- a2- a3/8 z// c'11/8- |
+c'- c'3/8 z// +f+ c'23/8 z// b23/8 z// +ff+ g/8- |
+g2- g3/4 z// +f+ e- e- e/- e/8 z/ +ff+ G15/8- |
+G4- G// z/8 +f+ ^a3/2 z/8 =a- a3/8 z/8 g/- |
+% Bar 110 (7:47)
+g/- g3/8 z/8 f3/2 z/8 g// z/ +ff+ g9/4 z19/8 |
+z/ z3/8 ^a11/8 z/8 +f+ =a3/2 z/8 g- g3/8 z/8 f/- f z/8 +ff+ e7/8- |
+e/ z/8 f/ z// +f+ f/ z49/8 |
+z8 |
+z2 z/ z3/8 G/8 z/8 c// +ff+ g// z/ c// g// +f+ f11/4 z5/8 |
++ff+ a3/2 z/8 b11/8 z/8 a3/2 z/8 +f+ g11/8 z/8 f3/2 +ff+ e// |
+z/ z/8 +f+ e5 z3/8 a3/2 z/8 +ff+ b3/8- |
+b z/8 a3/2 z/8 +f+ g11/8 z/8 f3/2 z/8 e// z/ +ff+ e11/8- |
+e2- e- e3/4 z3/8 +f+ ^a3/8 z/8 +ff+ f// z/ a21/8- |
+^a/- a/8 z/8 +f+ g5/4 z// a/ z/8 f// z/ a13/4 z/8 +ff+ g- |
+% Bar 120 (8:30)
+g3/8 z/8 +f+ b/ z z/8 +ff+ b9/2 z/8 +f+ B// z// ^d// z/ |
+z/8 ^f13/4 z/8 +ff+ d/- d/- d3/8 z/8 b/ z/ z/ z/8 b11/8- |
+b2- b- b/8 z39/8 |]
+

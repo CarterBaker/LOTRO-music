@@ -1,0 +1,104 @@
+%abc-2.1
+%%song-title       yewtree
+%%song-duration    2:23
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 9
+T: The Yew Tree (3:07) - Basic Fiddle
+%%part-name Basic Fiddle
+Z: Kaoss of Gladden
+M: 6/8
+Q: 100
+K: C maj
+
++ff+ z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+% Bar 10 (0:16)
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+% Bar 20 (0:34)
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+% Bar 30 (0:52)
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+% Bar 40 (1:10)
+z3 |
+z3 |
+e3/4 b// b3/8 z/8 b3/8 z/8 a3/8 z/8 a// b// |
+g3/8 z/8 +f+ ^f3/8 z/8 +ff+ d3/8 z/8 +fff+ e3/4 z// +ff+ e// +fff+ f// |
+g3/8 z/8 +ff+ ^f3/8 z/8 +f+ g3/8 z/8 +ff+ a3/8 z/8 g// a3/4 |
+b2- b// z// e// e// |
+e3/8 z/8 b// b3/4 b3/4 z// a// b// |
+g3/8 z/8 ^f3/8 z/8 +f+ d3/8 z/8 +ff+ e3/4 z// e// f// |
+g3/4 z// a// +f+ g// +fff+ ^f3/8 z/8 +ff+ e3/8 z/8 d3/8 z/8 |
++fff+ e2- e// z// +ff+ e// e// |
+% Bar 50 (1:28)
+a// b3/4 ^c3/8 z/8 d3/8 z/8 c3/8 z/8 a3/8 z/8 |
+b3/8 z/8 e/- e- e// z// e// e// |
+a3/4 z// a// +mf+ a// +ff+ a3/8 z/8 b3/8 z/8 a// +fff+ a//- |
+a2- a// z// +ff+ g// a// |
+b3/8 z/8 b3/8 z/8 +fff+ d// +ff+ b z// a// g// |
+a3/8 z/8 +fff+ a3/8 z/8 +ff+ ^f3/8 z/8 d/- d/- d3/8 z/8 |
+g3/8 z/8 +fff+ a3/4 +ff+ g// ^f3/8 z/8 e// d3/4 |
++fff+ e3/4 z// +ff+ b3/8 z/8 b// a3/4 +fff+ g3/8 z/8 |
+a3- |
+a3/4 z// +ff+ ^f// f// f3/8 z/8 +fff+ e// +ff+ d3/4 |
+% Bar 60 (1:46)
++fff+ e3- |
+e2- e// z// e3/8 z/8 |
++ff+ e3/4 b// b3/8 z/8 b3/8 z/8 a3/8 z/8 a// b// |
+g3/8 z/8 +f+ ^f3/8 z/8 +ff+ d3/8 z/8 +fff+ e3/4 z// +ff+ e// +fff+ f// |
+g3/8 z/8 +ff+ ^f3/8 z/8 +f+ g3/8 z/8 +ff+ a3/8 z/8 g// a3/4 |
+b2- b// z// e// e// |
+e3/8 z/8 b// b3/4 b3/4 z// a// b// |
+g3/8 z/8 ^f3/8 z/8 +f+ d3/8 z/8 +ff+ e3/4 z// e// f// |
+g3/4 z// a// +f+ g// +fff+ ^f3/8 z/8 +ff+ e3/8 z/8 d3/8 z/8 |
++fff+ e2- e// z// +ff+ e// e// |
+% Bar 70 (2:04)
+a// b3/4 ^c3/8 z/8 d3/8 z/8 c3/8 z/8 a3/8 z/8 |
+b3/8 z/8 e/- e- e// z// e// e// |
+a3/4 z// a// +mf+ a// +ff+ a3/8 z/8 b3/8 z/8 a// +fff+ a//- |
+a2- a// z// +ff+ g// a// |
+b3/8 z/8 b3/8 z/8 +fff+ d// +ff+ b z// a// g// |
+a3/8 z/8 +fff+ a3/8 z/8 +ff+ ^f3/8 z/8 d/- d/- d3/8 z/8 |
+g3/8 z/8 +fff+ a3/4 +ff+ g// ^f3/8 z/8 e// d3/4 |
++fff+ e3/4 z// +ff+ b3/8 z/8 b// a3/4 +fff+ g3/8 z/8 |
+a3- |
+a3/4 z// +ff+ ^f// f// f3/8 z/8 +fff+ e// +ff+ d3/4 |
+% Bar 80 (2:22)
++fff+ e3- |
+e2- e// z3/4 |]
+

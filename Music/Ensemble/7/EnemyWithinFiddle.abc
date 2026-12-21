@@ -1,0 +1,194 @@
+%abc-2.1
+%%song-title       Rush_-_The Enemy Within
+%%song-duration    4:36
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 9
+T: Rush_-_The Enemy Within (4:36) - Basic Fiddle
+%%part-name Basic Fiddle
+Z: Turinthi of Gladden
+M: 4/4
+Q: 140
+K: C maj
+
++mf+ z8 |
+B, D B B2 d D G |
+D A B d2 e D G |
+E B d ^f2 A A, E |
+A, D A d2 ^c B2 |
+B, D B B2 d D G |
+D A B d2 e D G |
+E B d ^f2 A A, E |
+A, D A d2 ^c B2 |
+% Bar 10 (0:15)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:32)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:49)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:06)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++ff+ [^F4B4d4] ^c2 A2 |
+[D4^F4-] [^C4E4F4] |
+[^F8B8d8^f8-] |
+[^F4B4d4^f4-] [A4^c4e4f4] |
+% Bar 50 (1:23)
+[^F4B4d4] ^c2 A2 |
+[D4^F4-] [^C4E4F4] |
+[^F8B8d8^f8-] |
+[G4B4d4^f4-] [A4^c4e4f4] |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:41)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (1:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (2:15)
+z8 |
+z8 |
+[^F4B4d4] ^c2 A2 |
+[D4^F4-] [^C4E4F4] |
+[^F8B8d8^f8-] |
+[^F4B4d4^f4-] [A4^c4e4f4] |
+[^F4B4d4] ^c2 A2 |
+[D4^F4-] [^C4E4F4] |
+[^F8B8d8^f8-] |
+[G4B4d4^f4-] [A4^c4e4f4] |
+% Bar 90 (2:32)
+[^F4-B4-d4] [F4B4^f4] |
+[B4d4e4] [^c4e4a4] |
+[d4-^f4-b4-] [^F4d4f4b4] |
+[B,4D4E4] [^C4E4A4] |
+[D4-^F4-B4-] [D4F4B4^f4] |
+[D4G4B4] [A4^c4e4] |
+[^F4-B4-d4-] [F4B4d4a4] |
+[B4d4b4-] [A4^c4e4b4] |
+z8 |
+z8 |
+% Bar 100 (2:49)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 110 (3:06)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 120 (3:23)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[^F4B4d4] ^c2 A2 |
+[D4^F4-] [^C4E4F4] |
+[^F8B8d8^f8-] |
+[^F4B4d4^f4-] [A4^c4e4f4] |
+% Bar 130 (3:41)
+[^F4B4d4] ^c2 A2 |
+[D4^F4-] [^C4E4F4] |
+[^F8B8d8^f8-] |
+[^F4B4d4^f4-] [A4^c4e4f4] |
+[^F4-B4-d4] [F4B4^f4] |
+[B4d4e4] [^c4e4a4] |
+[d8^f8b8] |
+D4 [^C4E4] |
+z8 |
+z8 |
+% Bar 140 (3:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 150 (4:15)
++mf+ [^F,8B,8^F8B8] |
+[D,4G,4D4G4] [E,4A,4E4A4] |
+[^F,8B,8^F8B8] |
+[D,4G,4D4G4] [E,4A,4E4A4] |
+[^F,8B,8^F8B8] |
++mp+ [D,4G,4D4G4] [E,4A,4E4A4] |
++p+ [^F,8B,8^F8B8] |
+[D,4G,4D4G4] [E,4A,4E4A4] |
++pp+ [^F,8B,8^F8B8] |
+[D,4G,4D4G4] [E,4A,4E4A4] |
+% Bar 160 (4:32)
++ppp+ [^F,8B,8^F8B8] |
+[D,4G,4D4G4] +pppp+ [E,4A,4E4A4] |
+z8 |]
+

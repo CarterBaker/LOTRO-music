@@ -1,0 +1,100 @@
+%abc-2.1
+%%song-title       Jesu Joy of Man's Desiring
+%%song-composer    Bach
+%%song-duration    3:19
+%%song-transcriber Converted by Kellinore of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 5
+T: Jesu Joy of Man's Desiring (3:19) - Basic Clarinet
+%%part-name Basic Clarinet
+C: Bach
+Z: Converted by Kellinore of Gladden
+M: 3/4
+Q: 65
+K: C maj
+
++p+ z2 D2 E2 |
+G2 E2 B,2 |
+A,2 D2 C2- |
+C2 A,2 ^F2 |
+G2 G,2 E2 |
+G2 E2 B,2 |
+C2 E2 D2 |
+D2 z3/2 D// z// B,3/2 G// z// |
++mp+ [D2G2-] G2 G2 |
+% Bar 10 (0:24)
+A2 G2 ^F2 |
+G2 E2- E2 |
+D2 [A,-D-] [A,/D/-] +p+ [A,//-D//] A,// D3/2 D/ |
+^F3/2 A/ F3/2 D/ A,3/2 D/ |
++mp+ [D2G2-] +p+ [D2G2] +mp+ [E2G2] |
++p+ G2 D2 +mp+ [B,2E2] |
+[CE-] +p+ [A,E] +mp+ [D^F] [B,E] [CF-] +p+ [A,F] |
++mp+ [B,2D2] +p+ D2 E2 |
+G2 E2 B,2 |
+A,2 D2 C2- |
+% Bar 20 (0:52)
+C2 A,2 ^F2 |
+G2 G,2 E2 |
+G2 E2 B,2 |
+C2 E2 D2 |
++mp+ [D2G2-] G2 G2 |
+A2 G2 ^F2 |
+G2 D2- D2 |
+D2 [A,-D-] [A,/D/-] +p+ [A,//-D//] A,// D3/2 D/ |
+^F3/2 A/ F3/2 D/ A,3/2 D/ |
++mp+ [D2G2-] +p+ [D2G2] +mp+ [E2G2] |
+% Bar 30 (1:20)
++p+ G2 D2 +mp+ [B,2E2] |
+[CE-] +p+ [A,E] +mp+ [D^F] [B,E] [CF-] +p+ [A,F] |
++mp+ [B,2D2] +p+ D2 E2 |
+G2 E2 B,2 |
+A,2 D2 C2- |
+C2 A,2 ^F2 |
+G2 +mp+ G,2 E2 |
+G2 E2 B,2 |
+C2 E2 D2 |
+D2 z3/2 +mf+ G// z// D3/2 E// z// |
+% Bar 40 (1:48)
+^F2- [D2F2] [D2^G2] |
+[E2A2-] [A,2A2] A2 |
+A2 A2 ^G2 |
+[E2A2] [A,-A-] [A,3/4-A3/4] A,// F2 |
+A2 F2 +f+ C2 |
+D2 ^F2 E2 |
+[E2A2-] A2 G2 |
+G2 [A2c2] G2 |
+[D2F2] [F2A2] G2 |
+G2 [E-G-] [E3/4-G3/4] E// G2 |
+% Bar 50 (2:15)
++mf+ F2 A2 +mp+ G2 |
+G2 z3/2 D// z// +p+ D3/2 D// z// |
++mp+ [D2G2-] +p+ [D2G2] +mp+ [E2G2] |
++p+ G2- [E2G2] +mp+ [B,2G2] |
+[A,-G] [A,^F] [D2G2-] +p+ [C2-G2] |
++mp+ [C2^F2-] +p+ [A,3/2F3/2] A,/ D3/2 D/ |
+^F3/2 A/ F3/2 D/ A,3/2 D/ |
++mp+ [D2G2-] +p+ [D2G2] +mp+ [E2G2] |
++p+ G2 D2 +mp+ [B,2E2] |
+[CE-] +p+ [A,E] +mp+ [D^F] [B,E] [CF-] +p+ [A,F] |
+% Bar 60 (2:43)
++mp+ [B,2D2-] D3/2- +p+ [D//-G//] D// D3/2 G// z// |
+D2 z3/2 G// z// E3/2 C// z// |
+A,2 z3/2 D// z// B,3/2 E/ |
+E,3/2 A,/ ^F,3/2 A/ ^F3/2 D/ |
+D2 D2 E2 |
+G2 E2 B,2 |
+A,2 D2 C2- |
+C2 A,2 ^F2 |
+G2 G,2 E2 |
+G2 E2 B,2 |
+% Bar 70 (3:11)
+%%Q: 60
+C13/6
+	%%Q: 45
+	E26/9
+	%%Q: 40
+	D13/4 D39/4 |
+z39/4 |]

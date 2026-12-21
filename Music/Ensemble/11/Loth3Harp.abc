@@ -1,0 +1,62 @@
+X: 2
+T: Lothlorien (2:26) - Basic Harp
+%%part-name Basic Harp
+C: Enya
+Z: Raymiond of Gladden
+M: 4/4
+Q: 80
+K: C maj
+
++fff+ z8 |
+A,- +ff+ [A,-E-] [A,2-E2-c2-] [A,2-E2-c2-] [A,/E/-c/-] [Ec-] c/ |
+E,- +f+ [E,-B,-] +fff+ [E,2-B,2-E2-] [E,2-B,2-E2-] [E,//B,//-E//-] [B,3/4-E3/4-] [B,//E//-] E3/4 |
++f+ A,- [A,-E-] +ff+ [A,2-E2-A2-] [A,2-E2-A2-] [A,/E/-A/-] [E/-A/-] [E//A//-] A3/4 |
++f+ E,- +ff+ [E,-B,-] [E,2-B,2-E2-] [E,2-B,2-E2-] [E,/B,/-E/-] [B,E-] E/ |
++fff+ C- +ff+ [C-E] +f+ [CG] +ff+ E +fff+ D- +ff+ [D-^F] +f+ [DA] +mf+ F |
++fff+ G,- +f+ [G,-D] +ff+ [G,G-] G2 D +f+ G d |
++ff+ C- +f+ [C-E] [CG] +mf+ E +fff+ D- +f+ [D-^F] [DA] F |
++fff+ A,- +f+ [A,-E] +fff+ [A,A-] A2 +ff+ E +f+ A +ff+ e |
+% Bar 10 (0:27)
++fff+ C- +f+ [C-E] [CG] E +fff+ D- +f+ [D-^F] [DA] F |
++fff+ G,- +f+ [G,-D] +fff+ [G,G-] G2 +f+ D G d |
++fff+ C- +ff+ [C-E] +f+ [CG] +ff+ E +fff+ D- +f+ [D-^F] [DA] F |
++fff+ E,- +f+ [E,-B,-] +fff+ [E,B,-E-] [B,-E-] [B,2-E2-] [B,-E] B,// z3/4 |
+E,- +f+ [E,-B,-] +ff+ [E,B,-E-] [B,-E-] [B,2-E2-] [B,-E] B,/ z/ |
++fff+ A,- +ff+ [A,-E-] [A,2-E2-c2-] [A,2-E2-c2-] [A,/E/-c/-] [Ec-] c/ |
+E,- +f+ [E,-B,-] +fff+ [E,2-B,2-E2-] [E,2-B,2-E2-] [E,//B,//-E//-] [B,3/4-E3/4-] [B,//E//-] E3/4 |
++f+ A,- [A,-E-] +ff+ [A,2-E2-A2-] [A,2-E2-A2-] [A,/E/-A/-] [E/-A/-] [E//A//-] A3/4 |
++f+ E,- +ff+ [E,-B,-] [E,2-B,2-E2-] [E,2-B,2-E2-] [E,/B,/-E/-] [B,E-] E/ |
++fff+ C- +ff+ [C-E] +f+ [CG] +ff+ E +fff+ D- +ff+ [D-^F] +f+ [DA] +mf+ F |
+% Bar 20 (0:57)
++fff+ G,- +f+ [G,-D] +fff+ [G,G-] G2 +ff+ D +f+ G d |
++fff+ C- +f+ [C-E] [CG] +mf+ E +fff+ D- +f+ [D-^F] [DA] F |
++fff+ A,- +f+ [A,-E] +fff+ [A,A-] A2 +ff+ E +f+ A +ff+ e |
++fff+ C- +f+ [C-E] [CG] E +fff+ D- +f+ [D-^F] [DA] F |
++fff+ G,- +f+ [G,-D] +fff+ [G,G-] G2 +f+ D G d |
++fff+ C- +ff+ [C-E] +f+ [CG] +ff+ E +fff+ D- +f+ [D-^F] [DA] F |
++fff+ E,- +f+ [E,-B,] [E,E] +ff+ B, E,- +f+ [E,-B,] [E,E] +ff+ B, |
++fff+ A,- +ff+ [A,-E-] [A,2-E2-c2-] [A,2-E2-c2-] [A,/E/-c/-] [Ec-] c/ |
+E,- +f+ [E,-B,-] +fff+ [E,2-B,2-E2-] [E,2-B,2-E2-] [E,//B,//-E//-] [B,3/4-E3/4-] [B,//E//-] E3/4 |
++f+ A,- [A,-E-] +ff+ [A,2-E2-A2-] [A,2-E2-A2-] [A,/E/-A/-] [E/-A/-] [E//A//-] A3/4 |
+% Bar 30 (1:27)
++f+ E,- +ff+ [E,-B,-] [E,2-B,2-E2-] [E,2-B,2-E2-] [E,/B,/-E/-] [B,E-] E/ |
++fff+ C- +ff+ [C-E] +f+ [CG] E +fff+ D- +mf+ [D-^F] +f+ [DA] +ff+ F |
++fff+ G,- +ff+ [G,-D] +fff+ [G,G-] G2 +ff+ D +f+ G d |
++fff+ C- +f+ [C-E] [CG-] [EG] +fff+ D- +f+ [D-^F] [DA] +mf+ F |
++fff+ A,- +f+ [A,-E] +fff+ [A,A-] A2 +f+ E A e |
++fff+ C- +f+ [C-E] +mf+ [CG] +f+ E +fff+ D- +f+ [D-^F] [DA] F |
++fff+ G,- +f+ [G,-D] +fff+ [G,G-] G2 +f+ D +ff+ G +f+ d |
++fff+ C- +f+ [C-E] [CG] E +fff+ D- +f+ [D-^F] [DA] F |
++fff+ A,- +f+ [A,-E] +fff+ [A,A-] A2 +ff+ E +mf+ A +f+ e |
++fff+ C- +f+ [C-E] [CG] E +fff+ D- +f+ [D-^F] [DA] F |
+% Bar 40 (1:57)
++fff+ G,- +f+ [G,-D] +fff+ [G,G-] G2 +f+ D G d |
++fff+ C- +ff+ [C-E] +f+ [CG] E +fff+ D- +f+ [D-^F] [DA] +ff+ F |
++fff+ A,- +f+ [A,-E] +fff+ [A,A-] A2 +f+ E A e |
++fff+ C- +f+ [C-E] [CG] E +fff+ D- +ff+ [D-^F] +f+ [DA] F |
++fff+ G,- +f+ [G,-D] +fff+ [G,G-] G2 +f+ D +ff+ G +f+ d |
++fff+ C- +f+ [C-E] [CG] E +fff+ D- +mf+ [D-^F] +f+ [DA] +mf+ F |
++ff+ E,//- +f+ [E,//-B,//-] +ff+ [E,23/4-B,23/4E23/4-] [E,//-E//] [z3/2E,3/2] |
+z8 |
+z8 |
+z8 |]

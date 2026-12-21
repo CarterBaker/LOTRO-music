@@ -1,0 +1,203 @@
+X: 31
+T: Christmas Medley (4:55) - Theorbo
+%%part-name Theorbo
+Z: Cheggra
+M: 4/4
+Q: 144
+K: C maj
+
++mp+ G,2- G,3/2 z/ +p+ D2- D/ z D/ |
++mp+ G,2- G,3/2 z/ +p+ C2- C3/2 z/ |
+F,2- F,3/2 z/ ^A,2- A,/ z F,/ |
+A,2- A,3/2 z/ ^G,2- G,3/2 z/ |
+C2- C3/2 z/ D2- D/ z +mp+ A,/ |
++p+ G,2- G,3/2 z/ D2- D3/2 z/ |
+G,2- G,3/2 z/ E2- E/ z B,/ |
+G,2- G,3/2 z/ C2- C3/2 z/ |
++mp+ F,2- F,3/2 z/ +p+ C2- C3/2 z/ |
+% Bar 10 (0:15)
+C2- C3/2 z/ +mp+ D2- D3/2 z/ |
++p+ E,2- E,3/2 z/ +mp+ A,2- A,3/2 z/ |
+D2- D3/2 z/ +p+ G2- G3/2 z/ |
+C2- C3/2 z/ G2- G3/2 z/ |
++mp+ C2- C3/2 z/ D2- D3/2 z/ |
+E,2- E,3/2 z/ A,2- A,3/2 z/ |
++p+ D2- D3/2 z/ +mp+ G2- G3/2 z/ |
+G,2- G,3/2 z/ +p+ C2- C3/2 z/ |
++mp+ G,2- G,3/2 z/ +p+ C2- C/ z +mp+ G,/ |
++p+ F,2- F,3/2 z/ ^A,2- A,3/2 z/ |
+% Bar 20 (0:31)
++mp+ A,2- A,3/2 z/ +p+ ^G,2- G,/ z +mp+ D/ |
+C2- C3/2 z/ +p+ D2- D3/2 z/ |
+G,2- G,3/2 z/ D2- D/ z +mp+ A,/ |
+G,2- G,3/2 z/ E2- E3/2 z/ |
++p+ G,2- G,3/2 z/ +mp+ C2- C/ z +p+ G,/ |
+A,2- A,3/2 z/ +mp+ D2- D3/2 z/ |
++p+ G,2- G,3/2 z/ D2- D/ z D/ |
+C2- C3/2 z/ G,2- G,3/2 z/ |
++mp+ F,2 z2 C2 z2 |
++p+ A,2 z3/2 +mp+ A,/ +p+ E,2 +mp+ E,2 |
+% Bar 30 (0:48)
++p+ D2 z2 A,2 z2 |
+D2 z3/2 +mp+ D/ +p+ A,2 A,2 |
++mp+ A,2 z2 +p+ E,2 z2 |
++mp+ A,2 z3/2 A,/ E,2 +p+ E,2 |
++mp+ A,2 z2 +p+ E,2 z2 |
+A,2 z3/2 A,/ +mp+ E,2 E,2 |
+A,2 z2 E,2 z2 |
++p+ D2 z3/2 +mp+ D/ +p+ A,2 A,2 |
++mp+ D2 z2 +p+ A,2 z2 |
++mp+ D2 z3/2 +p+ D/ A,2 A,2 |
+% Bar 40 (1:05)
+A,2 z2 +mp+ E,2 z2 |
+A,2 z3/2 +p+ A,/ E,2 +mp+ E,2 |
+A,2 z2 +p+ E,2 z2 |
+A,2 z3/2 +mp+ A,/ E,2 +p+ E,2 |
+A,2 z2 E,2 z2 |
+D2- D3/2 z/ A,2- A,3/2 z/ |
+G,2- G,3/2 z/ +mp+ D2- D/ z +p+ D/ |
+G,2- G,3/2 z/ +mp+ D2- D3/2 z/ |
++p+ ^F,2- F,3/2 z/ ^C2- C/ z C/ |
++mp+ ^F,2- F,3/2 z/ ^C2- C3/2 z/ |
+% Bar 50 (1:21)
++p+ B,2- B,3/2 z/ ^F2- F/ z D/ |
++mp+ B,2- B,3/2 z/ +p+ E2- E3/2 z/ |
+E,2- E,3/2 z/ B,2- B,/ z B,/ |
+E,2 z2 +mp+ B,2 z2 |
++p+ D2 z3/2 +mp+ D/ +p+ A,2 A,2 |
+D2 z2 +mp+ A,2 z2 |
++p+ A,2 z3/2 A,/ E,2 E,2 |
+A,2 z2 E,2 z2 |
++mp+ A,2 z3/2 +p+ A,/ E,2 E,2 |
+A,2 z2 E,2 z2 |
+% Bar 60 (1:38)
+A,2 z3/2 A,/ E,2 ^F2 |
+^F,2 +mp+ G,/ z3/2 +p+ A,2 z2 |
++mp+ D2 C3/2 z/ G,2- G,/ z G,/ |
+F,2 z2 +p+ C2 z2 |
++mp+ G,2 z3/2 G,/ C2 +p+ G,2 |
+F,2 z2 +mp+ C2 z2 |
+G,2 z3/2 +p+ G,/ C2 G,2 |
+F,2 z2 C2 z2 |
+G,2 z3/2 G,/ +mp+ D2 +p+ D2 |
+F,2 z2 C2 z2 |
+% Bar 70 (1:55)
+^G,2 z2 +mp+ C2 z2 |
++p+ G,2 z3/2 G,/ F2 C2 |
++mp+ G,2 z2 +p+ C2 z2 |
+F,2 z3/2 +mp+ F,/ C2 C2 |
++p+ G,2 z2 C2 z2 |
+F,2 z3/2 F,/ +mp+ C2 C2 |
++p+ G,2 z2 +mp+ D2 z2 |
++p+ F,2 ^A,/ z A,/ C2 G,2 |
+^A,2 F,3/2 z/ +mp+ C2- C3/2 z/ |
+B,2- B,3/2 z/ ^F,2- F,3/2 z/ |
+% Bar 80 (2:11)
+B,2- B,3/2 z/ +p+ E2- E3/2 z/ |
++mp+ A,2- A,3/2 z/ +p+ E,2- E,3/2 z/ |
+A,2- A,3/2 z/ +mp+ E,2- E,3/2 z/ |
++p+ B,2- B,3/2 z/ ^F,2- F,3/2 z/ |
++mp+ B,2- B,3/2 z/ +p+ E2- E3/2 z/ |
+A,2- A,3/2 z/ +mp+ E,2- E,/ z +p+ E,/ |
+A,2- A,3/2 z/ E,2- E,3/2 z/ |
++mp+ A,2- A,3/2 z/ +p+ E,2- E,/ z +mp+ E,/ |
+A,2- A,3/2 z/ +p+ D2- D3/2 z/ |
++mp+ G,2- G,3/2 z/ +p+ D2- D/ z D/ |
+% Bar 90 (2:28)
+G,2- G,/ z G,/ D2 z3/2 D/ |
+G,2- G,/ z G,/ +mp+ D2- D/ z +p+ D/ |
++mp+ G,2- G,/ z +p+ G,/ +mp+ D2- D/ z +p+ D/ |
++mp+ C2- C/ z +p+ C/ +mp+ G,2 z3/2 G,/ |
++p+ C2- C/ z +mp+ C/ +p+ G,2 z3/2 G,/ |
+F,2- F,/ z +mp+ F,/ +p+ C2- C/ z C/ |
++mp+ G,2- G,/ z G,/ +p+ C2- C/ z G,/ |
++mp+ F,2- F,/ z F,/ C2 z3/2 +p+ C/ |
+G,2- G,/ z +mp+ G,/ C2 z3/2 G,/ |
+F,2- F,/ z +p+ F,/ C2- C/ z C/ |
+% Bar 100 (2:45)
++mp+ G,2- G,/ z +p+ G,/ D2- D/ z D/ |
++mp+ F,2- F,/ z +p+ F,/ +mp+ C2 z3/2 +p+ C/ |
+^G,2- G,3/2 z/ +mp+ C2- C/ z +p+ =G,/ |
++mp+ F,2- F,3/2 z/ C2- C3/2 z/ |
++p+ G,2- G,3/2 z/ +mp+ C2- C/ z G,/ |
++p+ F,2- F,3/2 z/ C2- C3/2 z/ |
+G,2- G,3/2 z/ +mp+ C2- C/ z +p+ G,/ |
++mp+ F,2- F,3/2 z/ C2- C3/2 z/ |
++p+ G,2- G,3/2 z/ +mp+ D2- D/ z D/ |
+F,2- F,3/2 z/ +p+ C2- C3/2 z/ |
+% Bar 110 (3:01)
+C2- C3/2 z/ +mp+ G,2- G,3/2 z/ |
+C2- C3/2 z/ +p+ G,2- G,3/2 z/ |
+C2- C3/2 z/ G,2- G,3/2 z/ |
+C2- C3/2 z/ ^C2- C3/2 z/ |
+D2- D3/2 z/ G2- G3/2 z/ |
++mp+ D2- D3/2 z/ +p+ G2- G3/2 z/ |
++mp+ D2- D3/2 z/ +p+ G2- G3/2 z/ |
+D2- D3/2 z/ A,2- A,3/2 z/ |
++mp+ G,2- G,3/2 z/ D2- D3/2 z/ |
+C2- C3/2 z/ G,2- G,3/2 z/ |
+% Bar 120 (3:18)
++p+ C2- C3/2 z/ G,2- G,/ z G,/ |
+C2- C3/2 z/ ^C2- C3/2 z/ |
++mp+ D2- D3/2 z/ G2- G/ z +p+ D/ |
++mp+ D2- D3/2 z/ G2- G3/2 z/ |
+D2- D3/2 z/ +p+ G2- G/ z +mp+ D/ |
+D2 z3/2 +p+ D/ G2 +mp+ D2 |
++p+ C2 z3/2 +mp+ C/ G,2 +p+ G,2 |
+F,2 z2 +mp+ C2 z2 |
+^F,2 z3/2 +p+ F,/ ^C2 +mp+ C2 |
+C2 z2 +p+ G,2 z2 |
+% Bar 130 (3:35)
+C2 z3/2 +mp+ C/ +p+ G,2 G,2 |
+A,2 z2 D2 z2 |
+A,2 z3/2 A,/ D2 +mp+ A,2 |
+G,2 z3/2 G,/ D2 A,2 |
+G,2 z2 D2 z2 |
++p+ C2- C/ z +mp+ C/ +p+ G,2 z3/2 +mp+ G,/ |
+C2- C/ z +p+ C/ G,2- G,/ z +mp+ G,/ |
++p+ C2- C/ z C/ +mp+ G2- G/ z D/ |
++p+ A,2- A,/ z +mp+ A,/ E,2 z3/2 +p+ E,/ |
++mp+ F,2- F,/ z F,/ C2 z3/2 C/ |
+% Bar 140 (3:51)
++p+ F,2- F,/ z F,/ C2- C/ z +mp+ C/ |
++p+ D2- D/ z D/ G2- G/ z D/ |
+D2- D/ z D/ G2 z3/2 +mp+ D/ |
++p+ D2- D/ z +mp+ D/ +p+ G2- G/ z +mp+ D/ |
+C2- C/ z +p+ C/ G,2- G,/ z G,/ |
+C2 z2 +mp+ G,2 z2 |
++p+ C2 z3/2 +mp+ C/ +p+ G,2 G,2 |
+E,2 z2 +mp+ B,2 z2 |
++p+ A,2 z3/2 A,/ E,2 +mp+ E,2 |
++p+ C2 z2 G,2 z2 |
+% Bar 150 (4:08)
++mp+ C2 z3/2 C/ +p+ G,2 G,2 |
++mp+ G,2 z2 +p+ D2 z2 |
++mp+ G,2 z3/2 +p+ G,/ D2 +mp+ D2 |
+G,2 z2 D2 z2 |
+G,2 z3/2 +p+ G,/ +mp+ D2 ^D2 |
++p+ C2 z2 ^F,2 z2 |
+C2 z3/2 C/ +mp+ G,2 +p+ G,2 |
+D2 z2 A,2 z2 |
+D2 z3/2 D/ A,2 A,2 |
+G,2 z2 +mp+ F2 z2 |
+% Bar 160 (4:25)
+G,2- G,/ z +p+ G,/ D2 z3/2 D/ |
++mp+ C2- C/ z C/ +p+ G,2- G,/ z G,/ |
++mp+ C2- C/ z +p+ C/ G,2- G,/ z G,/ |
+E,2- E,/ z E,/ B,2 z3/2 B,/ |
+A,2- A,/ z A,/ +mp+ E,2 z3/2 +p+ E,/ |
+C2- C/ z C/ G,2- G,/ z +mp+ G,/ |
++p+ G,2- G,/ z +mp+ G,/ +p+ ^F2- F/ z +mp+ ^C/ |
+F,2- F,/ z F,/ +p+ A,2 z3/2 E,/ |
+D2- D/ z D/ +mp+ A,2 z3/2 A,/ |
++p+ F,2- F,/ z +mp+ F,/ +p+ C2- C/ z C/ |
+% Bar 170 (4:41)
+^F,2- F,/ z +mp+ F,/ +p+ B,2- B,/ z F,/ |
+E,2- E,/ z +mp+ E,/ +p+ A,2 z3/2 +mp+ E,/ |
++p+ D2- D/ z +mp+ D/ +p+ G2 z3/2 +mp+ D/ |
+E,2- E,/ z +p+ E,/ +mp+ A,2- A,/ z E,/ |
+D2- D/ z D/ +p+ G2- G/ z +mp+ D/ |
+C2- C/ z +p+ C/ +mp+ G,2 z3/2 G,/ |
+C8- |
+C8 |
+z8 |]

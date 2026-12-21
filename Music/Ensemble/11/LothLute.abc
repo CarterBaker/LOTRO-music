@@ -1,0 +1,67 @@
+%abc-2.1
+%%song-title       Lothlorien (lute)
+%%song-duration    2:02
+%%song-transcriber makalaure using LotRO MIDI Player
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 1
+T: Lothlorien (lute) (2:02) - Lothlorien (lute) (1:32)
+%%part-name Lothlorien (lute) (1:32)
+Z: makalaure using LotRO MIDI Player
+M: 4/4
+Q: 100
+K: C maj
+
++mf+ z8 |
+D,- [D,-A,-] [D,2-A,2-F2-] [D,2-A,2-F2-] [D,/A,/-F/-] [A,F-] F/ |
+A,- [E,-A,] [E,2-A,2-] [E,2-A,2-] [E,-A,-] [E,//A,//-] A,3/4 |
+D,- [D,-A,-] [D,2-A,2-D2-] [D,2-A,2-D2-] [D,/A,/-D/-] [A,/-D/-] [A,//D//-] D3/4 |
+A,- [E,-A,] [E,2-A,2-] [E,2-A,2-] [E,3/2A,3/2-] A,/ |
+F,- [F,-A,] [F,C] A, G,- [G,-B,] [G,D] B, |
+C,- [C,-G,] [C,C-] C2 G, C G |
+F,- [F,-A,] [F,C] A, G,- [G,-B,] [G,D] B, |
+D,- [D,-A,] [D,D-] D2 A, D A |
+% Bar 10 (0:24)
+F,- [F,-A,] [F,C] A, G,- [G,-B,] [G,D] B, |
+C,- [C,-G,] [C,C-] C2 G, C G |
+F,- [F,-A,] [F,C] A, G,- [G,-B,] [G,D] B, |
+A,- [E,-A,] [E,2-A,2-] [E,2-A,2-] [E,-A,] E,// z3/4 |
+A,- [E,-A,] [E,2-A,2-] [E,2-A,2-] [E,-A,] E,/ z/ |
+D,- [D,-A,-] [D,2-A,2-F2-] [D,2-A,2-F2-] [D,/A,/-F/-] [A,F-] F/ |
+A,- [E,-A,] [E,2-A,2-] [E,2-A,2-] [E,-A,-] [E,//A,//-] A,3/4 |
+D,- [D,-A,-] [D,2-A,2-D2-] [D,2-A,2-D2-] [D,/A,/-D/-] [A,/-D/-] [A,//D//-] D3/4 |
+A,- [E,-A,] [E,2-A,2-] [E,2-A,2-] [E,3/2A,3/2-] A,/ |
+F,- [F,-A,] [F,C] A, G,- [G,-B,] [G,D] B, |
+% Bar 20 (0:51)
+C,- [C,-G,] [C,C-] C2 G, C G |
+F,- [F,-A,] [F,C] A, G,- [G,-B,] [G,D] B, |
+D,- [D,-A,] [D,D-] D2 A, D A |
+F,- [F,-A,] [F,C] A, G,- [G,-B,] [G,D] B, |
+C,- [C,-G,] [C,C-] C2 G, C G |
+F,- [F,-A,] [F,C] A, G,- [G,-B,] [G,D] B, |
+A,- [E,A,] A, E, A,- [E,A,] A, E, |
+D,- [D,-A,-] [D,2-A,2-F2-] [D,2-A,2-F2-] [D,/A,/-F/-] [A,F-] F/ |
+A,- [E,-A,] [E,2-A,2-] [E,2-A,2-] [E,-A,-] [E,//A,//-] A,3/4 |
+D,- [D,-A,-] [D,2-A,2-D2-] [D,2-A,2-D2-] [D,/A,/-D/-] [A,/-D/-] [A,//D//-] D3/4 |
+% Bar 30 (1:18)
+A,- [E,-A,] [E,2-A,2-] [E,2-A,2-] [E,3/2A,3/2-] A,/ |
+F,- [F,-A,] [F,C] A, G,- [G,-B,] [G,D] B, |
+C,- [C,-G,] [C,C-] C2 G, C G |
+F,- [F,-A,] [F,C-] [A,C] G,- [G,-B,] [G,D] B, |
+D,- [D,-A,] [D,D-] D2 A, D A |
+F,- [F,-A,] [F,C] A, G,- [G,-B,] [G,D] B, |
+C,- [C,-G,] [C,C-] C2 G, C G |
+F,- [F,-A,] [F,C] A, G,- [G,-B,] [G,D] B, |
+D,- [D,-A,] [D,D-] D2 A, D A |
+F,- [F,-A,] [F,C] A, G,- [G,-B,] [G,D] B, |
+% Bar 40 (1:45)
+C,- [C,-G,] [C,C-] C2 G, C G |
+F,- [F,-A,] [F,C] A, G,- [G,-B,] [G,D] B, |
+D,- [D,-A,] [D,D-] D2 A, D A |
+F,- [F,-A,] [F,C] A, G,- [G,-B,] [G,D] B, |
+C,- [C,-G,] [C,C-] C2 G, C G |
+F,- [F,-A,] [F,C] A, G,- [G,-B,] [G,D] B, |
+A,//- [E,//-A,//] [E,23/4A,23/4-] A,7/4 |
+z8 |]
+

@@ -1,0 +1,58 @@
+X: 4
+T: Promise - Flute
+C: Kohmi Hirose
+N: Adapted and Arranged in ABC format for LotRO by Dolory,Elendilmir server(US)
+%%part-name Flute
+%%song-duration    4:48
+%%abc-creator Maestro v2.3.0
+%%abc-version 2.1
+M: 4/4
+Q: 31
+K: C maj
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z3/2 F/ G3/8 ^G3/8 +f+ ^A// +ff+ =G/ ^D/ [C/c/-] +f+ [D/c/-] [F-c] [F3/4f3/4-] [D/8f/8-] [^C/8f/8] +ff+ [=C/-g/] +fff+ [C/-^d/] |
++ff+ [C/-c/] [C//-g//] [C//^d//] f/- [F/f/-] [G3/8f3/8-] [^G3/8f3/8-] +f+ [^A//f//-] +ff+ [G/f/-] [=G/f/] [E/c'/-] +f+ [C/c'/] [c-f-] [c-f] c- |
+c// z31/4 |
+z8 |
+z ^D- D +ff+ E- E G- G G |
+% Bar 10 (1:09)
+^G z z2 z z/ z/8 ^g/8 ^d/8 ^c/8 ^A/8 +f+ G/8 F/8 ^D/8 +mf+ ^C/8 ^A,/8 ^G,/8 F,/8 +ff+ [E,/8A,/8=C/8] z3/8 +fff+ [E,/-A,/-D/-] |
+[E,^A,^D] +f+ f- f f c' f- f f |
+c' f- f f c' f- f f |
+c' f- f c3/4 +mf+ f// +f+ c f F// G// ^G// ^A// c/ ^d/ |
+c/ G/ f- f f c' f- f f |
+c' z// [^G,//C//^D//] z/8 [G,/8C/8D/8] z// [^A,=DG] z// [G,//C//^D//] z/8 [G,/8C/8D/8] z// [A,=DG] z// [G,//C//^D//] z/8 [G,/8C/8D/8] z// [A,=DG] z//
+	[G,//C//^D//] z/8 [G,/8C/8D/8] z// |
+[^A,/8D/8G/8] z63/8 |
+z8 |
+z ^D- D +ff+ E- E G- G G |
+^G z z2 z z/ z/8 ^g/8 ^d/8 ^c/8 ^A/8 +f+ G/8 F/8 ^D/8 +mf+ ^C/8 ^A,/8 ^G,/8 F,/8 +ff+ [E,/8A,/8=C/8] z3/8 +fff+ [E,/-A,/-D/-] |
+% Bar 20 (2:27)
+[E,^A,^D] +f+ f- f f c' f- f f |
+c' f- f f c' f- f f |
+c' f- f c3/4 +mf+ f// +f+ c f F// G// ^G// ^A// g/ ^d/ |
+c/ g// ^d// f- f f c' f- f f |
+c' z z2 z4 |
+z3/2 F/ G3/8 ^G3/8 ^A// G/ =G/ E/ C/ c- c2- |
+c// z5/4 +ff+ F/ G3/8 ^G3/8 +f+ ^A// +ff+ =G/ ^D/ C/ +f+ D/ F- F3/4 D/8 ^C/8 =C- |
+C z/ +ff+ F/ G3/8 ^G3/8 +f+ ^A// +ff+ G/ =G/ E/ +f+ C/ c- c +ff+ [E,/8^A,/8C/8] z3/8 +fff+ [E,/-A,/-^D/-] |
+[E,^A,^D] +f+ f/- [F/f/-] [G3/8f3/8-] [^G3/8f3/8-] [^A//f//] [=G/f/-] [D/f/] [C/c'/-] [D/c'/] [F-f-] [F3/4f3/4-] [D/8f/8-] [^C/8f/8] [=C-f] |
+[Cc'] f/- [F/f/-] [G3/8f3/8-] [^G3/8f3/8-] [^A//f//] [G/f/-] [=G/f/] [E/c'/-] [C/c'/] [c-f-] [c-f] [c-f] |
+% Bar 30 (3:44)
+[c//c'//-] c'3/4 f/- [F/f/-] [G3/8f3/8-] [^G3/8f3/8-] [^A//f//] [=G/c/-] [^D//-c//] +mf+ [D//f//] +f+ [C/c/-] [D/c/] f F// G// ^G// [D/8A/8-] [^C/8A/8] [=C/-c/]
+	[C/-^d/] |
+[C/-c/] [C/G/] f/- [F/f/-] [G3/8f3/8-] [^G3/8f3/8-] [^A//f//] [G/f/-] [=G/f/] [E/c'/-] [C/c'/] [c-f-] [c-f] [c-f] |
+[c//c'//-] c'3/4 f/- [F/f/-] [G3/8f3/8-] [^G3/8f3/8-] [^A//f//] [=G/c/-] [^D//-c//] +mf+ [D//f//] +f+ [C/c/-] [D/c/] f F// G// ^G// [D/8A/8-] [^C/8A/8] [=C/-c/]
+	[C/-^d/] |
+[C/-c/] [C/G/] f/- [F/f/-] [G3/8f3/8-] [^G3/8f3/8-] [^A//f//] [G/f/-] [=G/f/] [E/c'/-] [C/c'/] [c-f-] [c-f] [c-f] |
+[c//c'//-] c'3/4 f/- [F/f/-] [G3/8f3/8-] [^G3/8f3/8-] [^A//f//] [=G/c/-] [^D//-c//] +mf+ [D//f//] +f+ [C/c/-] [D/c/] f F// G// ^G// [D/8A/8-] [^C/8A/8] [=C/-g/]
+	[C/-^d/] |
+[C/-c/] [C//-g//] [C//^d//] f/- [F/f/-] [G3/8f3/8-] [^G3/8f3/8-] [^A//f//] [G/f/-] [=G/f/] [E/c'/-] [C/c'/] [c-f-] [c-f] [c-f] |
+[c//c'//-] c'3/4 f/- [F/f/-] [G3/8f3/8-] [^G3/8f3/8-] [^A//f//] [=G/c/-] [^D//-c//] +mf+ [D//f//] +f+ [C/c/-] [D/c/] f F// G// ^G// [D/8A/8-] [^C/8A/8] [=C/-g/]
+	[C/-^d/] |
+[C/-c/] [C//-g//] [C//^d//] f/- [F/f/-] [G3/8f3/8-] [^G3/8f3/8-] [^A//f//] [G/f/-] [=G/f/] [E/c'/-] [C/c'/] [c-f-] [c-f] [c-f] |
+[c//c'//-] c'3/4 z z2 z4 |]

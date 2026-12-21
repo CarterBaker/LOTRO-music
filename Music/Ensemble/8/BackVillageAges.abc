@@ -1,0 +1,378 @@
+%abc-2.1
+%%song-title       Iron_Maiden_-_Back_In_The_Village
+%%song-duration    4:51
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 1
+T: Iron_Maiden_-_Back_In_The_Village (4:51) - Lute of Ages
+%%part-name Lute of Ages
+Z: Turinthi of Gladden
+M: 4/4
+Q: 272
+K: C maj
+
++p+ A A g A A ^f A A |
+c' a g a b a g a |
+A A g A A ^f A A |
+c' a g a a4 |
+A A g A A ^f A A |
+c' a g a b a g a |
+A A g A A ^f A A |
+c' a g a a4 |
+A d e d g a g c' |
+% Bar 10 (0:07)
+d d g d d A A E |
+A d e d g a g c' |
+d d g a [e4c'4] |
+A d e d g a g c' |
+d d g d d A A E |
+A d e d g a g c' |
+d d g a c'4 |
+A d e d g a g c' |
+d d g d d A A E |
+A d e d g a g c' |
+% Bar 20 (0:16)
+d d g a c'4 |
+A d e d g a g c' |
+d d g d d A A E |
+A d e d g a g c' |
+d d g a c'4 |
+A A g A A ^f A A |
+c' a g a b a g a |
+A A g A A ^f A A |
+c' a g a a4 |
+A A g A A ^f A A |
+% Bar 30 (0:25)
+c' a g a b a g a |
+A A g A A ^f A A |
+c' a g a a4 |
+A A g A A ^f A A |
+c' a g a b a g a |
+A A g A A ^f A A |
+c' a g a a4 |
+[f8c'8] |
+[d8g8] |
+A A g A A ^f A A |
+% Bar 40 (0:34)
+c' a g a b a g a |
+A A g A A ^f A A |
+c' a g a b a g a |
+A A g A A ^f A A |
+c' a g a a4 |
+[f8c'8] |
+[d8g8] |
+A A g A A ^f A A |
+c' a g a a4 |
+[d8-a8-] |
+% Bar 50 (0:43)
+[d8a8] |
+[^A8-f8-^a8-] |
+[^A8f8^a8] |
+[B8-g8-] |
+[B8g8] |
+[c8g8c'8] |
+[^c8a8] |
+[d8-a8-] |
+[d8a8] |
+[^A8-f8-^a8-] |
+% Bar 60 (0:52)
+[^A8f8^a8] |
+[B8-g8-] |
+[B8g8] |
+[A8e8a8] |
+[A8^f8a8] |
+[A8-e8-a8-] |
+[A8e8a8] |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+% Bar 70 (1:00)
+f d c A f d c A |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+[c6g6] [c2g2] |
+[G8d8g8] |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+f d c A f d c A |
+c'2 g c' b g f d |
+% Bar 80 (1:09)
+c'2 g c' b g f d |
+[c6g6] [c2g2] |
+[G8d8g8] |
+A A g A A ^f A A |
+c' a g a b a g a |
+A A g A A ^f A A |
+c' a g a a4 |
+A A g A A ^f A A |
+c' a g a b a g a |
+A A g A A ^f A A |
+% Bar 90 (1:18)
+c' a g a a4 |
+A A g A A ^f A A |
+c' a g a b a g a |
+A A g A A ^f A A |
+c' a g a a4 |
+[f8c'8] |
+[d8g8] |
+A A g A A ^f A A |
+c' a g a b a g a |
+A A g A A ^f A A |
+% Bar 100 (1:27)
+c' a g a b a g a |
+A A g A A ^f A A |
+c' a g a a4 |
+[f8c'8] |
+[d8g8] |
+A A g A A ^f A A |
+c' a g a a4 |
+[d8-a8-] |
+[d8a8] |
+[^A8-f8-^a8-] |
+% Bar 110 (1:36)
+[^A8f8^a8] |
+[B8-g8-] |
+[B8g8] |
+[c8g8c'8] |
+[^c8a8] |
+[d8-a8-] |
+[d8a8] |
+[^A8-f8-^a8-] |
+[^A8f8^a8] |
+[B8-g8-] |
+% Bar 120 (1:44)
+[B8g8] |
+[A8e8a8] |
+[A8^f8a8] |
+[A8-e8-a8-] |
+[A8e8a8] |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+f d c A f d c A |
+c'2 g c' b g f d |
+% Bar 130 (1:53)
+c'2 g c' b g f d |
+[c6g6] [c2g2] |
+[G8d8g8] |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+f d c A f d c A |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+[c6g6] [c2g2] |
+% Bar 140 (2:02)
+[G8d8g8] |
+A d e d g a g c' |
+d d g d d A A E |
+A d e d g a g c' |
+d d g a [e4c'4] |
+A d e d g a g c' |
+d d g d d A A E |
+A d e d g a g c' |
+d d g a c'4 |
+a g z a g f a g |
+% Bar 150 (2:11)
+z a g f c' a f2 |
+f e d f d z f e |
+d f d z a f d2 |
+f e d f d z f e |
+d f d z a f d2 |
+g f z g e d c'2 |
+g f z g e d ^c2 |
+a g z a g f a g |
+z a g f c' a f2 |
+f e d f d z f e |
+% Bar 160 (2:20)
+d f d z a f d2 |
+f e d f d z f e |
+d f d z a f d2 |
+g f z g e d c'2 |
+g f z g e d ^c2 |
+c'3 a3 g2 |
+^d e2 =d3 c'2 |
+d c' a g e ^d =d c |
+d8 |
+e g e d e [eg] d [eg] |
+% Bar 170 (2:29)
+e [de] g [de] e [eg] d [e^g] |
+a3 g a g a2- |
+a4 z [db] [d2b2] |
+[e2c'2] [db] [debc'] [g2c'2] [d2a2] |
+[e2b2] [d4a4] [^dc'] [^c-e-] |
+[^c4-e4-] [ce] [^dc'] [=da-bc'-] [ac'] |
+[^g^a] [=a7b7] |
+[^d^g] [e2a2] [=d3=g3] [e2c'2] |
+[^d^g] [e2a2] [=d3=g3] [e2c'2] |
+[^d3b3] [=d3a3] [f2c'2] |
+% Bar 180 (2:37)
+[^d3a3] [=d3g3] [e2c'2] |
+a g z a g f a g |
+z a g f c' a f2 |
+f e d f d z f e |
+d f d z a f d2 |
+f e d f d z f e |
+d f d z a f d2 |
+g f z g e d c'2 |
+g f z g e d ^c2 |
+a g z a g f a g |
+% Bar 190 (2:46)
+z a g f c' a f2 |
+f e d f d z f e |
+d f d z a f d2 |
+f e d f d z f e |
+d f d z a f d2 |
+g f z g e d c'2 |
+g f z g e d ^c2 |
+A3 [^d3^a3] [=d2-=a2-] |
+[d8a8] |
+[d3a3] [g3c'3] [d2-g2-] |
+% Bar 200 (2:55)
+[dg] [^c2^f2] [=c2=f2] [^c2^f2] [dg] |
+A3 [^d3^a3] [=d2-=a2-] |
+[d8a8] |
+[d3a3] [g3c'3] ^f2 |
+f e ^d3 e2 f |
+A3 [^d3^a3] [=d2-=a2-] |
+[d8a8] |
+[d3a3] [g3c'3] [d2-g2-] |
+[dg] [^c2^f2] [=c2=f2] [^c2^f2] [dg] |
+A3 [^d3^a3] [=d2-=a2-] |
+% Bar 210 (3:04)
+[d8a8] |
+[d3a3] [g3c'3] ^f2 |
+f e ^d3 e2 f |
+[F2c2] [Fc] [Fc] [Fc] [Fc] [Fc] [Fc] |
+[Fc] [Fc] [Fc] [Fc] [Fc] [Fc] [Fc] [Fc] |
+[F2c2] [Fc] [Fc] [Fc] [Fc] [Fc] [Fc] |
+[Fc] [Fc] [Fc] [Fc] [Fc] [Fc] [Fc] [Fc] |
+[G2d2] [Gd] [Gd] [Gd] [Gd] [Gd] [Gd] |
+[Gd] [Gd] [Gd] [Gd] [Gd] [Gd] [Gd] [Gd] |
+[Gd] [Gd] [Gd] [Gd] [Gd] [Gd] [Gd] [Gd] |
+% Bar 220 (3:13)
+[Gd] [Gd] [Gd] [Gd] [Gd] [Gd] [G2d2] |
+[A2e2] [Ae] [Ae] [Ae] [Ae] [Ae] [Ae] |
+[Ae] [Ae] [Ae] [Ae] [Ae] [Ae] [Ae] [Ae] |
+[A2e2] [Ae] [Ae] [Ae] [Ae] [Ae] [Ae] |
+[Ae] [Ae] [Ae] [Ae] [Ae] [Ae] [Ae] [Ae] |
+[A2e2] [Ae] [Ae] [Ae] [Ae] [Ae] [Ae] |
+[Ae] [Ae] [Ae] [Ae] [Ae] [Ae] [Ae] [Ae] |
+[A2e2] [Ae] [Ae] [Ae] [Ae] [Ae] [Ae] |
+[Ae] [Ae] [Ae] [Ae] [Ae] [Ae] [Ae] [Ae] |
+A A g A A ^f A A |
+% Bar 230 (3:22)
+c' a g a b a g a |
+A A g A A ^f A A |
+c' a g a a4 |
+[f8c'8] |
+[d8g8] |
+A A g A A ^f A A |
+c' a g a b a g a |
+A A g A A ^f A A |
+c' a g a b a g a |
+A A g A A ^f A A |
+% Bar 240 (3:30)
+c' a g a a4 |
+[f8c'8] |
+[d8g8] |
+A A g A A ^f A A |
+c' a g a a4 |
+[d8-a8-] |
+[d8a8] |
+[^A8-f8-^a8-] |
+[^A8f8^a8] |
+[B8-g8-] |
+% Bar 250 (3:39)
+[B8g8] |
+[c8g8c'8] |
+[^c8a8] |
+[d8-a8-] |
+[d8a8] |
+[^A8-f8-^a8-] |
+[^A8f8^a8] |
+[B8-g8-] |
+[B8g8] |
+[A8e8a8] |
+% Bar 260 (3:48)
+[A8^f8a8] |
+[A8-e8-a8-] |
+[A8e8a8] |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+f d c A f d c A |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+[c6g6] [c2g2] |
+% Bar 270 (3:57)
+[G8d8g8] |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+f d c A f d c A |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+[c6g6] [c2g2] |
+[G8d8g8] |
+[E2e2b2] E E E E E E |
+% Bar 280 (4:06)
+E E E E E E E E |
+[E2d2a2] E E E E E E |
+E E E E E E E E |
+[E2e2b2] E E E E E E |
+E E E E E E E E |
+[d8a8] |
+[A8e8a8] |
+[E2e2b2] E E E E E E |
+E E E E E E E E |
+[E2d2a2] E E E E E E |
+% Bar 290 (4:14)
+E E E E E E E E |
+[E2e2b2] E E E E E E |
+E E E E E E E E |
+[d8a8] |
+[A8e8a8] |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+f d c A f d c A |
+c'2 g c' b g f d |
+% Bar 300 (4:23)
+c'2 g c' b g f d |
+[c6g6] [c2g2] |
+[G8d8g8] |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+f d c A f d c A |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+[c6g6] [c2g2] |
+% Bar 310 (4:32)
+[G8d8g8] |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+f d c A f d c A |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+[c6g6] [c2g2] |
+[G8d8g8] |
+c'2 g c' b g f d |
+% Bar 320 (4:41)
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+f d c A f d c A |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+[c6g6] [c2g2] |
+[G8d8g8] |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+c'2 g c' b g f d |
+% Bar 330 (4:50)
+f d c A [d2a2] z2 |]

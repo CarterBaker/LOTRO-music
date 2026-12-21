@@ -1,0 +1,194 @@
+%abc-2.1
+%%song-title       Emerson Lake and Palmer - Hoedown
+%%song-duration    5:01
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: ELP - Hoedown (5:01) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Kaoss of Gladden
+M: 4/4
+Q: 130
+K: C maj
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+E/ +mf+ E/ z6 +fff+ D/ z/ |
+D2 z2 z4 |
+% Bar 10 (0:16)
+D2 z2 z3 D/ z/ |
+D2 z2 z4 |
+D2 d2 +ff+ c/ +f+ c/ z/ B/ +fff+ c/ +ff+ c/ +fff+ d |
+D2 d3/2 z/ +ff+ c/ +f+ c/ B/ B/ +fff+ c/ +ff+ c/ d |
++fff+ D2 d2 +ff+ c/ +f+ c/ B/ B/ +ff+ c/ c/ d |
++fff+ D2 d2 +ff+ c/ +f+ c/ +ff+ B/ +f+ B/ +ff+ c/ c/ d |
++fff+ D3/2 z/ D/ z/ D3/2 z/ G3/2 z/ D/ z/ |
+D z D/ z/ D3/2 z/ +ff+ G3/2 z/ D/ z/ |
++fff+ D z D/ z/ D z G3/2 z/ D/ z/ |
+D3/2 z/ D/ z/ D z +ff+ G3/2 z/ D/ z/ |
+% Bar 20 (0:35)
++fff+ D2 d2 +ff+ c/ +f+ c/ +ff+ B/ +f+ B/ +ff+ c/ +f+ c/ +ff+ d |
++fff+ D2 d2 +f+ c/ c/ +ff+ B/ +f+ B/ +ff+ c/ c/ +fff+ d |
+D2 d2 +f+ c/ c/ +ff+ B/ +f+ B/ +ff+ c/ c/ d |
+D2 +fff+ d2 +f+ c/ c/ B/ B/ c/ c/ +ff+ d/ z/ |
++f+ d z d/ z/ d z +ff+ d3/2 z/ +f+ d/ z/ |
+d z +ff+ d/ z/ +f+ d z d3/2 z/ d/ z/ |
++ff+ d z +f+ d/ z/ +ff+ d z d3/2 z/ d/ z/ |
+d z +f+ d/ z/ +ff+ d3/2 z/ d3/2 z/ d/ z/ |
++fff+ G z G/ z/ G z G3/2 z/ G/ z/ |
+G z G/ z/ G z G3/2 z/ +ff+ G/ z/ |
+% Bar 30 (0:53)
++fff+ G3/2 z/ G/ z/ +ff+ G3/2 z/ +fff+ G3/2 z/ G/ z/ |
+G3/2 z/ G/ z/ +ff+ G3/2 z/ +fff+ G3/2 z/ +ff+ G |
++fff+ D2 d2 +ff+ c/ +f+ c/ +ff+ B/ +f+ B/ +fff+ c/ +ff+ c/ +fff+ d |
+D2 d3/2 z/ +ff+ c/ +f+ c/ B/ B/ +fff+ c/ +ff+ c/ d |
++fff+ D2 d2 +ff+ c/ +f+ c/ B/ B/ +ff+ c/ c/ d |
++fff+ D2 d2 +ff+ c/ +f+ c/ +ff+ B/ +f+ B/ +ff+ c/ c/ d |
++fff+ D2 d2 +ff+ c/ +f+ c/ +ff+ B/ +f+ B/ +fff+ c/ +ff+ c/ +fff+ d |
+D2 d3/2 z/ +ff+ c/ +f+ c/ B/ B/ +fff+ c/ +ff+ c/ d |
++fff+ D2 d2 +ff+ c/ +f+ c/ B/ B/ +ff+ c/ c/ d |
++fff+ D2 d2 +ff+ c/ +f+ c/ +ff+ B/ +f+ B/ +ff+ c/ c/ d |
+% Bar 40 (1:11)
+G G z C D2 E2 |
+G +fff+ G z +f+ B, +ff+ C2 E ^F |
+z +fff+ G/ z3/2 +ff+ B, C3/2 z/ +f+ B, +ff+ A,/ z/ |
+G,2 +f+ ^F,/- [E,/-F,/] E, F, G, +ff+ A,3/2 z/ |
++fff+ A2 z E3/2 z/ +ff+ G3/2 z/ +fff+ G/ z/ |
++ff+ A z2 E3/2 z/ +fff+ E/ z/ +ff+ A z |
++fff+ A2 z E3/2 z/ G3/2 z/ +ff+ G/ z/ |
+A3/2 z3/2 +fff+ E3/2 z/ E/ z/ A z |
+E/ E D z11/2 |
+E/ E A z11/2 |
+% Bar 50 (1:30)
+E/ E +ff+ D z11/2 |
++fff+ E/ E A z11/2 |
++ff+ A,2 G,2 +f+ A,2 +ff+ G,2 |
++f+ A,2 +ff+ G,2 A,2 G,2 |
++f+ A,2 +ff+ G,2 A,2 G,2 |
+A,2 G,2 A, G, A, z |
+A/ A +fff+ ^c/ +f+ A +fff+ c +ff+ A c +fff+ e +ff+ c/ +f+ B/ |
++fff+ A3/2 ^c +ff+ A/ +f+ B/ +fff+ c/ A3/2 z/ +ff+ A,2 |
++fff+ D4- D2- D3/2 z/ |
++ff+ D8 |
+% Bar 60 (1:48)
+D8 |
+D8 |
+D4- D3 z |
+D4- D2- D3/2 z/ |
++fff+ D2 d2 +f+ c +ff+ d c +f+ A |
++fff+ D2 d2- d/ +ff+ A, +fff+ D3/2 z |
+D2 +ff+ d2 c d c A |
++fff+ D2 d2- d/ +f+ A,3/2 +fff+ D3/2 z/ |
+D2 d2 +ff+ D2 d2 |
++fff+ D2 d2 +ff+ A,2 +fff+ A2 |
+% Bar 70 (2:07)
++ff+ A,2 A2 A,2 A2 |
+A,2 +fff+ A2 +ff+ A,2 B, +f+ ^C |
++ff+ D2 d2 +f+ c/ c/ +ff+ d c A |
++fff+ D2 +ff+ d2 +f+ c/ c/ +ff+ d c A |
+D2 d2 c/ +f+ c/ +fff+ d +ff+ c +f+ A |
++ff+ D2 d2 c/ +f+ c/ +ff+ A c d |
+D2 d2 +f+ c/ c/ +ff+ d c +f+ A |
++ff+ D2 d2 +f+ c/ c/ +ff+ d c +f+ A |
++ff+ D2 d2 +f+ c/ c/ +ff+ d c +f+ A |
++ff+ D2 +fff+ d2 +f+ c/ c/ +fff+ d +ff+ c +f+ A |
+% Bar 80 (2:25)
++fff+ D2 d2 D2 d2 |
+D2 d2- d/ z/ +ff+ A, +fff+ D3/2 z/ |
+D2 +ff+ d2 D2 d2 |
++fff+ D2 +ff+ d2- d/ z/ +fff+ A, D z |
+D2 z2 z4 |
+D D G/ +ff+ G +f+ G/ +fff+ D +ff+ D G z |
+z8 |
++fff+ D D G/ G +ff+ G/ +fff+ D D G z |
+z8 |
+D D G/ G +ff+ G/ +fff+ D D G z |
+% Bar 90 (2:44)
+z8 |
+D D +ff+ G/ G G/ D D G +fff+ D- |
+D +ff+ D +fff+ G/ G +ff+ G/ D D +fff+ G D- |
+D D +ff+ G/ G G/ D D G +fff+ D- |
+D +ff+ D +fff+ G/ G +ff+ G/ D D +fff+ G D- |
+D +ff+ D +fff+ G/ G +ff+ G/ D D +fff+ G +ff+ D- |
+D2 +fff+ d3/2 d/ +ff+ c d +fff+ c +ff+ A |
++fff+ D2 d3/2 +ff+ d/ c d c A |
+D2 +fff+ d3/2 +ff+ d/ c d c A |
++fff+ D2 d3/2 +ff+ d/ c +f+ ^F, G, ^G, |
+% Bar 100 (3:02)
++fff+ D2 d3/2 d/ +ff+ c d +fff+ c +ff+ A |
++fff+ D2 d3/2 +ff+ d/ c d c A |
+D2 +fff+ d3/2 d/ +ff+ c d +fff+ c +ff+ A |
++fff+ D2 d3/2 d/ +ff+ c d +fff+ c +ff+ A |
++fff+ D +ff+ d +fff+ D +ff+ d D d D d |
++fff+ D +ff+ d D d D d D d |
+D d D d D d D d |
+D d D d D d D d |
++fff+ D +ff+ d +fff+ D +ff+ d D d D d |
++fff+ D +ff+ d D d D d D d |
+% Bar 110 (3:21)
+D d D d D d D d |
+D d D d D d D d |
++fff+ D +ff+ d +fff+ D +ff+ d D d D d |
++fff+ D +ff+ d D d D d D d |
+D d D d D d D d |
+D d D d D d D d |
++fff+ D +ff+ d +fff+ D +ff+ d D d D d |
++fff+ D +ff+ d D d D d D d |
+D d D d D d D d |
+D d D d D d D d |
+% Bar 120 (3:39)
++fff+ D +ff+ d +fff+ D +ff+ d D d D d |
++fff+ D +ff+ d D d D d D d |
+D d D d D d D d |
+D d D d D d D +fff+ d |
++ff+ D d +fff+ D +ff+ d c A G F |
+D d +fff+ D +ff+ d D d +fff+ D +ff+ d |
+D d +fff+ D +ff+ d c A +f+ G +ff+ F |
+D d D d D d D d |
+D d D d c A G F |
+D d D d D d D d |
+% Bar 130 (3:58)
+D d +fff+ D +ff+ d G A G F |
+D A D A D A D A |
+D A D A D A D A |
++fff+ D +ff+ A D A +fff+ D +ff+ A +fff+ D +ff+ A |
+D A +fff+ D +ff+ A D A +fff+ D +ff+ A |
++fff+ D +ff+ C +fff+ D +ff+ C D C D C |
+D +f+ ^F +ff+ G C +fff+ D +ff+ F G C |
+D ^F G C D F G +f+ C |
++ff+ D d D d D d D d |
+D d D d D d D d |
+% Bar 140 (4:16)
+D d D d D d D d |
+D d D z/ d/ D d D d |
+D d D d +fff+ D +ff+ d D d |
+D d D d D d D d |
+D d D d D d D d |
+D8 |
+D2 d2- d4 |
+D2 d2- d4 |
++fff+ D2 d2 +ff+ c/ c/ B/ B/ +fff+ c/ c/ d |
+D2 d2 +ff+ c/ c/ B/ +f+ B/ +fff+ c/ c/ d |
+% Bar 150 (4:35)
+D2 d2 +ff+ c/ c/ B/ +f+ B/ +fff+ c/ +ff+ c/ +fff+ d |
+D2 d2 +ff+ c/ c/ B/ B/ +fff+ c/ +ff+ c/ +fff+ d |
+G,3/2 z/ G,/ z/ G, z G,3/2 z/ G,/ z/ |
+G,3/2 z/ G,/ z/ G,3/2 z/ G,3/2 z/ +ff+ G, |
+G,3/2 z/ +fff+ G, +ff+ G,3/2 z/ +fff+ G,3/2 z/ G, |
+G,3/2 z/ G,/ z/ +ff+ G,3/2 z/ +fff+ G,3/2 z/ +ff+ G, |
++fff+ D2 d2 +ff+ c/ +f+ c/ +ff+ B/ +f+ B/ +fff+ c/ +ff+ c/ +fff+ d |
+D2 d2 +ff+ c/ +f+ c/ B/ B/ +fff+ c/ +ff+ c/ d |
++fff+ D2 d2 +ff+ c/ +f+ c/ B/ B/ +fff+ c/ +ff+ c/ d |
+D2 d2 c d2 z |
+% Bar 160 (4:53)
++fff+ D z/ +ff+ D2 z/ +fff+ D/ +ff+ D/ z/ D3/2 z |
+D/ D D/ z/ D D3/2 z +fff+ D/ z/ +ff+ D/ D/- |
+D/ z3/2 +fff+ ^F2 z4 |
+D3/2 z/ D3/2 z D3/2 z2 |]
+

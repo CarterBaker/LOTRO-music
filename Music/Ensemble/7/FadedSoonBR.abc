@@ -1,0 +1,96 @@
+X: 7
+T: Faded (v2) (3:24) - Brusque Bassoon (6)
+%%part-name Brusque Bassoon (6)
+%%made-for Brusque Bassoon
+C: Alan Walker
+Z: Raymiond of Gladden
+M: 4/4
+Q: 89
+K: C maj
+L: 1/8
+
++mf+ G, D ^A, D G, D A, D |
+^D, ^A, G, A, D, A, G, A, |
+^A, F D F A, F D F |
+F, C A, C F, C A, C |
+[G,2^A,2D2] [G,2A,2G2] [G,2A,2G2] [G,2A,2F2] |
+[G,2^A,2^D2] [G,2A,2G2] [G,2A,2G2] [G,2A,2F2] |
+[^A,2D2F2] [A,2D2F2] [A,2D2F2] [A,2D2F2] |
+[F,2A,2C2] [F,2A,2C2] [F,2A,2C2] [F,2A,2C2] |
+[G,2^A,2D2] [G,2A,2G2] [G,2A,2G2] [G,2A,2F2] |
+% Bar 10 (0:24)
+[G,2^A,2^D2] [G,2A,2G2] [G,2A,2G2] [G,2A,2F2] |
+[^A,2D2F2] [A,2D2F2] [A,2D2F2] [A,2D2F2] |
+[F,2A,2C2] [F,2A,2C2] [F,2A,2C2] [F,2A,2C2] |
+G, [G,/^A,/] z3/2 [G,/A,/] z3/2 [G,/A,/] z3/2 [G,/A,/] z/ |
+^D, [G,/^A,/] z3/2 [G,/A,/] z3/2 [G,/A,/] z3/2 [G,/A,/] z/ |
+^A, [A,/D/] z3/2 [A,/D/] z3/2 [A,/D/] z3/2 [A,/D/] z/ |
+F, [A,/C/] z3/2 [A,/C/] z3/2 [A,/C/] z3/2 [A,/C/] z/ |
+^A, [A,/D/] z3/2 [A,/D/] z3/2 [A,/D/] z3/2 [A,/D/] z/ |
+F, [A,/C/] z3/2 [A,/C/] z3/2 [A,/C/] z3/2 [A,/C/] z/ |
+^A, [A,/D/] z3/2 [A,/D/] z3/2 [A,/D/] z3/2 [A,/D/] z/ |
+% Bar 20 (0:51)
+F, [A,/C/] z3/2 [A,/C/] z3/2 [A,/C/] z3/2 [A,/C/] z/ |
+z4 G,2 [^A,2D2G2] |
+[^A,2D2G2] [A,2D2G2] ^D,2 [G,2A,2^D2] |
+[G,2^A,2^D2] [G,2A,2D2] A,2 [A,2=D2F2] |
+[^A,2D2F2] [A,2D2F2] F,2 [=A,2C2F2] |
+[A,2C2F2] [A,2C2F2] G,2 [^A,2D2G2] |
+[^A,2D2G2] [A,2D2] ^D,2 [G,2A,2^D2] |
+[G,2^A,2^D2] [G,2A,2D2] A,2 [A,2=D2F2] |
+[^A,2D2F2] [A,2D2F2] F,2 [=A,2C2F2] |
+[A,2C2F2] [A,2C2F2] G,2 [^A,2D2G2] |
+% Bar 30 (1:18)
+[^A,2D2G2] [A,2D2G2] ^D,2 [G,2A,2^D2] |
+[G,2^A,2^D2] [G,2A,2D2] A,2 [A,2=D2F2] |
+[^A,2D2F2] [A,2D2F2] F,2 [=A,2C2F2] |
+[A,2C2F2] [A,2C2F2] G,2 [^A,2D2G2] |
+[^A,2D2G2] [A,2D2G2] ^D,2 [G,2A,2^D2] |
+[G,2^A,2^D2] [G,2A,2D2] A,2 [A,2=D2F2] |
+[^A,2D2F2] [A,2D2F2] F,2 [=A,2C2F2] |
+[A,2C2F2] [A,2C2F2] [D/G/^A/] z/ [D/G/A/] z/ [D/G/A/] z/ [D/G/A/] z/ |
+[D/G/^A/] z/ [D/G/A/] z/ [D2/3G2/3A2/3] [D/3G/3A/3] [D/3G/3A/3] z/3 [D/3-G/3A/3] [D//^D//-G//A//] D// z/ [D/G/A/] z/ [D/G/A/] z/ [D/G/A/] z/ |
+[^D/G/^A/] z/ [D/G/A/] z/ [D/G/A/] z/ [D/G/A/] z/ [=D/F/A/] z/ [D/F/A/] z/ [D/F/A/] z/ [D/F/A/] z/ |
+% Bar 40 (1:45)
+[D/F/^A/] z/ [D/F/A/] z/ [D2/3F2/3A2/3] [D/3F/3A/3] [D/3F/3A/3] z/3 [D/3-F/3A/3-] [C//-D//F//=A//-^A//] [C//=A//] z/ [C/F/A/] z/ [C/F/A/] z/ [C/F/A/] z/ |
+[C/F/A/] z/ [C/F/A/] z/ [C/F/A/] z/ [C/F/A/] z/ [D/G/^A/] z/ [D/G/A/] z/ [D/G/A/] z/ [D/G/A/] z/ |
+[D/G/^A/] z/ [D/G/A/] z/ [D2/3G2/3A2/3] [D/3G/3A/3] [D/3G/3A/3] z/3 [D/3-G/3A/3] [D//^D//-G//A//] D// z/ [D/G/A/] z/ [D/G/A/] z/ [D/G/A/] z/ |
+[^D/G/^A/] z/ [D/G/A/] z/ [D/G/A/] z/ [D/G/A/] z/ [=D/F/A/] z/ [D/F/A/] z/ [D/F/A/] z/ [D/F/A/] z/ |
+[D/F/^A/] z/ [D/F/A/] z/ [D2/3F2/3A2/3] [D/3F/3A/3] [D/3F/3A/3] z/3 [D/3-F/3A/3-] [C//-D//F//=A//-^A//] [C//=A//] z/ [C/F/A/] z/ [C/F/A/] z/ [C/F/A/] z/ |
+[C/F/A/] z/ [C/F/A/] z/ [C/F/A/] z/ [C/F/A/] z/ [^A,/D/G/] z/ [A,/D/G/] z/ [A,/D/G/] z/ [A,/D/G/] z/ |
+[^A,/D/G/] z/ [A,/D/G/] z/ [A,2/3D2/3G2/3] [A,/3D/3G/3] [A,/3D/3G/3] z/3 [A,/3D/3-G/3] [A,//D//^D//-G//] D// z/ [A,/D/G/] z/ [A,/D/G/] z/ [A,/D/G/] z/ |
+[^A,/^D/G/] z/ [A,/D/G/] z/ [A,/D/G/] z/ [A,/D/G/] z/ [A,/=D/G/] z/ [A,/D/G/] z/ [A,/D/G/] z/ [A,/D/G/] z/ |
+[^A,/D/G/] z/ [A,/D/G/] z/ [A,2/3D2/3G2/3] [A,/3D/3G/3] [A,/3D/3G/3] z/3 [A,/3-D/3-G/3-] [=A,//-^A,//C//-D//F//-G//] [=A,//C//F//] z/ [A,/C/F/] z/ [A,/C/F/] z/
+	[A,/C/F/] z/ |
+[A,/C/F/] z/ [A,/C/F/] z/ [A,/C/F/] z/ [A,/C/F/] z/ [^A,/D/G/] z/ [A,/D/G/] z/ [A,/D/G/] z/ [A,/D/G/] z/ |
+% Bar 50 (2:12)
+[^A,/D/G/] z/ [A,/D/G/] z/ [A,2/3D2/3G2/3] [A,/3D/3G/3] [A,/3D/3G/3] z/3 [A,/3D/3-G/3] [A,//D//^D//-G//] D// z/ [A,/D/G/] z/ [A,/D/G/] z/ [A,/D/G/] z/ |
+[^A,/^D/G/] z/ [A,/D/G/] z/ [A,/D/G/] z/ [A,/D/G/] z/ [A,/=D/F/] z/ [A,/D/F/] z/ [A,/D/F/] z/ [A,/D/F/] z/ |
+[^A,/D/F/] z/ [A,/D/F/] z/ [A,2/3D2/3F2/3] [A,/3D/3F/3] [A,/3D/3F/3] z/3 [A,/3-D/3-F/3] [=A,//-^A,//C//-D//F//] [=A,//C//] z/ [A,/C/F/] z/ [A,/C/F/] z/
+	[A,/C/F/] z/ |
+[A,/C/F/] z/ [A,/C/F/] z/ [A,/C/F/] z/ [A,/C/F/] z/ [^A,/D/F/] z/ [A,/D/F/] z/ [A,/D/F/] z/ [A,/D/F/] z/ |
+[^A,/D/F/] z/ [A,/D/F/] z/ [A,2/3D2/3F2/3] [A,/3D/3F/3] [A,/3D/3F/3] z/3 [A,/3D/3-F/3-] [A,//D//^D//-F//G//-] [D//G//] z/ [A,/D/G/] z/ [A,/D/G/] z/ [A,/D/G/] z/ |
+[^A,/^D/G/] z/ [A,/D/G/] z/ [A,/D/G/] z/ [A,/D/G/] z/ [=A,/C/F/] z/ [A,/C/F/] z/ [A,/C/F/] z/ [A,/C/F/] z/ |
+[A,/C/F/] z/ [A,/C/F/] z/ [A,/C/F/] z/ [A,/C/F/] z9/2 |
+G,2 [^A,2D2G2] [A,2D2G2] [A,2D2G2] |
+^D,2 [G,2^A,2^D2] [G,2A,2D2] [G,2A,2D2] |
+^A,2 [A,2D2F2] [A,2D2F2] [A,2D2F2] |
+% Bar 60 (2:39)
+F,2 [A,2C2F2] [A,2C2F2] [A,2C2F2] |
+G,2 [^A,2D2G2] [A,2D2G2] [A,2D2] |
+^D,2 [G,2^A,2^D2] [G,2A,2D2] [G,2A,2D2] |
+^A,2 [A,2D2F2] [A,2D2F2] [A,2D2F2] |
+F,2 [A,2C2F2] [A,2C2F2] [A,2C2F2] |
+G,2 [^A,2D2G2] [A,2D2G2] [A,2D2G2] |
+^D,2 [G,2^A,2^D2] [G,2A,2D2] [G,2A,2D2] |
+^A,2 [A,2D2F2] [A,2D2F2] [A,2D2F2] |
+F,2 [A,2C2F2] [A,2C2F2] [A,2C2F2] |
+G,2 [^A,2D2G2] [A,2D2G2] [A,2D2G2] |
+% Bar 70 (3:06)
+^D,2 [G,2^A,2^D2] [G,2A,2D2] [G,2A,2D2] |
+^A,2 [A,2D2F2] [A,2D2F2] [A,2D2F2] |
+F,2 [A,2C2F2] [A,2C2F2] [A,2C2F2] |
+G, D2 D2 D2 D |
+^D z7 |
+^A, F2 F2 F2 F |
+[F,15/2C15/2] z/ |]

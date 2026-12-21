@@ -1,0 +1,127 @@
+X: 101
+T: Waltz for Stark and Fern (1:49) - Basic Flute (8)
+%%part-name Basic Flute (8)
+%%made-for Basic Flute
+C: Evan Call (Frieren OST) (MIDI by Aragi Shota)
+Z: Raymiond of Sting
+M: 3/4
+Q: 173
+K: C maj
+L: 1/8
+
++f+ z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 10 (0:09)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 20 (0:19)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 30 (0:30)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 40 (0:40)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+F6 |
+^A6 |
+A6- |
+A6 |
+d6 |
+% Bar 50 (0:50)
+c6 |
+^A6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 60 (1:01)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 70 (1:11)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 80 (1:22)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 90 (1:32)
+z6 |
+z6 |
+z2 +ff+ ^A2 c2 |
+^c4 c2 |
+^c2 =c3 ^A |
+^G6 |
+^C4 ^D2 |
+F4 z2 |
+^D4 z2 |
+^C6 |
+% Bar 100 (1:43)
+z4
+	%%Q: 135
+	z346/135 |
+^C173/27 z173/135 |
+^D346/135 F346/135 D346/135 |
+^C346/45- |
+^C173/135 z173/27 |]

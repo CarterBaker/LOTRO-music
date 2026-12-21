@@ -1,0 +1,67 @@
+X: 3
+T: Winter Wonderland (1:46) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Raymiond of Gladden
+M: 4/4
+Q: 120
+K: C maj
+
++p+ z8 |
+B,2 +mp+ ^D2 +mf+ ^F2 +mp+ ^G2 |
+B,2 ^D2 ^F2 ^G2 |
+^F,2 ^A,2 +mf+ ^C2 +mp+ ^D2 |
++mf+ ^F,2 ^A,2 +f+ ^C2 +mf+ ^D2 |
++mp+ ^F,2 +mf+ ^A,2 ^C2 ^D2 |
+^F,2 ^A,2 ^C2 +mp+ ^D2 |
+^C2 +mf+ ^G,2 ^F,2 ^A,2 |
++mp+ B,2 +mf+ ^G,2 ^F,2 ^D,2 |
+% Bar 10 (0:18)
++mp+ B,2 +mf+ ^D2 ^F2 ^G2 |
+B,2 ^D2 ^F2 ^G2 |
++mp+ ^F,2 +mf+ ^A,2 ^C2 ^D2 |
+^F,2 ^A,2 ^C2 ^D2 |
++mp+ ^F,2 +mf+ ^A,2 ^C2 ^D2 |
++mp+ ^F2 +mf+ ^D2 ^C2 ^A,2 |
+^C2 ^G,2 ^F,2 ^A,2 |
++mp+ B,2 ^G,2 ^F,2 G,2 |
++p+ ^D,2 G,2 +mp+ ^A,2 D2 |
+^D2 +p+ C2 +mp+ ^A,2 +p+ G,2 |
+% Bar 20 (0:38)
++mp+ ^D,2 +p+ G,2 +mp+ ^A,2 D2 |
++p+ ^D2 C2 +mp+ ^A,2 +p+ G,2 |
++mp+ ^F,2 +p+ ^A,2 +mp+ ^C2 +p+ F2 |
++mp+ ^F2 +mf+ ^D2 ^C2 +mp+ ^A,2 |
+^G,2 ^D2 +mf+ ^C2 +mp+ ^G2 |
+^F2 E2 ^D2 +mf+ ^C2 |
++p+ B,2 +mp+ ^D2 +mf+ ^F2 +mp+ ^G2 |
+B,2 ^D2 ^F2 ^G2 |
+^F,2 ^A,2 +mf+ ^C2 +mp+ ^D2 |
++mf+ ^F,2 ^A,2 +f+ ^C2 +mf+ ^D2 |
+% Bar 30 (0:58)
++mp+ ^F,2 +mf+ ^A,2 ^C2 ^D2 |
+^F,2 ^A,2 ^C2 +mp+ ^D2 |
+^C2 +mf+ ^G,2 ^F,2 ^A,2 |
++mp+ B,2 +mf+ ^G,2 ^F,2 ^D,2 |
++p+ ^D,2 G,2 +mp+ ^A,2 D2 |
+^D2 +p+ C2 +mp+ ^A,2 +p+ G,2 |
++mp+ ^D,2 +p+ G,2 +mp+ ^A,2 D2 |
++p+ ^D2 C2 +mp+ ^A,2 +p+ G,2 |
++mp+ ^F,2 +p+ ^A,2 +mp+ ^C2 +p+ F2 |
++mp+ ^F2 +mf+ ^D2 ^C2 +mp+ ^A,2 |
+% Bar 40 (1:18)
+^G,2 ^D2 +mf+ ^C2 +mp+ ^G2 |
+^F2 E2 ^D2 +mf+ ^C2 |
++p+ C2 +mp+ E2 +mf+ G2 +mp+ A2 |
+C2 E2 G2 A2 |
+G,2 B,2 +mf+ D2 +mp+ E2 |
++mf+ G,2 B,2 +f+ D2 +mf+ E2 |
++mp+ G,2 +mf+ B,2 D2 E2 |
+G,2 B,2 D2 +mp+ E2 |
+D2 +mf+ A,2 G,2 B,2 |
++mp+ C2 +mf+ A,2 G,2 E,2 |
+% Bar 50 (1:38)
++mp+ G,2 +mf+ B,2 D2 E2 |
+G,2 B,2 D2 +mp+ E2 |
+D2 +mf+ A,2 G,2 B,2 |
+C8- |
+C4 z4 |]

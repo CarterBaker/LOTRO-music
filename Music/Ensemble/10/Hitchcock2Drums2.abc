@@ -1,0 +1,162 @@
+X: 3
+T: funeralmarionette (4:39) - drum 2 (4:38)
+%%part-name drum 2 (4:38)
+C: Composed by Charles Gounod; Sequence by David Rothschild
+M: 4/4
+Q: 120
+K: C maj
+
++mf+ z8 |
+z8 |
+z4 z3/2 [D3/2A3/2] z |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z b- b3/4 z21/4 |
+% Bar 10 (0:18)
+z8 |
+z ^G- G3/4 z21/4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2 ^G3/4 z2 b/ z11/4 |
+z4 z// ^G3/4 z z b/ z/ |
+% Bar 20 (0:38)
+z4 z2 z3/4 ^G/ z3/4 |
+z z// b/ z25/4 |
+z8 |
+z4 z z3/4 b/ z7/4 |
+z4 z3/2 ^G/ z2 |
+b3/4 z7 ^G//- |
+^G// z2 b3/4 z z4 |
+z8 |
+z4 z3 ^G |
+z8 |
+% Bar 30 (0:58)
+z z// ^G z23/4 |
+z2 z3/2 ^G5/4 z13/4 |
+z8 |
+z8 |
+b3/4 z7 ^G//- |
+^G// z2 b3/4 z z4 |
+z2 ^G3/4 z2 b/ z11/4 |
+z8 |
+z3/2 ^G/ z2 G3/4 z2 b/ z3/4 |
+z z// ^G z23/4 |
+% Bar 40 (1:18)
+z2 z3/2 ^G5/4 z13/4 |
+z4 z z3/4 ^G5/4 z |
+z8 |
+z8 |
+z2 z// b3/4 z z4 |
+z2 ^G3/4 z2 b/ z11/4 |
+z4 z// ^G3/4 z z b/ z/ |
+z8 |
+z2 z z3/4 ^G/ z2 b3/4 z |
+z8 |
+% Bar 50 (1:38)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z3/4 [^C,b] z4 [C,5/4b5/4] z |
+% Bar 60 (1:58)
+z3 [^C,^G] z3/2 [C,5/4G5/4] z5/4 |
+[^C,-^G-] [C,//G//] z4 C, z7/4 |
+z2 z// ^C,5/4 z4 C,/- |
+^C,3/4 z5/4 C,- C,// z3/2 C, z9/4 |
+z z3/4 [^C,5/4D5/4^G5/4A5/4] z z3 [C,DGA] |
+z4 [^C,-D-A-b-] [C,//D//A//b//] z3/2 [C,DAb] z// |
+z z// [^C,D^GA] z4 [C,5/4D5/4G5/4A5/4] z/ |
+z2 z3/2 [^C,5/4D5/4^G5/4A5/4] z13/4 |
+z3/4 [^C,DAb] z3/2 [C,DAb] z3/2 [C,5/4D5/4^G5/4A5/4] z |
+z3 b/ z9/2 |
+% Bar 70 (2:18)
+z2 z3/4 ^G/ z2 b/ z9/4 |
+z4 z ^G/ z2 b/ |
+z8 |
+z8 |
+z4 b3/4 z13/4 |
+z2 z z3/4 ^G/ z2 b3/4 z |
+z6 ^G3/4 z5/4 |
+z3/4 b/ z27/4 |
+z4 z3/2 ^G/ z2 |
+^G3/4 z2 b/ z2 [DAb] z7/4 |
+% Bar 80 (2:38)
+z8 |
+z8 |
+z z3/4 [D5/4A5/4b5/4] z z4 |
+z8 |
+z4 z2 z// [D5/4A5/4b5/4] z/ |
+z8 |
+z8 |
+z3 [DAb] z4 |
+z8 |
+z4 z2 z3/2 [^C,/-D/-A/-b/-] |
+% Bar 90 (2:58)
+[^C,3/4D3/4A3/4b3/4] z4 [C,b] z9/4 |
+z z3/4 [^C,5/4D5/4A5/4b5/4] z z3 [C,b] |
+z4 [^C,-D-A-b-] [C,//D//A//b//] z3/2 C, z// |
+z z// [^C,DAb] z3/2 C,5/4 z z// [C,5/4D5/4A5/4b5/4] z/ |
+z ^C, z3/2 [C,5/4D5/4^G5/4A5/4] z5/4 C,- C,// z3/4 |
+z3/4 [^C,DAb] z25/4 |
+z8 |
+z4 z z// [DAb] z7/4 |
+z8 |
+z8 |
+% Bar 100 (3:18)
+z z3/4 [^C,5/4D5/4A5/4b5/4] z z3 [C,b] |
+z4 [^C,-D-A-b-] [C,//D//A//b//] z11/4 |
+z z// [^C,b] z4 [C,5/4D5/4A5/4b5/4] z/ |
+z ^C, z3/2 [C,5/4D5/4A5/4b5/4] z5/4 C,- C,// z3/4 |
+z3/4 [^C,DAb] z3/2 C, z3/2 [C,5/4D5/4^G5/4A5/4] z |
+z// ^C,5/4 z3/2 [C,DAb] z4 |
+z8 |
+z4 z2 z3/2 [D/-A/-b/-] |
+[D3/4A3/4b3/4] z29/4 |
+z8 |
+% Bar 110 (3:38)
+z4 ^G3/4 z13/4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z z3/4 b/ z23/4 |
+z3/2 ^G/ z2 b3/4 z13/4 |
+% Bar 120 (3:58)
+z2 z z3/4 ^G/ z2 b3/4 z |
+z8 |
+z8 |
+z3 b/ z9/2 |
+z2 z3/4 ^G/ z2 b/ z9/4 |
+z4 z ^G/ z2 b/ |
+z8 |
+z z3/4 ^G/ z19/4 G/ z/ |
+z4 b3/4 z13/4 |
+z8 |
+% Bar 130 (4:18)
+z2 z3/2 ^G/ z2 G3/4 z5/4 |
+z3/4 b/ z27/4 |
+z8 |
+^G3/4 z2 G/ z19/4 |
+z4 z ^G/ z2 b/ |
+z4 z2 z z// ^G/ z// |
+z z3/4 b/ z23/4 |
+z8 |
+z8 |
+z2 z3/2 ^G/ z4 |
+% Bar 140 (4:38)
+z3/4 b/ z27/4 |]

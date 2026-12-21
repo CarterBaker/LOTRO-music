@@ -1,0 +1,195 @@
+%abc-2.1
+%%song-title       Name(2)
+%%song-duration    4:20
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 10
+T: Name(2) (4:20) - Lute of Ages
+%%part-name Lute of Ages
+M: 4/4
+Q: 150
+K: C maj
+
++mp+ [A,2E2] [EA] e E A A, e |
+^G,2 [EA] e2 A E e |
+D2 E e A A z e |
+^F,2 [EA] e E,2 [EA] e |
+D,2 [EA] [^FA] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [FAce] [Ae] |
+[D,2A2e2] [Ae] [Ae] D, [Ae] D, [Ae] |
+D, [Ae] [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [F2A2c2e2] |
+[A^c] B [E^FA] [A2B2e2] [Ac] B e |
+[A,2E2] [EA] e2 A E e |
+% Bar 10 (0:14)
+^G,2 [EA] e2 A [A,E] A |
+[D2E2] E e2 A E e |
+^F,2 [EA] e E,2 [EA] e |
+D,2 [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [Fc] [Ae] |
+[D,2A2e2] A [Ae] [Ae] [Ae] [Ae] [A-e-] |
+[Ae] e [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [FAc] e |
+[^FA^c] [ABe] [EFA] [F2A2B2e2] [FAce] [FB] e |
+[A,2E2] E e2 A E e |
+^G,2 [EA] e2 A E e |
+[D2E2] E e2 A [DE] e |
+% Bar 20 (0:30)
+^F,2 [EA] e E,2 [EA] e |
+D,2 [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [FAce] [Ae] |
+[D,Ae] [Ae] A [Ae] D, [Ae] [Ae] [A-e-] |
+[Ae] e [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [FAc] e |
+[^FA^c] [ABe] [EFA] [F2A2B2e2] [FAce] [FB] e |
+A,2 [EA] e2 A E A |
+^G,2 [EA] e2 A E e |
+[D2E2] [EA] e E A [DE] e |
+^F,2 [EA] e E,2 [EA] e |
+D,2 [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [FAce] [Ae] |
+% Bar 30 (0:46)
+[D,Ae] [Ae] A [Ae] A [Ae] [Ae] [A-e] |
+A e [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [FAc] e |
+[^FA^c] [ABe] [EFA] [F2A2B2e2] [FAce] [FB] e |
+A,2 [EA] e2 A [EA] A |
+^G,2 [EA] e2 A E e |
+[D2E2] [EA] e2 A E e |
+^F,2 [EA] e E,2 [EA] e |
+D,2 [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [FAce] [Ae] |
+[D,2A2e2] A [Ae] A [A2e2] [A-e-] |
+[Ae] e [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [FAc] e |
+% Bar 40 (1:02)
+[A^c] [ABe] [EA] [ABe] [ABe] B [ABe] [Ae] |
+[^F,2^C2] [E2A2e2] [EA] [E2A2] [EA] |
+E,2 [EA] e2 ^c [EB] [EA] |
+D,2 [Ae] E2 A E2- |
+E A E e2 A B e |
+^F,2 [Ae] ^g2 [A3e3a3] |
+[E,2E2A2] [EA] [E2B2] [E2^c2] e |
+D,2 [E2A2e2] E e E e |
+E A E [Ae] E A2 ^c |
+^F,2 [Ae] [A2e2^g2] [A2e2a2] A |
+% Bar 50 (1:18)
+E,2 [Ae] [A2e2^g2] [A2e2a2] A |
+D,2 [E2A2e2] E e E e |
+E A E e E A E A |
+^F,2 E e E A2 e |
+A2 [EA] e2 ^c B [Ae] |
+D,8- |
+D,8- |
+D,8 |
+A,2 E e2 A A, e |
+^G,2 [EA] e2 A A, A |
+% Bar 60 (1:34)
+[D2E2] E e E A E A |
+^F,2 E [Ae] E,2 E A |
+D,2 [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [Fc] [Ae] |
+[^F,2A2e2] [Ae] [Ae] D, [Ae] [Ae] [Ae] |
+E2 [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [Fc] e |
+[^FA^c] [ABe] [EA] [F2A2B2e2] [Ace] [AB] e |
+[A,2E2] E e2 A E e |
+^G,2 [EA] e2 A E e |
+[D2E2] E e2 A [DE] e |
+^F,2 [EA] e E,2 [EA] e |
+% Bar 70 (1:50)
+D,2 [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [FAce] [Ae] |
+[D,Ae] [Ae] A [Ae] D, [Ae] [Ae] [A-e-] |
+[Ae] e [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [FAc] e |
+[^FA^c] [ABe] [EFA] [F2A2B2e2] [FAce] [FB] e |
+A,2 [EA] e2 A E A |
+^G,2 [EA] e2 A E e |
+[D2E2] [EA] e E A [DE] e |
+^F,2 [EA] e E,2 [EA] e |
+D,2 [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [FAce] [Ae] |
+[D,Ae] [Ae] A [Ae] A [Ae] [Ae] [A-e-] |
+% Bar 80 (2:06)
+[Ae] e [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [FAc] e |
+[^FA^c] [ABe] [EFA] [F2A2B2e2] [FAce] [FB] e |
+A,2 [EA] e2 A [EA] A |
+^G,2 [EA] e2 A E e |
+[D2E2] [EA] e2 A E e |
+^F,2 [EA] e E,2 [EA] e |
+D,2 [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [FAce] [Ae] |
+[D,2A2e2] A [Ae] A [A2e2] [A-e-] |
+[Ae] e [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [FAc] e |
+[A^ce] [ABe] [EA] e B [^FAce] [F2A2c2e2] |
+% Bar 90 (2:22)
+^F,2 [E2A2e2] [EA] [E2A2] [EA] |
+E,2 [EA] e2 ^c [EB] [EA] |
+D,2 [Ae] E2 A E2- |
+E A E e2 A B e |
+^F,2 [Ae] ^g2 [A3e3a3] |
+[E,2E2A2] [EA] [E2B2] [E2^c2] e |
+D,2 [E2A2e2] E e E e |
+E A E [Ae] E A2 ^c |
+^F,2 [Ae] [A2e2^g2] [A2e2a2] A |
+E,2 [Ae] [A2e2^g2] [A2e2a2] A |
+% Bar 100 (2:38)
+D,2 [E2A2e2] E e E e |
+E A E e E A E A |
+^F,2 E e E A2 e |
+A2 [EA] e2 ^c B [Ae] |
+D,8- |
+D,8- |
+D,8 |
+A,2 E e2 A A, e |
+^G,2 [EA] e2 A A, A |
+[D2E2] E e E A E A |
+% Bar 110 (2:54)
+^F,2 E [Ae] E,2 E A |
+D,2 [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [Fc] [Ae] |
+[^F,2A2e2] [Ae] [Ae] D, [Ae] [Ae] [Ae] |
+E2 [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [Fc] e |
+[^FA^c] [ABe] [EA] [F2A2B2e2] [Ace] [AB] e |
+A,2 [EA] e E A E e |
+^G,2 E e2 A E e |
+D2 E e E A E e |
+^F,2 [EA] e E,2 [EA] e |
+D,2 [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [Fc] [Ae] |
+% Bar 120 (3:10)
+[D,2A2e2] [Ae] [Ae] D, [Ae] D, [Ae] |
+[A2e2] [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [Ace] [Ace] |
+[A^ce] [ABe] [EA] e B [^FAce] [F2A2B2e2] |
+[Be] ^c [ce] [ce] [ce] [Be] [Ae] [Ae] |
+[A2e2] E [A2e2] [Be] [^ce] [Be] |
+[A2e2] [A2e2] [Ae] [Be] [^ce] [d-e-] |
+[de] [^c2e2] [c2e2] [d2e2] [Ae] |
+[A2e2] [Ae] [Ae] [Ae] [Ae] [Ae] [Ae] |
+[Ae] [^ce] [ce] [Be] [Be] c [Be] [Ae] |
+[E2A2e2] [E2A2e2] [E2A2e2] D, [E-A-] |
+% Bar 130 (3:26)
+[EA] [Ae] [Ae] [E2A2e2] [Ae] [E2A2e2] |
+[Ae] [Be] [^ce] [d2e2] [ce] [Ae] [Ae] |
+e [e^f] [ef] [e2f2] [ef] [ef] [ef] |
+e [e^g] [ea] e [ea] e e [e-g-] |
+[e^g] [e2a2] [e2a2] [e2g2] [eg] |
+[e^g] [ea] [e2a2] [ea] [eg] [eg] [eg] |
+[e^g] [e2a2] [e2b2] [^ce] [ce] [de] |
+[d2e2] [^c2e2] [c2e2] [ce] e |
+[^ce] [de] [ce] [c2e2] [e2b2] e |
+[e2a2] [e^f] [e^g] [eg] [ea] [ea] [ea] |
+% Bar 140 (3:42)
+[ea] [e^g] [eg] [eg] [eg] [ea] [ea] [eb] |
+[A3e3a3] [e2^g2] [e2a2] [e-b-] |
+[eb] [^c2e2] [c2e2] [d2e2] e |
+[de] [^c2e2] [eb] [eb] [ea] [ea] [ea] |
+[ea] [e^g] [eg] [e2g2] [ea] [ea] [ea] |
+[e8-a8-] |
+[e8-a8-] |
+[e8a8] |
+A,2 E e2 A E e |
+^G,2 E e2 A E e |
+% Bar 150 (3:58)
+D2 [EA] e E A [DE] [Ae] |
+^F,2 E A E,2 [EA] [Ae] |
+D,2 [EA] [^FB] [E/A/B/] [F/B/^c/] [E/B/c/-] c/ [FAce] [Ae] |
+[A2e2] [Ae] [Ae] [Ae] [Ae] [Ae] [Ae] |
+[Ae] [Ae] [EA] [^FB] [F/A/B/] [^G/B/^c/] [F/B/c/-] c/ [FAc] e |
+[^FA^c] [ABe] [EA] [F2A2B2e2] [FAce] [FB] e |
+A,2 E e2 A E e |
+^G,2 [EA] e2 A E e |
+D2 [EA] e2 A [EA] e |
+^F,2 [E2A2] E,2 [EA] e |
+% Bar 160 (4:14)
+D,8- |
+D,8 |
+[^FABe] ^c [FAc] [Ae] [FAce] [ABe] [A,2E2A2e2] |
+[E,8-A,8-E8-A8-e8-] |
+[E,8A,8E8A8e8] |
+z8 |]
+

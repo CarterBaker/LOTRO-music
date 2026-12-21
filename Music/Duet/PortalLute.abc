@@ -1,0 +1,29 @@
+X: 1
+T: Portal - Still Alive [Lute]
+Z: X-command
+M: 4/4
+L: 1/8
+Q:1/4=114
+K:G 
+z8|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|
+A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|B,-[EB,-] [GB,-][EB,] B,-[EB,-] [GB,-][EB,]|A,-[^CA,-] [EA,-][^CA,] A,-[^CA,-] [EA,-][^CA,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|
+A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|
+A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|B,-[EB,-] [GB,-][EB,] B,-[EB,-] [GB,-][EB,]|A,-[^CA,-] [EA,-][^CA,] A,-[^CA,-] [EA,-][^CA,]|^A,-[D^A,-] [=F^A,-][A^A,] z4|
+=C2 C2 C2 C2|^A,2 ^A,2 C2 C2|C2 C2 C2 C2|^A,2 ^A,2 C2 C2|
+D2 D2 C2 C2|C2 C2 D2 D2|^A,2 ^A,2 =A,2 A,2|A,-[DA,-] [^FA,-][DA,] B,-[DB,-] [FB,-][DB,]|
+A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|
+A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|B,-[EB,-] [GB,-][EB,] B,-[EB,-] [GB,-][EB,]|
+A,-[^CA,-] [EA,-][^CA,] A,-[^CA,-] [EA,-][^CA,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|
+A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|B,-[EB,-] [GB,-][EB,] B,-[EB,-] [GB,-][EB,]|
+A,-[^CA,-] [EA,-][^CA,] A,-[^CA,-] [EA,-][^CA,]|^A,-[D^A,-] [=F^A,-][D^A,] ^A,-[D^A,-] [=F^A,-][A^A,]|=C2 C2 C2 C2|^A,2 ^A,2 C2 C2|
+C2 C2 C2 C2|^A,2 ^A,2 C2 C2|D2 D2 C2 C2|C2 C2 D2 D2|
+^A,2 ^A,2 =A,2 A,2|A,-[DA,-] [^FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|
+A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|
+A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|B,-[EB,-] [GB,-][EB,] B,-[EB,-] [GB,-][EB,]|A,-[^CA,-] [EA,-][^CA,] A,-[^CA,-] [EA,-][^CA,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|
+A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|
+A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|B,-[EB,-] [GB,-][EB,] B,-[EB,-] [GB,-][EB,]|A,-[^CA,-] [EA,-][^CA,] A,-[^CA,-] [EA,-][^CA,]|^A,-[D^A,-] [=F^A,-][D^A,] ^A,-[D^A,-] [=F^A,-][A^A,]|
+=C2 C2 C2 C2|^A,2 ^A,2 C2 C2|C2 C2 C2 C2|^A,2 ^A,2 C2 C2|
+D2 D2 C2 C2|C2 C2 D2 D2|^A,2 ^A,2 =A,2 A,2|A,-[DA,-] [^FA,-][DA,] B,-[DB,-] [FB,-][DB,]|
+A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|
+A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|
+A,-[DA,-] [FA,-][DA,] B,-[DB,-] [FB,-][DB,]|

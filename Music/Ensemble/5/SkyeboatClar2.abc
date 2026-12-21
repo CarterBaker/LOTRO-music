@@ -1,0 +1,58 @@
+X: 72
+T: Skyeboat [Clarinet 2] (2:40)
+%%part-name Clarinet 2
+C: Traditional Scottish
+Z: ABC by Ailrien (Crickhollow)/Midi by Barry Taylor
+M: 6/8
+Q: 50
+K: C maj
+
++f+ z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+% Bar 10 (0:32)
+z3 |
+z3 |
+z3 |
+A,3/4 E,// A,/ A,/- A, |
+F,3/4 D,// F,/ F,/- F, |
+E,3/4 C,// E,/ E,/- E,/ E,/ |
+C,3 |
+A,3/4 E,// A,/ A,/- A, |
+F,3/4 D,// F,/ F,/- F, |
+E,3/4 C,// E,/ E,/- E,/ E,/ |
+% Bar 20 (1:08)
+C,3/2 D,/- D, |
+E,3/4 F,// E,/ E,3/4 D,// E,/ |
+F,3/4 G,// F,/ B,/- B, |
+G,3/4 F,// G,/ F,/- F,/ F,/ |
+E,3 |
+E,3/4 F,// E,/ E,3/4 D,// E,/ |
+F,3/4 G,// F,/ B,/- B, |
+G,3/4 F,// G,/ F,/- F,/ F,/ |
+E,3 |
+A,3/4 E,// A,/ A,/- A, |
+% Bar 30 (1:44)
+F,3/4 D,// F,/ F,/- F, |
+E,3/4 C,// E,/ E,/- E,/ E,/ |
+C,3 |
+A,3/4 E,// A,/ A,/- A, |
+F,3/4 D,// F,/ F,/- F, |
+E,3/4 C,// E,/ E,/- E,/ E,/ |
+C,3/2 D,/- D, |
+E,3/4 F,// E,/ E,3/4 D,// E,/ |
+F,3/4 G,// F,/ B,/- B, |
+G,3/4 F,// G,/ F,/- F,/ F,/ |
+% Bar 40 (2:20)
+E,3 |
+E,3/4 F,// E,/ E,3/4 D,// E,/ |
+F,3/4 G,// F,/ B,/- B, |
+G,3/4 F,// G,/ F,/- F,/ F,/ |
+E,3- |
+E,3/2 z/ z |]

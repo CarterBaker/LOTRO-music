@@ -1,0 +1,203 @@
+%abc-2.1
+%%song-title       Mister Blue Sky
+%%song-composer    ELO
+%%song-duration    3:40
+%%song-transcriber Trystan Laryssa
+%%abc-creator Maestro v3.1.0
+%%export-timestamp 2024-03-23 23:18:34
+%%swing-rhythm false
+%%mix-timings true
+%%abc-version 2.1
+
+X: 3
+T: Mister Blue Sky (3:44) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+C: ELO
+Z: Trystan Laryssa
+M: 4/4
+Q: 178
+K: C maj
+L: 1/8
+
++fff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:12)
+F,4/3 z2/3 F,3/2 z/ F,4/3 z2/3 z/ F, z/ |
+z/ F, z/ F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 |
+F,4/3 z2/3 F,4/3 z2/3 F,3/2 z/ F,3/2 z/ |
+F,4/3 z2/3 F,3/2 z/ F,2 F,3/2 z/ |
+F,4/3 z2/3 F,3/2 z/ F,4/3 z2/3 F,4/3 z2/3 |
+F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 |
+F,4/3 z2/3 F,4/3 z2/3 F,3/2 z/ F,3/2 z/ |
+E,4/3 z2/3 E,3/2 z/ A,2 A,3/2 z/ |
+D z D2/3 z4/3 D z D z |
+G, z G, z G, z G, z |
+% Bar 20 (0:25)
+E,4/3 z2/3 E,4/3 z2/3 E,4/3 z2/3 E, z |
+A, z A, z A,2/3 z4/3 A,2/3 z4/3 |
+^A, z A,2/3 z4/3 A, z A, z |
+C z C z C z C z |
+F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 F, z |
+C z C z C2/3 z4/3 C2/3 z4/3 |
+F,4/3 z2/3 F,3/2 z/ F,4/3 z2/3 F,4/3 z2/3 |
+F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 |
+F,4/3 z2/3 F,4/3 z2/3 F,3/2 z/ F,3/2 z/ |
+E,4/3 z2/3 E,3/2 z/ A,2 A,3/2 z/ |
+% Bar 30 (0:39)
+D z D2/3 z4/3 D z D z |
+G, z G, z G, z G, z |
+E,4/3 z2/3 E,4/3 z2/3 E,4/3 z2/3 E, z |
+A, z A, z A,2/3 z4/3 A,2/3 z4/3 |
+^A, z A, z A, z A, z |
+C z C z C z C z |
+F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 F, z |
+C z C z C2/3 z4/3 C2/3 z2/3 ^C2/3 |
+D z7 |
+C z C z5 |
+% Bar 40 (0:52)
+^A, z7 |
+A, z A, z5 |
+G, z7 |
+F, z F, z5 |
++f+ ^D4 G2 ^A4/3 z2/3 |
+^A,4 D2 F4/3 z2/3 |
++fff+ D z7 |
+C z C z5 |
+^A, z7 |
+A, z A, z5 |
+% Bar 50 (1:06)
+G, z7 |
+F, z F, z5 |
++f+ ^D4 G2 ^A4/3 z2/3 |
+^A,4 D2 F4/3 z2/3 |
+C z C2/3 z4/3 C2/3 z4/3 C z |
+C z C z C z C2/3 z4/3 |
++fff+ F,4/3 z2/3 F,3/2 z/ F,4/3 z2/3 F,4/3 z2/3 |
+F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 |
+F,4/3 z2/3 F,4/3 z2/3 F,3/2 z/ F,3/2 z/ |
+E,4/3 z2/3 E,3/2 z/ A,2 A,3/2 z/ |
+% Bar 60 (1:19)
+D z D z D z D z |
+G, z G, z G, z G, z |
+E,4/3 z2/3 E,4/3 z2/3 E,4/3 z2/3 E, z |
+A, z A, z A,2/3 z4/3 A,2/3 z4/3 |
+^A, z A, z A, z A, z |
+C z C z C z C z |
+F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 F, z |
+C z C z C2/3 z4/3 C2/3 z4/3 |
+F,4/3 z2/3 F,3/2 z/ F,4/3 z2/3 F,4/3 z2/3 |
+F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 |
+% Bar 70 (1:33)
+F,4/3 z2/3 F,4/3 z2/3 F,3/2 z/ F,3/2 z/ |
+E,4/3 z2/3 E,3/2 z/ A,2 A,3/2 z/ |
+D z D z D z D z |
+G, z G, z G, z G, z |
+E,4/3 z2/3 E,4/3 z2/3 E,4/3 z2/3 E, z |
+A, z A, z A,2/3 z4/3 A,2/3 z4/3 |
+^A, z A, z A, z A, z |
+C z C z C z C z |
+F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 F, z |
+C z C z C2/3 z4/3 C2/3 z4/3 |
+% Bar 80 (1:46)
+D z7 |
+C z C z5 |
+^A, z7 |
+A, z A, z5 |
+G, z7 |
+F, z F, z5 |
++f+ ^D4 G2 ^A4/3 z2/3 |
+^A,4 D2 F4/3 z2/3 |
++fff+ D z7 |
+C z C z5 |
+% Bar 90 (2:00)
+^A, z7 |
+A, z A, z5 |
+G, z7 |
+F, z F, z5 |
++f+ ^D4 G2 ^A4/3 z2/3 |
+^A,4 D2 F4/3 z2/3 |
+z4/3 +fff+ D2/3 F2/3 z4/3 A2/3 z4/3 z D |
+E2/3 z4/3 F2/3 z4/3 z4 |
+z2 G2- G4/3 F2/3 E4/3 D2/3 |
+C z A2/3 z4/3 z4 |
+% Bar 100 (2:13)
+z2 ^A3/2 z9/2 |
+F z f z5 |
+^d5/2 z/ ^A3 G2 |
+d3 ^A3 F2 |
++f+ C z C2/3 z4/3 C2/3 z4/3 C z |
+C z C z C z C2/3 z4/3 |
++fff+ F,4/3 z2/3 F,3/2 z/ F,4/3 z2/3 F,4/3 z2/3 |
+F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 |
+F,4/3 z2/3 F,4/3 z2/3 F,3/2 z/ F,3/2 z/ |
+E,4/3 z2/3 E,3/2 z/ A,2 A,3/2 z/ |
+% Bar 110 (2:26)
+D z D2/3 z4/3 D z D z |
+G, z G, z G, z G, z |
+E,4/3 z2/3 E,4/3 z2/3 E,4/3 z2/3 E, z |
+A, z A, z A,2/3 z4/3 A,2/3 z4/3 |
+^A, z A, z A, z A, z |
+C z C z C z C z |
+F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 F, z |
+C z C z C2/3 z4/3 C2/3 z4/3 |
+F,4/3 z2/3 F,3/2 z/ F,4/3 z2/3 F,4/3 z2/3 |
+F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 F,4/3 z2/3 |
+% Bar 120 (2:40)
+F,4/3 z2/3 F,4/3 z2/3 F,3/2 z/ F,3/2 z/ |
+E,4/3 z2/3 E,3/2 z/ A,2 A,3/2 z/ |
+D z D2/3 z4/3 D z D z |
+G, z G, z G, z G, z |
+E,4/3 z2/3 E,4/3 z2/3 E,4/3 z2/3 E, z |
+A, z A, z A,2/3 z4/3 A,2/3 z4/3 |
+^A, z A, z A, z A, z |
+C z C z C z C z |
+^C4/3 z2/3 C4/3 z2/3 C4/3 z2/3 C z |
+^D z D z D2/3 z4/3 D2/3 z4/3 |
+% Bar 130 (2:53)
+D z7 |
+C z C z5 |
+^A, z7 |
+A, z A, z5 |
+G, z7 |
+F, z F, z5 |
++f+ ^D4 G2 ^A4/3 z2/3 |
+^A,4 D2 F4/3 z2/3 |
+z4/3 +fff+ D2/3 F2/3 z4/3 A2/3 z4/3 z D |
+E2/3 z4/3 F2/3 z4/3 z4 |
+% Bar 140 (3:07)
+z2 G2- G4/3 F2/3 E4/3 D2/3 |
+C z A2/3 z4/3 z4 |
+z2 ^A2 z4 |
+F z f4/3 z2/3 z4 |
+^d2- d2/3 z2/3 ^A2/3- A2 G2 |
+d2- d4/3 ^A2/3- A2- [F/-A/] F3/2 |
+d3/2 z/ c2 A2 F2 |
+c2 A2- [F/-A/] F3/2 D2 |
+G,2 A,2 ^A,2 B,2 |
+C2 D2 E3/2 z/ F2 |
+% Bar 150 (3:20)
+G2 A2 ^A2 G2 |
+c2 A2 F2- [D/-F/] D3/2 |
+^A2 G2- [^D/-G/] D3/2 C2- |
+[^A,/-C/] A,3/2- [A,/F/-] F3/2 D2- [A,/-D/] A, z/ |
+d3/2 z/ c2 A2 F2 |
+c2 A2- [F/-A/] F3/2 D2 |
+G,2 A,2 ^A,2 B,2 |
+C2 D2 E3/2 z/ F2 |
+G2 A2 ^A2 G2 |
+c2 A2 F2- [D/-F/] D3/2 |
+% Bar 160 (3:34)
++f+ ^D8- |
+^D6- D2/3 z4/3 |
+^A,8- |
+^A,6- A,2/3 z4/3 |
+F,8 |]
+

@@ -1,0 +1,56 @@
+X: 1
+T: River Flows in You [7-multi] (2:24) - Lute of Ages
+%%part-name Lute of Ages
+C: Yiruma
+Z: Raymiond of Gladden
+M: 4/4
+Q: 70
+K: C maj
+
++ff+ z8 |
+^F,3/4 z// +fff+ ^F3/4 z// ^c3/2 z/ +ff+ D3/4 z// +fff+ A3/4 z// d3/2 z/ |
++ff+ A,3/4 z// +fff+ E3/4 z// ^c3/2 z/ +ff+ E,3/4 z// +fff+ E3/4 z// B3/2 z/ |
++ff+ ^F,3/4 z// +fff+ ^F3/4 z// ^c3/2 z/ +ff+ D3/4 z// +fff+ A3/4 z// d3/2 z/ |
++ff+ A,3/4 z// +fff+ E3/4 z// ^c3/2 z/ +ff+ E,3/4 z// +fff+ E3/4 z// B3/2 z/ |
++ff+ ^F,3/4 z// +fff+ ^F3/4 z// ^c3/2 z/ +ff+ D3/4 z// +fff+ A3/4 z// d3/2 z/ |
++ff+ A,3/4 z// +fff+ E3/4 z// ^c3/2 z/ +ff+ E,3/4 z// +fff+ E3/4 z// B3/2 z/ |
++ff+ ^F,3/4 z// +fff+ ^F3/4 z// ^c3/2 z/ +ff+ D3/4 z// +fff+ A3/4 z// d3/2 z/ |
++ff+ A,3/4 z// +fff+ E3/4 z// ^c3/2 z/ +ff+ E,3/4 z// +fff+ E3/4 z// B3/2 z/ |
+% Bar 10 (0:18)
++ff+ ^F,/ ^F/ +fff+ A/ ^c/ A/ +ff+ F/ +fff+ c/ A/ D/ +ff+ A/ +fff+ d/ ^f/ d/ +ff+ A/ +fff+ f/ d/ |
++ff+ A,/ E/ +fff+ A/ ^c/ A/ +ff+ E/ +fff+ c/ A/ +ff+ E,/ E/ +fff+ ^G/ B/ G/ +ff+ E/ +fff+ B/ G/ |
++ff+ ^F,/ ^F/ +fff+ A/ ^c/ A/ +ff+ F/ +fff+ c/ A/ D/ +ff+ A/ +fff+ d/ ^f/ d/ +ff+ A/ +fff+ f/ d/ |
++ff+ A,/ E/ +fff+ A/ ^c/ A/ +ff+ E/ +fff+ c/ A/ +ff+ E,/ E/ +fff+ ^G/ B/ G/ +ff+ E/ +fff+ B/ G/ |
++ff+ ^F,/ ^F/ +fff+ A/ ^c/ A/ +ff+ F/ +fff+ c/ A/ D/ +ff+ A/ +fff+ d/ ^f/ d/ +ff+ A/ +fff+ f/ d/ |
++ff+ A,/ E/ +fff+ A/ ^c/ A/ +ff+ E/ +fff+ c/ A/ +ff+ E,/ E/ +fff+ ^G/ B/ G/ +ff+ E/ +fff+ B/ G/ |
++ff+ ^F,/ ^F/ +fff+ A/ ^c/ A/ +ff+ F/ +fff+ c/ A/ D/ +ff+ A/ +fff+ d/ ^f/ d/ +ff+ A/ +fff+ f/ d/ |
++ff+ A,/ E/ +fff+ A/ ^c/ A/ +ff+ E/ +fff+ c/ A/ [E,2-^G2-B2-] [E,-G-B-] [E,//G//B//] z3/4 |
++ff+ ^F,3/4 z// +fff+ ^F3/4 z// ^c3/2 z/ +ff+ D3/4 z// +fff+ A3/4 z// d3/2 z/ |
++ff+ A,3/4 z// +fff+ E3/4 z// ^c3/2 z/ +ff+ E,3/4 z// +fff+ E3/4 z// B3/2 z/ |
+% Bar 20 (0:38)
++ff+ ^F,3/4 z// +fff+ ^F3/4 z// ^c3/2 z/ +ff+ D3/4 z// +fff+ A3/4 z// d3/2 z/ |
++ff+ A,3/4 z// +fff+ E3/4 z// ^c3/2 z/ +ff+ E,3/4 z// +fff+ E3/4 z// B3/2 z/ |
++ff+ ^F,3/4 z// +fff+ ^F3/4 z// ^c3/2 z/ +ff+ D3/4 z// +fff+ A3/4 z// d3/2 z/ |
++ff+ A,3/4 z// +fff+ E3/4 z// ^c3/2 z/ +ff+ E,3/4 z// +fff+ E3/4 z// B3/2 z/ |
++ff+ ^F,3/4 z// +fff+ ^F3/4 z// ^c3/2 z/ +ff+ D3/4 z// +fff+ A3/4 z// d3/2 z/ |
++ff+ A,3/4 z// +fff+ E3/4 z// ^c3/2 z/ +ff+ E,3/4 z// +fff+ E3/4 z// B3/2 z/ |
++ff+ ^F,/ ^F/ +fff+ A/ ^c/ A/ +ff+ F/ +fff+ c/ A/ D/ +ff+ A/ +fff+ d/ ^f/ d/ +ff+ A/ +fff+ f/ d/ |
++ff+ A,/ E/ +fff+ A/ ^c/ A/ +ff+ E/ +fff+ c/ A/ +ff+ E,/ E/ +fff+ ^G/ B/ G/ +ff+ E/ +fff+ B/ G/ |
++ff+ ^F,/ ^F/ +fff+ A/ ^c/ A/ +ff+ F/ +fff+ c/ A/ D/ +ff+ A/ +fff+ d/ ^f/ d/ +ff+ A/ +fff+ f/ d/ |
++ff+ A,/ E/ +fff+ A/ ^c/ A/ +ff+ E/ +fff+ c/ A/ +ff+ E,/ E/ +fff+ ^G/ B/ G/ +ff+ E/ +fff+ B/ G/ |
+% Bar 30 (0:58)
++ff+ ^F,/ ^F/ +fff+ A/ ^c/ A/ +ff+ F/ +fff+ c/ A/ D/ +ff+ A/ +fff+ d/ ^f/ d/ +ff+ A/ +fff+ f/ d/ |
++ff+ A,/ E/ +fff+ A/ ^c/ A/ +ff+ E/ +fff+ c/ A/ +ff+ E,/ E/ +fff+ ^G/ B/ G/ +ff+ E/ +fff+ B/ G/ |
++ff+ ^F,/ ^F/ +fff+ A/ ^c/ A/ +ff+ F/ +fff+ c/ A/ D/ +ff+ A/ +fff+ d/ ^f/ d/ +ff+ A/ +fff+ f/ d/ |
++ff+ A,/ E/ +fff+ A/ ^c/ A/ +ff+ E/ +fff+ c/ A/ [E,2-^G2-B2-] [E,-G-B-] [E,//G//B//] z3/4 |
++ff+ ^F,//- +fff+ [F,//-^F//-A//-] [F,3/2-F3/2-A3/2-^c3/2-] [F,-F-A-c-] [F,//F//A//c//] z3/4 +ff+ D//- +fff+ [D//-A//-d//-] [D3/2-A3/2-d3/2-^f3/2-] [D-A-d-f-]
+	[D//A//d//f//] z3/4 |
++ff+ A,3/4 z// +fff+ E3/4 z// ^c3/2 z/ +ff+ E,3/4 z// +fff+ E3/4 z// B3/2 z/ |
++ff+ ^F,3/4 z// +fff+ ^F3/4 z// ^c3/2 z/ +ff+ D3/4 z// +fff+ A3/4 z// d3/2 z/ |
++ff+ A,3/4 z// +fff+ E3/4 z// ^c3/2 z/ +ff+ E,3/4 z// +fff+ E3/4 z// B3/2 z/ |
++ff+ ^F,3/4 z// +fff+ ^F3/4 z// ^c3/2 z/ +ff+ D3/4 z// +fff+ A3/4 z// d3/2 z/ |
++ff+ A,3/4 z// +fff+ E3/4 z// ^c3/2 z/ +ff+ E,3/4 z// +fff+ E3/4 z// B3/2 z/ |
+% Bar 40 (1:18)
++ff+ ^F,3/4 z// +fff+ ^F3/4 z// ^c3/2 z/ +ff+ D3/4 z// +fff+ A3/4 z// d3/2 z/ |
+[A,2-E2-A2-^c2-] [A,-E-A-c-] [A,//E//A//c//] z3/4 [E,2-E2-^G2-B2-] [E,-E-G-B-] [E,//E//G//B//] z3/4 |
+[A,4-A4-^c4-e4-] [A,2-A2-c2-e2-] [A,/A/c/e/] z3/2 |]

@@ -1,0 +1,102 @@
+X: 2
+T: Settlers2Theme4 (2:47) - Basic Bagpipe
+%%part-name Basic Bagpipe
+%%made-for Basic Bagpipe
+Z: A Rock and a Hard Place
+M: 4/4
+Q: 120
+K: C maj
+L: 1/8
+
++ff+ z8 |
+z3/2 ^C,2 +fff+ =C,3/4 z3/2 +ff+ B,5/4 A, |
++fff+ ^F,/ z/ A,/ ^G,3/4 F,3/2 G,/ +ff+ A,3/4 z/ B,/ ^C,/ D,3/2- |
+D,3/4 +fff+ ^C,/ z/ +ff+ ^F,/ z3/4 =F, D,/ z/ B,/ z3/4 D, C,3/4- |
+^C,5/2 +fff+ A,/ ^G,/ ^F,7/2 F, |
+^C, z5/4 C, z ^F,13/4 F,/- |
+^F,3/4 ^G, z5/4 G, z A,3- |
+A,// A,5/4 ^G, z F,5/4 z ^C,7/4 B,/ |
+A,/ z/ ^G,/ z3/4 ^F,17/4 z3/2 |
+% Bar 10 (0:18)
+z8 |
+z23/4 ^F,/ ^C,3/4 A,/ ^G,/ |
+^F,17/4 ^G,15/4- |
+^G,3/4 A,9/4 ^C,2 B,9/4 A,3/4- |
+A,// ^G,5/4 ^F,13/2 |
+z9/4 +f+ ^F,/ z/ F,/ z/ F,3/4 z/ F,/ z/ F,/ z/ F,/- |
+^F,// z/ F,/ z/ F,5/4 ^G,/ z/ G,/ z/ G,/ z3/4 G,/ z/ G,/ z// |
+z// ^G,3/4 z/ G,/ z/ G, A,3/4 z/ A,/ z/ A,/ z3/4 A,/ z/ |
+A,/ z/ A,/ z3/4 A,/ z/ A, C3/4 z/ C/ z/ C/ z/ C/- |
+C// z/ C/ z/ C/ z3/4 C/ z/ C ^C/ z3/4 C/ z/ C/ z// |
+% Bar 20 (0:38)
+z// ^C3/4 z/ C/ z/ C/ z/ C3/4 z/ C ^D/ z3/4 D/ z/ |
+^D/ z/ D/ z3/4 D/ z/ D/ z/ D3/4 z/ D E/ z/ E/- |
+E// z/ E/ z/ E/ z3/4 E/ z/ E/ z/ E/ z3/4 E ^D/ z// |
+z// ^D3/4 z/ D/ z/ D/ z/ D3/4 z/ D/ z/ D/ z3/4 D |
+^F/ z/ F/ z3/4 F/ z/ F/ z/ F3/4 z/ F/ z/ F/ z/ F/- |
+^F3/4 ^G/ z/ G/ z3/4 G/ z/ G/ z/ G/ z3/4 G/ z/ G/ z// |
+z// ^G5/4 E/ z/ E/ z/ E3/4 z/ E/ z/ E/ z3/4 E/ z/ |
+E/ z/ E5/4 B,/ z/ B,/ z/ B,3/4 z/ B,/ z/ B,/ z/ B,/- |
+B,// z/ B,/ z/ B,5/4 ^F/ z/ ^C/ z/ ^A,/ z3/4 C/ z/ F/ z// |
+z// ^C3/4 z/ ^A,/ z/ C ^F,3/4 z/ F,/ z/ F,/ z3/4 F,/ z/ |
+% Bar 30 (0:58)
+^F,/ z/ F,/ z3/4 F,/ z/ F, ^G,3/4 z/ G,/ z/ G,/ z/ G,/- |
+^G,// z/ G,/ z/ G,/ z3/4 G,/ z/ G, A,/ z3/4 A,/ z/ A,/ z// |
+z// A,3/4 z/ A,/ z/ A,/ z/ A,3/4 z/ A, C/ z3/4 C/ z/ |
+C/ z/ C/ z3/4 C/ z/ C/ z/ C3/4 z/ C ^C/ z/ C/- |
+^C// z/ C/ z/ C/ z3/4 C/ z/ C/ z/ C/ z3/4 C ^D/ z// |
+z// ^D3/4 z/ D/ z/ D/ z/ D3/4 z/ D/ z/ D/ z3/4 D |
+E/ z/ E/ z3/4 E/ z/ E/ z/ E3/4 z/ E/ z/ E/ z/ E/- |
+E3/4 ^D/ z/ D/ z3/4 D/ z/ D/ z/ D/ z3/4 D/ z/ D/ z// |
+z// ^D5/4 ^F/ z/ F/ z/ F3/4 z/ F/ z/ F/ z3/4 F/ z/ |
+^F/ z/ F5/4 ^G/ z/ G/ z/ G3/4 z/ G/ z/ G/ z/ G/- |
+% Bar 40 (1:18)
+^G// z/ G/ z/ G5/4 E/ z/ E/ z/ E/ z3/4 E/ z/ E/ z// |
+z// E3/4 z/ E/ z/ E B,3/4 z/ B,/ z/ B,/ z3/4 B,/ z/ |
+B,/ z/ B,/ z3/4 B,/ z/ B, ^F3/4 z/ ^C/ z/ ^A,/ z/ C/- |
+^C// z/ ^F/ z/ C/ z3/4 ^A,/ z/ C +ff+ ^F,5/4 +f+ A,- +ff+ [A,/^D/-] D//- |
+^D// ^F5/4 D B, +f+ G,9/2 |
++ff+ G, B,5/4- [B,/^D/-] D/ +fff+ G +ff+ D5/4 C ^G,3/2- |
+^G,3 G, C- [C/E/-] E3/4 +fff+ ^G +ff+ E3/4- |
+E// ^C5/4 A,17/4 A,5/4 ^D- |
+[^D/^F/-] F/ D5/4 B, A, ^G,15/4- |
+^G,3 A, ^C- [C/E/-] E3/4 C A,3/4- |
+% Bar 50 (1:38)
+A,// ^G,5/4 ^F,17/4 z5/4 F, |
+B,- [A,/-B,/] A,3/4 ^G,2 z5/4 G, B,- [A,/-B,/-] |
+[A,//-B,//] A,/ ^C B,5/4 ^D C E5/4 D ^F3/4- |
+^F// E5/4 ^G E ^C9/2 |
++p+ ^c/ F/- [F/^A/] F3/4- [F/c/] F/- [F/A/] +mp+ F/- [F3/4c3/4] F/- [F/A/] F/- [F/c/] F/- [F/-A/-] |
+[F//^A//] F/- [F/^d/] F/- [F/c/] F3/4- +mf+ [F/d/] F/- [F/c/] F/- [F/d/] F3/4- [F/c/] F/- [F/d/] F//- |
+F//- [F3/4c3/4] F/- [F/^c/] F/- [F/^A/] F/- [F3/4c3/4] F/- [F/A/] F/- [F/c/] F3/4- [F/A/] F/- |
+[F/^c/] F/- [F/^A/] F3/4- [F/^d/] F/- [F/=c/] F/- [F3/4d3/4] F/- [F/c/] F/- [F/d/] F/- [F/-c/-] |
+[F//c//] F/- [F/^d/] F/- [F/c/] F3/4- [F/^c/] F/- [F/^A/] F/- [F/c/] F3/4- [F/A/] F/- [F/c/] F//- |
+F//- [F3/4^A3/4] F/- [F/^c/] F/- [F/A/] F/- [F3/4^d3/4] F/- [F/=c/] F/- [F/d/] F3/4- [F/c/] F/- |
+% Bar 60 (1:58)
+[F/^d/] F/- [F/c/] F3/4- [F/d/] F/- [F/c/] F/- [F3/4^c3/4] F/- [F/^A/] F/- [F/c/] F/- [F/-A/-] |
+[F//^A//] F/- [F/^c/] F/- [F/A/] F3/4- [F/c/] F/- [F/A/] F/- [F/^d/] F3/4- [F/=c/] F/- [F/d/] F//- |
+F//- [F3/4c3/4] F/- [F/^d/] F/- [F/c/] F/- [F3/4d3/4] F/- [F/c/] F/- [F/^c/] F3/4- [F/^A/] F/- |
+[F/^c/] F/- [F/^A/] F3/4- [F/c/] F/- [F/A/] F/- [F3/4c3/4] F/- [F/A/] F/- [F/^d/] F/- [F/-=c/-] |
+[F//c//] F/- [F/^d/] F/- [F/c/] F3/4- [F/d/] F/- [F/c/] F/- [F/d/] F3/4- [F/c/] F/- [F/^c/] F//- |
+F//- [F3/4^A3/4] F/- [F/^c/] F/- [F/A/] F/ A3/4 F/ ^A,/- [A,/F/] A/ F3/4 A,/- [A,/F/] |
+^A/ F/ ^A,/- [A,3/4F3/4] A/ F/ A,/- +f+ [A,/F/] A3/4 F/ A,/- [A,/F/] A/ F/ A,/- |
+^A,//- [A,/F/] ^A/ F/ A,/- [A,3/4F3/4] A/ F/ A,/- [A,/F/] A/ F3/4 A,/- [A,/F/] A/ F//- |
+F// ^A,3/4- [A,/F/] ^A/ F/ A,/- [A,/F/] A3/4 F/ A,/- [A,/F/] c/ F3/4 C/- [C/F/] |
+c/ F/ C/- [C3/4F3/4] c/ F/ C/- [C/F/] c3/4 F/ C/- [C/F/] c/ F/ C/- |
+% Bar 70 (2:18)
+C//- [C/F/] c/ F/ C/- [C3/4F3/4] c/ F/ C/- [C/F/] c/ F3/4 C/- [C/F/] f/ ^A//- |
+^A// F3/4- [F/A/] f/ A/ F/- [F/A/] f3/4 A/ +ff+ F/- [F/A/] f/ A3/4 F |
++f+ f/ ^A/ F/- [F3/4A3/4] f/ A/ F/- [F/A/] f3/4 A/ +ff+ F/- [F/A/] f/ A/ F/- |
+F3/4 +f+ f/ c/ F/- [F3/4c3/4] f/ c/ F/- [F/c/] f/ c3/4 F/- [F/c/] f/ c//- |
+c// F3/4- [F/c/] c/ F/ C/- [C/F/] c3/4 F/ C/- [C/F/] c/ F3/4 C/- [C/F/] |
+c/ F/ C/- [C3/4F3/4] c/ F/ C/- [C/F/] c3/4 F/ C/- [C/F/] c/ F/ C/- |
+C//- [C/F/] c/ F/ C/- [C3/4F3/4] c/ F/ C/- [C/F/] c/ F3/4 C/- [C/F/] c/ F//- |
+F// C3/4- [C/F/] c/ F/ C/- [C/F/] ^c3/4 F/ ^C/- [C/F/] c/ F3/4 C/- [C/F/] |
+^c/ F/ ^C/- [C3/4F3/4] c/ F/ C/- [C/F/] c3/4 F/ C/- [C/F/] c/ F/ C/- |
+^C//- [C/F/] ^c/ F/ C/- [C3/4F3/4] c/ F/ C/- [C/F/] ^d/ ^G3/4 ^D/- [D/G/] d/ G//- |
+% Bar 80 (2:38)
+^G// ^D3/4- [D/G/] ^d/ G/ D/- [D/G/] d3/4 G/ D/- [D/G/] d/ G3/4 D/- [D/G/] |
+^d/ ^G/ ^D/- [D3/4G3/4] d/ G/ D/- [D/G/] d3/4 G/ D/- [D/G/] ^c/ ^F/ ^C/- |
+^C//- [C/^F/] ^c/ F/ C/- [C3/4F3/4] c/ F/ C/- [C/F/] c/ F3/4 C/- [C/F/] c/ F//- |
+^F// ^C3/4- [C/F/] ^c/ F/ C/- [C/F/] c3/4 F/ C/- [C/F/] c/ F3/4 C/- [C/F/] |
+^c13/2 z3/2 |]

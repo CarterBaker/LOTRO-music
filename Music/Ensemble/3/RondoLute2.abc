@@ -1,0 +1,75 @@
+X:2 
+T:Eine Kleine Nacht Musik "Rondo" [Lute2] 
+Q:215
+M:4/4 
+L:1/8 
+K:C
++pp+
+%1
+z8 |[B,G,][B,G,] [DB,][DB,] [DG][DG] [BG][GB] |[cA][cA] [cA][Ac] [GB][BG] [G11/10B11/10][G11/10B11/10] |[AD][AD] [DA][AD] [GD][GD] [GD][GD] |[D^F][GB] [FA][EG] [FD][CE] [B,D][CA,] |
+%6
+[G,B,][B,G,] [B,D][B,D] [GD][GD] [GB][BG] |[cA][Ac] [c11/10A11/10][A11/10c11/10] [GB][BG] [B11/10G11/10][G11/10B11/10] |[Ge][eG] [Ge][eG] [^Fc][Fc] [Gc][cA] |[BG][GB] [A^F][EG] [DF][CE] [B,D][A,C] |[B,G,][B,G,] [DB,][DB,] [DG][DG] [GB][GB] |
+%11
+[cA][cA] [Ac][cA] [GB][BG] [G11/10B11/10][G11/10B11/10] |[AD][DA] [AD][DA] [GD][GD] [DG][GD] |[D^F][BG] [AF][EG] [FD][CE] [B,D][A,C] |[B,G,][B,G,] [DB,][DB,] [GD][GD] [GB][BG] |[Ac][Ac] [A11/10c11/10][c11/10A11/10] [BG][GB] [G11/10B11/10][G11/10B11/10] |
+%16
+[eG][Ge] [Ge][Ge] [^Fc][Fc] [Gc][Ac] | +mp+ [B8G][DB,] [DB,][DB,] [DC][CD] [DC][DC] | +mf+ [DB,g8] [DB,] [B,D][B,D] [CD][DaC] [^fCD][DCd] | +f+ [B,2D2b8] G3 [c'A] [a^F][^fD] |[g8B8z10922/4096-] z5461/4096- z [ac] [^fA][d^F] |
+%21
++mf+ [b2G2] [bB][Bb] [bB][gG] [gG][Gg] | +mp+ [gG][dD] [dD][Dd] [Dd][BB,] [B,B][G,G] | +p+ [Dd] d [A2D2c^f2] d [D2B2zg2] d [D2zB2g2] G |[D2A2^f2] D2 D4 |z2 [D2^F2] [G2E2] [A2F2] |
+%26
+[B2G2] [A2^c2] [B2d2] [e2c2] |de f^f [^cG,4] d BG |[A,^F4] ^G, A,G, [A,E4] B, =G,E, |[D,2A4] ^F,2 [^C2G,2] [D2A,2] |[E2B,2] [^F2^C2] [G4D2] E2 |
+%31
+[^F2A,4] [z2^f4] B,2 [B2D2] |[d4^G4] [^c4A4] |z8 |BA G^F E2 E2 |[^C,G][D,^F] [E,E][^F,D] [G,4^C4] |
+%36
+[^CB][DA] [EG]^F [G4E4] |^CD [CE][FD] [G4E4] |^CD [CE][DF] [E4G4] |+f+ [A2e]^c [e_B2] c [eA2] c [eB2] c |[e8A8] |
+%41
++pp+ [D^F][FD] [A,^F,][A,F,] [DA,][A,D] [DF][FD] |[GE][GE] [GE][GE] [^FD][FD] [F11/10D11/10][F11/10D11/10] |[AE][AE] [AE][AE] [AD][AD] [AD][AD] |[A^C][dB] [^cA][BG] [A^F][GE] [FD][EC] |[D^F][DF] [^F,A,][F,A,] [DA,][DA,] [FD][FD] |
+%46
+[EG][EG] [E11/10G11/10][E11/10G11/10] [D^F][DF] [D11/10F11/10][D11/10F11/10] |[DB][DB] [D11/10B11/10][B11/10D11/10] [Dc][cD] [D11/10c11/10][c11/10D11/10] |[^F4D8] G4 |[EG][EG] [_E^F][EF] [=EG][EG] [_EF][EF] |[EG][EG] [E11/10G11/10][E11/10G11/10] [D^F][DF] [D11/10F11/10][D11/10F11/10] |
+%51
+[B,E][B,E] [B,E][B,E] [A,^C][A,C] [A,C][A,C] |[DA,] ^F Ad [z^c4] ^C EA, |[dA] D ^FA B B GA |[A^F] A, DF G G E^C |+mf+ [DA][AB] [A^c][Ad] [Ac][^CB] [CA][CG] |
+%56
+[D^F][EG] [FA][GB] [FA][EG] [FA][EG] |[EG][D^F] [DF][DF] [DF][FA] [EG][^CE] |+pp+ D[A,^F,] [A,F,][A,F,] [A,F,][A,F,] [A,F,][A,F,] |[A,^F,][A,F,] [DF,][DF,] [F,^C][F,C] [F,=C][F,C] |[G,B,][G,B,] [G,B,][G,B,] [G,B,][G,B,] [G,B,][G,B,] |
+%61
+[G,B,][G,B,] [DB][DB] [CA][CA] [B,G][B,G] |[A,^F][A,F] [A,F][A,F] [A,F][A,F] [A,F][A,F] |[D^F][DF] [EG][EG] [FA][FA] [GB][GB] |[^F8A8c8] |+p+ [_E,G,][E,G,] [G,_B,][G,B,] [B,_E][B,E] [EG][EG] |
+%131
+[F^G][FG] [FG][FG] [_E=G][EG] [E11/10G11/10][E11/10G11/10] |[_B,F][B,F] [B,F][B,F] [B,_E][B,E] [B,E][B,E] |[_B,D][_EG] [DF][CE] [B,D][^G,C] [=G,B,][F,^G,] |[_E,G,][E,G,] [G,_B,][G,B,] [B,_E][B,E] [EG][EG] |[F^G][FG] [F11/10G11/10][F11/10G11/10] [_E=G][EG] [E11/10G11/10][E11/10G11/10] |
+%136
+[_Ec][Ec] [Ec][Ec] [D^G][DG] [EG][FG] |+f+ [_EG8] _B, G,B, ^G,B, G,B, |[G,_e8] _B, G,B, ^G,[B,f] [G,d][B,_B] |[G,2g8] _E3 [F^g] [Df][_B,d] |[z10922/4096-G8_e8] z5461/4096- z [^Gf] [Fd][D_B] |
+%141
++mp+ [_E2g2] [G,4_B,4E4G4] [G,2B,2E2G2] |z2 [G,2_B,2_E2G2] [G,2B,2E2G2] [G,2B,2E2G2] |z2 [G,4B,4F4G4] [G,2B,2F2G2] |z2 [G,2B,2F2G2] [G,2B,2F2G2] [G,2B,2F2G2] |z2 [G,4C4_E4G4] [G,2C2E2G2] |
+%146
+z2 [G,2C2_E2G2] [G,2C2E2G2] [G,2C2E2G2] |z2 [A,4C4D4A4] [A,2C2D2A2] |z2 [A,2C2D2A2] [A,2C2D2A2] [A,2C2D2A2] |z2 [_B,4D4G4_B4] [B,2D2G2B2] |z2 [_B,2D2G2_B2] [B,2D2G2B2] [B,2D2G2B2] |
+%151
+[Gg][_E_e] [Ee][Ee] [Ee][_B,_B] [B,B][B,B] |[_B,_B][G,G] [G,G][G,G] [G,G][_E,_E] [E,E][^C,^C] |[D,D] D [CDA2^f2] D [_B,D_B2g2] D [B,D2B2g2] G, |[D2A2^f2] [D,2D2] [D,4D4] |z2 [G,2B,2] [A,2C2] [B,2D2] |
+%156
+[C2E2] [D2^F2] [E2G2] [F2A2] |GA _B=B [^FC,4] G EC |[D,B,4] ^C, D,C, [D,A,4] _E, =E,^F, |[G,2D6] B,2 C2 [D,2G,2] |+mf+ [E,2A,2] [^F,2B,2] [G,2C4] A,2 |
+%161
+[B,2D2] [E4B4] [E2G2] |[G4^c4] [^F4d4] |z8 |ED CB, A,2 A,2 |[^F,c][G,B] [A,A][B,G] [C4^F4] |
+%166
+[^F,A][G,G] [A,^F][B,E] [C4D4] |^F,G, [A,C2] A, [A,4C4] |^F,G, [A,C2] A, [CA,4] ^f df |[ad2] ^f [a_e2] f [d2a]f [ae2] f |[d8a8] |
+%171
++p+ [G,B,][G,B,] [B,D][B,D] [DG][DG] [GB][GB] |[Ac][Ac] [Ac][Ac] [GB][GB] [G11/10B11/10][G11/10B11/10] |[DA][DA] [DA][DA] [DG][DG] [DG][DG] |[D^F][EG] [DF][CE] [B,D][A,C] [G,B,][^F,A,] |[G,B,][G,B,] [D,G,][D,G,] [G,B,][G,B,] [B,D][B,D] |
+%176
+[A,C][A,C] [A,11/10C11/10][A,11/10C11/10] [G,B,][G,B,] [G,11/10B,11/10][G,11/10B,11/10] |[G,E][G,E] [G,11/10E11/10][G,11/10E11/10] [G,F][G,F] [G,11/10F11/10][G,11/10F11/10] |[B,4G,8] C4 |[A,C][A,C] [^G,B,][G,B,] [A,C][A,C] [G,B,][G,B,] |[A,C][A,C] [A,11/10C11/10][A,11/10C11/10] [G,B,][G,B,] [G,11/10B,11/10][G,11/10B,11/10] |
+%181
+[A,E][A,E] [A,E][A,E] [D^F][DF] [DF][DF] |[GD] B, DG [z^F4] E CD |[GB,] G, B,D [zE4] C A,B, |[DB,8] d BG [zD4] C A,^F, |+f+ [G,D][DE] [D^F][DG] [DF][EF] [DF][CF] |
+%186
+[B,G][DB] [B,G][DB] [Ed][ce] [Bd][Ac] |[Ac][GB] [GB][GB] [GB][Bd] [Ac][^FA] |+p+ G[G,B,] [G,B,][G,B,] [G,B,][G,B,] [G,B,][G,B,] |[G,B,][G,B,] [G,B,][G,B,] [^F,A,][F,A,] [=F,B,][F,B,] |[E,C][E,C] [E,C][E,C] [E,C][E,C] [E,C][E,C] |
+%191
+[E,C][E,C] [EG][EG] [DF][DF] [CE][CE] |[B,D][B,D] [B,D][B,D] [B,D][B,D] [B,D][B,D] |[G,B,][G,B,] [A,C][A,C] [B,D][B,D] [CE][CE] |[D4F4] +ff+ z G, B,D |F2 F2 F2 F2 |
+%196
+^G,8 |+p+ [^G22/10B22/10d22/10] [G22/10B22/10d22/10] [A44/10^c44/10] |[^F22/10A22/10c22/10] [F22/10A22/10c22/10] [G44/10B44/10] |[E22/10G22/10] [E22/10G22/10] [_E22/10G22/10] [E22/10G22/10] |[D4^F4] +ff+ z3/2 D FA |
+%201
+c2 c2 c2 c2 |D8 |+p+ [G,B,][G,B,] [B,D][B,D] [DG][DG] [GB][GB] |[Ac][Ac] [Ac][Ac] [GB][GB] [G11/10B11/10][G11/10B11/10] |[DA][DA] [DA][DA] [DG][DG] [DG][DG] |
+%206
+[D^F][GB] [FA][EG] [DF][CE] [B,D][A,C] |[G,B,][G,B,] [B,D][B,D] [DG][DG] [GB][GB] |[Ac][Ac] [A11/10c11/10][A11/10c11/10] [GB][GB] [G11/10B11/10][G11/10B11/10] |[Ge][Ge] [Ge][Ge] [^Fc][Fc] [Gc][Ac] |G2 [B,2G2] [C2A2] [D2B2] |
+%211
+z2 [C2A2] [B,2G2] [A,2^F2] |z2 [B,2G2] [C2A2] [D2B2] |z2 [C2A2] [B,2G2] [A,2^F2] |z2 [B,2G2] [C2A2] [D2B2] |z2 [C2A2] [B,2^F2] [A2c2] |
+%216
+[B4G6] dc [BE2] A |[GD8] A _B=B BA [GC2] ^F |[G6B,8D8] +f+ g2 |^f2 g2 [za3] D ^F[b/A]c'/ |[d2_b2] [d2=b4] d2 [d2g2] |
+%221
+[^f2D,4] g2 [za3] D ^F[b/A]c'/ |[d2_b2] [d2=b4] d2 [d2g2] |[^f2D,4] g2 [za3] D ^F[b/A]c'/ |[Gb][Dg] [Dg][Dg] [Dg][DB] [DB][DB] |[Ce][Gc] [Gc][Gc] [DB][DG] [CDA][CD^F] |
+%226
++pp+ [B,DG][G,B,DG] [G,B,DG][G,B,DG] [G,B,DG][G,B,DG] [G,B,DG][G,B,DG] |[G,B,DG][G,B,DG] [G,B,DG][G,B,DG] [G,B,DG][G,B,DG] [G,B,DG][G,B,DG] |[G,B,DG][G,B,DG] [G,B,DG][G,B,DG] [G,B,DG][G,B,DG] [G,B,DG][G,B,DG] |[G,B,DG][G,B,DG] [G,B,DG][G,B,DG] [G,B,DG][G,B,DG] [G,B,DG][G,B,DG] |[G,B,DG][G,B,DG] [G,B,DG][G,B,DG] [G,B,DG][G,B,DG] [G,B,DG][G,B,DG] |
+%231
+[G,B,DG][G,B,DG] [G,B,DG][G,B,DG] [G,B,DG][G,B,DG] [G,B,DG][G,B,DG] |[G,B,DG][G,B,DG] [G,B,DG][G,B,DG] [G,B,DG][G,B,DG] [G,B,DG][G,B,DG] |[G,B,DG][G,B,DG] [G,B,DG][G,B,DG] [G,B,DG][G,B,DG] [G,B,DG][G,B,DG] |[G,4B,4D4G4] [D4G4B4g4] |G,4 z4 |]

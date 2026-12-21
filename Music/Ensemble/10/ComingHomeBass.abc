@@ -1,0 +1,117 @@
+X: 3
+T: Coming Home (5:30) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+C: Stratovarius
+Z: Kellinore of Gladden
+M: 4/4
+Q: 67
+K: C maj
+L: 1/8
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:32)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (1:08)
+z8 |
+z8 |
+^C3 ^G, C4 |
+z8 |
+^C3 ^G, C2 ^D2 |
+z8 |
+^C C C ^G, C C C C |
+z8 |
+^C C C ^G, C C C C |
+B,8 |
+% Bar 30 (1:43)
+^A,3 ^G, A,4 |
+z8 |
+z8 |
+^D3 D ^A,4 |
+B,4 ^F,4 |
+^G,4 B,3 B, |
+^C8 |
+^D3 D ^A,4 |
+^D3 D ^F,4 |
+^G,3 ^A, B,4 |
+% Bar 40 (2:19)
+^C3 ^G, C4 |
+B,/ B,/ B,/ B,/ B,2 B, B, z2 |
+z8 |
+B,/ B,/ B,/ B,/ B,6 |
+^C8 |
+z8 |
+^C C C ^G, C C C C |
+z8 |
+^C C C ^G, C C C C |
+z8 |
+% Bar 50 (2:55)
+^C C C ^G, C C C C |
+B, B, B, B, B, B, B, B, |
+^A,3 ^G, A,4 |
+B, B, B, B, ^C C C C |
+^F,/ =F,/ z3 ^F,/ =F,/ z3 |
+B, B, B, B, ^C C C C |
+^F,/ =F,/ z3 ^F,/ =F,/ z3 |
+B, B, B, B, ^C C C C |
+^F2 =F2 ^D2 ^C2 |
+B,8 |
+% Bar 60 (3:31)
+^A,8 |
+z8 |
+^C C C ^G, C C C C |
+B, B, B, B, B, B, B, B, |
+^A, A, A, ^G, A, G, ^F, =F, |
+z8 |
+%%Q: 134
+^C C C ^G, |
+^C C C C |
+B, B, B, B, |
+B, B, B, B, |
+% Bar 70 (3:59)
+%%Q: 67
+^A, A, A, ^G, A, G, ^F, =F, |
+z8 |
+^C C C ^G, C C C C |
+B, B, B, B, B, B, B, B, |
+^A, A, A, ^G, A, G, ^F, =F, |
+z8 |
+^C C C ^G, C C C C |
+B, B, B, B, B, B, B, B, |
+^A, A, A, ^G, A, G, ^F, =F, |
+z8 |
+% Bar 80 (4:35)
+^C C C ^G, C C C C |
+B, B, B, B, B, B, B, B, |
+^A, A, A, ^G, A, G, ^F, =F, |
+z8 |
+^C C C ^G, C C C C |
+B, B, B, B, B, B, B, B, |
+^A, A, A, ^G, A, G, ^F, =F, |
+z8 |
+^C C C ^G, C C C C |
+B, B, B, B, B, B, B, B, |
+% Bar 90 (5:11)
+^A, A, A, ^G, A, G, ^F, =F, |
+z8 |
+^C C C ^G, C C C C |
+B, B, B, B, B, B, B, B, |
+^A, A, A, ^G, A, G, ^F, =F, |
+z3/2 |]

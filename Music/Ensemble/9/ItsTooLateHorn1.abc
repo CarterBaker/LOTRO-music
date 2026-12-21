@@ -1,0 +1,129 @@
+%abc-2.1
+%%song-title       It's Too Late
+%%song-duration    3:59
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 6
+T: It's Too Late (3:59) - Basic Horn
+%%part-name Basic Horn
+Z: Kaoss of Gladden
+M: 4/4
+Q: 100
+K: C maj
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:21)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:45)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:09)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:33)
+z8 |
+z4 z a3/4 z// +mf+ e// z3/4 +ff+ g- |
+g4 z +f+ f +mf+ e/ z/ +ff+ f- |
+f +f+ e d// z3/4 c- c- [c//d//-] d3/4 e// z3/4 e- |
+e- [d//-e//] d3/4 +mf+ c/ z/ +f+ d- d e- e3/4 z// c- |
+c A- A2- A3 z |
+c +mf+ d3/4 z// +f+ e f// z3/4 e- [e//f//-] f3/4 g/ z/ a- |
+a e +mf+ c/ z/ +f+ e- e c- c +mp+ A// z3/4 |
++f+ f +mf+ e/ z/ d +f+ c- c d +mf+ e// z3/4 +ff+ e- |
+e3 z +f+ a/ z/ g// z// +mp+ e// z// +f+ [d//^d//] +mf+ c// z// A/ z// +pp+ G// z// |
+% Bar 50 (1:57)
++f+ A4 A3/4 z// +mf+ B3/4 z3/4 +ff+ c3/2 |
+z// +f+ A3/4 z// +mp+ B/ z/ +ff+ e/ z/ +f+ d19/4 |
+z2 z/ +ff+ d// z/ +f+ e/ z// +ff+ ^f3/4 z/ f11/4- |
+^f2- f// z/ g5/4 z/ e z/ +f+ d/ +mp+ e3/4 +pppp+ c3/4 |
++ff+ c/ z/ d3/4 z3/4 e11/2 |
+z2 z/ +f+ A/ z// +mf+ B/ z/ +f+ d3/4 z/ B/ z/ +ff+ c3/4 +mf+ B/ z// |
+z// +f+ d3/4 z// B3/4 z// c3/4 B// z/ d3/4 z/ B- B// z +ff+ ^f3/4- |
+^f- f3/4 z/ e3/4 z/ d3/4 +mf+ c/ z/ B3/4 +f+ A +mf+ G3/4 A//- |
+A6 ^G- G3/4 z// |
+z8 |
+% Bar 60 (2:21)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:45)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (3:09)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++ff+ g4 z +f+ f +mf+ e/ z/ +ff+ f- |
+f +f+ e d// z3/4 c- c- [c//d//-] d3/4 e// z3/4 e- |
+e- [d//-e//] d3/4 +mf+ c/ z/ +f+ d- d e- e3/4 z// c- |
+c A- A2- A3 z |
+% Bar 90 (3:33)
+c +mf+ d3/4 z// +f+ e f// z3/4 e- [e//f//-] f3/4 g/ z/ a- |
+a e +mf+ c/ z/ +f+ e- e c- c +mp+ A// z3/4 |
++f+ f +mf+ e/ z/ d +f+ c- c d +mf+ e// z3/4 +ff+ e- |
+e3 z +f+ a/ z/ g// z// +mp+ e// z// +f+ [d//^d//] +mf+ c// z// A/ z// +pp+ G// z// |
+z8 |
+z4 +f+ A +mp+ c// z3/4 +f+ e +mp+ A// z3/4 |
+c2- c- c// z19/4 |
+z2 z/ +p+ A// z5/4 +mf+ A +p+ c// z3/4 +mf+ e3/4 z// +p+ A// z3/4 |
++mp+ [B-e-] [B3/4e3/4-] e// z [B//e//] z3/4 +mf+ [B-e-] [B3/4e3/4] z5/4 +mp+ [B//e//] z3/4 |
+%%Q: 89
++mf+ [B75/89e75/89] z25/89 [B25/89e25/89] z175/89
+	%%Q: 46
+	[B50/23-e50/23-] [B200/23e200/23] |
+% Bar 100 (3:59)
+%%Q: 99
+z800/99 |]
+

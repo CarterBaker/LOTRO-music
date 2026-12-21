@@ -1,0 +1,158 @@
+X: 3
+T: cotc (4:20) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+Z: k&r
+M: 4/4
+Q: 125
+K: C maj
+L: 1/8
+
+%%Q: 120
++ff+ z25/3 |
+z25/3 |
+z25/3 |
+z25/3 |
+z25/3 |
+z25/3 |
+z25/3 |
+z25/3 |
+z25/3 |
+% Bar 10 (0:18)
+z25/3 |
+z25/3 |
+z25/3 |
+z25/3 |
+z25/3 |
+z25/3 |
+z25/3 |
+z25/3 |
+z25/3 |
+z25/3 |
+% Bar 20 (0:38)
+z25/3 |
+z25/3 |
+z25/3 |
+z25/3 |
+z25/3 |
+%%Q: 110
+z100/11 |
+z100/11 |
+z100/11 |
+z100/11 |
+z100/11 |
+% Bar 30 (0:58)
+z100/11 |
+z100/11 |
+z100/11 |
+z100/11 |
+z100/11 |
+z100/11 |
+z100/11 |
+z100/11 |
+z100/11 |
+z100/11 |
+% Bar 40 (1:20)
+z75/11 A25/11- |
+A50/11 G50/11- |
+G25/11 A75/11 |
+F75/11 A25/11- |
+A50/11 G50/11- |
+G25/11 A75/11 |
+F75/11 D25/11- |
+D50/11 E50/11- |
+E25/11 D75/11 |
+C75/11 D25/11- |
+% Bar 50 (1:42)
+D50/11 E50/11- |
+E25/11 D75/11 |
+C75/11 +ffff+ A,25/11- |
+A,50/11 G,50/11- |
+G,25/11 A,75/11 |
+F,75/11 A,25/11- |
+A,50/11 G,50/11- |
+G,25/11 A,75/11 |
+G,75/11
+	%%Q: 125
+	A,2- |
+A,4 z4 |
+% Bar 60 (2:04)
+z8 |
+z8 |
+z6 z2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:23)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 A,2 E, z |
+E, z/ E,/ E,/ z/ E,/ z/ E,/ z/ G,/ z/ A, z |
+% Bar 80 (2:42)
+A, z/ A,/ A,/ z/ A,/ z/ A,2 E,/ z/ z |
+E, z/ E,/ E,/ z/ E,/ z/ E,/ z/ G,/ z/ A, z |
+A, z/ A,/ A,/ z/ A,/ z/ A,2 E, z |
+E, z/ E,/ E,/ z/ E,/ z/ E,/ z/ G,/ z/ A, z |
+A, z/ A,/ A,/ z/ A,/ z/ A,2 E,/ z/ z |
+E, z/ E,/ E,/ z/ E,/ z/ E,/ z/ G,/ z/ A, z |
+A, z/ A,/ A,/ z/ A,/ z/ A,2 D z |
+D z D z/ +ff+ D/ +ffff+ D B, A, z |
+A, z G,2 z2 D z |
+D z D z/ +ff+ D/ +ffff+ D B, A, z |
+% Bar 90 (3:01)
+A,3 z3 D z |
+D z D z/ D/ D B, A, z |
+A, z G,2 z2 D z |
+D z D z/ D/ D B, A, z |
+A,3 z3 E, z |
+E, z/ E,/ E,/ z/ E,/ z/ E,/ z/ G,/ z/ A, z |
+A, z/ A,/ A,/ z/ A,/ z/ A,2 E,/ z/ z |
+E, z/ E,/ E,/ z/ E,/ z/ E,/ z/ G,/ z/ A, z |
+A, z/ A,/ A,/ z/ A,/ z/ A,2 E, z |
+E, z/ E,/ E,/ z/ E,/ z/ E,/ z/ G,/ z/ A, z |
+% Bar 100 (3:20)
+A, z/ A,/ A,/ z/ A,/ z/ A,2 E,/ z/ z |
+E, z/ E,/ E,/ z/ E,/ z/ E,/ z/ G,/ z/ A, z |
+A, z/ A,/ A,/ z/ A,/ z/ A,2 D z |
+D z D z/ +ff+ D/ +ffff+ D B, A, z |
+A, z G,2 z2 D z |
+D z D z/ +ff+ D/ +ffff+ D B, A, z |
+A,3 z3 D z |
+D z D z/ D/ D B, A, z |
+A, z G,2 z2 D z |
+D z D z/ D/ D B, A, z |
+% Bar 110 (3:40)
+A,3 z3 E, z |
+E, z/ E,/ E,/ z/ E,/ z/ E,/ z/ G,/ z/ A, z |
+A, z/ A,/ A,/ z/ A,/ z/ A,2 E,/ z/ z |
+E, z/ E,/ E,/ z/ E,/ z/ E,/ z/ G,/ z/ A, z |
+A, z/ A,/ A,/ z/ A,/ z/ A,2 E, z |
+E, z/ E,/ E,/ z/ E,/ z/ E,/ z/ G,/ z/ A, z |
+A, z/ A,/ A,/ z/ A,/ z/ A,2 E,/ z/ z |
+E, z/ E,/ E,/ z/ E,/ z/ E,/ z/ G,/ z/ A, z |
+A, z/ A,/ A,/ z/ A,/ z/ A,2 D z |
+D z D z/ +fff+ D/ +ffff+ D B, A, z |
+% Bar 120 (3:59)
+A, z G,2 z2 D z |
+D z D z/ +fff+ D/ +ffff+ D B, A, z |
+A,3 z3 D z |
+D z D z/ D/ D B, A, z |
+A, z G,2 z2 D z |
+D z D z/ D/ D B, A, z |
+A,3 z3 E, z |
+E, z/ E,/ E,/ z/ E,/ z/ E,/ z/ G,/ z/ A, z |
+A, z/ A,/ A,/ z/ A,/ z/ A,2 E,/ z/ z |
+E, z/ E,/ E,/ z/ E,/ z/ E,/ z/ G,/ z/ E, ^F, |
+% Bar 130 (4:18)
+G, A, B, D E,/ z/ z3 |
+z8 |]

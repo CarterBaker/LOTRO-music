@@ -1,0 +1,111 @@
+X: 4
+T: Return to Innocence (4:11) - Basic Flute
+%%part-name Basic Flute
+%%made-for Basic Flute
+C: Enigma
+Z: Raymiond of Gladden
+M: 4/4
+Q: 86
+K: C maj
+L: 1/8
+
++ff+ z8 |
+D- D/3 C2/3 ^A,- A,/3 +f+ G,2/3 +ff+ F3 G3/4 z// |
+F2 G- G/3 +f+ D2/3 C2 G- G/3 D2/3 |
++mf+ C7/4 z// +mp+ G- G/3 D2/3 C2 +p+ G- G/3 D2/3 |
+C7/4 z// G- G/3 +pp+ D2/3 +ff+ D- D/3 C2/3 ^A,- A,/3 +f+ G,2/3 |
++ff+ F3 G3/4 z// F2 +f+ G- G/3 D2/3 |
+C2 +mf+ G- G/3 +f+ D2/3 +mf+ C7/4 z// +mp+ G- G/3 D2/3 |
+C2 +p+ G- G/3 D2/3 C7/4 z// G- G/3 D2/3 |
+z8 |
+% Bar 10 (0:25)
+z8 |
+z8 |
++f+ G,13/4 z3/4 +mp+ G,3 z |
+z15/2 +ff+ G,// z// |
+G,3/4 z// G,2 z/ +f+ G,// z// G,2/3 z/3 +mf+ G,9/4 z3/4 |
+z8 |
++f+ F, G,5/2 z/ +mp+ F, +mf+ G,9/4 z3/4 |
+z7 +f+ F,2/3 z/3 |
+F,3/4 z// F,7/4 z// F,2/3 z/3 F,3/4 z// F,7/4 z5/4 |
+z8 |
+% Bar 20 (0:53)
+z4 +mp+ D/ z/ ^D/ z/ F/ z/ +mf+ ^A,/ z/ |
+z8 |
+z4 +mp+ A,/ z/ ^A,/ z/ C/ z/ +mf+ F/ z/ |
+F/ z15/2 |
+z8 |
+z8 |
+z8 |
++ffff+ D- D/3 +fff+ C2/3 ^A,- A,/3 F,2/3 +ffff+ F3 +fff+ G |
++ffff+ F2 +fff+ G3/2 D/ +ffff+ C3 +fff+ D |
++ffff+ ^A, G,3/4 z// +fff+ F,3/4 z// F3/4 z// +ffff+ D3/4 z// D +fff+ C A, |
+% Bar 30 (1:20)
+D3/4 z// C F5/2 z/ +ffff+ F z D |
+F C D F7/4 z// D/ +fff+ C/ ^A,- A,2/3 z/3 |
+D +ffff+ F +fff+ D5/4 z// +ffff+ C/ +fff+ ^A,3/2 G,/ F,2- |
+F,7- F,2/3 z/3 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:48)
+z8 |
+z8 |
+z8 |
+D- D/3 C2/3 ^A,- A,/3 F,2/3 +ffff+ F3 +fff+ G |
+F2 +ffff+ G3/2 +fff+ D/ C3 D |
++ffff+ ^A, +fff+ G,3/4 z// F,3/4 z// +ffff+ F3/4 z// +fff+ D3/4 z// D C A, |
+D3/4 z// C F5/2 z/ +ffff+ F z D |
++fff+ F +ffff+ C D +fff+ F7/4 z// D/ +ffff+ C/ +fff+ ^A,- A,2/3 z/3 |
++ffff+ D F +fff+ D5/4 z// +ffff+ C/ ^A,3/2 +fff+ G,/ F,2- |
+F,7 z |
+% Bar 50 (2:16)
+z2 ^A,3/4 z// +ff+ C +fff+ D +ff+ G +fff+ F7/4 z// |
+z F D +ffff+ F7/4 z// +fff+ D F D |
+D/ C/ ^A, C F11/4 z// F +ff+ D |
+z8 |
+z +fff+ D3/4 z// F3/4 z// D3 +ff+ D/ +fff+ C/ +ff+ ^A,3/4 z// |
++fff+ F,27/4 z5/4 |
+z8 |
+z8 |
+z8 |
++ff+ ^A,8 |
+% Bar 60 (2:44)
+F,4 C2 ^A,2- |
+^A,4 D7/2 A,/- |
+^A,4 ^D3/2 +fff+ A,5/2- |
+^A,2 +ff+ D6 |
+F11/2 D5/2- |
+D8- |
+D2 ^D4 =D2 |
++ffff+ D- D/3 +fff+ C2/3 ^A,- A,/3 F,2/3 F3 G |
+F2 +ffff+ G3/2 +fff+ D/ C3 D |
+^A, +ffff+ G,3/4 z// F,3/4 z// +fff+ F3/4 z// +ffff+ D3/4 z// +fff+ D +ffff+ C +fff+ A, |
+% Bar 70 (3:12)
+D3/4 z// C +ffff+ F5/2 z/ F z +fff+ D |
+F5 z3 |
+z D ^A,3/4 z// G,2 F, F +ff+ D3/4 z// |
++fff+ D/ +ff+ C/ +fff+ ^A, C A, C F11/4 z// |
+z8 |
+z2 D3/4 z// F2 D F D3/4 z// |
+D/ C/ ^A, C A, C F2 D |
+z8 |
+z2 D3/4 z// F C3/4 z// D3/2 +ff+ C/ ^A,3/4 z// |
+z8 |
+% Bar 80 (3:40)
+z2 +fff+ ^A, G,3/4 z// G, F, D A, |
+D/ C/ ^A, C A, C F2 +ff+ D |
+z8 |
+z2 +fff+ D3/4 z// +ffff+ F2 +fff+ D F D3/4 z// |
+D/ C/ ^A, C A, C F2 D |
+z8 |
+z2 D3/4 z// F C3/4 z// D3/2 C/ ^A,3/4 z// |
+^A,/ G,/ +ff+ F,25/4 z3/4 |
+z8 |
+z8 |
+% Bar 90 (4:08)
+z8 |
+z8 |]

@@ -1,0 +1,114 @@
+X: 2
+T: Paradise (v2.2) (3:59) - Basic Harp
+%%part-name Basic Harp
+%%made-for Basic Harp
+C: Siyeon (Dreamcatcher)
+Z: Raymiond & Kaoss of Gladden
+M: 4/4
+Q: 94
+K: C maj
+L: 1/8
+
++ff+ z2 [E,2E2] G2 B2- |
+B7/4 z// [C2c2] e2 g2- |
+g7/4 z// [G,2G2] B2 d2- |
+d7/4 z// [D,2D2] ^F2 A2- |
+A7/4 z// [E,2E2] G2 B2- |
+B7/4 z// [C2c2] e2 g2- |
+g7/4 z// [G,2G2] B2 d2- |
+d7/4 z// [D,2D2] +f+ ^F2 A2 |
+d2 [E,2E2] [GB] E E2 |
+% Bar 10 (0:22)
+[G2B2] [C,2C2] [EG] C11/4 z// |
+[E2G2] [G,2G2] [Bd] G11/4 z// |
+[B2d2] [D,2D2] [^FA] D11/4 z// |
+[^F2A2] [E,2E2] [GB] E E2 |
+[G2B2] [C,2C2] [EG] C11/4 z// |
+[E2G2] [G,2G2] [Bd] G11/4 z// |
+[B2d2] [D,2D2] [^FA] D11/4 z// |
+[^F2A2] +ff+ [E,2E2] [GB] E11/4 z// |
+[G2B2] [C,2C2] [EG] C11/4 z// |
+[E2G2] [G,2G2] [Bd] G11/4 z// |
+% Bar 20 (0:48)
+[B2d2] [D,2D2] [^FA] D11/4 z// |
+[^F2A2] [E,2E2] G2 B2- |
+B7/4 z// [C2c2] e2 g2- |
+g7/4 z// [G,2G2] B2 d2- |
+d7/4 z// [D2d2] ^f2 z2 |
+z2 [E,2E2] [GB] E2 E |
+[G2B2] [C2c2] [eg] c2 c |
+[e2g2] [G,2G2] [Bd] G2 G |
+[B2d2] [D2d2] [^fa] d2 d |
+[^f2a2] [E,2E2] [GB] E2 E |
+% Bar 30 (1:14)
+[G2B2] [C2c2] [eg] c2 c |
+[e2g2] [G,2G2] [Bd] G2 G |
+[B2d2] [D2d2] [^fa] d2 d |
+[^f2a2] [E,2E2] [GB] E2 E |
+[G2B2] [C2c2] [eg] c2 c |
+[e2g2] [G,2G2] [Bd] G2 G |
+[B2d2] [D2d2] [^fa] d2 d |
+[^f2a2] [E,2E2] [GB] E2 E |
+[G2B2] [C2c2] [eg] c2 c |
+[e2g2] [G,2G2] [Bd] G2 G |
+% Bar 40 (1:39)
+[B2d2] [D2d2] [^fa] d11/4 z// |
+z2 [E,2E2] G2 B2- |
+B7/4 z// [C,2C2] [EG] C11/4 z// |
+[E2G2] [G,2G2] [Bd] G11/4 z// |
+[B2d2] [D,2D2] [^FA] D11/4 z// |
+[^F2A2] [E,2E2] [GB] E11/4 z// |
+[G2B2] [C2c2] [eg] c11/4 z// |
+[e2g2] [G,2G2] [Bd] G11/4 z// |
+[B2d2] [D2d2] [^fa] d11/4 z// |
+[^f2a2] [E,2E2] [GB] E11/4 z// |
+% Bar 50 (2:05)
+[G2B2] [C2c2] [eg] c11/4 z// |
+[e2g2] [G,2G2] [Bd] G11/4 z// |
+[B2d2] [D2d2] [^fa] d11/4 z// |
+[^f2a2] [E,2E2] G2 B2- |
+B7/4 z// [C2c2] e2 g2- |
+g7/4 z// [G,2G2] B2 d2- |
+d7/4 z// [D2d2] ^f2 z2 |
+z2 [E,2E2] [GB] E2 E |
+[G2B2] [C2c2] [eg] c2 c |
+[e2g2] [G,2G2] [Bd] G2 G |
+% Bar 60 (2:30)
+[B2d2] [D2d2] [^fa] d2 d |
+[^f2a2] [E,2E2] [GB] E2 E |
+[G2B2] [C2c2] [eg] c2 c |
+[e2g2] [G,2G2] [Bd] G2 G |
+[B2d2] [D2d2] [^fa] d2 d |
+[^f2a2] E2 [GB] E11/4 z// |
+[G2B2] E2 [A^c] E11/4 z// |
+[A2^c2] C2 [EG] C11/4 z// |
+[E2G2] E2 [GB] E11/4 z// |
+[G2B2] [C2c2] G c e2- |
+% Bar 70 (2:56)
+e7/4 z// [D2d2] A d ^f2- |
+^f7/4 z// [E2e2] B e g2- |
+g7/4 z// [E2e2] B e g2- |
+g7/4 z// [E6-B6-] |
+[E-B-] [E2/3B2/3] z/3 [C6-G6-] |
+[C-G-] [C2/3G2/3] z/3 [G6-d6-] |
+[G-d-] [G2/3d2/3] z/3 [D2d2] A2 d2- |
+d7/4 z25/4 |
+z2 +fff+ [E,2E2] [GB] E2 E |
+[G2B2] [C2c2] [eg] c2 c |
+% Bar 80 (3:21)
+[e2g2] [G,2G2] [Bd] G2 G |
+[B2d2] [D2d2] [^fa] d2 d |
+[^f2a2] [E,2E2] [GB] E2 E |
+[G2B2] [C2c2] [eg] c2 c |
+[e2g2] [G,2G2] [Bd] G2 G |
+[B2d2] [D2d2] [^fa] d2 d |
+[^f2a2] [E,2E2] [GB] E2 E |
+[G2B2] [C2c2] [eg] c2 c |
+[e2g2] [G,2G2] [Bd] G2 G |
+[B2d2] [D2d2] [^fa] d2 d |
+% Bar 90 (3:47)
+[^f2a2] [E,2E2] [GB] E2 E |
+[G2B2] [C2c2] [eg] c2 c |
+[e2g2] [G,2G2] [Bd] G2 G |
+[B2d2] [D2d2] [^fa] d2 d |
+[^f2a2] +ff+ [E,5-B,5-E5-] [E,2/3B,2/3E2/3] z/3 |]

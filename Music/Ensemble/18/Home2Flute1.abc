@@ -1,0 +1,240 @@
+X: 51
+T: Home_Multi11.abc [Flute 1] (3:58)
+%%part-name Flute 1
+C: Phillip Phillips
+Z: Arranged by Fin
+M: 2/4
+Q: 105
+K: C maj
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+C4 +fff+ C4- |
+% Bar 10 (0:10)
+C8- |
+C4 z2 +ff+ C2 |
++fff+ C3 A,3 +ff+ G,2 |
++fff+ G,8- |
+G,8 |
+z8 |
+z4 G,2 +ff+ G,2 |
+C4 C4- |
+C8- |
+C4 z2 +fff+ C2 |
+% Bar 20 (0:21)
+C2 A, A,3 +ff+ G,2 |
+G,8- |
+G,8 |
+z8 |
+z2 G,2 A,2 B,2 |
++fff+ C8- |
+C8- |
+C4 z2 +ff+ C2 |
+C3 A,3 G,2 |
+G,8 |
+% Bar 30 (0:33)
+z8 |
+z8 |
+z6 +fff+ G,2 |
++ff+ C4 B,4 |
++fff+ A,4 G,2 +ff+ A,2- |
+A,8- |
+A,8 |
+z2 +f+ D, +ff+ D, D,2 E,2 |
++fff+ F,4 +ff+ E,4 |
+D,4 D,4 |
+% Bar 40 (0:44)
+C,8 |
+z8 |
+z8 |
+z8 |
+E +fff+ E +ff+ E2- E4- |
+E8 |
+F8 |
+F F F3 +fff+ F3 |
++ff+ E8 |
+z8 |
+% Bar 50 (0:56)
+z8 |
+z8 |
+E2- E/ E3 E5/2 |
++fff+ E2- E/ +ff+ D3 +fff+ E5/2 |
+F2- F/ F3 +ff+ F5/2 |
++fff+ F2- F/ +ff+ F3 +fff+ E5/2 |
++ff+ E8 |
+z8 |
+z8 |
+z6 +fff+ A,2 |
+% Bar 60 (1:07)
+E2- E/ +ff+ E3 +fff+ E5/2 |
++ff+ E2- E/ D3 C5/2 |
+C8 |
+z2 z/ C3 +fff+ D5/2 |
++ff+ E2- E/ E3 E5/2 |
++fff+ D2- D/ D3 D5/2 |
++ff+ D8 |
+z6 G,2 |
++fff+ C4 B,4 |
+A,4 +ff+ G,2 A,2- |
+% Bar 70 (1:18)
+A,8- |
+A,8 |
+z2 D, D, +fff+ D,2 +ff+ E,2 |
+F,4 E,4 |
++fff+ D,4 +ff+ D,4 |
+C,8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (1:30)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (1:41)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 100 (1:53)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 110 (2:04)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 120 (2:16)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+E E +fff+ E2- E4- |
+E8 |
++ff+ F8 |
+% Bar 130 (2:27)
+F F +fff+ F3 +ff+ F3 |
+E8 |
+z8 |
+z8 |
+z8 |
+E2- E/ E3 +fff+ E5/2 |
+E2- E/ D3 E5/2 |
++ff+ F2- F/ F3 F5/2 |
++fff+ F2- F/ F3 +ff+ E5/2 |
++fff+ E8 |
+% Bar 140 (2:38)
+z8 |
+z8 |
+z6 A,2 |
++ff+ E2- E/ E3 +fff+ E5/2 |
++ff+ E2- E/ D3 +fff+ C5/2 |
+C8 |
+z2 z/ C3 +ff+ D5/2 |
+E2- E/ E3 E5/2 |
++fff+ D2- D/ +ff+ D3 D5/2 |
+D8 |
+% Bar 150 (2:50)
+z6 G,2 |
++fff+ C4 B,4 |
+A,4 G,2 +ff+ A,2- |
+A,8- |
+A,8 |
+z2 +f+ D, +ff+ D, D,2 E,2 |
+F,4 E,4 |
+D,4 D,4 |
+C,8 |
+z8 |
+% Bar 160 (3:01)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 170 (3:13)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 180 (3:24)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 190 (3:36)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 200 (3:47)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 210 (3:58)
+z8 |]

@@ -1,0 +1,102 @@
+X: 31
+T: Whiskey In The Jar (Theorbo)
+C: Traditional Irish song
+Z: Kiralynn of Landroval
+L: 1/4
+Q: 120
+K: C
++mp+
+^G,5/4 ^D,5/4 ^G,5/4 ^D,9/8 z/8 ^G,9/8 ^D,5/4 ^G,5/4 ^D,5/4 ^G,5/4
+^D,5/4 ^G,5/4 ^D,5/8 ^G,5/8 F,5/4 C,9/8 z/8 F,9/8 C,5/8 F,5/8 ^C,5/4
+^G,5/4 ^C,5/4 ^G,5/8 ^C,5/8 ^G,5/4 F,5/4 ^G,5/4 F,9/8 z/8 ^G,9/8
+^D,5/4 ^G,5/4 ^D,5/8 ^G,5/8 F,5/4 =C,5/4 F,5/4 C,5/8 F,5/8 ^C,9/8 z/8
+^G,9/8 ^C,5/4 ^G,5/4 ^G,5/4 F,5/4 ^G,5/4 F,5/8 ^G,5/8 ^D,5/4 ^A,5/4
+^D,9/8 z/8 F,/2 z/8 =G,/2 ^G,5/4 ^D,5/4 ^G,5/4 ^A,5/8 =C,5/8 ^C,5/4
+^G,5/4 ^C,5/4 ^G,5/4 ^G,9/8 z/8 ^D,9/8 ^G,5/4 ^D,5/4 ^G,5/8 ^D,5/8
+F,5/8 =G,5/8 ^G,5/4 ^D,5/4 ^G,5/4 ^D,5/8 ^G,5/8 F,5/4 =C,9/8 z/8
+F,9/8 C,5/8 F,5/8 ^C,5/4 ^G,5/4 ^C,5/4 ^G,5/8 ^C,5/8 ^G,5/4 F,5/4
+^G,9/8 z/8 F,9/8 ^G,5/4 ^D,5/4 ^G,5/4 ^D,5/8 ^G,5/8 F,5/4 =C,5/4
+F,5/4 C,5/8 F,5/8 ^C,9/8 z/8 ^G,9/8 ^C,5/4 ^G,5/4 ^G,5/4 F,5/4 ^G,5/4
+F,5/8 ^G,5/8 ^D,5/4 ^A,5/4 ^D,9/8 z/8 F,/2 =G,5/8 ^G,5/4 ^D,5/4
+^G,5/4 ^A,5/8 =C,5/8 ^C,5/4 ^G,5/4 ^C,5/4 ^G,9/8 z/8 ^G,9/8 ^D,5/4
+^G,5/4 ^D,5/4 ^G,5/8 ^D,5/8 F,5/8 =G,5/8 ^G,5/4 ^D,5/4 ^G,5/4 ^D,5/8
+^G,/2 z/8 F,9/8 =C,5/4 F,5/4 C,5/8 F,5/8 ^C,5/4 ^G,5/4 ^C,5/4 ^G,5/8
+^C,5/8 ^G,5/4 F,9/8 z/8 ^G,9/8 F,5/4 ^G,5/4 ^D,5/4 ^G,5/4 ^D,5/8
+^G,5/8 F,5/4 =C,5/4 F,9/8 z/8 C,/2 z/8 F,/2 ^C,5/4 ^G,5/4 ^C,5/4
+^G,5/4 ^G,5/4 F,5/4 ^G,5/4 F,5/8 ^G,5/8 ^D,9/8 z/8 ^A,9/8 ^D,5/4
+F,5/8 =G,5/8 ^G,5/4 ^D,5/4 ^G,5/4 ^A,5/8 =C,5/8 ^C,5/4 ^G,5/4 ^C,9/8
+z/8 ^G,9/8 ^G,5/4 ^D,5/4 ^G,5/4 ^D,5/4 ^G,5/8 ^D,5/8 F,5/8 =G,5/8
+^G,5/4 ^D,5/4 ^G,9/8 z/8 ^D,/2 ^G,5/8 F,5/4 =C,5/4 F,5/4 C,5/8 F,5/8
+^C,5/4 ^G,5/4 ^C,5/4 ^G,5/8 ^C,/2 z/8 ^G,9/8 F,5/4 ^G,5/4 F,5/4
+^G,5/4 ^D,5/4 ^G,5/4 ^D,5/8 ^G,5/8 F,5/4 =C,9/8 z/8 F,9/8 C,5/8 F,5/8
+^C,5/4 ^G,5/4 ^C,5/4 ^G,5/4 ^G,5/4 F,5/4 ^G,5/4 F,/2 z/8 ^G,/2 z/8
+^D,9/8 ^A,5/4 ^D,5/4 F,5/8 =G,5/8 ^G,5/4 ^D,5/4 ^G,5/4 ^A,5/8 =C,5/8
+^C,9/8 z/8 ^G,9/8 ^C,5/4 ^G,5/4 ^G,5/4 ^D,5/4 ^G,5/4 ^D,5/4 ^G,5/8
+^D,5/8 F,5/8 =G,5/8 ^G,9/8 z/8 ^D,9/8 ^G,5/4 ^D,5/8 ^G,5/8 F,5/4
+=C,5/4 F,5/4 C,5/8 F,5/8 ^C,5/4 ^G,5/4 ^C,9/8 z/8 ^G,/2 ^C,5/8 ^G,5/4
+F,5/4 ^G,5/4 F,5/4 ^G,5/4 ^D,5/4 ^G,5/4 ^D,5/8 ^G,/2 z/8 F,9/8 =C,5/4
+F,5/4 C,5/8 F,5/8 ^C,5/4 ^G,5/4 ^C,5/4 ^G,5/4 ^G,5/4 F,9/8 z/8 ^G,9/8
+F,5/8 ^G,5/8 ^D,5/4 ^A,5/4 ^D,5/4 F,5/8 =G,5/8 ^G,5/4 ^D,5/4 ^G,5/4
+^A,/2 z/8 =C,/2 z/8 ^C,9/8 ^G,5/4 ^C,5/4 ^G,5/4 ^G,5/4 ^D,5/4 ^G,5/4
+^D,5/4 ^G,9/8 z/8 F,/2 z/8 ^G,/2 z/8 ^D,9/8 ^A,5/4 ^D,5/4 F,5/8
+=G,5/8 ^G,5/4 ^D,5/4 ^G,5/4 ^A,5/8 =C,5/8 ^C,9/8 z/8 ^G,9/8 ^C,5/4
+^G,5/4 ^G,5/4 ^D,5/4 ^G,5/4 ^D,5/4 ^G,5/4 ^D,9/8 z/8 ^G,9/8 ^D,5/4
+^G,15/4 
+
+
+
+% As I was going over the far famed Kerry Mountains
+% I met with Captain Farrell and his money he was counting
+% I first produced me pistol and then produced me rapier
+% Said: "Stand and deliver" for he was a bold deceiver
+
+% Musha ring dumma do dumma daa
+
+% Wack fol the daddy-ol, wack fol the daddy-ol, there's whisky in the jar
+
+% I counted out his money and it made a pretty penny
+% I put it in me pocket and brought it home to Jenny
+% She sighed and she swore that she never would deceive me
+% But the devil take the woman for they never can be easy 
+
+% Musha ring dumma do dumma daa
+
+% Wack fol the daddy-ol, wack fol the daddy-ol, there's whisky in the jar
+
+% I went up to me chamber all for to take a slumber
+% I dreamt of gold and jewels and for sure it was no wonder
+% But Jenny drew me charges and she filled them up with water
+% And sent for Captain Farrell to ready for the slaughter 
+
+% Musha ring dumma do dumma daa
+
+% Wack fol the daddy-ol, wack fol the daddy-ol, there's whisky in the jar
+
+% 'Twas early in the morning just before I rose to travel
+% Up comes a band of footman and likewise Captain Farrell
+% I first produced me pistol for she stolen away me rapier
+% I couldn't shoot for water so a prisoner I was taken
+
+% Musha ring dumma do dumma daa
+
+% Wack fol the daddy-ol, wack fol the daddy-ol, there's whisky in the jar
+
+% If anyone can aid tis my brother in the army
+% If I could find his station in Cork or in Killarney
+% And if he'd come with me we'll go roamin' in Killkenny
+% And I'm sure he treat me better than me own a'sportin Jenny
+
+% Musha ring dumma do dumma daa
+
+% Wack fol the daddy-ol, wack fol the daddy-ol, there's whisky in the jar
+
+% Musha ring dumma do dumma daa
+
+% Wack fol the daddy-ol, wack fol the daddy-ol, there's whisky in the jar
+
+
+
+% NOTE: "Musha ring dumma do dumma daa" may be a linguistically corrupted version of Irish "M'uishe rinne me/ don amada/n",
+%    literally "I made my whiskey for the fool", translates to "The whiskey made a fool of me."
+%    "Wack fol the daddy-ol" may be "Uacht failte ta/ diobh", literally "It is a testament of welcome for them", translates roughly to
+%   "They wouldn't have taken me if I was sober."

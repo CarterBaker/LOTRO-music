@@ -1,0 +1,43 @@
+X:2
+T:The Fading - Lute
+C:Composer:Alana Cook
+N:Remarks:
+Q:200
+M:6/8
+L:1/8
+K:C
++p+
+%Intro
+| [A,c] A e A  [A,c] A | [A,d] A f A [A,d] A | [A,c] A e A  [A,c] A | [A,d] A f A [A,d] A |
+%Verse
+| [A,c] A e A  [A,c] A | [A,d] A f A [A,d] A | [A,c] A e A  [A,c] A | [A,c] A e A  [A,c] A |
+| [G,B] G g G [G,B] G | [E,B] G e G [E,B] G | [F,c] A F [Af] c A | [G,B] G [A,c] G [B,d] G |
+| [A,c] A e A  [A,c] A | [A,d] A f A [A,d] A | [A,c] A e A  [A,c] A | [A,c] A e A  [A,c] A |
+| [F,c] A F [Af] c A | [E,B] G e G [E,B] G | [A,c] A e A  [A,c] A | [A,c] A e A  [A,c] A |
+| [A,c] A e A  [A,c] A | [A,d] A f A [A,d] A | [A,c] A e A  [A,c] A | [A,c] A e A  [A,c] A |
+| [G,B] G g G [G,B] G | [E,B] G e G [E,B] G | [F,c] A F [Af] c A | [G,B] G [A,c] G [B,d] G |
+| [A,c] A e A  [A,c] A | [A,d] A f A [A,d] A | [A,c] A e A  [A,c] A | [A,c] A e A  [A,c] A |
+| [F,c] A F [Af] c A | [G,B] G g G [G,B] G |[A,A] B ^c e [A,^c] A | [A,^c] A [B,d] G [^Ce] G |
+%Dm Break
+| [Dd] A f D [Ad] A | [_B,d] _B f _B, [Fd] _B | [A,c] A e A  [A,c] A | [F,c] A F [Af] c A |
+| [G,B] G g G [G,B] G | [E,B] G e G [E,B] G | [A,A] B ^c e [A,^c] A | [A,^c] A [B,d] G [^Ce] G |
+| [Dd] A f D [Ad] A | [_B,d] _B f _B, [Fd] _B | [A,c] A e A  [A,c] A | [F,c] A F [Af] c A |
+| [_B,d] _B f _B, [Fd] _B | E, B, ^G E B ^G | [B6e6] |
+| [A,c] A e A  [A,c] A | [A,d] A f A [A,d] A | [A,c] A e A  [A,c] A | [A,d] A f A [A,d] A |
+%Verse
+| [A,c] A e A  [A,c] A | [A,d] A f A [A,d] A | [A,c] A e A  [A,c] A | [A,c] A e A  [A,c] A |
+| [G,B] G g G [G,B] G | [E,B] G e G [E,B] G | [F,c] A F [Af] c A | [G,B] G [A,c] G [B,d] G |
+| [A,c] A e A  [A,c] A | [A,d] A f A [A,d] A | [A,c] A e A  [A,c] A | [A,c] A e A  [A,c] A |
+| [F,c] A F [Af] c A | [E,B] G e G [E,B] G | [A,c] A e A  [A,c] A | [A,c] A e A  [A,c] A |
+| [A,c] A e A  [A,c] A | [A,d] A f A [A,d] A | [A,c] A e A  [A,c] A | [A,c] A e A  [A,c] A |
+| [G,B] G g G [G,B] G | [E,B] G e G [E,B] G | [F,c] A F [Af] c A | [G,B] G [A,c] G [B,d] G |
+| [A,c] A e A  [A,c] A | [A,d] A f A [A,d] A | [A,c] A e A  [A,c] A | [A,c] A e A  [A,c] A |
+| [F,c] A F [Af] c A | [G,B] G g G [G,B] G |[A,A] B ^c e [A,^c] A | [A,^c] A [B,d] G [^Ce] G |
+%Dm Break
+| [Dd] A f D [Ad] A | [_B,d] _B f _B, [Fd] _B | [A,c] A e A  [A,c] A | [F,c] A F [Af] c A |
+| [G,B] G g G [G,B] G | [E,B] G e G [E,B] G | [A,A] B ^c e [A,^c] A | [A,^c] A [B,d] G [^Ce] G |
+| [Dd] A f D [Ad] A | [_B,d] _B f _B, [Fd] _B | [A,c] A e A  [A,c] A | [F,c] A F [Af] c A |
+| [_B,d] _B f _B, [Fd] _B | E, B, ^G E B ^G | [B6e6] |
+| [A,c] A e A  [A,c] A | [A,d] A f A [A,d] A | [A,c] A e A  [A,c] A | [A,d] A f A [A,d] A |
+| [A,c] A e A  [A,c] A | (2[A,d]A (2fA | [A,2d2] A2 | (2A,E (2^cA (2e^c | A,/4 E/4 A/4 ^c/4 a3 |
+%End of file

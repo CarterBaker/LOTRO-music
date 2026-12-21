@@ -1,0 +1,65 @@
+X: 21
+T: Teleri [harp 1] (2:45)
+C: The Lonely Mountain Band
+Z: Astleigh
+L: 1/8
+Q: 170
+K: Ddorian
+| D, A, D F A z | F, C F A c z | A, E A c e z | G, D G B d z |
+| D, A, D F A z | F, C F A c z | A, E A c e z | G,/D/G/B/d/ z3 z/ |
+
+| D, z A, D F A | F, z C F A c | A, z E A c e | G, z D G B d |
+| D, z A, D F A | F, z C F A c | A, z E A c e | G,/D/G/B/d/ z3 z/ |
+
+| D2 A4 | A,2 E4 | C2 G4 | G,2 D4 |
+| D2 A4 | A,2 E4 | C2 G4 | G,2 z4 |
+| D2 A4 | A,2 E4 | C2 G4 | G,2 D4 |
+| D2 A4 | A,2 E4 | C2 G4 | G,2 z4 |
+
+| A,/E/ z5 | A,/E/ z5 | G,/D/ z5 | D,/A,/ z5 |
+| A,/E/ z5 | A,/E/ z5 | G,/D/ z5 | A,/D/ z5 |
+| A,/E/ z5 | A,/E/ z5 | G,/D/ z5 | D,/A,/ z5 |
+| A,/E/ z5 | A,/E/ z5 | G,/D/ z5 | A,/D/ z5 |
+
+| D, z A, D F A | F, z C F A c | A, z E A c e | G, z D G B d |
+| D, z A, D F A | F, z C F A c | A, z E A c e | G,/D/G/B/d/ z3 z/ |
+
+| D,2 A,4 | F,2 C4 | C,2 G,4 | G,2 D4 |
+| D,2 A,4 | F,2 C4 | C,2 G,4 | G,2 D4 |
+| D,2 A,4 | F,2 C4 | C,2 G,4 | G,2 D4 |
+| D,2 A,4 | F,2 C4 | C,2 G,4 | G,2 D4 |
+
+| D,2 A,4 | F,2 C4 | C,2 G,4 | G,2 D4 |
+| D,2 A,4 | F,2 C4 | C,2 G,4 | G,2 D4 |
+| D,2 A,4 | F,2 C4 | C,2 G,4 | G,2 D4 |
+| D,2 A,4 | F,2 C4 | C,2 G,4 | G,2 D4 |
+
+| D,2 A,4 | F,2 C4 | C,2 G,4 | G,2 D4 |
+| D,2 A,4 | F,2 C4 | C,2 G,4 | G,2 D4 |
+| D,2 A,4 | F,2 C4 | C,2 G,4 | G,2 D4 |
+| D,2 A,4 | F,2 C4 | C,2 G,4 | D,2 A,4 |
+
+| D,2 A,4 |
+
+| D, A, D F A z | F, C F A c z | A, E A c e z | G, D G B d z |
+| D, A, D F A z | F, C F A c z | A, E A c e z | G,/D/G/B/d/ z3 z/ |
+
+| D, z A, D F A | F, z C F A c | A, z E A c e | G, z D G B d |
+| D, z A, D F A | F, z C F A c | A, z E A c e | G,/D/G/B/d/ z3 z/ |
+
+%    D  D
+| z4 D,/A,/ z3 D,/A,/ z9
+% D  D           C           D
+| D,/A,/ z3 D,/A,/ z9 C,/G,/ z8 D,/A,/ z9
+% D  D
+| D,/A,/ z4 D,/A,/ z9
+% D                    C                             D
+| D,/A,/ z16 C,/G,/ z29 D,/A,/ z11
+%    F
+| z4 F,/C/ z21
+% A
+| A,/E/ z18
+% G
+| G,/D,/ z18 z/
++ppp+
+| D,2 A,2 D2 G2 A2 c3 d4

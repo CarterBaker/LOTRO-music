@@ -1,0 +1,290 @@
+X: 2
+T: BringmichnachHaus_Multi11 [Drums 2] (3:23)
+%%part-name Drums 2
+C: Faun
+Z: Arranged by Finarphin
+M: 3/4
+Q: 180
+K: C maj
+
+%%Q: 179
++ff+ z1080/179 |
+z1080/179 |
+z360/179
+	%%Q: 180
+	z2 z2 |
+%%Q: 181
+z1080/181 |
+[C,180/181C180/181] z180/181
+	%%Q: 180
+	z2 z2 |
++f+ [C,C] z3 +mp+ G, z |
++f+ [C,G,C] z5 |
+[C,C] z3 [C,C] z |
+[C,C] z5 |
+% Bar 10 (0:09)
+[C,C] z3 +mp+ C z |
++f+ [C,C] z5 |
+[C,C] z5 |
+[C,C] z5 |
+[C,C] z5 |
+[C,C] z5 |
+[C,C] z3 [C,G,] z |
+[C,C] z5 |
++ff+ [C,C] z3 +mf+ C, z |
++f+ C, z3 +mf+ C, z |
+% Bar 20 (0:19)
++f+ G, z3 G, z |
+[C,C] z5 |
+z6 |
++ff+ [C,C] z5 |
+z6 |
++p+ C,3 z3 |
++f+ [C4c4] [C,C] z |
++ff+ [C,C] z5 |
+z6 |
++mp+ C,3 z3 |
+% Bar 30 (0:29)
++f+ [C4c4] z2 |
++ff+ [C,C] z5 |
+z6 |
+z6 |
++f+ [C4c4] [C,C] z |
++ff+ [C,C] z5 |
+z6 |
++f+ [C,/C/] z11/2 |
+[C,6G,6C6] |
++ff+ [C,C] z3 +f+ E z |
+% Bar 40 (0:39)
+E z3 +mp+ G, z |
++f+ [C,C] z3 +mf+ C, z |
++ff+ [C,CGc] z3 [C,C] z |
++f+ [C,C] z3 E z |
+E z3 [G,C] z |
++ff+ [C,C] z3 +mf+ C, z |
++ff+ [C,CGc] z5 |
++f+ [C,C] z3 E z |
+E z3 +mp+ [G,C] z |
++ff+ [C,C] z3 +mf+ C, z |
+% Bar 50 (0:49)
++ff+ [C,CGc] z3 [C,C] z |
+[C,C] z5 |
++f+ E z3 [C,G,C] z |
++ff+ [C,C] z5 |
+[C,CGc] z5 |
++f+ [C,C] z3 +p+ [G,C] z |
++ff+ [C,G,C] z3 +f+ [C,C] z |
+[C,C] z +mf+ C z +ff+ [C,C] z |
+[C,G,C] z3 +mp+ G, z |
++f+ [C,C] z3 +mf+ C z |
+% Bar 60 (0:59)
++ff+ [C,G,C] z3 +f+ [C,C] z |
++ff+ [C,C] z +p+ C z +ff+ [C,C] z |
+[C,G,C] z3 +mf+ G, z |
++f+ [C,C] z3 +mp+ C z |
++ff+ [C,G,C] z3 [C,C] z |
++f+ [C,C] z +mp+ C z +ff+ [C,C] z |
+[C,G,C] z3 +mp+ G, z |
++f+ [C,C] z3 +p+ C z |
++ff+ [C,G,C] z3 +f+ [C,C] z |
++ff+ [C,C] z3 [C,C] z |
+% Bar 70 (1:09)
++f+ [C,G,C] z3 +mp+ G, z |
++ff+ [C,C] z5 |
+[C,G,C] z3 [C,C] z |
+[C,C] z +mp+ G, z +ff+ [C,C] z |
++f+ [C,G,C] z3 +mf+ G, z |
++f+ [C,C] z5 |
+[C,G,C] z3 [C,C] z |
++ff+ [C,C] z3 +f+ [C,C] z |
+[C,G,C] z3 +mp+ G, z |
++ff+ [C,C] z3 +p+ C z |
+% Bar 80 (1:19)
++f+ [C,G,C] z3 [C,C] z |
+[C,C] z +pp+ C z +ff+ [C,C] z |
++f+ [C,G,C] z3 +pp+ G, z |
++ff+ [C,C] z3 +mp+ C z |
++f+ [C,C] z +p+ C z G, z |
++ff+ [C,C] z3 [C,C] z |
+[C,G,C] z5 |
+[C,C] z5 |
+z6 |
++p+ C,3 z3 |
+% Bar 90 (1:29)
++f+ [C4c4] [C,C] z |
++ff+ [C,C] z5 |
+z6 |
++mf+ [C,-C] C,2 z3 |
++f+ [C4c4] z2 |
++ff+ [C,C] z5 |
+z6 |
++p+ C,3 z3 |
++f+ [C4c4] [C,C] z |
++ff+ [C,C] z5 |
+% Bar 100 (1:39)
+z6 |
++f+ [C,/C/] z11/2 |
+[C,6G,6C6] |
++ff+ [C,C] z3 +f+ E z |
+E z3 +mp+ G, z |
++f+ [C,C] z3 +mf+ C, z |
++ff+ [C,CGc] z3 [C,C] z |
++f+ [C,C] z3 E z |
+E z3 [G,C] z |
++ff+ [C,C] z3 +mf+ C, z |
+% Bar 110 (1:49)
++ff+ [C,CGc] z5 |
++f+ [C,C] z3 E z |
+E z3 +mp+ [G,C] z |
++ff+ [C,C] z3 +mf+ C, z |
++ff+ [C,CGc] z3 [C,C] z |
+[C,C] z5 |
++f+ E z3 [C,G,C] z |
++ff+ [C,C] z5 |
+[C,CGc] z5 |
++f+ [C,C] z3 +p+ [G,C] z |
+% Bar 120 (1:59)
++ff+ [C,G,C] z3 +f+ [C,C] z |
+[C,C] z +mf+ C z +ff+ [C,C] z |
+[C,G,C] z3 +mp+ G, z |
++f+ [C,C] z3 +mf+ C z |
++ff+ [C,G,C] z3 +f+ [C,C] z |
++ff+ [C,C] z +p+ C z +ff+ [C,C] z |
+[C,G,C] z3 +mf+ G, z |
++f+ [C,C] z3 +mp+ C z |
++ff+ [C,G,C] z3 [C,C] z |
++f+ [C,C] z +mp+ C z +ff+ [C,C] z |
+% Bar 130 (2:09)
+[C,G,C] z3 +mp+ G, z |
++f+ [C,C] z3 +p+ C z |
++ff+ [C,G,C] z3 +f+ [C,C] z |
++ff+ [C,C] z3 [C,C] z |
++f+ [C,G,C] z3 +mp+ G, z |
++ff+ [C,C] z5 |
+[C,G,C] z3 [C,C] z |
+[C,C] z +mp+ G, z +ff+ [C,C] z |
++f+ [C,G,C] z3 +mf+ G, z |
++f+ [C,C] z5 |
+% Bar 140 (2:19)
+[C,G,C] z3 [C,C] z |
++ff+ [C,C] z3 +f+ [C,C] z |
+[C,G,C] z3 +mp+ G, z |
++ff+ [C,C] z3 +p+ C z |
++f+ [C,G,C] z3 [C,C] z |
+[C,C] z +pp+ C z +ff+ [C,C] z |
++f+ [C,G,C] z3 +pp+ G, z |
++ff+ [C,C] z3 +mp+ C z |
++f+ [C,C] z +p+ C z +mf+ [G,C] z |
++ff+ [C,C] z5 |
+% Bar 150 (2:29)
++f+ [C,C] z3 +mp+ G, z |
++f+ [C,G,C] z5 |
+[C,C] z3 [C,C] z |
+[C,C] z5 |
+[C,C] z3 +mp+ C z |
++f+ [C,C] z5 |
+[C,C] z5 |
+[C,C] z5 |
+[C,C] z5 |
+[C,C] z5 |
+% Bar 160 (2:39)
+[C,C] z3 [C,G,] z |
+[C,C] z5 |
+z6 |
+[C,C] z3 +p+ [G,C] z |
++ff+ [C,G,C] z3 +f+ [C,C] z |
+[C,C] z +mf+ C z +ff+ [C,C] z |
+[C,G,C] z3 +mp+ G, z |
++f+ [C,C] z3 +mf+ C z |
++ff+ [C,G,C] z3 +f+ [C,C] z |
++ff+ [C,C] z +p+ C z +ff+ [C,C] z |
+% Bar 170 (2:49)
+[C,G,C] z3 +mf+ G, z |
++f+ [C,C] z3 +mp+ C z |
++ff+ [C,G,C] z3 [C,C] z |
++f+ [C,C] z +mp+ C z +ff+ [C,C] z |
+[C,G,C] z3 +mp+ G, z |
++f+ [C,C] z3 +p+ C z |
++ff+ [C,G,C] z3 +f+ [C,C] z |
++ff+ [C,C] z3 [C,C] z |
++f+ [C,G,C] z3 +mp+ G, z |
++ff+ [C,C] z5 |
+% Bar 180 (2:59)
+[C,G,C] z3 [C,C] z |
+[C,C] z +mp+ G, z +ff+ [C,C] z |
++f+ [C,G,C] z3 +mf+ G, z |
++f+ [C,C] z5 |
+[C,G,C] z3 [C,C] z |
++ff+ [C,C] z3 +f+ [C,C] z |
+[C,G,C] z3 +mp+ G, z |
++ff+ [C,C] z3 +p+ C z |
++f+ [C,G,C] z3 [C,C] z |
+[C,C] z +pp+ C z +ff+ [C,C] z |
+% Bar 190 (3:09)
++f+ [C,G,C] z3 +pp+ G, z |
++ff+ [C,C] z3 +mp+ C z |
++f+ [C,C] z +p+ C z +mf+ [G,C] z |
++ff+ [C,C] z3 [C,G,C] z |
+[C,CG] z5 |
+%%Q: 179
++f+ [C,180/179C180/179] z900/179 |
+%%Q: 178
+z540/89 |
+z180/89 z45/89
+	%%Q: 177
+	z30/59
+	%%Q: 176
+	z45/44
+	%%Q: 175
+	z18/35
+	%%Q: 174
+	z30/29
+	%%Q: 173
+	z90/173 |
+%%Q: 172
+z45/43
+	%%Q: 171
+	z10/19
+	%%Q: 169
+	z90/169
+	%%Q: 165
+	z6/11
+	%%Q: 162
+	z5/9
+	%%Q: 158
+	z45/79
+	%%Q: 155
+	z18/31
+	%%Q: 151
+	z90/151
+	%%Q: 148
+	z45/74
+	%%Q: 144
+	z5/4 |
+%%Q: 137
+z90/137
+	%%Q: 128
+	z45/64
+	%%Q: 118
+	z45/59
+	%%Q: 109
+	z90/109
+	%%Q: 102
+	z15/17
+	%%Q: 97
+	z90/97
+	%%Q: 92
+	z45/46
+	%%Q: 87
+	z30/29
+	%%Q: 80
+	z9/2 |
+% Bar 200 (3:20)
+%%Q: 70
+z36/7
+	%%Q: 60
+	z6
+	%%Q: 51
+	z120/17 |
+%%Q: 46
+z180/23 z360/23 |]

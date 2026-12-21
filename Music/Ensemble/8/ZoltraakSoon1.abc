@@ -1,0 +1,102 @@
+X: 7
+T: Zoltraak [Multi] (2:16) - Basic Bassoon 1
+%%part-name Basic Bassoon 1
+%%made-for Basic Bassoon
+C: Evan Call (Frieren OST) (MIDI by RandomWOL)
+Z: Raymiond of Gladden
+M: 4/4
+Q: 145
+K: C maj
+L: 1/8
+
++mf+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:14)
+z8 |
+z8 |
+z8 |
+z8 |
+D/3 z2/3 +mp+ D/3 z2/3 D/3 z2/3 +mf+ D/3 z2/3 +mp+ D/3 z2/3 D/3 z2/3 +mf+ D/3 z2/3 D/3 z2/3 |
+D/3 z2/3 D/3 z2/3 D/3 z2/3 +f+ E/3 z2/3 +mp+ E/3 z2/3 +mf+ E/3 z2/3 +f+ C/3 z2/3 +mp+ C/3 z2/3 |
++f+ D/3 z2/3 +mp+ D/3 z2/3 +mf+ D/3 z2/3 D/3 z2/3 D/3 z2/3 +mp+ D/3 z2/3 +mf+ D/3 z2/3 D/3 z2/3 |
++f+ D/3 z2/3 +mp+ D/3 z2/3 +mf+ D/3 z2/3 +f+ E/3 z2/3 +mf+ E/3 z2/3 F/3 z2/3 F/3 z2/3 +f+ G/3 z2/3 |
++mf+ D/3 z2/3 +mp+ D/3 z2/3 D/3 z2/3 +f+ D/3 z2/3 +mp+ D/3 z2/3 +mf+ D/3 z2/3 +mp+ D/3 z2/3 +mf+ D/3 z2/3 |
+D/3 z2/3 +mp+ E/3 z2/3 E/3 z2/3 +f+ E/3 z2/3 +mf+ E/3 z2/3 D/3 z2/3 C/3 z2/3 C/3 z2/3 |
+% Bar 20 (0:31)
++f+ D/3 z2/3 +mp+ D/3 z2/3 +mf+ D/3 z2/3 +f+ D/3 z2/3 +mp+ D/3 z2/3 +mf+ D/3 z2/3 +f+ D/3 z2/3 +mp+ D/3 z2/3 |
++f+ C/3 z2/3 +mp+ C/3 z2/3 +mf+ C/3 z2/3 +f+ C/3 z2/3 +mp+ C/3 z2/3 +mf+ C/3 z2/3 +ff+ ^A,/3 z2/3 +f+ =A,/3 z2/3 |
++mf+ D/3 z2/3 z +f+ D/3 z2/3 z D/3 z2/3 z +mf+ D/3 z2/3 +f+ D/3 z2/3 |
+C/3 z2/3 z C/3 z2/3 z C/3 z2/3 z C/3 z2/3 +mf+ C/3 z2/3 |
++f+ D/3 z2/3 z D/3 z2/3 D/3 z2/3 z D/3 z2/3 D G |
+A5 z G F2/3 z/3 |
++mf+ F6- F2/3 z/3 z |
+A8 |
++f+ G/3 z2/3 +ff+ ^A/3 z2/3 +f+ G/3 z2/3 A/3 z2/3 c/ A/ +ff+ =A/ z/ +f+ G/3 z2/3 +ff+ ^A/ z/ |
+z +f+ G/3 z2/3 +ff+ ^A/3 z2/3 G/3 z2/3 +f+ =A/ G/ F/3 z2/3 G/ z3/2 |
+% Bar 30 (0:47)
+z ^A/3 z2/3 G/ z/ A/3 z2/3 c/ A/ =A/3 z2/3 G/3 z2/3 ^A/3 z2/3 |
+z G/3 z2/3 +ff+ d/3 z2/3 +f+ c/3 z2/3 d/ +ff+ c/ ^A/3 z2/3 G/ z3/2 |
+z +mp+ D2/3 z/3 +mf+ G z +f+ ^A/ =A/ +mf+ G/ F/ D/ C/ +f+ ^A,/ +mf+ =A,/ |
++ff+ ^A,/3 z2/3 z +f+ =A,/3 z2/3 z ^A,/3 z2/3 +mf+ =A,/3 z2/3 z +f+ G,/3 z2/3 |
+z +mf+ G,/3 z2/3 +f+ G,/3 z2/3 G,/3 z2/3 C/3 z2/3 z C/3 z2/3 z |
+^A,/3 z2/3 z =A,/3 z2/3 z ^A,/3 z2/3 =A,/3 z2/3 z G,/3 z2/3 |
+z G,/3 z2/3 G,/3 z2/3 G,/3 z2/3 +mf+ ^A,/3 z2/3 z +f+ A,/3 z2/3 z |
+^A,/3 z2/3 z =A,/3 z2/3 z ^A,/3 z2/3 =A,/3 z2/3 z C/3 z2/3 |
+z C/3 z2/3 +mf+ C/3 z2/3 C/3 z2/3 +f+ ^A,/3 z2/3 z A,/ z3/2 |
+A,/3 z2/3 A,/3 z2/3 z A,/3 z2/3 A,/3 z2/3 z A,/3 z2/3 A,/3 z2/3 |
+% Bar 40 (1:04)
+z A,/3 z2/3 +mf+ G,/3 z2/3 z +f+ G,/3 z2/3 z G,/3 z2/3 +mp+ G,/3 z2/3 |
+G,8- |
+G, z2 z2/3 G,/3- G,4- |
+G,8- |
+G,- G,/3 z2/3 z z2/3 +mf+ ^A,/3- A,2- A,/3 z2/3 z |
++mp+ G,8- |
+G,6- G,/3 z2/3 z |
++mf+ A,5- A,2/3 z/3 z2 |
+^A,5- A,/3 z2/3 z3/2 G/- |
+G4 ^A3 =A |
+% Bar 50 (1:21)
+G4 c4 |
+d8- |
+d3- d/3 z2/3 z2 +f+ c ^A |
++mf+ G4 c3 ^A |
+A4 F4 |
++mp+ G8- |
+G5 +f+ C +mf+ D +mp+ F |
++mf+ G3- G2/3 ^A/3- A3 =A |
++mp+ G4 F4 |
+d8- |
+% Bar 60 (1:37)
+d6- d2/3 z/3 +mf+ c/3 +f+ ^A2/3 |
++mf+ G4 c3 ^A2/3 +mp+ =A/3- |
+A4 g4 |
+a8- |
+a6- a2/3 z/3 z |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (1:54)
+z8 |
+z8 |
+z8 |
+z8 |
+z +f+ A,2/3 z/3 ^A,/ +mf+ =A,/ ^A,/ +f+ C/ D/ A,/ C/ D/ F/ +mf+ C/ +f+ D/ F/ |
++ff+ G2/3 z/3 z +f+ G/ z A/ [G/-A/] G/ +mf+ F2/3 z/3 +f+ G A/ z/ |
+[c/d/] z3/2 [c/d/-] d/ z/ c/ ^A =A/ z/ [G/A/] z3/2 |
+G2/3 z/3 z G z/ A/ [G/-A/] G/ F D +mf+ F/ z/ |
++f+ [F/G/-] G/ F2/3 z/3 +mf+ G +f+ A2/3 G/3 A/3 +mf+ G2/3- G z2 |
++f+ G/ z3/2 G/ z A/ [G/-A/] G/ F2/3 z/3 G A/ z/ |
+% Bar 80 (2:10)
+[c/d/] z3/2 c/3 d/3 z/3 z/ c/ ^A +mf+ =A2/3 z/3 +f+ [G/A/] z3/2 |
+A z +mf+ A z A F- F/3 z2/3 +mp+ F/3 z2/3 |
++mf+ G8 |
+z8 |]

@@ -1,0 +1,102 @@
+X: 8
+T: Zoltraak [Multi] (2:16) - Basic Drum 1
+%%part-name Basic Drum 1
+%%made-for Basic Drum
+C: Evan Call (Frieren OST) (MIDI by RandomWOL)
+Z: Raymiond of Gladden
+M: 4/4
+Q: 145
+K: C maj
+L: 1/8
+
++f+ z8 |
+z8 |
+z7 C/ D/ |
++fff+ C2- C/3 z2/3 z2 +f+ c'/3 z2/3 z +mp+ C/ D/ |
++mf+ C/ z/ +f+ D/ z3/2 [C/3c'/3] z2/3 +mf+ C/ z/ +f+ [C/3c'/3] z2/3 +ff+ C/3 z2/3 +f+ C/ D/ |
++fff+ [C/3-c/3] C2/3 z2 +ff+ [c/3c'/3] z2/3 z +f+ c'/3 z2/3 +ff+ [c/3c'/3] z2/3 z |
++fff+ c/ z5/2 +ff+ [c/3c'/3] z2/3 z +f+ c'/3 z2/3 +fff+ [c/3c'/3] z2/3 z |
++ffff+ c/ z3/2 +mf+ C/3 z2/3 +fff+ [C/c/c'/] z3/2 +mf+ c'/3 z2/3 +ff+ [c/3c'/3] z2/3 z |
++fff+ [C/3c/3] z2/3 z2 [c/3c'/3] z2/3 z +mf+ [C/3c'/3] z2/3 +fff+ [C/3c/3c'/3] z2/3 +mf+ C/3 z2/3 |
+% Bar 10 (0:14)
++ffff+ [C/3c/3] z2/3 z2 +fff+ [c/c'/] z/ +mf+ C/ z/ +f+ [c/3c'/3] z2/3 +fff+ [c/3c'/3] z2/3 z |
++f+ c/3 z2/3 z2 +ff+ [c/c'/] z/ +mf+ C/3 z2/3 +f+ c'/3 z2/3 +fff+ [C/c/c'/] +mf+ c/ +f+ c/3 z2/3 |
++ffff+ [C/3c/3] z2/3 z +ff+ c'/ z/ +fff+ [c/c'/] z3/2 +f+ [c/3c'/3] z2/3 +ff+ [c/c'/] z3/2 |
++fff+ [C/3c/3] z2/3 +ff+ [C/3c'/3] z2/3 +f+ c'/3 z2/3 +fff+ [c/c'/] z/ +f+ C/3 z2/3 c'/3 z2/3 +fff+ [c/3c'/3] z2/3 +f+ [C/c/] +ff+ D/ |
++fff+ [C/3-c/3] C/3 z/3 z2 +mf+ c/ z5/2 c/3 z2/3 z |
++f+ c/ z5/2 c/ z5/2 +mf+ c/3 z2/3 z |
++f+ [C/3-c/3] C/3 z/3 z2 c/ z d/ z c/ z3/2 |
++mf+ [C/-c/] C/ z C/3 z2/3 c/ z/ +f+ C/3 z2/3 z +mp+ c/ z/ C/3 z2/3 |
++mf+ [C/-c/] C/ z2 c/ z5/2 c/ z3/2 |
+c/ z5/2 +f+ c/ z5/2 +mf+ c/ z3/2 |
+% Bar 20 (0:31)
+[C/-c/] C/ z2 c/ z5/2 c/ z3/2 |
+[C/-c/] C/ z +mp+ C2/3 z/3 +mf+ c/ z/ C/ z3/2 +f+ [C/3-c/3] C/3 +mf+ c/3 d/3 c2/3 |
++f+ [C/-c/d/] C/ z +p+ c/ z/ +f+ d z2 c/ z/ +mf+ d2/3 z/3 |
++f+ [C/c/] z5/2 +mf+ d z2 c/ z3/2 |
++ff+ [C/-c/] C/ z +mf+ D/ z/ +f+ [C/d/] z3/2 +mf+ [D/c/] z/ +ff+ [C/d/] z/ +p+ D/ z/ |
++f+ [C/c/] z [D/d/] C/ z/ +ff+ [D/d/-] d/ z +mf+ [C/3c/3-] c2/3 +ff+ [D/d/-] d/ +p+ C/3 z2/3 |
++ff+ [C/c/] z3/2 +f+ [D/c/] z3/2 [C/c/] z3/2 [D/3c/3] z2/3 z |
+[C/c/] z/ +p+ d2/3 z/3 +f+ [D/c/] z/ +mf+ d +f+ [C/3c/3] z2/3 +ff+ [D/d/-c'/] d/ [C/c/] z/ [D/d/c'/] z/ |
++fff+ [C/3-c/3] C/3 z/3 z/ +f+ d/ +mf+ c/ z/ +ff+ [D/d/] z3/2 +f+ c +ff+ [C/3d/3-c'/3] d/3 z/3 +mp+ c/ +mf+ d/ |
++f+ [D/3c/3-c'/3] c/3 z/3 z c2/3 z/3 [C/3c'/3] z2/3 z +mf+ c2/3 z/3 +ff+ [D/3c'/3] z2/3 +mf+ c/ D/ |
+% Bar 30 (0:47)
++fff+ [C/-c/c'/] C/ z +mf+ c2/3 z/3 +fff+ [D/3c'/3] z2/3 z/ +mp+ d/ c/ z/ +ff+ [C/3c'/3] z2/3 +mf+ c/ d/ |
++ff+ [D/c/c'/] z/ C/3 z2/3 z [C/3c/3c'/3] z2/3 z/ +f+ d/ +ff+ D/ +mf+ d/ +fff+ [C/c/c'/] z3/2 |
+[C/3-c/3] C2/3 +mp+ c/3 z2/3 +ff+ c/ z/ +f+ c/ +ff+ d/ z +fff+ c/ z/ +ff+ [C/3c/3] z2/3 +mp+ c/3 z2/3 |
++fff+ [C/c/] z3/2 [c/c'/] z3/2 +ff+ C/ z/ +mf+ c/3 z2/3 +f+ c'/ z/ +ff+ c/ z/ |
+C/ z3/2 [c/3c'/3] z2/3 z C/ z/ c/ z/ +mf+ c'/3 z2/3 z |
++fff+ [C/c/] z3/2 [c/c'/] z3/2 +ff+ C/ z/ +fff+ c/ z/ +f+ [c/c'/] +mf+ d/ +f+ c/3 z2/3 |
++ff+ [C/c/] z3/2 +f+ [c/3c'/3] z2/3 z +ff+ C/3 z2/3 +f+ c/3 z2/3 +ff+ [C/3c/3c'/3] z2/3 z |
+[C/c/] z3/2 [c/3c'/3] z2/3 z [C/c/] z/ c/ z/ +f+ c'/3 z2/3 +ff+ c/ z/ |
++f+ [C/3-c/3] C/3 z/3 +mf+ c/3 z2/3 +ff+ [c/c'/] z3/2 [C/c/] z3/2 [C/3c/3c'/3] z2/3 z |
+[C/3c/3] z2/3 z [c/3c'/3] z2/3 +mf+ c/ z/ +ff+ C/3 z2/3 +f+ c/ z/ [c/3c'/3] z2/3 c/3 z2/3 |
+% Bar 40 (1:04)
++fff+ C/ z/ +f+ c/3 z2/3 +ff+ [c/c'/] z/ +mf+ c/3 z2/3 +ff+ [C/3c/3] z2/3 +mp+ c/3 z2/3 +ff+ [C/3c/3c'/3] z2/3 [C/3c/3] z2/3 |
++fff+ [C/-c/] C/ z +ff+ [c/3c'/3] z2/3 +fff+ d +ff+ [C/3-c/3] C/3 z/3 z +fff+ [c/c'/] z/ +mf+ c/3 z2/3 |
++fff+ [C/c/] z3/2 +f+ c/3 z2/3 +fff+ [d/3-c'/3] d/3 z/3 +ff+ C/ z/ +f+ d2/3 z/3 +ff+ [C/3c/3c'/3] z2/3 z |
++fff+ [C/c/] z3/2 +f+ c/ z/ +fff+ [d/c'/] z/ +ff+ C/ +f+ d/ +ff+ c [d/3-c'/3] d/3 z/3 z |
++fff+ [C/c/] z3/2 +ff+ c/3 z2/3 +fff+ [d/-c'/] d/ +ff+ C/ z/ +f+ c/ z/ +ff+ [C/3c/3c'/3] z2/3 z |
++ffff+ [C/c/] z3/2 +f+ c2/3 z/3 +ff+ [d/3-c'/3] d/3 z/3 C2/3 z/3 +mf+ c +ff+ [d/3-c'/3] d/3 z/3 z |
+[C/c/] z3/2 c2/3 z/3 +fff+ [d/3-c'/3] d/3 z/3 C/ z/ +f+ [c/-c'/] c/ +ff+ [C/3d/3-c'/3] d/3 z/3 z |
++fff+ [C/c/] z3/2 +f+ c2/3 z/3 +fff+ [d/-c'/] d/ C/ z/ +mf+ c +ff+ [d/3-c'/3] d/3 z/3 z |
+[C/3c/3-] c/3 z/3 +mf+ c'/3 z2/3 +ff+ [c/c'/] z/ [d/3-c'/3] d/3 z/3 +mp+ [C/c/] +mf+ d/ +f+ [C/c/c'/] +mf+ d/ +ff+ [C/c/c'/] +mf+ d/ +ff+ [C/c/c'/] +f+ d/ |
++fff+ C2/3 z/3 z4 +mf+ d2/3 z/3 z d2/3 z/3 |
+% Bar 50 (1:21)
++f+ c/ z/ +mp+ d z2 +ff+ c/ z7/2 |
++mp+ c/ z/ +f+ d2/3 z/3 z2 c/ z3/2 +p+ c/3 z2/3 z |
++mf+ c/3 z2/3 z +ff+ c/ z3/2 +mf+ c/3 z2/3 z +mp+ c/ z/ c/3 z2/3 |
++f+ c2/3 z/3 z2 +ff+ c2/3 z/3 z2 +f+ c/3 z2/3 z |
+c/ z5/2 c/3 z2/3 z2 c/3 z2/3 +mp+ c/ +mf+ d/ |
+c2/3 z/3 z3 +f+ c/3 z2/3 z +mp+ d/ z/ +ff+ C/ z/ |
++mf+ c/ z/ C/3 z2/3 +ff+ C/ z3/2 +mf+ [C/3c/3] z2/3 +f+ C/3 z2/3 +ff+ [C/3c/3] z2/3 [C/3d/3] z2/3 |
++fff+ C/ z3/2 +mp+ C/3 z2/3 +ff+ C/ z5/2 +f+ C/ z/ +mp+ D2/3 z/3 |
++ff+ C/ z3/2 +mf+ C/3 z2/3 +ff+ C/ z3/2 +mp+ C/3 z2/3 +ff+ C/ z/ +mp+ C/ +mf+ D/ |
++fff+ C/ z3/2 +f+ C/3 z2/3 z +ff+ C/ z3/2 C/3 z2/3 +mp+ D2/3 z/3 |
+% Bar 60 (1:37)
++ff+ C/ z3/2 +f+ C/ z3/2 +ff+ C/3 z2/3 +mf+ C/3 z2/3 +ff+ C/3 z2/3 +f+ D/ z/ |
++ff+ C/ z3/2 +f+ D/3 z2/3 z +fff+ C/ z3/2 +ff+ D/ z/ +f+ C/3 z2/3 |
++ff+ C/ z3/2 D/3 z2/3 z C/ z/ +f+ D/ z/ +ff+ C/3 z2/3 +f+ D/ z/ |
++ff+ C/ z15/2 |
+z8 |
++fff+ [C/c/] z/ +mp+ c/3 z2/3 +f+ [D/3c/3] z2/3 +fff+ [C/c/] z/ +mp+ c/3 z2/3 +ff+ [D/c/] z/ +fff+ [C/c/c'/] z/ +ff+ [D/3-c/3] D/3 z/3 |
++fff+ [C/c/] z13/2 +f+ D/ z/ |
++ff+ C/ z15/2 |
+z2 +f+ c'/3 z2/3 z3 c'/ z/ c'/3 z2/3 |
+z2 +ff+ c'/ z3/2 +mf+ c'/3 z2/3 z2 +f+ c'/3 z2/3 |
+% Bar 70 (1:54)
+z2 c'/ z3/2 c'/3 z2/3 z +ff+ c'/3 z2/3 z |
++f+ c'/3 z2/3 z c'/3 z2/3 z +mf+ c'/ z/ +f+ c'/3 z2/3 z2 |
+z +mf+ c'/3 z2/3 c'/ z/ +f+ c'/3 z2/3 +ff+ c'/3 z2/3 z +f+ c'/3 z2/3 z |
++mp+ c'/ z5/2 c'/3 z2/3 +mf+ c'/3 z2/3 z +f+ c'/ z/ +mf+ C/ +f+ D/ |
++ff+ [C/c/] z/ [D/d/] z/ [C/3c/3] z2/3 +mf+ d/ z/ +f+ [C/3c/3] z2/3 z +ff+ c'/3 z2/3 z |
++fff+ [C/c/] z/ +p+ c/3 z2/3 +fff+ [D/c/] z/ +p+ c/3 z2/3 +ff+ [C/3c/3] z2/3 [D/3-c/3c'/3] D/3 z/3 +p+ c/3 z2/3 +fff+ [C/c/] z/ |
+z +mf+ [D/3-c/3] D/3 z/3 +ff+ [C/c/] z/ +p+ c/3 z2/3 +ff+ [C/c/] z/ +p+ c/3 z2/3 +ff+ [D/3c/3c'/3-] c'/3 z/3 +f+ [C/3c/3] z2/3 |
++ff+ [C/c/] z/ +p+ c/3 z2/3 +ff+ [D/c/] z/ c'/3 z2/3 [C/c/] z/ [D/3-c/3c'/3] D/3 z/3 +mf+ C/3 z2/3 +fff+ [C/c/] z/ |
++p+ c/3 z2/3 +mp+ c/3 z2/3 +f+ [C/3c/3] z2/3 [D/3-c/3c'/3] D/3 z/3 +ff+ [C/3c/3] z2/3 +p+ c/3 z2/3 +ff+ [C/c/c'/] z/ +mf+ [D/3-c/3] D/3 z/3 |
++fff+ [C/c/] z/ +mp+ c/3 z2/3 +ff+ [D/c/] z/ [c/3c'/3] z2/3 [C/3c/3] z2/3 +fff+ [D/c/c'/] z/ +mp+ [C/3c/3] z2/3 +ff+ [D/c/] z/ |
+% Bar 80 (2:10)
++p+ c/3 z2/3 +mf+ c/3 z2/3 +fff+ [C/3c/3] z2/3 [D/3-c/3c'/3] D/3 z/3 +ff+ [C/c/] z/ +mf+ [D/3-c/3] D/3 z/3 +ff+ [C/c/c'/] z/ [D/3c/3c'/3] z2/3 |
++fff+ [C/c/] z/ +mp+ c/3 z2/3 +fff+ c/ z/ +ff+ [C/c/c'/] z/ [C/3c/3] z2/3 +mf+ [D/3-c/3c'/3] D/3 z/3 +f+ [C/3c/3c'/3] z2/3 +fff+ [D/3-c/3] D/3 z/3 |
+z +f+ c/ z/ +fff+ [C/3c/3c'/3] z2/3 +f+ [D/3-c/3] D2/3 [C/c/c'/] +mp+ d/ [D/3-c/3] D/3 z/3 +f+ [C/3c/3] z2/3 [D/c/] z/ |
++fff+ C/3 z2/3 z7 |]

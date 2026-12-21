@@ -1,0 +1,122 @@
+X: 3
+T: The Crow, The Owl and The Dove (4:05) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+C: Nightwish
+Z: Kellinore of Gladden
+M: 4/4
+Q: 95
+K: C maj
+L: 1/8
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:22)
+z8 |
+z8 |
+z8 |
+z8 |
+C C2 C C2 z2 | %%
+z8 |
+C C2 C C2 z2 | %%
+z8 |
+C C2 C C2 z2 | %%
+z8 |
+% Bar 20 (0:48)
+z8 |
+z8 |
+C C2 C C2 z2 | %%
+^A, A,2 A, F2 z2 |
+C C2 C C2 z2 | %%
+^A, A,2 C C2 z2 |
+C C2 C C2 z2 | %%
+^A, A,2 A, F2 z2 |
+^D,3 ^C,3 D,2- |
+^D, F,3 G,4 |
+% Bar 30 (1:13)
+C C C C ^A, A, A, A, |
+C C C C G, G, G, G, |
+^G, G, G, G, =G, G, G, G, |
+^G, G, G, G, C C C C |
+C C C C ^A, A, A, A, |
+C C C C G, G, G, G, |
+^G, G, G, G, ^D, D, D, D, |
+^G, G, G, G, F, F, F, F, |
+C C2 C C2 C C- | %%
+C ^A, A,2 ^G, G, C2 |
+% Bar 40 (1:38)
+C C2 C C2 C C- | %%
+C ^A, A,2 ^G, G, C2 |
+C C2 C C2 C C- | %%
+C ^A, A,2 ^G, G, C2 |
+^D, D, D, =D, D, D, D, D, |
+^G, G, G, G, G, G, ^D2 |
++fff+ F, F, F, F, F, F, F, F, |
+F, F, F, F, F, F, F, F, |
+C C C C C C C C |
+C C C C C C C C |
+% Bar 50 (2:03)
+^G, G, G, G, G, G, G, G, |
+^G, G, G, G, G, G, G, G, |
+G, G, G, G, F, F, F, F, |
+^D, D, D, D, =D, D, D, D, |
+C, C, z6 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (2:29)
+C C z2 ^A, A, z2 |
+C8 |
+C C C C C C C C |
+C C C C C C C C |
+^A, A, A, A, A, A, A, A, |
+^A, A, A, A, A, A, A, A, |
+^G, G, G, G, G, G, F, =G, |
+C C C C C C C C |
+^D, D, z2 ^A, A, z2 |
+C4 z2 C2 |
+% Bar 70 (2:54)
+C C C C ^A, A, A, A, |
+C C C C G, G, G, G, |
+^G, G, G, G, =G, G, G, G, |
+^G, G, G, G, ^A, A, A, A, |
+C C C C ^A, A, A, A, |
+C C C C G, G, G, G, |
+^G, G, G, G, =G, G, G, G, |
+^G, G, G, G, F, F, F, F, |
+C C C C ^A, A, A, A, |
+C C C C G, G, G, G, |
+% Bar 80 (3:19)
+^G, G, G, G, =G, G, G, G, |
+^G, G, G, G, ^A, A, A, A, |
+C C C C ^A, A, A, A, |
+C C C C G, G, G, G, |
+^G, G, G, G, =G, G, G, G, |
+^G, G, G, G, F, F, F, F, |
+%%Q: 90
+D,76/9 |
+z76/9 |
+z76/9 |
+%%Q: 85
+z152/17 |
+% Bar 90 (3:45)
+%%Q: 90
+z76/9 |
+z76/9 |
+z76/9 |
+%%Q: 80
+z19/2 |
+%%Q: 70
+z76/7 |
+%%Q: 80
+z19/2 |
+z19/2 |]

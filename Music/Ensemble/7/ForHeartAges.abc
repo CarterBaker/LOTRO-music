@@ -1,0 +1,216 @@
+%abc-2.1
+%%song-title       Nightwish_-_For the Heart I Once Had
+%%song-duration    3:43
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v3.1.5
+%%export-timestamp 2024-03-23 14:44:53
+%%swing-rhythm true
+%%mix-timings true
+%%abc-version 2.1
+
+X: 1
+T: Nightwish_-_For the Heart I Once Had (3:43) - Lute of Ages
+%%part-name Lute of Ages
+%%made-for Lute of Ages
+Z: Turinthi of Gladden
+M: 5/8
+Q: 120
+K: C maj
+L: 1/16
+
++f+ z ^A =A ^A D |
+z4 D |
+D ^D D F F |
+D2 D ^D =D |
+D z C3 |
++mf+ C D C c z |
+^A,3 +f+ ^A =A |
+^A D z3 |
+z D D ^D D |
+% Bar 10 (0:11)
+F F F2 F |
+D F G z2 |
+z2 G F D |
+C z4 |
+^A =A ^A D z |
+z3 D D |
+^D D F F =D- |
+D D ^D =D D |
+z C3 +mf+ C |
+D C c z2 |
+% Bar 20 (0:23)
+^A,2 +f+ ^A =A ^A |
+D z4 |
+D D ^D D F |
+F F2 F D |
+F G z3 |
+z G ^A A c |
+c5- |
+c3 +mf+ ^A2- |
+^A5- |
+^A z4 |
+% Bar 30 (0:36)
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+% Bar 40 (0:48)
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+% Bar 50 (1:01)
+z5 |
+z5 |
+z5 |
+z [G,4-D4-G4-] |
+[G,4D4G4] z |
+z5 |
+z2 [D,3-A,3-D3-] |
+[D,5A,5D5] |
+z5 |
+z3 [C2-G2-c2-] |
+% Bar 60 (1:13)
+[C5-G5-c5-] |
+[CGc] z4 |
+z4 [G,-D-G-] |
+[G,5-D5-G5-] |
+[G,2D2G2] z3 |
+z5 |
+[G,5-D5-G5-] |
+[G,3D3G3] z2 |
+z5 |
+z [D,4-A,4-D4-] |
+% Bar 70 (1:26)
+[D,4A,4D4] z |
+z5 |
+z2 [C3-G3-c3-] |
+[C5G5c5] |
+[^D4^A4^d4] [F,-C-F-] |
+[F,3C3F3] +f+ D2- |
+D4 D |
+^D F F =D2 |
+D ^D =D D z |
+C5- |
+% Bar 80 (1:38)
+C +mf+ C z ^A,2- |
+^A, +f+ ^A =A ^A D |
+z4 D |
+D ^D D D F |
+F2 F D F |
+G z4 |
+z F D C z |
+z5 |
+z5 |
+z5 |
+% Bar 90 (1:51)
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+% Bar 100 (2:03)
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+% Bar 110 (2:16)
+z5 |
+z5 |
+z5 |
+z5 |
++mf+ [G,5-D5-G5-] |
+[G,3D3G3] z2 |
+z5 |
+z [D,4-A,4-D4-] |
+[D,4A,4D4] z |
+z5 |
+% Bar 120 (2:28)
+z2 [C3-G3-c3-] |
+[C5G5c5] |
+z5 |
+z3 [G,2-D2-G2-] |
+[G,5-D5-G5-] |
+[G,DG] z4 |
+z4 [G,-D-G-] |
+[G,5-D5-G5-] |
+[G,2D2G2] z3 |
+z5 |
+% Bar 130 (2:41)
+[D,5-A,5-D5-] |
+[D,3A,3D3] z2 |
+z5 |
+z [C4-G4-c4-] |
+[C4G4c4] [^D-^A-^d-] |
+[^D3^A3^d3] [F,2-C2-F2-] |
+[F,2C2F2] +f+ F, [G,DG] G, |
+[G,DG] [^D,^A,^D] D, [D,A,D] [F,CF] |
+F, [F,CF] [G,3-D3-G3-] |
+[G,3D3G3] [F,CF] [G,DG] |
+% Bar 140 (2:53)
+G, [G,DG] [^D,^A,^D] D, [D,A,D] |
+[F,CF] F, [^D,^A,^D] [G,2=D2G2] |
+G, G, [G,DG] [G,DG] z |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
+% Bar 150 (3:06)
+z5 |
+z5 |
+z5 |
+z5 |
+z5 |
++mf+ [A,EA] [A,EA] [A,EA] [A,2-E2-A2-] |
+[A,5-E5-A5-] |
+[A,EA] z4 |
+z4 [E,-B,-E-] |
+[E,5-B,5-E5-] |
+% Bar 160 (3:18)
+[E,2B,2E2] z3 |
+z5 |
+[D,5-A,5-D5-] |
+[D,3A,3D3] [E,2-B,2-E2-] |
+[E,5-B,5-E5-] |
+[E,B,E] [A,4-E4-A4-] |
+[A,4E4A4] z |
+z5 |
+z2 [A,3-E3-A3-] |
+[A,5E5A5] |
+% Bar 170 (3:31)
+z5 |
+z3 [E,2-B,2-E2-] |
+[E,5-B,5-E5-] |
+[E,B,E] z4 |
+z4 [D,-A,-D-] |
+[D,5-A,5-D5-] |
+[D,2A,2D2] [F,3-C3-F3-] |
+[F,CF] [G,4D4G4] |
+[A,5-E5-A5-] |
+[A,3E3A3] z2 |]

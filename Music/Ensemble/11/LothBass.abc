@@ -1,0 +1,67 @@
+%abc-2.1
+%%song-title       Lothlorien (theorbo)
+%%song-duration    2:02
+%%song-transcriber makalaure using LotRO MIDI Player
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 1
+T: Lothlorien (theorbo) (2:02) - Lothlorien (theorbo) (1:33)
+%%part-name Lothlorien (theorbo) (1:33)
+Z: makalaure using LotRO MIDI Player
+M: 4/4
+Q: 100
+K: C maj
+
++mf+ z8 |
+D,8 |
+A,8 |
+D,8 |
+A,8 |
+F,4 G,4 |
+C,8 |
+F,4 G,4 |
+D,8 |
+% Bar 10 (0:24)
+F,4 G,4 |
+C,8 |
+F,4 G,4 |
+A,8 |
+z8 |
+D,8 |
+A,8 |
+D,8 |
+A,8 |
+F,4 G,4 |
+% Bar 20 (0:51)
+C,8 |
+F,4 G,4 |
+D,8 |
+F,4 G,4 |
+C,8 |
+F,4 G,4 |
+A,8 |
+D,8 |
+A,8 |
+D,8 |
+% Bar 30 (1:18)
+A,8 |
+F,4 G,4 |
+C,8 |
+F,4 G,4 |
+D,8 |
+F,4 G,4 |
+C,8 |
+F,4 G,4 |
+D,8 |
+F,4 G,4 |
+% Bar 40 (1:45)
+C,8 |
+F,4 G,4 |
+D,8 |
+F,4 G,4 |
+C,8 |
+F,4 G,4 |
+A,8- |
+A,2- A,3/2 z9/2 |]
+

@@ -1,0 +1,35 @@
+X:1
+T:Three Ravens (Lute)
+M:4/4
+L:1/8
+Q:1/4=130
+K:B % 5 sharps
+
+x6 [c2G2]| \
+[c2G2] [d-A][dB-] [e/2-B/2][e3/2c3/2-] [g-c][ge]| \
+[f2d2] [e2c2] [d4=c4]| \
+[e3^c3][dd] [e-c][ee] [f-d][fc]|
+[g3=c3][a^c] [g2=c2] [g2=c2]| \
+[^c2G2-] [d2G2-] [e2G2] [c2A2]| \
+[d2B2-] [e2B2] [f2c2] [ec][fc]| \
+[g4d4] x2 [g2B2]|
+[g2B2-] [b2B2-] [a2B2] [g2B2]| \
+[f2B2-] [e-B]e [d3/2B3/2]x3/2[dB]| \
+[e2G2-] [g2G2] [f2G2] [e2G2]| \
+[d2G2-] [=c2G2-] [G2G2] [eG][fG]|
+[g3-e3][gd] [f^c][eB] [dA][cA]| \
+[BG-][c/2-G/2]c/2 [d3/2G3/2]x/2 [c3G3]x| \
+x6 [c2G2]| \
+[c2G2] [d-A][dB-] [e/2-B/2][e3/2c3/2-] [g-c][ge]|
+[f2d2] [e2c2] [d4=c4]| \
+[e3^c3][dd] [e-c][ee] [f-d][fc]| \
+[g3=c3][a^c] [g2=c2] [g2=c2]| \
+[^c2G2-] [d2G2-] [e2G2] [c2A2]|
+[d2B2-] [e2B2] [f2c2] [ec][fc]| \
+[g4d4] x2 [g2B2]| \
+[g2B2-] [b2B2-] [a2B2] [g2B2]| \
+[f2B2-] [e-B]e [d3/2B3/2]x3/2[dB]|
+[e2G2-] [g2G2] [f2G2] [e2G2]| \
+[d2G2-] [=c2G2-] [G2G2] [eG][fG]| \
+[g3-e3][gd] [f^c][eB] [dA][cA]| \
+[BG-][c/2-G/2]c/2 [d3/2G3/2]x/2 [c3G3]

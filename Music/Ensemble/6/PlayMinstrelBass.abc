@@ -1,0 +1,82 @@
+X: 31
+T: PlayMinstrelPlay [Theorbo] (3:56)
+%%part-name Theorbo
+M: 4/4
+Q: 70
+K: C maj
+
++mp+ C3 C3 F,2- |
+F, C3 F,3 G,- |
+G,2 G,3 C3 |
+C3 C3 F,2- |
+F, C3 F,3 G,- |
+G,2 G,3 C3 |
+C3 C3 C2- |
+C C3 C3 C- |
+C2 C3 C3 |
+% Bar 10 (0:30)
+C3 C2 G, C2- |
+C C3 C3 C- |
+C2 C3 C3 |
+C3 C2 G, C2- |
+C ^D,3 D,3 ^A,- |
+^A,2 C3 ^D,3 |
+^D, D C ^A, ^G, =G, C2- |
+C ^D,3 D,3 ^A,- |
+^A,2 C3 ^D,3 |
+^D, D C ^A, ^G, =G, C2- |
+% Bar 20 (1:05)
+C ^D,3 D, D C ^A, |
+^G, =G, C3 C3 |
+C3 C3 C2- |
+C C3 F,3 C- |
+C2 F,3 G,3 |
+G,3 C3 C2- |
+C C3 F,3 C- |
+C2 F,3 G,3 |
+G,3 C3 C2- |
+C C3 C3 C- |
+% Bar 30 (1:39)
+C2 C3 C3 |
+C3 C3 C2- |
+C C2 G, C3 C- |
+C2 C3 C3 |
+C3 C3 C2- |
+C C2 G, C3 ^D,- |
+^D,2 D,3 ^A,3 |
+C3 ^D,3 D, D |
+C ^A, ^G, =G, C3 ^D,- |
+^D,2 D,3 ^A,3 |
+% Bar 40 (2:13)
+C3 ^D,3 D, D |
+C ^A, ^G, =G, C3 ^D,- |
+^D,2 D, D C ^A, ^G, =G, |
+C3 C3 C2- |
+C C3 C3/4 C/4 C/ C C/4 C/ C3/4 |
+C/4 C/ C3/4 C/4 C/ C C/4 C/ C3/4 C/4 C/ C3/4 C/4 G,3/4 C3/4 |
+C/4 C/ C3/4 C/4 C/ C3/4 C/ C/ C3/4 C/4 C/ C3/4 C/4 C/ C |
+C/4 C/ C3/4 C/4 C/ C3/4 C/4 G,/ C C/4 C/ ^D3/4 D/4 D/ D3/4 D/4 |
+^D3/4 ^A,3/4 A,/4 A,/ C3/4 C/4 C/ D3/4 D/ D/ D3/4 D/4 D/ A,/ A,/ |
+^A,/ C C/4 C/ ^D3/4 D/4 D/ D3/4 D/4 D/ A, A,/4 A,/ C3/4 C/4 |
+% Bar 50 (2:47)
+C/ ^D3/4 D/4 D3/4 D3/4 D/4 D/ ^A,/ A,/ A,/ C3/4 C/ C/ C3/4 C/4 |
+C/ C3/4 C/4 C/ C C/4 C/ C3/4 C/4 C/ C3/4 C/4 C/ C C/4 |
+C/ C3/4 C/4 G,/ C3/4 C/4 C3/4 C3/4 C/4 C/ C3/4 C/4 C/ C3/4 C/ |
+C/ C3/4 C/4 C/ C3/4 C/4 C/ C C/4 C/ C3/4 C/4 G,/ C3/4 C/4 C/4- |
+C/4 ^D D/4 D/ D3/4 D/4 D/ ^A,3/4 A,/4 A,3/4 C3/4 C/4 C/ D3/4 D/4 D/4- |
+^D/4 D3/4 D/ D/ ^A,/ A,/ A,/ C3/4 C/4 C/ D D/4 D/ D3/4 D/4 D/4- |
+^D/4 ^A,3/4 A,/4 A,/ C C/4 C/ D3/4 D/4 D/ D3/4 D/4 D3/4 A,/ A,/ A,/4- |
+^A,/4 C3/4 C/4 C/ G,/ G,3/4 G,/ G,/ G,/ G,/ G,/ G,/ G,/ G,/ G,3/4 G,/4- |
+G,/4 G,/ G,/ G,/ G,/ G,/ G,/ G,3/4 G,/ G,/ G,/ G,/ G,/ G,/ G,/ G,/- |
+G,/4 G,/ G,/ G,/ G,/ G,/ G,/ G,/ G,3/4 G,/ G,/ G,/ G,/ G,/ G,/ G,/ |
+% Bar 60 (3:22)
+G,/ G,3/4 G,/ G,/ G,/ G,/ C3/4 C/4 C/ C C/4 C/ C3/4 C/4 C/ |
+C3/4 C/4 C3/4 C3/4 C/4 C/ C3/4 C/4 C/ C/ C3/4 C/ C3/4 C/4 C/ |
+C3/4 C/4 C/ C C/4 C/ C3/4 C/4 C/ C3/4 C/4 C/ C C/4 C/ |
+C3/4 C/4 C/ C/ C/ C3/4 C3/4 C/4 C/ C3/4 C/4 C/ C3/4 C/ C/ |
+C3/4 C/4 C/ C3/4 C/4 C/ C C/4 C/ C3/4 C/4 C/ C3/4 C/4 G,/ C/4- |
+C3/4 C/4 C/ C3/4 C/4 C/ C3/4 C/4 C3/4 C3/4 C/4 C/ C3/4 C/4 C/ C/4- |
+C/ C/ C/ C3/4 C/4 C/ C3/4 C/4 G,/ C C/4 C/ ^D3/4 D/4 D/ D/4- |
+^D/ D/4 D/ ^A, A,/4 A,/ C3/4 C/4 C/ D3/4 D/4 D3/4 D3/4 D/4 D/ A,/4- |
+^A,/4 A,/ A,/ C3/4 C/ C/ ^D3/4 D/4 D/ D3/4 D/4 D/ A, A,/4 A,/ C/4- |
+C/ C/4 C/ ^D3/4 D/4 D/ D D/4 D/ ^A,/ A,/ A,/ C7/4 z/4 |]

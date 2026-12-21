@@ -1,0 +1,122 @@
+%abc-2.1
+%%song-title       My Last Resort
+%%song-duration    3:17
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: My Last Resort (3:17) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Kaoss of Gladden
+M: 4/4
+Q: 92
+K: C maj
+
++ff+ z8 |
+z8 |
+z8 |
+E- E// z11/4 +fff+ D- D// z11/4 |
+C- C// z11/4 B,- B,// z3/4 D- D// z3/4 |
+E- E// z11/4 D- D// z11/4 |
++ff+ C- C// z11/4 +fff+ B,- B,// z3/4 +ff+ D- D// z3/4 |
+E- E// z11/4 D- D// z11/4 |
++fff+ C- C// z11/4 +ff+ B,- B,// z3/4 +fff+ D/ D/ d/ z/ |
+% Bar 10 (0:23)
++ff+ E- E// z11/4 D- D// z11/4 |
++fff+ C- C// z11/4 B,- B,// z3/4 D- D// z3/4 |
++ff+ E- E// z11/4 D- D// z11/4 |
++fff+ C- C// z11/4 +ff+ B,- B,// z3/4 +fff+ D// z// D// z// d/ z/ |
+E- E// z11/4 +ff+ D- D// z11/4 |
++fff+ C- C// z11/4 B,- B,// z3/4 +ff+ D- D// z3/4 |
++fff+ E- E// z11/4 D- D// z11/4 |
++ff+ C- C// z11/4 +fff+ B,/ B,/ B,/ B,/ D/ D/ +ff+ D/ +fff+ D/ |
+%%Q: 184
+E/ E/ E/ E/ E/ E/ E/ E/ |
++ff+ C/ C/ +fff+ C/ C/ C/ +ff+ C/ +fff+ C/ C/ |
+% Bar 20 (0:46)
+D/ +ff+ D/ +fff+ D/ D/ D/ +ff+ D/ +fff+ D/ D/ |
+D/ D/ D/ D/ D/ D/ D/ D/ |
++ff+ E/ +fff+ E/ E/ +ff+ E/ +fff+ E/ E/ +ff+ E/ +fff+ E/ |
+C/ C/ C/ C/ C/ +ff+ C/ C/ C/ |
++fff+ D/ D/ +ff+ D/ D/ +fff+ D/ D/ +ff+ D/ +fff+ D/ |
+D/ D/ D/ D/ D/ +ff+ D/ +fff+ D/ +ff+ D/ |
+%%Q: 92
+E- E// z11/4 +fff+ D- D// z11/4 |
+C- C// z11/4 B,- B,// z3/4 D/ D/ d/ z/ |
++ff+ E- E// z11/4 +fff+ D- D// z11/4 |
+C- C// z11/4 B,- B,// z3/4 D- D// z3/4 |
+% Bar 30 (1:05)
++ff+ E- E// z9/4 +fff+ E/ D3/4 z// d3/4 z// D/ z/ D/ z/ |
+C// z// C z5/2 +ff+ B,// z// B, z/ +fff+ B,/ z/ D/ z/ |
+E- E// z11/4 D- D// z11/4 |
+C- C// z11/4 B,- B,// z3/4 D- D// z3/4 |
+E- E// z9/4 E/ D3/4 z// d3/4 z// D/ z/ D/ z/ |
++ff+ C// z// +fff+ C z5/2 B,/ B,/ B,/ B,/ D/ D/ D/ D/ |
+%%Q: 184
++ff+ E/ E/ +fff+ E/ E/ +ff+ E/ +fff+ E/ E/ +ff+ E/ |
++fff+ C/ C/ C/ C/ +ff+ C/ +fff+ C/ C/ C/ |
+D/ D/ D/ D/ D/ D/ D/ +ff+ D/ |
++fff+ D/ D/ D/ D/ D/ D/ D/ D/ |
+% Bar 40 (1:26)
+E/ E/ +ff+ E/ E/ E/ E/ +fff+ E/ +ff+ E/ |
++fff+ C/ +ff+ C/ C/ +fff+ C/ +ff+ C/ +fff+ C/ C/ C/ |
++ff+ D/ D/ D/ +fff+ D/ D/ D/ D/ D/ |
+D/ D/ D/ D/ D/ D/ D/ D/ |
+%%Q: 92
+E/ E/ E/ +ff+ E/ E/ +fff+ E/ E/ E/ +ff+ C/ +fff+ C/ +ff+ C/ +fff+ C/ C/ C/ +ff+ C/ +fff+ C/ |
+G,/ G,/ G,/ +ff+ G,/ +fff+ G,/ G,/ G,/ G,/ B,/ B,/ +ff+ B,/ B,/ +fff+ B,/ B,/ B,/ +ff+ B,/ |
++fff+ E/ E/ E/ +ff+ E/ +fff+ E/ +ff+ E/ +fff+ E/ E/ C/ C/ C/ C/ +ff+ C/ C/ C/ +fff+ C/ |
+G,/ +ff+ G,/ +fff+ G,/ +ff+ G,/ +fff+ G,/ G,/ G,/ G,/ B,/ +ff+ B,/ +fff+ B,/ +ff+ B,/ +fff+ B,/ +ff+ B,/ B,/ B,/ |
++fff+ E/ E/ +ff+ E/ +fff+ E/ E/ E/ E/ +ff+ E/ +fff+ G,/ G,/ +ff+ G,/ +fff+ G,/ G,/ +ff+ G,/ +fff+ G,/ G,/ |
+C/ +ff+ C/ C/ C/ C/ +fff+ C/ C/ C/ B,/ B,/ +ff+ B,/ +fff+ B,/ ^D/ ^C/ B,/ B,/ |
+% Bar 50 (1:46)
+E/ +ff+ E/ E/ +fff+ E/ E/ E/ E/ +ff+ E/ G,/ G,/ +fff+ G,/ G,/ G,/ G,/ G,/ +ff+ G,/ |
++fff+ C/ C/ +ff+ C/ +fff+ C/ C/ C/ C/ C/ +ff+ B,/ +fff+ B,/ B,/ +ff+ B,/ +fff+ B,/ +ff+ B,/ +fff+ B,/ B,/ |
+E- E// z11/4 +ff+ D- D// z11/4 |
+C- C// z11/4 +fff+ B,- B,// z3/4 D- D// z3/4 |
++ff+ E- E// z11/4 +fff+ D- D// z11/4 |
+C- C// z11/4 B,- B,// z3/4 D- D// z3/4 |
+E- E// z11/4 +ff+ D- D// z11/4 |
+C- C// z11/4 +fff+ B,- B,// z3/4 D- D// z3/4 |
+E- E// z11/4 +ff+ D- D// z11/4 |
++fff+ C- C// z11/4 B,- B,// z3/4 +ff+ D- D// z3/4 |
+% Bar 60 (2:13)
++fff+ E/ +ff+ E z5/2 D/ +fff+ D z5/2 |
+C/ C z5/2 +ff+ B,/ B, z/ +fff+ D/ D z/ |
+E/ E z5/2 +ff+ D/ +fff+ D z5/2 |
+C/ C z5/2 B,/ B,/ +ff+ B,/ +fff+ B,/ D/ D/ D/ +ff+ D/ |
+%%Q: 184
++fff+ E/ E/ E/ E/ E/ E/ E/ E/ |
++ff+ C/ +fff+ C/ +ff+ C/ +fff+ C/ C/ C/ C/ C/ |
+D/ D/ D/ D/ D/ D/ D/ +ff+ D/ |
++fff+ D/ +ff+ D/ +fff+ D/ +ff+ D/ +fff+ D/ D/ D/ +ff+ D/ |
+E/ +fff+ E/ E/ E/ E/ E/ E/ E/ |
+C/ C/ C/ C/ +ff+ C/ C/ +fff+ C/ +ff+ C/ |
+% Bar 70 (2:31)
++fff+ D/ D/ D/ D/ +ff+ D/ +fff+ D/ D/ D/ |
+D/ +ff+ D/ D/ +fff+ D/ +ff+ D/ +fff+ D/ D/ D/ |
++ff+ E/ +fff+ E/ E/ E/ +ff+ E/ E/ +fff+ E/ E/ |
+C/ +ff+ C/ C/ C/ +fff+ C/ C/ C/ +ff+ C/ |
++fff+ G,/ G,/ G,/ G,/ G,/ G,/ G,/ +ff+ G,/ |
++fff+ B,/ +ff+ B,/ +fff+ B,/ +ff+ B,/ B,/ B,/ +fff+ B,/ B,/ |
++ff+ E/ +fff+ E/ E/ E/ +ff+ E/ +fff+ E/ E/ E/ |
+C/ +ff+ C/ C/ +fff+ C/ C/ C/ +ff+ C/ C/ |
+G,/ G,/ +fff+ G,/ +ff+ G,/ +fff+ G,/ +ff+ G,/ +fff+ G,/ G,/ |
++ff+ B,/ +fff+ B,/ +ff+ B,/ +fff+ B,/ B,/ B,/ B,/ B,/ |
+% Bar 80 (2:44)
+%%Q: 92
+E/ +ff+ E/ +fff+ E/ E/ +ff+ E/ E/ +fff+ E/ E/ C/ +ff+ C/ +fff+ C/ +ff+ C/ +fff+ C/ C/ C/ +ff+ C/ |
++fff+ D/ D/ D/ +ff+ D/ D/ D/ D/ +fff+ D/ +ff+ D/ +fff+ D/ D/ +ff+ D/ +fff+ D/ D/ +ff+ D/ D/ |
++fff+ E/ E/ E/ +ff+ E/ E/ E/ +fff+ E/ E/ C/ +ff+ C/ +fff+ C/ +ff+ C/ C/ +fff+ C/ C/ C/ |
++ff+ D/ D/ +fff+ D/ +ff+ D/ D/ +fff+ D/ +ff+ D/ +fff+ D/ +ff+ D/ +fff+ D/ D/ D/ D/ D/ +ff+ D/ D/ |
++fff+ E/ E/ E/ E/ E/ E/ E/ E/ +ff+ C/ C/ +fff+ C/ C/ +ff+ C/ C/ +fff+ C/ C/ |
++ff+ D/ D/ D/ D/ D/ D/ D/ D/ +fff+ E/ +ff+ E/ +fff+ E/ E/ +ff+ E/ E/ +fff+ E/ E/ |
+C/ +ff+ C/ +fff+ C/ +ff+ C/ C/ +fff+ C/ C/ +ff+ C/ D/ +fff+ D/ D/ +ff+ D/ +fff+ D/ D/ D/ D/ |
+D/ D/ D/ D/ D/ D/ +ff+ D/ +fff+ D/ E/ E/ E/ E/ E/ +ff+ E/ E/ +fff+ E/ |
+C/ C/ C/ C/ C/ C/ C/ C/ +ff+ D/ +fff+ D/ +ff+ D/ +fff+ D/ D/ D/ +ff+ D/ D/ |
++fff+ D/ D/ +ff+ D/ D/ +fff+ D/ D/ +ff+ D/ +fff+ D/ +ff+ E/ +fff+ E/ E/ E/ E/ E/ E/ E/ |
+% Bar 90 (3:10)
+C/ +ff+ C/ +fff+ C/ +ff+ C/ +fff+ C/ C/ C/ C/ D/ D/ +ff+ D/ D/ +fff+ D/ D/ +ff+ D/ D/ |
++fff+ D/ +ff+ D/ +fff+ D/ D/ D/ D/ +ff+ D/ D/ +fff+ E/ +ff+ E/ E/ E/ +fff+ E/ E/ E/ E,/ |
+E,/ E,/ E,/ E/ +ff+ E, z z4 |]
+

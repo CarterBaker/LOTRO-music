@@ -1,0 +1,200 @@
+X: 6
+T: Alpenglow (4:41) - Basic Horn
+%%part-name Basic Horn
+C: Nightwish
+Z: Turinthi of Gladden
+M: 4/4
+Q: 148
+K: C maj
+
++mp+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:14)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:30)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[^D4^d4] [F4f4] |
+[G8g8] |
+z8 |
+z8 |
+% Bar 30 (0:47)
+[G4g4] [A4a4] |
+d8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:03)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:19)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++f+ G8 |
+^F8 |
+% Bar 60 (1:35)
+E z d g g4 |
+^f2 d2 e4 |
+E6 ^F G |
+A8 |
+c8 |
+G4 ^F4 |
+z4 +mf+ ^a4 |
++mp+ [^D4^d4] [F4f4] |
+[G8g8] |
+z8 |
+% Bar 70 (1:51)
+z8 |
+[G4g4] [A4a4] |
+d8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (2:08)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (2:24)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++f+ D,8 |
+[D,d^f] [D,3d3f3a3] [d2g2] [d2f2] |
++ff+ [G8B8e8] |
+% Bar 100 (2:40)
+^F8 |
+E z d g g4 |
+^f2 d2 e4 |
+E6 ^F G |
+A7- +mf+ [Aea] |
++ff+ [c8e8a8c'8] |
+G4 ^F4 |
+z8 |
+z8 |
+z8 |
+% Bar 110 (2:56)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 120 (3:12)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 130 (3:29)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 140 (3:45)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 150 (4:01)
+z8 |
+z8 |
+z8 |
++f+ c'8 |
+^a4 =a4 |
++mp+ [F4c4f4] [^A2f2^a2] [=A2^d2=a2] |
+[G2d2^a2] z2 z4 |
+z8 |
+z8 |
+z8 |
+% Bar 160 (4:17)
+z8 |
+z6 +f+ F2 |
+[F,5-c5-] +mf+ [F,-c-c'] [F,2c2] |
++f+ [F,c-fa] [F,3c3f3a3c'3] [f2^a2] [f2=a2] |
+[G8d8g8] |
+D8 |
++ff+ g z2 +fff+ ^a4 +f+ a |
++fff+ a2 f2 g4 |
++mp+ [^A6-d6-f6-^a6-] +fff+ [A-d-f-ga-] [Adfa] |
++ff+ [F/-c/-f/-a/-^a/] +fff+ [F7/2-c7/2-f7/2-=a7/2-c'7/2] [F2c2f2a2^a2] =a- +f+ [c^dgac'] |
+% Bar 170 (4:34)
+[C,8G,8C8c8^d8g8] |
+[^A,4D4^A4d4f4^a4] [=A,4C4F4=A4f4c'4] |
+z2 [G,/-D/-^F/G/-d/-g/-] [G,/-D/-G/d/g/] [G,DAdfa] [^A2d2g2^a2] [G,-D-^DG-A^d] [G,=DG] |
+[^D^A^d] [FA=df] [G,-=D-GA^dg] [G,D] [Fcf] z [G,-D-G-Acg] [G,DG=Acf] |
+[G,-D-Gdg] [z7G,D] |]

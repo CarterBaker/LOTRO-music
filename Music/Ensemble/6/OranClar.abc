@@ -1,0 +1,70 @@
+%abc-2.1
+%%song-title       Oran
+%%song-duration    2:44
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 5
+T: Oran (2:44) - Basic Clarinet
+%%part-name Basic Clarinet
+M: 12/8
+Q: 110
+K: C maj
+
++fff+ z6 |
+z6 |
+G2 A ^A- A =A |
+G F D D/ +ff+ F/- F2 |
++fff+ G2 G G- G G |
+^A2 c c/ +ff+ d/- d2 |
++fff+ d2 d c- c ^A |
+c/ d/- d d F- F2 |
+G2 G ^A- A c |
+% Bar 10 (0:29)
+d c c ^A/ +ff+ G/- G2- |
+G2 z2 z2 |
+z6 |
++fff+ G2 A ^A- A =A |
+G F D D/ +ff+ F/- F2 |
++fff+ G2 G G- G G |
+^A2 c c/ +ff+ d/- d2 |
++fff+ d2 d c- c ^A |
+c/ d/- d d F- F2 |
+G2 G ^A- A c |
+% Bar 20 (1:02)
+d c c ^A/ +ff+ G/- G2- |
+G2 z2 z2 |
+z6 |
++fff+ G2 A ^A- A =A |
+G F D D/ +ff+ F/- F2 |
++fff+ G2 G G- G G |
+^A2 c c/ +ff+ d/- d2 |
++fff+ d2 d c- c ^A |
+c/ d/- d d F- F2 |
+G2 G ^A- A c |
+% Bar 30 (1:34)
+d c c ^A/ +ff+ G/- G2- |
+G2 z2 z2 |
+z6 |
++fff+ G2 A ^A- A =A |
+G F D +ff+ D/ F/- F2 |
++fff+ G2 G G- G G |
+^A2 c c/ +ff+ d/- d2 |
++fff+ d2 d c- c ^A |
+c/ d/- d d +ff+ F- F2 |
++fff+ G2 G ^A- A c |
+% Bar 40 (2:07)
+d c c ^A/ +ff+ G/- G2- |
+G2 z2 z2 |
+z6 |
++fff+ G2 A ^A- A =A |
+G F D +ff+ D/ F/- F2 |
++fff+ G2 G G- G G |
+^A2 c c/ +ff+ d/- d2 |
++fff+ d2 d c- c ^A |
+c/ d/- d d +ff+ F- F2 |
++fff+ G2 G ^A- A c |
+% Bar 50 (2:40)
+d c c ^A/ +ff+ G/- G2- |
+G2 z2 z2 |]
+

@@ -1,0 +1,65 @@
+X: 51
+T: Dream On [Flute] (4:27) - Aerosmith
+N: Arranged by Theudebert Humperdink of Elendilmir
+Z: Transcribed using LotRO MIDI Player: http://lotro.acasylum.com/midi
+%  Original file: dreamon - lotro.mid
+%  Transpose: 0
+L: 1/4
+Q: 76
+K: C
+
++p+[F^Gz/2] C/2 [F^Gz/2] C/2 [^D=Gz/2] C/2 [^DGz/2] C/2 [^G=Dz/2] C/2
+[^GDz/2] C/2 [=G^Cz/2] =C/2 [G^Cz/2] B,/4 =C/4 [F^Gz/2] C/2 [F^Gz/2]
+C/2 [F^Az/2] C/2 [F^Az/2] C/2 [Fcz/2] C/2 [Fcz/2] C/2 [F2c2] [F^Gz/2]
+C/2 [F^Gz/2] C/2 [^D=Gz/2] C/2 [^DGz/2] C/2 [=D^Gz/2] C/2 [^GDz/2]
+C/2 [^C=Gz/2] =C/2 [^CGz/2] =C/2 [F^Gz/2] C/2 [F^Gz/2] C/2 [^AFz/2]
+C/2 [F^Az/2] C/2 [Fcz/2] C/2 [Fcz/2] C/2 [F/2^A/2] [F^G] [C/2F/2^A/2]
+[^Gcz/2] C/2 [^Gcz/2] C/2 [=G/2^A/2] [F^G] [C/2F/2^G/2] [=G^C/2] =C/2
+[G^C/2] =C/2 [^C/2G] =C/2 [^C/2G] =C/2 [C8F8^G8] [F^Gz/2] C/2
+[F^Gz/2] C/2 [^D=Gz/2] C/2 [^DGz/2] C/2 [=D^Gz/2] C/2 [D^Gz/2] C/2
+[^C=Gz/2] =C/2 [^CGz/2] =C/2 [F^Gz/2] C/2 [F^Gz/2] C/2 [^D=Gz/2] C/2
+[^DGz/2] C/2 [=D^Gz/2] C/2 [D^Gz/2] C/2 [^C=Gz/2] =C/2 [^CGz/2] =C/2
+[F^Gz/2] C/2 [F^Gz/2] C/2 [^D=Gz/2] C/2 [^DGz/2] C/2 [=D^Gz/2] C/2
+[D^Gz/2] C/2 [^C=Gz/2] =C/2 [^CGz/2] =C/2 [F^Gz/2] C/2 [F^Gz/2] C/2
+[^D=Gz/2] C/2 [^DGz/2] C/2 [=D^Gz/2] C/2 [D^Gz/2] C/2 [^C=Gz/2] =C/2
+[^CGz/2] =C/2 [F^Gz/2] C/2 [F^Gz/2] C/2 [F=Gz/2] C/2 [FGz/2] C/2
+[F^Gz/2] C/2 [F^Gz/2] C/2 [F=Gz/2] C/2 [FGz/2] C/2 [^C/2G] =C/2
+[^C/2G] =C/2 [^C/2G] =C/2 [^C/2G] =C/2 [^C/2G] =C/2 [^C/2G] =C/2
+[^C/2G] =C/2 [^C/2G] =C/2 C2 ^A,2 ^G,2 ^A,2 C2 ^A,2 ^G,2 ^A,2
+[F^Gz/2] C/2 [F^Gz/2] C/2 [^D=Gz/2] C/2 [^DGz/2] C/2 [=D^Gz/2] C/2
+[D^Gz/2] C/2 [^C=Gz/2] =C/2 [^CGz/2] =C/2 [F^Gz/2] C/2 [^GFz/2] C/2
+[F^Az/2] C/2 [F^Az/2] C/2 [Fcz/2] C/2 [Fcz/2] C/2 [F2c2] [F^Gz/2] C/2
+[F^Gz/2] C/2 [=G^Dz/2] C/2 [G^Dz/2] C/2 [=D^Gz/2] C/2 [D^Gz/2] C/2
+[=G^Cz/2] =C/2 [G^Cz/2] =C/2 [F^Gz/2] C/2 [F^Gz/2] C/2 [=G^Dz/2] C/2
+[G^Dz/2] C/2 [=D^Gz/2] C/2 [D^Gz/2] C/2 [=G^Cz/2] =C/2 [G^Cz/2] =C/2
+[F^Gz/2] C/2 [F^Gz/2] C/2 [=G^Dz/2] C/2 [G^Dz/2] C/2 [=D^Gz/2] C/2
+[D^Gz/2] C/2 [=G^Cz/2] =C/2 [G^Cz/2] =C/2 [F^Gz/2] C/2 [F^Gz/2] C/2
+[=G^Dz/2] C/2 [G^Dz/2] C/2 [=D^Gz/2] C/2 [D^Gz/2] C/2 [=G^Cz/2] =C/2
+[G^Cz/2] =C/2 C2 ^A,2 ^G,2 ^A,2 C2 ^A,2 ^G,2 ^A,2 [^C/2G] =C/2
+[^C/2G] =C/2 [^C/2G] =C/2 [^C/2G] =C/2 [^C/2G] =C/2 [^C/2G] =C/2
+[^C/2G] =C/2 [^C/2G] =C/2 [^G3/2F3/2C3/2F,3/2] C/4 F,/4 [F,E^Gz/2]
+[Cz/2] [F,E^Gz/2] [Cz/2] [F,^D=Gz/2] [Cz/2] [F,^DGz/2] C/2
+[^A,2=D2F,2C2] [^D,/2^C/2G] =C/2 [^D,/2^C/2G] =C/2 [E,/2^C/2G] =C/2
+[E,/2^C/2G] =C/2 [F/2C/2F,/2] C/4 F/4 [^G/4F/4] [=G/4^A/4] z/2
+[c2^G2] [F,F^Gz/2] [Cz/2] [F,F^Gz/2] [Cz/2] [F,E^Gz/2] [Cz/2]
+[F,E^Gz/2] [Cz/2] [F,^D=Gz/2] [Cz/2] [F,^DGz/2] C/2 [^A,2=D2C2F,2]
+[G^C/2^D,/2] =C/2 [G^C/2^D,/2] =C/2 [G^C/2E,/2] =C/2 [G^C/2E,/2] =C/2
+C2 ^A,2 ^G,2 ^A,2 C2 ^A,2 ^G,2 ^A,2 [^C/2G] =C/2 [^C/2G] =C/2 [^C/2G]
+=C/2 [^C/2G] =C/2 [^C/2G] =C/2 [^C/2G] =C/2 [^C/2G] =C/2 [^C/2G] =C/2
+^A, z/2 ^A,/2 [CC,] z/2 [C,/2C/2] [^C^C,] z/2 [^C,/2^C/2] [^D^D,] z/2
+[^D,/2^D/2] [=C/2F,/2] z/2 [C/2F,/2] z/2 [C/2F,/2] z/2 [C/2F,/2] z/2
+[C/2F,/2] z/2 [C/2F,/2] z/2 [C/2F,/2] z/2 [C/2F,/2] z/2 ^A, z/2 ^A,/2
+C z/2 C/2 ^C z/2 ^C/2 ^D z/2 ^D/2 [F,/2=C/2] z/2 [F,/2C/2] z/2
+[F,/2C/2] z/2 [F,/2C/2] z/2 [F,/2C/2] z/2 [F,/2C/2] z/2 [F,/2C/2] z/2
+[F,/2C/2] z/2 ^A, z/2 ^A,/2 C z/2 C/2 ^C z/2 ^C/2 ^D z/2 ^D/2 
+[F,z/2] ^g/2 =g/4 [f3/4z/4] F,/2 
+[=G,z/2] ^g/2 =g/4 [f3/4z/4]=G,/2
+[^G,z/2] ^g/2 =g/4 [f3/4z/4] ^G,/2
+[^A,z/2] ^g/2 =g/4 [f3/4z/4] ^A,/2 
++fff+ [=C/2=g/2G] [^C/2^g2] [=C/2=g/2G] [^C/2^g2] 
+[=C/2=g/2G] [^C/2^g2] +ff+ [=C/2=g/2G] [^C/2^g2] 
++mf+ [=C/2=g/2G] [^C/2^g2] +p+ [=C/2=g/2G] [^C/2^g2] 
++pp+ [=C/2=g/2G] [^C/2^g2] +ppp+ [=C/2=g/2G] [^C/2^g2]  =C2 ^A,2 ^G,2 ^A,2 C2 ^A,2 ^G,2 ^A,2 C2 ^A,2 ^G,2 ^A,2
+[F,2C2] [=G,2=D2] [^G,2^D2] [^A,2F2] [C/2G] ^C/2 [=C/2G] ^C/2 [=C/2G]
+^C/2 [=C/2G] ^C/2 [=C/2G] ^C/2 [=C/2G] ^C/2 [=C/2G9/8] ^C5/8 [=C/2G]
+^C/2 [=C51/8F,51/8^G,51/8]

@@ -1,0 +1,94 @@
+%abc-2.1
+%%song-title       Nightwish_-_The Phantom of the Opera
+%%song-duration    4:23
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 6
+T: Nightwish_-_The Phantom of the Opera (4:23) - Basic Horn
+%%part-name Basic Horn
+Z: Turinthi of Gladden
+M: 4/4
+Q: 65
+K: C maj
+
++fff+ z8 |
+[C,6C6] [C,/C/] B,/ ^A,/ =A,/ |
+^G,4 ^F,/ G,3/2 =G,/ ^G,/ ^A,/ B,/ |
+[C,6C6] [C,/C/] B,/ ^A,/ =A,/ |
+^G,4 ^F,/ G,2 z3/2 |
+[C,6C6] [C,/C/] B,/ ^A,/ =A,/ |
+^G,4 ^F,/ G,3/2 =G,/ ^G,/ ^A,/ B,/ |
+[C,6C6] [C,/C/] B,/ ^A,/ =A,/ |
+^G,4 ^F,/ G,3/2 =G,/ ^G,/ ^A,/ B,/ |
+% Bar 10 (0:33)
+[C,6C6] z2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[C,6C6] [C,/C/] B,/ ^A,/ =A,/ |
+% Bar 20 (1:10)
+^G,4 ^F,/ G,3/2 =G,/ ^G,/ ^A,/ B,/ |
+[C,6C6] [C,/C/] B,/ ^A,/ =A,/ |
+^G,4 ^F,/ G,3/2 =G,/ ^G,/ ^A,/ B,/ |
+F,4 z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:47)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (2:24)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[D,6D6] [D,/D/] [^C,/^C/] [=C,/=C/] B,/ |
+^A,4 ^G,/ A,3/2 =A,/ ^A,/ [C,/C/] [^C,/^C/] |
+[D,6D6] [D,/D/] [^C,/^C/] [=C,/=C/] B,/ |
+^A,4 ^F,4 |
+z8 |
+% Bar 50 (3:00)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (3:37)
+[^D,6^D6] [D,/D/] [=D,/=D/] [^C,/^C/] [=C,/=C/] |
+B,4 A,/ B,3/2 ^A,/ B,/ [^C,/^C/] [D,/D/] |
+[^D,6^D6] [D,/D/] [=D,/=D/] [^C,/^C/] [=C,/=C/] |
+B,4 A,/ B,3/2 ^A,/ B,/ [^C,/^C/] [D,/D/] |
+F,6 F,/ E,/ ^D,/ =D,/ |
+^C,4 B,/ C,3/2 =C,/ ^C,/ ^D,/ E,/ |
+F,6 F,/ E,/ ^D,/ =D,/ |
+^C,4 B,/ C,3/2 =C,/ ^C,/ ^D,/ E,/ |
+F,7/4- +ff+ [F,//-^G,//] [F,//-C//] [F,/-G,/] [F,//-C//] [F,//-F//] [F,/-C/] [F,//-F//] [F,2^G2-] +fff+ [F,/G/-] [E,/G/-] [^D,/G/-] [=D,/G/] |
+^C,7/4- +ff+ [C,//-^G,//] [C,//-^C//] [C,/-G,/] [C,//-C//] [C,//-F//] [C,/-C/] [C,//F//] +fff+ [B,/^G/-] [C,3/2G3/2-] [=C,/G/-] [^C,/G/-] [^D,/G/-] [E,/G/] |
+% Bar 70 (4:14)
+F,7/4- +ff+ [F,//-^G,//] [F,//-C//] [F,/-G,/] [F,//-C//] [F,//-F//] [F,/-C/] [F,//-F//] [F,2^G2-] +fff+ [F,/G/-] [E,/G/-] [^D,/G/-] [=D,/G/] |
+^C,7/4- +ff+ [C,//-^G,//] [C,//-^C//] [C,/-G,/] [C,//-C//] [C,//-F//] [C,/-C/] [C,//F//] +fff+ [B,/^c/-] [C,3/2c3/2-] [=C,/c/-] [^C,/c/-] [^D,/c/-] [E,/c/] |
+z8 |]

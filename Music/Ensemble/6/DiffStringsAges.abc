@@ -1,0 +1,182 @@
+%abc-2.1
+%%song-title       Rush_-_Different Strings
+%%song-duration    3:16
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v3.1.5
+%%export-timestamp 2024-03-16 09:31:41
+%%swing-rhythm true
+%%mix-timings true
+%%abc-version 2.1
+
+X: 1
+T: Rush_-_Different Strings (3:16) - Lute of Ages
+%%part-name Lute of Ages
+%%made-for Lute of Ages
+Z: Turinthi of Gladden
+M: 3/4
+Q: 135
+K: C maj
+L: 1/8
+
++f+ c- [Ec-] [Gc] [Gd-] [^Fd-] [Gd] |
+[c6-e6-] |
+[c2e2] c- [Ec-] [Gc] [Gd-] |
+[^Fd-] [Gd] [c2e2] z2 |
+z A c e B2 |
+A c z A c e |
+B2 A c z G |
+A B2 G3 |
+z A c e B2 |
+% Bar 10 (0:11)
+A c z A c e |
+B2 A c z A |
+c e B2 A c |
+z G A B2 G- |
+G2 z A c e |
+B2 A c z A |
+c e B2 A c |
+z A c e B2 |
+A c z G A B- |
+B G3 z A |
+% Bar 20 (0:25)
+c e B2 A c |
+^c D A e2 c |
+A z f c F f- |
+f c A z ^c D |
+A e2 ^c A z |
+f c F f g d |
+G z [A3B3^c3e3] e- |
+e B2 ^c3 |
+A e2 B B2 |
+^c D A e2 c |
+% Bar 30 (0:38)
+A z f c F f- |
+f c A z ^c D |
+A e2 ^c A z |
+f c F f g d |
+G z [A2B2^c2e2] A e- |
+e B2 ^c3 |
+A e2 B B2 |
+z6 |
+z6 |
+z6 |
+% Bar 40 (0:51)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 50 (1:05)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z4 c- [Ec-] |
+[Gc] [Gd-] [^Fd-] [Gd] [c2-e2-] |
+[c6e6] |
+c- [Ec-] [Gc] [Gd-] [^Fd-] [Gd] |
+[c2e2] z3 A |
+% Bar 60 (1:18)
+c e B2 A c |
+z A c e B2 |
+A c z G A B- |
+B G3 z A |
+c e B2 A c |
+z A c e B2 |
+A c z A c e |
+B2 A c z G |
+A B2 G3 |
+z A c e B2 |
+% Bar 70 (1:31)
+A c z A c e |
+B2 A c z A |
+c e B2 A c |
+z G A B2 G- |
+G2 z A c e |
+B2 A c z A |
+c e B2 A c |
+z A c e B2 |
+A c z G A B- |
+B G3 z A |
+% Bar 80 (1:45)
+c e B2 A c |
+z A c e B2 |
+A c z A c e |
+B2 A c z G |
+A B2 G3 |
+z A c e B2 |
+A c ^c D A e- |
+e ^c A z f =c |
+F f2 c A z |
+^c D A e2 c |
+% Bar 90 (1:58)
+A z f c F f |
+g d G z [A2-B2-^c2-e2-] |
+[AB^ce] e2 B2 c- |
+^c2 A e2 B |
+B2 ^c D A e- |
+e ^c A z f =c |
+F f2 c A z |
+^c D A e2 c |
+A z f c F f |
+g d G z [A2B2^c2e2] |
+% Bar 100 (2:11)
+A e2 B2 ^c- |
+^c2 A e2 B |
+B2 z4 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 110 (2:25)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z4 [A2-B2-^c2-e2-] |
+% Bar 120 (2:38)
+[A6-B6-^c6-e6-] |
+[A5B5^c5e5] d |
+g2 z4 |
+[A^ce] z5 |
+z2 [A^ce] z3 |
+z4 [Gce] z |
+z6 |
+[Ad^f] d g2 z2 |
+z2 [A^ce] z3 |
+z4 +mf+ [A^ce] z |
+% Bar 130 (2:51)
+z6 |
+[Gce] z5 |
+z2 +mp+ [Ad^f] d g2 |
+z4 [A^ce] z |
+z6 |
++p+ [A^ce] z5 |
+z2 [Gce] z3 |
+z4 +pp+ [Ad^f] d |
+g2 z4 |
++ppp+ [A^ce] z5 |
+% Bar 140 (3:05)
+z2 [A^ce] z3 |
+z4 +pppp+ [Gce] z |
+z6 |
++ppp+ [Ad^f] d g2 z2 |
+z2 +pppp+ [A^ce] z3 |
+z6 |
+z6 |
+z6 |
+z6 |]

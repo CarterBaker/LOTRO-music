@@ -1,0 +1,397 @@
+X: 31
+T: the skaters waltz (5:51) - Theorbo
+%%part-name Theorbo
+C: Waldteufel
+Z: Dassa
+M: 3/4
+Q: 180
+K: C maj
+
++p+ A, z5 |
+^C z5 |
+B, z5 |
+E, z5 |
+B, z5 |
+E, z5 |
+^C z5 |
+^C z5 |
+A, z5 |
+% Bar 10 (0:08)
+^F, z5 |
+B, z5 |
+B, z5 |
+E, z5 |
+E, z5 |
+A, z5 |
+^C z5 |
+A, z5 |
+^C z5 |
+B, z5 |
+% Bar 20 (0:18)
+E, z5 |
+B, z5 |
+E, z5 |
+^C z5 |
+^C z5 |
+A, z5 |
+^F, z5 |
+B, z5 |
+B, z5 |
+E, z5 |
+% Bar 30 (0:28)
+E, z5 |
+A, z5 |
+^C z5 |
+A, z5 |
+E, z5 |
+B, z5 |
+E, z5 |
+^G, z5 |
+E, z5 |
+A, z5 |
+% Bar 40 (0:38)
+E, z5 |
+A, z5 |
+A, z5 |
+^G, z5 |
+^G, z5 |
+^G, z5 |
+^G, z5 |
+^C z5 |
+E, z5 |
+A, z5 |
+% Bar 50 (0:48)
+E, z5 |
+B, z5 |
+E, z5 |
+^G, z5 |
+E, z5 |
+A, z5 |
+E, z5 |
+A, z5 |
+A, z5 |
+D z5 |
+% Bar 60 (0:58)
+D z5 |
+E z5 |
+E, z5 |
+A, z5 |
+A, z5 |
+A, z5 |
+E, z5 |
+B, z5 |
+E, z5 |
+^G, z5 |
+% Bar 70 (1:08)
+E, z5 |
+A, z5 |
+E, z5 |
+A, z5 |
+A, z5 |
+^G, z5 |
+^G, z5 |
+^G, z5 |
+^G, z5 |
+^C z5 |
+% Bar 80 (1:18)
+E, z5 |
+A, z5 |
+E, z5 |
+B, z5 |
+E, z5 |
+^G, z5 |
+E, z5 |
+A, z5 |
+E, z5 |
+A, z5 |
+% Bar 90 (1:28)
+A, z5 |
+D z5 |
+D z5 |
+E z5 |
+E, z5 |
+A, z5 |
+A, z5 |
+A, z5 |
+^C z5 |
+B, z5 |
+% Bar 100 (1:38)
+E, z5 |
+B, z5 |
+E, z5 |
+^C z5 |
+^C z5 |
+A, z5 |
+^F, z5 |
+B, z5 |
+B, z5 |
+E, z5 |
+% Bar 110 (1:48)
+E, z5 |
+A, z5 |
+^C z5 |
+D z5 |
+A, z5 |
+E, z5 |
+A, z5 |
+E, z5 |
+A, z5 |
+D z5 |
+% Bar 120 (1:58)
+A, z5 |
+D z5 |
+D z5 |
+^C z5 |
+^C z5 |
+^C z5 |
+^C z5 |
+^F, z5 |
+^F, z5 |
+D z5 |
+% Bar 130 (2:08)
+A, z5 |
+E, z5 |
+A, z5 |
+E, z5 |
+A, z5 |
+D z5 |
+A, z5 |
+D z5 |
+D z5 |
+^C z5 |
+% Bar 140 (2:18)
+^C z5 |
+^C z5 |
+^C z5 |
+^F, z5 |
+^F, z5 |
+G, z5 |
+G, z5 |
+A, z5 |
+A, z5 |
+E, z5 |
+% Bar 150 (2:28)
+A, z5 |
+D z5 |
+D z5 |
+G, z5 |
+G, z5 |
+A, z5 |
+A, z5 |
+E, z5 |
+A, z5 |
+D z5 |
+% Bar 160 (2:38)
+D z5 |
+G, z5 |
+G, z5 |
+A, z5 |
+A, z5 |
+E, z5 |
+A, z5 |
+D z5 |
+D z5 |
+G, z5 |
+% Bar 170 (2:48)
+G, z5 |
+A, z5 |
+A, z5 |
+E, z5 |
+A, z5 |
+D z5 |
+D z5 |
+D z5 |
+A, z5 |
+E, z5 |
+% Bar 180 (2:58)
+A, z5 |
+E, z5 |
+A, z5 |
+D z5 |
+A, z5 |
+D z5 |
+^C z5 |
+B, z5 |
+^A, z5 |
+A, z5 |
+% Bar 190 (3:08)
+A, z5 |
+D z5 |
+D, z5 |
+A, z5 |
+A, z5 |
+^F, z5 |
+^F, z5 |
+F, z5 |
+E, z5 |
+A, z5 |
+% Bar 200 (3:18)
+A, z5 |
+D z5 |
+B, z5 |
+^C z5 |
+^C z5 |
+D z5 |
+B, z5 |
+E, z5 |
+F, z5 |
+^F, z5 |
+% Bar 210 (3:28)
+^G, z5 |
+A, z5 |
+B, z5 |
+E, z5 |
+E, z5 |
+A, z5 |
+E, z5 |
+A, z5 |
+A, z5 |
+^F, z5 |
+% Bar 220 (3:38)
+^F, z5 |
+F, z5 |
+E, z5 |
+A, z5 |
+A, z5 |
+D z5 |
+B, z5 |
+^C z5 |
+^C z5 |
+D z5 |
+% Bar 230 (3:48)
+B, z5 |
+E, z5 |
+F, z5 |
+^F, z5 |
+^G, z5 |
+A, z5 |
+B, z5 |
+E, z5 |
+E, z5 |
+A, z5 |
+% Bar 240 (3:58)
+E, z5 |
+D z5 |
+D z5 |
+E, z5 |
+E, z5 |
+B, z5 |
+E, z5 |
+A, z5 |
+A, z5 |
+D z5 |
+% Bar 250 (4:08)
+D z5 |
+E, z5 |
+E, z5 |
+B, z5 |
+E, z5 |
+E, z5 |
+A, z5 |
+D z5 |
+D z5 |
+E, z5 |
+% Bar 260 (4:18)
+E, z5 |
+B, z5 |
+E, z5 |
+A, z5 |
+A, z5 |
+D z5 |
+D z5 |
+E, z5 |
+E, z5 |
+B, z5 |
+% Bar 270 (4:28)
+E, z5 |
+E, z5 |
+A, z5 |
+D z5 |
+^F, z5 |
+G, z5 |
+^F, z5 |
+E, z5 |
+G, z5 |
+A, z5 |
+% Bar 280 (4:38)
+^G, z5 |
+^F, z5 |
+^F, z5 |
+B, z5 |
+D z5 |
+E, z5 |
+A, z5 |
+D z5 |
+^F, z5 |
+D z5 |
+% Bar 290 (4:48)
+^F, z5 |
+G, z5 |
+^F, z5 |
+E, z5 |
+G, z5 |
+A, z5 |
+^G, z5 |
+^F, z5 |
+^F, z5 |
+B, z5 |
+% Bar 300 (4:58)
+D z5 |
+E, z5 |
+A, z5 |
+D z5 |
+D z5 |
+^F, z5 |
+A, z5 |
+A, z5 |
+A, z5 |
+A, z5 |
+% Bar 310 (5:08)
+A, z5 |
+D z5 |
+D z5 |
+^F, z5 |
+A, z5 |
+F, z5 |
+^C z5 |
+^C z5 |
+^C z5 |
+^F, z5 |
+% Bar 320 (5:18)
+D z5 |
+^F, z5 |
+A, z5 |
+A, z5 |
+A, z5 |
+A, z5 |
+A, z5 |
+D z5 |
+D z5 |
+^F, z5 |
+% Bar 330 (5:28)
+A, z5 |
+F, z5 |
+^C z5 |
+^C z5 |
+^C z5 |
+^F, z5 |
+E, z5 |
+D z5 |
+^F, z5 |
+G, z5 |
+% Bar 340 (5:38)
+^F, z5 |
+E, z5 |
+G, z5 |
+A, z5 |
+^G, z5 |
+^F, z5 |
+^F, z5 |
+B, z5 |
+D z5 |
+E, z5 |
+% Bar 350 (5:48)
+A, z5 |
+D z5 |
+%%Q: 45
+^F,4- F,/ z39/2 |]

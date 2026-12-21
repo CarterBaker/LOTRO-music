@@ -1,0 +1,106 @@
+%abc-2.1
+%%song-title       Push
+%%song-composer    Evan
+%%song-duration    3:40
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 60
+T: Push (3:40) - Basic Horn
+%%part-name Basic Horn
+C: Evan
+M: 4/4
+Q: 88
+K: C maj
+
++fff+ z8 |
+z8 |
+z8 |
+z4 z2 z/ ^F/ ^c |
+^c ^A ^G G/ ^F/ G/ F/ G =A/ G/ F/ G/- |
+^G z z ^C/ C/ ^d/ d/ d d ^c |
+^c ^A ^G ^F G G/ G3/2 F/ F/- |
+^F z z2 z2 z3/2 F/ |
+^c ^A ^G G/ ^F/ G/ F/ G =A/ G/ F/ G/- |
+% Bar 10 (0:24)
+^G z z ^C/ C/ ^d d d ^c |
+z/ ^F/ ^c ^A/ ^G/ G G/ G G3/2 F/ [F//G//-] G//- |
+^G z3/2 ^C/ C/ C/ ^d/ d/ d d ^c- |
+^c3/4- [^F//c//] ^A z3 F ^d c- |
+^c3/4- [^G//c//] ^A z3 ^C A G- |
+^G z z2 z4 |
+z B/ B/ B ^A ^G ^F G G |
+F2 z3 ^F ^d ^c- |
+^c3/4 c// ^d z3 ^C ^A ^G- |
+^G ^F- F z z4 |
+% Bar 20 (0:51)
+z2 [^F^c] [Fc] [Fc] [^D^A] [^G^d] [Fc] |
+z [^F^c] [Fc] [Fc] [Fc] [Fc] [^G^d] [Fc] |
+z ^c ^f c z c f c |
+z [^F^c] [Fc] [Fc] [Fc] [Fc] [^G^d] [Fc] |
+z ^c c ^d z c c d |
+z ^d d ^c d ^G G G3/4- [^F//G//] |
+^G z z2 z4 |
+z/ ^F/ ^c c ^A c ^G G G3/4- [F//G//] |
+^G z G z G G3/4- [^F//G//] G F- |
+^F/ ^D/ ^C- C z z4 |
+% Bar 30 (1:19)
+z8 |
+z8 |
+z4 z2 z/ ^F/ ^c |
+^c ^A ^G G/ ^F/ G/ F/ G =A/ G/ F/ G/- |
+^G z3/2 ^C/ C/ C/ ^d/ d/ d d ^c |
+^c ^A ^G G/ ^F/ G G/ =A3/4 G3/4 F/ F/- |
+^F ^D z2 z2 z3/2 F/ |
+^c ^A ^G G/ ^F/ G/ F/ G =A3/4 G3/4 G/- |
+^G ^F z/ ^C/ C/ C/ [B/^d/] [B/d/] [Bd] [B/d/] [^A/^c/] [Ac] |
+^c ^A ^G G G G/ =A3/4 G3/4 ^F/ [F//G//-] G//- |
+% Bar 40 (1:46)
+^G z3/2 ^C/ C/ C/ [B/^d/] [B/d/] [Bd] [B/d/] [G/^c/] [G-c-] |
+[^G^c] ^d ^A z z d c c- |
+^c3/4- [^A//c//] ^G z3 =A/ G/ G G- |
+^G/ ^F/ G z2 z4 |
+z/ ^F/ B B ^A/ ^G/ z F G G- |
+^G ^c z3 G ^d c- |
+^c3/4 c// ^d- d ^G- G G/ G3/2 G- |
+^G3/4- [^F//G//] G- G z z4 |
+z/ ^F/ ^f ^c c [c/f/] [^A^d] [d^g] [c/f/] [c-f] |
+^c [^Fc] [Fc] [Fc] [Fc] [Fc] [^G^d] [Fc] |
+% Bar 50 (2:13)
+z ^c ^f c z c f c |
+z [^F^c] [Fc] [Fc] [Fc] [Fc] [^G^d] [Fc] |
+z ^c c ^d z c c d |
+z ^d d ^c d ^G G G3/4- [^F//G//] |
+^G z z2 z3 ^c- |
+^c c c ^A c ^G G G3/4- [^F//G//] |
+^G z G z G G3/4- [^F//G//] G A/ G/ |
+z2 ^G ^F/ G G F/ G F |
++ff+ ^c- +fff+ [^Gc] [G^a-] [^F/a/-] [G/-a/] +ff+ [G/^g/-] +fff+ [G/g/-] [G/g/-] [G/g/] [G/a/-] [^A/a/-] [G/a/-] [F/a/] |
+^G3/4- [^F//G//] G z G z ^A z ^c |
+% Bar 60 (2:40)
+^A A z ^c A A ^G ^F |
+z ^c ^A A z c z ^d |
+^c c- +ff+ [c2^a2] ^g2 a2 |
+z +fff+ ^c ^A A z c z [^d^f] |
+[^cf] [^d^f] z [df] [c=f] [d-^f-] [d2-f2-] |
+[^d^f] [^F^c] [Fc] [Fc] [Fc] [Fc] [^Gd] [Fc] |
+z ^c ^f c z c f c |
+z [^F^c] [Fc] [Fc] [Fc] [Fc] [^G^d] [Fc] |
+z ^c c ^d z c c d |
+z [^d^f] [df] [^c=f] [d^f] [df] [c=f] [d^f] |
+% Bar 70 (3:08)
+[^d^f] [^c=f] z ^A ^G G ^F ^D- |
+^D [^d^f] [df] [^c=f] [d^f] [df] z2 |
+[^d^f] [d=f] z [d-^f-] [df] [^cf] [d^g] [cf] |
+z [^F^c] [^d^g] [c^f] z [^Ac] z [cf] |
+[^A^c] [Ac] z [c^f] [Ac] [Ac] [^GA] ^F |
+z [^F^c] [^d^g] [c^f] z [^Ad] [c=f] [d^f] |
+z [^d^f] [^c=f] [d^f] z [df] [c=f] [d-^f-] |
+[^d^f] [^c-=f-] [cf] z [d^f] [df] [c=f] [d^f] |
+[^A2^c2] z c- c A ^G ^F |
+z ^d ^c ^A [d^f] [df] [c=f] [d-^f-] |
+% Bar 80 (3:35)
+[^d^f] [^c-=f-] [cf] z z ^F d c- |
+^c B/ ^A13/2 |
+z8 |]
+

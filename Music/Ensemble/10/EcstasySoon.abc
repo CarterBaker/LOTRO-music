@@ -1,0 +1,55 @@
+X: 17
+T: Ecstasy of Gold (10 parts) (1:59) - Basic Bassoon
+%%part-name Basic Bassoon
+C: Ennio Morricone
+Z: Raymiond of Gladden
+M: 4/4
+Q: 82
+K: C maj
+
++mf+ A,8- |
+A,8 |
+A,8 |
++f+ [C8-G8-c8-] |
+[C8G8c8] |
++ff+ [D8d8] |
+[F,8F8c8] |
+[A,8-A8c8] |
+A,8 |
+% Bar 10 (0:26)
+[G,8-G8-d8-] |
+[G,8G8d8] |
+[C6-G6-c6] +fff+ [C-G-c] [C-G-d] |
++ff+ [C4G4e4-] [E,4A4B4e4-] |
+[E,4^G4B4e4] [A,4-A4-c4-] |
+[A,4A4c4] +f+ [C4-G4-c4-] |
+[C8-G8-c8-] |
+[C4G4c4] +ff+ [D2-A2-] +f+ [D2-A2-g2-] |
+[D4A4g4] +ff+ [F,4-F4-c4-] |
+[F,4F4c4] [A,4-A4-c4-] |
+% Bar 20 (0:55)
+[A,4A4c4] [G,4-G4-d4-] |
+[G,8-G8-d8-] |
+[G,4G4d4] [C4-G4-c4-] |
+[C2-G2-c2] +fff+ [C-G-c] [C-G-d] +ff+ [C4G4e4-] |
+[E,4A4B4e4-] [E,4^G4B4e4] |
+[A,8A8c8] |
++f+ [C8-G8-c8-] |
+[C8G8c8] |
++ff+ [D2-A2-] +f+ [D2-A2-g2-] [D4A4g4] |
++ff+ [F,8F8c8] |
+% Bar 30 (1:24)
+[C4c4e4c'4] [D4-^G4-B4-e4-b4-] |
+[D4^G4B4e4b4] [A,4E4A4c4e4] |
+[F,4C4F4c4f4c'4] [A,4-E4-A4-c4-a4-] |
+[A,4E4A4c4a4] [C4-G4-c4-e4-c'4-] |
+[C4G4c4e4c'4] [D4-A4-d4-a4-] |
+[D4A4d4a4] [F,4-C4-F4-c4-f4-a4-] |
+[F,4C4F4c4f4a4] [A,4-E4-A4-c4-a4-] |
+[A,4E4A4c4a4] [C4-G4-c4-e4-c'4-] |
+[C4G4c4e4c'4] [D4-A4-d4-a4-] |
+[D4A4d4a4] [F,4-C4-F4-c4-f4-a4-] |
+% Bar 40 (1:54)
+[F,4C4F4c4f4a4] [A,4-E4-A4-c4-e4-a4-] |
+[A,4E4A4c4e4a4] [A,2E2A2c2e2a2] z2 |
+z8 |]

@@ -1,0 +1,44 @@
+X: 21
+T: LittleTownBeth_Multi5 [Harp] (1:23)
+%%part-name Harp
+Z: Arranged by Finarphin
+M: 4/4
+Q: 94
+K: C maj
+
++mp+ z6 G,2 |
+G,4 G,4 |
+G,4 C4 |
+D4 D4 |
+G,6 G,2 |
+z8 |
++f+ B2 A2 z4 |
+z8 |
+z8 |
+% Bar 10 (0:22)
+z8 |
++mp+ B,4 B,2 B,2 |
+E2 z2 D2 C2 |
+B,6 z2 |
+G,4 G,4 |
+G,4 C4 |
+B,2 C2 +f+ D2- [C2D2] |
+[G,6B,6] +mp+ G,2 |
+G,4 G,4 |
+G,4 C4 |
+% Bar 20 (0:48)
+D4 D4 |
+G,6 G,2 |
+z8 |
++f+ B2 A2 z4 |
+z8 |
+z8 |
+z8 |
++mp+ B,4 B,2 B,2 |
+E2 z2 D2 C2 |
+B,6 z2 |
+% Bar 30 (1:14)
+G,4 G,4 |
+G,4 C4 |
+B,2 C2 +f+ D2- [C2D2] |
+[G,6B,6] z2 |]

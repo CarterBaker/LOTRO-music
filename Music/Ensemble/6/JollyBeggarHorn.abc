@@ -1,0 +1,109 @@
+X: 61
+T: The Jolly Beggarman [Horn] (3:03)
+%%part-name Horn
+Z: A Pontin Production
+M: 4/4
+Q: 120
+K: C maj
+
++fff+ z8 |
+z8 |
+z7 C |
+C3/2 D/ E F/ F/ G E/ E/ D C |
+C c c/ c/ c/ d/ c/ c/ B3/2 z/ G |
+c3/2 e/ d c/ c/ A B c3/2 A/ |
+G E D C/ C/ E D3/2 z/ G |
+C3/2 D/ E F G E D C |
+C c c3/2 d/ c B3/2 z/ G |
+% Bar 10 (0:18)
+c3/2 e/ d c A B c3/2 A/ |
+G E D C E D3/2 z/ E |
+C3/2 D/ E F G E D C |
+C c c3/2 d/ c B3/2 z/ G |
+c3/2 e/ d c A B c3/2 A/ |
+G E D C E D3/2 z/ G |
+C3/2 D/ E F G C C c |
+C3/2 D/ E F G E D C |
+C c c3/2 d/ c B3/2 z/ G |
+c3/2 e/ d c A B c3/2 A/ |
+% Bar 20 (0:38)
+G E D C E D3/2 z/ E |
+C3/2 D/ E F G E D C |
+C c c3/2 d/ c B3/2 z/ G |
+c3/2 e/ d c A B c3/2 A/ |
+G E D C E D3/2 z/ G |
+C3/2 D/ E F G E D C |
+C c c3/2 d/ c B3/2 z/ G |
+c3/2 e/ d c A B c3/2 A/ |
+G E D C E D3/2 z/ E |
+C3/2 D/ E F G C C G |
+% Bar 30 (0:58)
+C3/2 D/ E F G E D C |
+C c c3/2 d/ c B3/2 z/ G |
+c3/2 e/ d c A B c3/2 A/ |
+G E D C E D3/2 z/ c |
+C3/2 D/ E F G E D C |
+C c c3/2 d/ c B3/2 z/ G |
+c3/2 e/ d c A B c3/2 A/ |
+G E D C E D3/2 z/ G |
+C3/2 D/ E F G E D C |
+C c c3/2 d/ c B3/2 z/ G |
+% Bar 40 (1:18)
+c3/2 e/ d c A B c3/2 A/ |
+G E D C E D3/2 z/ c |
+C3/2 D/ E F G C C z |
+z7 d |
+d3/2 e/ ^f g a/ a/ f/ f/ e/ e/ d |
+d d d/ d/ d/ e/ d/ d/ ^c/ c/ c/ z/ a |
+d/ d/ d/ ^f/ e d b ^c d/ d/ d/ b/ |
+a ^f e d f e/ e/ e/ e/ [Bb] |
+d/ d/ d/ e/ ^f g a f e/ e/ d |
+d/ d/ d/ d/ d/ d/ e d ^c z a/ a/ |
+% Bar 50 (1:38)
+d3/2 ^f/ e d/ d/ b ^c d/ d/ b |
+a ^f e d/ d/ f/ f/ e z [Bb] |
+d/ d/ d/ ^f/ f g a f/ f/ e/ e/ d |
+d d d/ d/ d/ e/ d ^c5/4 z3/4 a |
+d/ d/ d/ ^f/ e d b ^c d/ d/ d/ b/ |
+a ^f e/ e/ e/ d/ f/ f/ e z [Bb] |
+d/ d/ d/ e/ ^f/ f/ f/ g/ a d2 d |
+d3/2 e/ ^f g a/ a/ f/ f/ e/ e/ d |
+d d d/ d/ d/ e/ d/ d/ ^c/ c/ c/ z/ a |
+d/ d/ d/ ^f/ e d b ^c d/ d/ d/ b/ |
+% Bar 60 (1:58)
+a ^f e d f e/ e/ e/ e/ [Bb] |
+d/ d/ d/ e/ ^f g a f e/ e/ d |
+d/ d/ d/ d/ d/ d/ e d ^c z a/ a/ |
+d3/2 ^f/ e d/ d/ b ^c d/ d/ b |
+a ^f e d/ d/ f/ f/ e z [Bb] |
+d/ d/ d/ ^f/ f g a f/ f/ e/ e/ d |
+d d d/ d/ d/ e/ d ^c5/4 z3/4 a |
+d/ d/ d/ ^f/ e d b ^c d/ d/ d/ b/ |
+a ^f e/ e/ e/ d/ f/ f/ e z [Bb] |
+d/ d/ d/ e/ ^f/ f/ f/ g/ a d2 d |
+% Bar 70 (2:18)
+d3/2 e/ ^f g a/ a/ f/ f/ e/ e/ d |
+d d d/ d/ d/ e/ d/ d/ ^c/ c/ c/ z/ a |
+d/ d/ d/ ^f/ e d b ^c d/ d/ d/ b/ |
+a ^f e d f e/ e/ e/ e/ [Bb] |
+d/ d/ d/ ^f/ f g a f/ f/ e/ e/ d |
+d d d/ d/ d/ e/ d ^c5/4 z3/4 a |
+d/ d/ d/ ^f/ e d b ^c d/ d/ d/ b/ |
+a ^f e/ e/ e/ d/ f/ f/ e z [Bb] |
+d/ d/ d/ e/ ^f/ f/ f/ g/ a d2 d |
+d3/2 e/ ^f g a/ a/ f/ f/ e/ e/ d |
+% Bar 80 (2:38)
+d d d/ d/ d/ e/ d/ d/ ^c/ c/ c/ z/ a |
+d/ d/ d/ ^f/ e d b ^c d/ d/ d/ b/ |
+a ^f e d f e/ e/ e/ e/ [Bb] |
+d/ d/ d/ e/ ^f g a f e/ e/ d |
+d/ d/ d/ d/ d/ d/ e d ^c z a/ a/ |
+d3/2 ^f/ e d/ d/ b ^c d/ d/ b |
+a ^f e d/ d/ f/ f/ e z [Bb] |
+d/ d/ d/ ^f/ f g a f/ f/ e/ e/ d |
+d d d/ d/ d/ e/ d ^c5/4 z3/4 a |
+d/ d/ d/ ^f/ e d b ^c d/ d/ d/ b/ |
+% Bar 90 (2:58)
+a ^f e/ e/ e/ d/ f/ f/ e z [Bb] |
+d/ d/ d/ e/ ^f/ f/ f/ g/ a d2 d- |
+d/4 d/ d/ d/ d/ d/ d/ d/ d/ d13/4 z/ |]

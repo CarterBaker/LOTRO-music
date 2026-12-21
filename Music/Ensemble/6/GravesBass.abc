@@ -1,0 +1,124 @@
+%abc-2.1
+%%song-title       Desperate Graves
+%%song-duration    4:25
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: Desperate Graves (4:25) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Kaoss & Ruin
+M: 3/4
+Q: 67
+K: C maj
+
++f+ z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 10 (0:24)
+z3 A, z/ A,/ z/ A,/ |
+A,2 E, F, z/ F,/ z/ F,/ |
+F,3 D, z/ D,/ z/ D,/ |
+D,3 E, z/ E,/ z/ E,/ |
+B,2 C,/ B,/ A, z/ A,/ z/ A,/ |
+A,2 C,/ A,/ D, z/ D,/ z/ D,/ |
+D,2 F,/ E,/ F, z/ F,/ z/ F,/ |
+F,2 A, E, z/ E,/ z/ E,/ |
+B,2 E, A, z/ A,/ z/ A,/ |
+A,2 E, F, z/ F,/ z/ F,/ |
+% Bar 20 (0:51)
+F,3 D, z/ D,/ z/ D,/ |
+D,3 E, z/ E,/ z/ E,/ |
+B,2 C,/ B,/ A, z/ A,/ z/ A,/ |
+A,2 C,/ A,/ D, z/ D,/ z/ D,/ |
+D,2 F,/ E,/ F, z/ F,/ z/ F,/ |
+F,2 A, E, z/ E,/ z/ E,/ |
+B,/ B,/ B,/ B,/ C/ C/ A,/ A,/ z/ F,/ F,/ z/ |
+^D,/ D,/ z/ D,/ D, ^G,/ G,/ z/ G,/ G,/ G,/ |
+B,/ B,/ B,/ B,/ B, A,/ A,/ z/ F,/ F,/ z/ |
+^D,/ D,/ z/ D,/ D, ^G,/ G,/ z/ G,/ G,/ G,/ |
+% Bar 30 (1:17)
+F,/ E,/ D,/ C,/ B, A,/ A,/ z/ F,/ F,/ z/ |
+^D,/ D,/ z/ D,/ D, ^G,/ G,/ z/ G,/ G,/ G,/ |
+B,/ B,/ B,/ B,/ B, A,/ A,/ z/ F,/ F,/ z/ |
+^D,/ D,/ z/ D,/ D, ^G,/ G,/ z/ G,/ G,/ G,/ |
+F,/ E,/ D,/ C,/ B, A, G,/ A,/ C/ A,/ |
+G,3/2 A,3/2 D, A,/ D/ A,/ B,/ |
+A, G, A, F,3/2 C,3/2 |
+F, C, F, A,3/2 D, E,/ |
+C, C,/ D,/ E, C,3/2 G, C,/ |
+C, C,/ C,/ C,/ C,/ D,/ D,/ D,/ A, D,/ |
+% Bar 40 (1:44)
+A, D,/ D,/ G,/ A,/ F,/ F,/ F,/ F, F,/ |
+E,/ E,/ E,/ E, E,/ ^D,/ D,/ D,/ D, D,/ |
+^D,/ D,/ D,/ D,/ D,/ D,/ D,- D,2 |
+B,3 A, z/ A,/ z/ A,/ |
+A,2 E, F, z/ F,/ z/ F,/ |
+F,3 D, z/ D,/ z/ D,/ |
+D,3 E, z/ E,/ z/ E,/ |
+B,2 C,/ B,/ A, z/ A,/ z/ A,/ |
+A,2 C,/ A,/ D, z/ D,/ z/ D,/ |
+D,2 F,/ E,/ F, z/ F,/ z/ F,/ |
+% Bar 50 (2:11)
+F,2 A, E, z/ E,/ z/ E,/ |
+B,2 E, A, z/ A,/ z/ A,/ |
+A,2 E, F, z/ F,/ z/ F,/ |
+F,3 D, z/ D,/ z/ D,/ |
+D,3 E, z/ E,/ z/ E,/ |
+B,2 C,/ B,/ A, z/ A,/ z/ A,/ |
+A,2 C,/ A,/ D, z/ D,/ z/ D,/ |
+D,2 F,/ E,/ F, z/ F,/ z/ F,/ |
+F,2 A, E, z/ E,/ z/ E,/ |
+B,/ B,/ B,/ B,/ C/ C/ A,/ A,/ z/ F,/ F,/ z/ |
+% Bar 60 (2:38)
+^D,/ D,/ z/ D,/ D, ^G,/ G,/ z/ G,/ G,/ G,/ |
+B,/ B,/ B,/ B,/ B, A,/ A,/ z/ F,/ F,/ z/ |
+^D,/ D,/ z/ D,/ D, ^G,/ G,/ z/ G,/ G,/ G,/ |
+F,/ E,/ D,/ C,/ B, A,/ A,/ z/ F,/ F,/ z/ |
+^D,/ D,/ z/ D,/ D, ^G,/ G,/ z/ G,/ G,/ G,/ |
+B,/ B,/ B,/ B,/ B, A,/ A,/ z/ F,/ F,/ z/ |
+^D,/ D,/ z/ D,/ D, ^G,/ G,/ z/ G,/ G,/ G,/ |
+F,/ E,/ D,/ C,/ B, A, A,/ A,/ C/ A,/ |
+G,2 A,/ G,/ C,/ G,/ C/ G,/ C/ D/ |
+C G, A, D,/ A,/ D/ A,/ D/ E/ |
+% Bar 70 (3:05)
+D F,/ E,/ D,/ E,/ F, F,/ C F,/ |
+^G, C B, A, A,/ A,/ C/ A,/ |
+G,2 A,/ G,/ C,/ G,/ C/ G,/ C/ D/ |
+C G, A, D,/ A,/ D/ A,/ D/ E/ |
+D F,/ E,/ D,/ E,/ F, F,/ C F,/ |
+^G, C B, A, A,/ A,/ C/ A,/ |
+G,2 A,/ G,/ C,/ G,/ C/ G,/ C/ D/ |
+C G, A, D,/ A,/ D/ A,/ D/ E/ |
+D F,/ E,/ D,/ E,/ F, F,/ C F,/ |
+^G, C B, A, A,/ A,/ C/ A,/ |
+% Bar 80 (3:32)
+G,2 A,/ G,/ C,/ G,/ C/ G,/ C/ D/ |
+C G, A, D,/ A,/ D/ A,/ D/ E/ |
+D F,/ E,/ D,/ E,/ F, F,/ C F,/ |
+^G, C B, A,/ A,/ z/ F,/ F,/ z/ |
+^D,/ D,/ z/ D,/ D, ^G,/ G,/ z/ G,/ G,/ G,/ |
+B,/ B,/ B,/ B,/ B, A,/ A,/ z/ F,/ F,/ z/ |
+^D,/ D,/ z/ D,/ D, ^G,/ G,/ z/ G,/ G,/ G,/ |
+F,/ E,/ D,/ C,/ B, A,/ A,/ z/ F,/ F,/ z/ |
+^D,/ D,/ z/ D,/ D, ^G,/ G,/ z/ G,/ G,/ G,/ |
+B,/ B,/ B,/ B,/ B, A,/ A,/ z/ F,/ F,/ z/ |
+% Bar 90 (3:59)
+^D,/ D,/ z/ D,/ D, ^G,/ G,/ z/ G,/ G,/ G,/ |
+F,/ E,/ D,/ C,/ B, A,/ A,/ z/ F,/ F,/ z/ |
+^D,/ D,/ z/ D,/ D, ^G,/ G,/ z/ G,/ G,/ G,/ |
+B,/ B,/ B,/ B,/ B, A,/ A,/ z/ F,/ F,/ z/ |
+^D,/ D,/ z/ D,/ D, ^G,/ G,/ z/ G,/ G,/ G,/ |
+F,/ E,/ D,/ C,/ B, A,/ A,/ z/ F,/ F,/ z/ |
+^D,/ D,/ z/ D,/ D, ^G,/ G,/ z/ G,/ G,/ G,/ |
+B,/ B,/ B,/ B,/ B, A,/ A,/ z/ F,/ F,/ z/ |
+^D,/ D,/ z/ D,/ D, ^G,/ G,/ z/ G,/ G,/ G,/ |
+F,/ E,/ D,/ C,/ B, z z2 |]
+

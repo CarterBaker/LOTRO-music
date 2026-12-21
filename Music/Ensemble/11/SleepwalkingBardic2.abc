@@ -1,0 +1,91 @@
+%abc-2.1
+%%song-title       Sleepwalking
+%%song-composer    Lindsey Stirling
+%%song-duration    2:44
+%%song-transcriber Secada Buttons
+%%abc-creator Maestro v3.1.8
+%%export-timestamp 2024-03-09 17:05:02
+%%swing-rhythm false
+%%mix-timings true
+%%abc-version 2.1
+
+X: 9
+T: Sleepwalking (2:44) - Bardic Fiddle 2
+%%part-name Bardic Fiddle 2
+%%made-for Bardic Fiddle
+C: Lindsey Stirling
+Z: Secada Buttons
+M: 4/4
+Q: 89
+K: C maj
+L: 1/8
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:24)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:51)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:18)
+z8 |
+z5 ^C/ D/ E/ ^F/ ^G/ A/ |
+z ^F/ ^G/ A/ z/ A,/ z/ B,/ ^C/ B,/ z/ ^G, E, |
+E ^C ^G E A B/ ^c/ d c |
+A, E, A, B, B, ^C/ C3/2 E |
+^c c d e/ d3/2 e/ ^f/ e/ d/ c/ B/ |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:45)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (2:12)
+z8 |
+z8 |
+z8 |
+z8 |
+^F,/ z/ F,/ A,/ F,/ z/ F,/ A,/ F,/ z/ F,/ A,/ F,/ z/ F,/ A,/ |
+^G,/ z/ E,/ ^C,/ G,/ z/ E,/ C,/ G,/ z/ E,/ C,/ A, G, |
+A,/ z/ ^F,/ E,/ ^C,/ z/ A,/ F,/ ^C A,/ F,/ C A,/ F,/ |
+D ^C/ B,/ C B,/ A,/ B, A,/ ^G,/ A, G,/ E,/ |
+^F, E,/ F,/ ^G, F,/ G,/ A, G,/ A,/ ^C B,/ A,/ |
+B, A,/ B,/ ^C B,/ C/ D C/ D/ E D/ E/ |
+% Bar 60 (2:39)
+^F E/ F/ ^G F/ G/ A G/ A/ B A/ B/ |
+d ^c/ B/ c B/ A/ B/ c/ A/ B/ ^G/ A/ ^F/ E/ |
+z8 |]
+

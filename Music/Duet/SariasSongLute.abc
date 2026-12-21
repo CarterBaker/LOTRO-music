@@ -1,0 +1,182 @@
+%abc-2.1
+%%song-title       Sarias Song
+%%song-composer    Zelda
+%%song-duration    2:04
+%%song-transcriber Trystan Laryssa
+%%abc-creator Maestro v3.1.0
+%%export-timestamp 2024-04-12 23:57:30
+%%swing-rhythm false
+%%mix-timings true
+%%abc-version 2.1
+
+X: 1
+T: Sarias Song (2:04) - Basic Lute
+%%part-name Basic Lute
+%%made-for Basic Lute
+C: Zelda
+Z: Trystan Laryssa
+M: 2/2
+Q: 280
+K: C maj
+L: 1/8
+
++mp+ F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+[C4E4] [G4c4] [G4c4] [G4c4] |
+[C4E4] [G4c4] [G4c4] C4 |
+[C4E4] [G4c4] [G4c4] [G4c4] |
+[C4E4] [G4c4] [G4c4] C4 |
+F4 [A4c4] [A4c4] [A4c4] |
+% Bar 10 (0:07)
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+[C4E4] [G4c4] [G4c4] [G4c4] |
+[C4E4] [G4c4] [G4c4] C4 |
+[C4E4] [G4c4] [G4c4] [G4c4] |
+[C4E4] [G4c4] [G4c4] C4 |
+D4- [A,4D4F4] D4- [A,4D4F4] |
+G,4- [G,4A,4D4] G,4- [G,4A,4D4] |
+C4- [G,4C4E4] C4- [G,4C4E4] |
+% Bar 20 (0:16)
+A,4- [G,4A,4C4] A,4- [G,4A,4C4] |
+D4- [A,4D4F4] D4- [A,4D4F4] |
+G,4- [G,4A,4D4] G,4- [G,4A,4D4] |
+C4- [G,4C4E4] C4- [G,4C4E4] |
+A,4- [G,4A,4C4] A,4- [G,4A,4C4] |
+D4- [A,4D4F4] D4- [A,4D4F4] |
+G,4- [G,4A,4D4] G,4- [G,4A,4D4] |
+C4- [G,4C4E4] C4- [G,4C4E4] |
+A,4- [G,4A,4C4] A,4- [G,4A,4C4] |
+D4 [D4F4A4] [D4F4A4] z4 |
+% Bar 30 (0:24)
+D4 [D4F4A4] [D4F4A4] z4 |
+C4 [E4G4B4] [E4G4B4] z4 |
+C4 [E4G4B4] [E4G4B4] z4 |
+E4 [A4B4] z4 [A4B4] |
+E4 [A4B4] z4 [A4B4] |
+E4 [^G4B4] [G4B4] [G4B4] |
+[^G4B4] z4 E4 z4 |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+% Bar 40 (0:33)
+F4 [A4c4] [A4c4] [A4c4] |
+[C4E4] [G4c4] [G4c4] [G4c4] |
+[C4E4] [G4c4] [G4c4] C4 |
+[C4E4] [G4c4] [G4c4] [G4c4] |
+[C4E4] [G4c4] [G4c4] C4 |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+[C4E4] [G4c4] [G4c4] [G4c4] |
+% Bar 50 (0:42)
+[C4E4] [G4c4] [G4c4] C4 |
+[C4E4] [G4c4] [G4c4] [G4c4] |
+[C4E4] [G4c4] [G4c4] C4 |
+D4- [A,4D4F4] D4- [A,4D4F4] |
+G,4- [G,4A,4D4] G,4- [G,4A,4D4] |
+C4- [G,4C4E4] C4- [G,4C4E4] |
+A,4- [G,4A,4C4] A,4- [G,4A,4C4] |
+D4- [A,4D4F4] D4- [A,4D4F4] |
+G,4- [G,4A,4D4] G,4- [G,4A,4D4] |
+C4- [G,4C4E4] C4- [G,4C4E4] |
+% Bar 60 (0:50)
+A,4- [G,4A,4C4] A,4- [G,4A,4C4] |
+D4- [A,4D4F4] D4- [A,4D4F4] |
+G,4- [G,4A,4D4] G,4- [G,4A,4D4] |
+C4- [G,4C4E4] C4- [G,4C4E4] |
+A,4- [G,4A,4C4] A,4- [G,4A,4C4] |
+D4 [D4F4A4] [D4F4A4] z4 |
+D4 [D4F4A4] [D4F4A4] z4 |
+C4 [E4G4B4] [E4G4B4] z4 |
+C4 [E4G4B4] [E4G4B4] z4 |
+E4 [A4B4] z4 [A4B4] |
+% Bar 70 (0:59)
+E4 [A4B4] z4 [A4B4] |
+E4 [^G4B4] [G4B4] [G4B4] |
+[^G4B4] z4 E4 z4 |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+[C4E4] [G4c4] [G4c4] [G4c4] |
+[C4E4] [G4c4] [G4c4] C4 |
+[C4E4] [G4c4] [G4c4] [G4c4] |
+% Bar 80 (1:07)
+[C4E4] [G4c4] [G4c4] C4 |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+[C4E4] [G4c4] [G4c4] [G4c4] |
+[C4E4] [G4c4] [G4c4] C4 |
+[C4E4] [G4c4] [G4c4] [G4c4] |
+[C4E4] [G4c4] [G4c4] C4 |
+D4- [A,4D4F4] D4- [A,4D4F4] |
+% Bar 90 (1:16)
+G,4- [G,4A,4D4] G,4- [G,4A,4D4] |
+C4- [G,4C4E4] C4- [G,4C4E4] |
+A,4- [G,4A,4C4] A,4- [G,4A,4C4] |
+D4- [A,4D4F4] D4- [A,4D4F4] |
+G,4- [G,4A,4D4] G,4- [G,4A,4D4] |
+C4- [G,4C4E4] C4- [G,4C4E4] |
+A,4- [G,4A,4C4] A,4- [G,4A,4C4] |
+D4- [A,4D4F4] D4- [A,4D4F4] |
+G,4- [G,4A,4D4] G,4- [G,4A,4D4] |
+C4- [G,4C4E4] C4- [G,4C4E4] |
+% Bar 100 (1:24)
+A,4- [G,4A,4C4] A,4- [G,4A,4C4] |
+D4 [D4F4A4] [D4F4A4] z4 |
+D4 [D4F4A4] [D4F4A4] z4 |
+C4 [E4G4B4] [E4G4B4] z4 |
+C4 [E4G4B4] [E4G4B4] z4 |
+E4 [A4B4] z4 [A4B4] |
+E4 [A4B4] z4 [A4B4] |
+E4 [^G4B4] [G4B4] [G4B4] |
+[^G4B4] z4 E4 z4 |
+F4 [A4c4] [A4c4] [A4c4] |
+% Bar 110 (1:33)
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+[C4E4] [G4c4] [G4c4] [G4c4] |
+[C4E4] [G4c4] [G4c4] C4 |
+[C4E4] [G4c4] [G4c4] [G4c4] |
+[C4E4] [G4c4] [G4c4] C4 |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+F4 [A4c4] [A4c4] [A4c4] |
+% Bar 120 (1:42)
+F4 [A4c4] [A4c4] [A4c4] |
+[C4E4] [G4c4] [G4c4] [G4c4] |
+[C4E4] [G4c4] [G4c4] C4 |
+[C4E4] [G4c4] [G4c4] [G4c4] |
+[C4E4] [G4c4] [G4c4] C4 |
+D4- [A,4D4F4] D4- [A,4D4F4] |
+G,4- [G,4A,4D4] G,4- [G,4A,4D4] |
+C4- [G,4C4E4] C4- [G,4C4E4] |
+A,4- [G,4A,4C4] A,4- [G,4A,4C4] |
+D4- [A,4D4F4] D4- [A,4D4F4] |
+% Bar 130 (1:50)
+G,4- [G,4A,4D4] G,4- [G,4A,4D4] |
+C4- [G,4C4E4] C4- [G,4C4E4] |
+A,4- [G,4A,4C4] A,4- [G,4A,4C4] |
+D4- [A,4D4F4] D4- [A,4D4F4] |
+G,4- [G,4A,4D4] G,4- [G,4A,4D4] |
+C4- [G,4C4E4] C4- [G,4C4E4] |
+A,4- [G,4A,4C4] A,4- [G,4A,4C4] |
+D4 [D4F4A4] [D4F4A4] z4 |
+D4 [D4F4A4] [D4F4A4] z4 |
+C4 [E4G4B4] [E4G4B4] z4 |
+% Bar 140 (1:59)
+C4 [E4G4B4] [E4G4B4] z4 |
+E4 [A4B4] z4 [A4B4] |
+E4 [A4B4] z4 [A4B4] |
+E4 [^G4B4] [G4B4] [G4B4] |
+[^G4B4] z4 E4 z4 |
+z16 |]
+

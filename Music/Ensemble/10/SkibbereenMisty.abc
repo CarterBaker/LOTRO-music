@@ -1,0 +1,65 @@
+%abc-2.1
+%%song-title       Skibbereen
+%%song-composer    Barry Taylor
+%%song-duration    2:57
+%%song-transcriber Kellinore of Gladden
+%%abc-creator Maestro v4.1.3
+%%export-timestamp 2025-09-26 22:49:58
+%%swing-rhythm false
+%%mix-timings false
+%%organic             true
+%%organic-multi-stage false
+%%skip-silence-at-start true
+%%delete-minimal-notes false
+%%abc-version 2.1
+
+X: 12
+T: Skibbereen (2:57) - Misty Mountain Harp
+%%part-name Misty Mountain Harp
+%%made-for Misty Mountain Harp
+C: Barry Taylor
+Z: Kellinore of Gladden
+M: 4/4
+Q: 97
+K: C maj
+L: 1/8
+
++ff+ ^C8 C8 B,8 C8 B,4 D4 C8 |
+%  (0:15)
+D8 ^C8 ^F8 =F8 D8 C8 ^F8 =F8 |
+%  (0:35)
+D8 ^C8 B,4 D4 C8 C8 B,8 C8 |
+%  (0:52)
+B,4 D4 ^C8 D8 C8 ^F8 =F8 D8 |
+%  (1:10)
+^C8 ^F8 =F8 D8 C8 B,4 D4 C8 |
+%  (1:27)
+^C30000/154639 z897834/154639 +f+ ^c2 +ff+ [B,30000/154639B30000/154639] z433917/154639 +f+ A B2 c2 |
+%  (1:32)
++ff+ [^C30000/154639^f30000/154639] z279278/154639 +f+ e2 ^c2 A2 +ff+ [B,30000/154639B30000/154639] z279278/154639 +f+
+	A2 |
+%  (1:36)
++ff+ [D30000/154639^F30000/154639] z279278/154639 +f+ E2 +ff+ [^C30000/154639F30000/154639] z897834/154639 +f+ ^c2 +ff+
+	[D30000/154639^f30000/154639] z433917/154639 |
+%  (1:40)
++f+ ^g a2 g2 +ff+ [^C30000/154639^f30000/154639] z124639/154639 +f+ ^c3 e2 d2 |
+%  (1:44)
++ff+ [^F30000/154639^c30000/154639] z279278/154639 +f+ B2 A2 B2 +ff+ [=F30000/154639c30000/154639] z897834/154639 +f+ c2 |
+%  (1:49)
++ff+ [D30000/154639^f30000/154639] z433917/154639 +f+ ^g a3 g +ff+ [^C30000/154639f30000/154639] z124639/154639 +f+ ^c3 |
+%  (1:53)
+e2 ^f2 +ff+ [^F30000/154639^c30000/154639] z433917/154639 +f+ B A2 B2 +ff+ [=F30000/154639c30000/154639] |
+%  (1:57)
+z897834/154639 +f+ ^c2 +ff+ [D30000/154639B30000/154639] z433917/154639 +f+ A B2 c2 +ff+ [^C30000/154639^f30000/154639] |
+%  (2:02)
+z279278/154639 +f+ e2 ^c2 A2 +ff+ [B,30000/154639B30000/154639] z279278/154639 +f+ A2 +ff+ [D30000/154639^F30000/154639] |
+%  (2:06)
+z279278/154639 +f+ E2 +ff+ [^C30000/154639^F30000/154639] z1207112/154639 C8 B,8 C8 B,4 |
+%  (2:18)
+D4 ^C8 D8 C8 ^F8 =F8 D8 C8 |
+%  (2:36)
+^F8 =F8 D8 ^C8 B,4 D4 C8 C8 |
+%  (2:54)
+^C8 C3698449/309278 |]
+
+

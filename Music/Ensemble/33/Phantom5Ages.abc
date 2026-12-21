@@ -1,0 +1,94 @@
+%abc-2.1
+%%song-title       Nightwish_-_The Phantom of the Opera
+%%song-duration    4:23
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 1
+T: Nightwish_-_The Phantom of the Opera (4:23) - Lute of Ages
+%%part-name Lute of Ages
+Z: Turinthi of Gladden
+M: 4/4
+Q: 65
+K: C maj
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[C8G8] |
+[^G,4^D4] [^F,/-^C/] [F,3/2-G,3/2D3/2-] [F,/D/-] D3/2 |
+[C8G8] |
+[^G,4^D4] [^F,/-^C/] [F,3/2-G,3/2D3/2-] [F,/D/-] D3/2 |
+% Bar 10 (0:33)
+[C8G8] |
+[^G,4^D4] [^A,4F4] |
+[C8G8] |
+[^G,4^D4] [^A,4F4] |
+[C8G8] |
+[^G,4^D4] [^A,4F4] |
+[C8G8] |
+[C8G8] |
+[B,8^F8] |
+[C3G3] [CG] [C4G4] |
+% Bar 20 (1:10)
+[^G,4^D4] [^F,/^C/] [G,7/2D7/2] |
+[C3G3] [CG] [C4G4] |
+[^G,4^D4] [^F,/^C/] [G,7/2D7/2] |
+[F,8C8] |
+[^C4^G4] [^D4^A4] |
+[F,8C8] |
+[^C4^G4] [^D4^A4] |
+[F,8C8] |
+[^C4^G4] [^D4^A4] |
+[F,8C8] |
+% Bar 30 (1:47)
+[F,8C8] |
+[E8B8] |
+[F,3C3] [F,C] [F,4C4] |
+[^C4^G4] [B,/^F/] [C7/2G7/2] |
+[F,3C3] [F,C] [F,4C4] |
+[^C4^G4] [B,/^F/] [C7/2G7/2] |
+[D8A8] |
+[^A,4F4] [C4G4] |
+[D8A8] |
+[^A,4F4] [C4G4] |
+% Bar 40 (2:24)
+[D8A8] |
+[^A,4F4] [C4G4] |
+[D8A8] |
+[DA] D// D// D// D// [DA] D// D// D// D// [DA] D// D// D// D// [DA] D// D// D// D// |
+[^C^G] C// C// C// C// [CG] C// C// C// C// [CG] C// C// C// C// [CG] C// C// C// C// |
+[D8A8] |
+[^A,4F4] [^G,/^D/] [A,7/2F7/2] |
+[D8A8] |
+[^A,4F4] [^F,4^C4] |
+z8 |
+% Bar 50 (3:00)
+z8 |
+[^D8^A8] |
+[B,4^F4] [^C7/2-^G7/2-] [C/^D/G/] |
+F/ ^D/ ^F/ D/ =F/ D/ ^G/ D/ F/ D/ ^F/ D/ =F/ D/ ^A/ D/ |
+[B,4^F4] [^C4^G4] |
+[^D,4^A,4] [D,/A,/] [D,/A,/] [D,/A,/] [D,/A,/] [D,/A,/] [D,/A,/] [D,/A,/] [D,/A,/] |
+[B,4^F4] [^C4^G4] |
+[^D,8^A,8] |
+[^D/^A/] D/ D/ D/ [D/A/] D/ D/ D/ [D/A/] D/ D/ D/ [D/A/] D/ D/ D/ |
+[D/A/] D/ D/ D/ [D/A/] D/ D/ D/ [D/A/] D/ D/ D/ [D/A/] D/ D/ D/ |
+% Bar 60 (3:37)
+[^D2^A2] [D/A/] [D/A/] [D/A/] [D/A/] [DA] [D/A/] [D/A/] D/ =D/ ^C/ =C/ |
+[B,4^F4] [A,/E/] [B,3/2F3/2] ^A,/ B,/ ^C/ D/ |
+[^D2^A2] [D/A/] [D/A/] [D/A/] [D/A/] [DA] [D/A/] [D/A/] D/ =D/ ^C/ =C/ |
+[B,4^F4] [A,/E/] [B,3/2F3/2] ^A,/ B,/ ^C/ D/ |
+[F,2C2] [F,/C/] [F,/C/] [F,/C/] [F,/C/] [F,C] [F,/C/] [F,/C/] F/ E/ ^D/ =D/ |
+[^C4^G4] [B,/^F/] [C3/2G3/2] =C/ ^C/ ^D/ E/ |
+[F,2C2] [F,/C/] [F,/C/] [F,/C/] [F,/C/] [F,C] [F,/C/] [F,/C/] F/ E/ ^D/ =D/ |
+[^C4^G4] [B,/^F/] [C3/2G3/2] =C/ ^C/ ^D/ E/ |
+[F,2C2] [F,/C/] [F,/C/] [F,/C/] [F,/C/] [F,C] [F,/C/] [F,/C/] F/ E/ ^D/ =D/ |
+[^C4^G4] [B,/^F/] [C3/2G3/2] =C/ ^C/ ^D/ E/ |
+% Bar 70 (4:14)
+[F,2C2] [F,/C/] [F,/C/] [F,/C/] [F,/C/] [F,C] [F,/C/] [F,/C/] F/ E/ ^D/ =D/ |
+[^C4^G4] [B,/^F/] [C3/2G3/2] =C/ ^C/ ^D/ E/ |
+z8 |]

@@ -1,0 +1,111 @@
+X: 2
+T: Mond Tanz (2:44) - Misty Mountain Harp
+%%part-name Misty Mountain Harp
+C: Blackmore's Night
+Z: Raymiond of Gladden
+M: 4/4
+Q: 130
+K: C maj
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:16)
+z8 |
+z8 |
+z4
+	%%Q: 156
+	z10/3 |
+z20/3 |
+z5
+	%%Q: 90
+	z26/9 |
+z104/9 |
+z104/9 |
+%%Q: 130
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:36)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[A,/B/] +mf+ c/ [c/d/] B/ +ff+ A B [Cc] [B,d] [C2e2] |
+% Bar 30 (0:54)
+[G,3/2d3/2] c/ +mf+ B +ff+ G G/ +mf+ A/ [A/B/] G/ +ff+ [E,2E2] |
+[A,/B/] +mf+ c/ [c/d/] B/ +ff+ A B [Cc] [B,d] [C2e2] |
+[G,2d2] [E,2G2] [A,4E4A4] |
+[A,/B/] +mf+ c/ [c/d/] B/ +ff+ A B [Cc] [B,d] [C2e2] |
+[G,3/2d3/2] c/ +mf+ B +ff+ G G/ +mf+ A/ [A/B/] G/ +ff+ [E,2E2] |
+[A,/B/] +mf+ c/ [c/d/] B/ +ff+ A B [Cc] [B,d] [C2e2] |
+[G,2d2] [E,2G2] [A,4E4A4] |
+[D3/2f3/2] e/ d f [A,e] d c G |
+[^A,3/2d3/2] c/ ^A d [F,c] A =A2 |
+[A,/B/] +mf+ c/ [c/d/] B/ +ff+ A B [Cc] [B,d] [C2e2] |
+% Bar 40 (1:13)
+[G,2d2] [E,2G2] [A,4E4A4] |
+[A,4E4A4] [A,4E4A4] |
+[A,4E4A4] [A,4E4A4] |
+[A,4E4A4] [A,4E4A4] |
+[A,4E4A4] [A,4E4A4] |
+[A,4E4A4] [A,2E2A2] [G,2D2G2] |
+[A,4E4A4] [A,4E4A4] |
+[A,4E4A4] [A,4E4A4] |
+[A,4E4A4] [A,4E4A4] |
+[A,4E4A4] [A,2E2A2] [G,2D2G2] |
+% Bar 50 (1:31)
+[A,4E4A4] [A,4E4A4] |
+[A,4E4A4] [A,4E4A4] |
+[A,/B/] +mf+ c/ [c/d/] B/ +ff+ A B [Cc] [B,d] [C2e2] |
+[G,3/2d3/2] c/ +mf+ B +ff+ G G/ +mf+ A/ [A/B/] G/ +ff+ [E,2E2] |
+[A,/B/] +mf+ c/ [c/d/] B/ +ff+ A B [Cc] [B,d] [C2e2] |
+[G,2d2] [E,2G2] [A,4E4A4] |
+[A,/B/] +mf+ c/ [c/d/] B/ +ff+ A B [Cc] [B,d] [C2e2] |
+[G,3/2d3/2] c/ +mf+ B +ff+ G G/ +mf+ A/ [A/B/] G/ +ff+ [E,2E2] |
+[A,/B/] +mf+ c/ [c/d/] B/ +ff+ A B [Cc] [B,d] [C2e2] |
+[G,2d2] [E,2G2] [A,4E4A4] |
+% Bar 60 (1:50)
+[D3/2f3/2] e/ d f [A,e] d c G |
+[G,3/2^A3/2] +mf+ =A/ +ff+ G ^A [A,=A] +mf+ ^A +ff+ ^c2 |
+[A,A] +mf+ ^A +ff+ ^c +mf+ d +ff+ [A,4c4] |
+[A,A] +mf+ ^A +ff+ ^c +mf+ d +ff+ [A,4c4] |
+A ^A ^c d [A,e] f e d |
+^c d c ^A [A,4=A4] |
+[^c4e4a4] [D/A/e/] +mf+ f/ [f/g/] e/ +ff+ d e |
+f g a2 [C3/2g3/2] f/ +mf+ e +ff+ c |
+[D/d/] e/ +mf+ [e/f/] +ff+ d/ [A,2A2c2] [D/A/e/] +mf+ f/ [f/g/] e/ +ff+ d e |
+f g a2 [C/g/] [C/g/a/] a/ [C/g/a/] [A,2e2] |
+% Bar 70 (2:08)
+[D4d4] [D2a2] e g |
+a ^a c'2 c'3/2 a/ =a g |
+f e c2 [D2a2] e g |
+a ^a c'2 [C2g2] [A,2e2] |
+[D8d8] |
+d8 |
+[A,/B/] +mf+ c/ [c/d/] B/ +ff+ A B [Cc] [B,d] [C2e2] |
+[G,3/2d3/2] c/ +mf+ B +ff+ G G/ +mf+ A/ [A/B/] G/ +ff+ [E,2E2] |
+[A,/B/] +mf+ c/ [c/d/] B/ +ff+ A B [Cc] [B,d] [C2e2] |
+[G,2d2] [E,2G2] [A,4E4A4] |
+% Bar 80 (2:26)
+[A,/B/] +mf+ c/ [c/d/] B/ +ff+ A B [Cc] [B,d] [C2e2] |
+[G,3/2d3/2] c/ +mf+ B +ff+ G G/ +mf+ A/ [A/B/] G/ +ff+ [E,2E2] |
+[A,/B/] +mf+ c/ [c/d/] B/ +ff+ A B [Cc] [B,d] [C2e2] |
+[G,2d2] [E,2G2] [A,4E4A4] |
+[C3/2g3/2] f/ +mf+ e +ff+ c [B,2d2] G2 |
+[A,3/2c3/2] B/ [A/-B/-c/] [A/B/] A [A,2B2] G2 |
+[A,/B/] +mf+ c/ [c/d/] B/ +ff+ A B [Cc] [B,d] [C2-e2-] |
+[C8e8] |
+[G,2d2] [E,2G2] [A,2E2A2] [A,/-E/-A/-c/-] [A,3/2E3/2A3/2c3/2e3/2] |
+z8 |]

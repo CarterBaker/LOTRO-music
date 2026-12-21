@@ -1,0 +1,28 @@
+X: 1
+T: Bard Of Armagh-flute (3:15)
+Z: Transcribed by LotRO MIDI Player: http://lotro.acasylum.com/midi
+%  Original file: bard_of_armagh.mid
+%  Transpose: -6
+L: 1/4
+Q: 120
+K: C
+
++p+ z16 z7 ^G ^G z16 z16 z45/8 ^c3/2 =c/2 z/8 ^c ^d17/8 f/2 ^f/2 =f ^c9/8
+^d ^c17/8 z16 z16 z16 z117/8 ^g ^g ^f9/8 =f ^f ^g13/8 ^f/2 =f ^d9/8
+^c =c ^G9/8 ^G ^c13/8 =c/2 ^c ^d f9/8 ^f =f z/8 ^d ^c ^d17/8 ^g ^g9/8
+^f =f ^f9/8 ^g3/2 ^f/2 =f9/8 ^d ^c =c9/8 ^G ^G/2 ^G/2 ^c13/8 ^c/2
+=c/2 ^c/2 ^d17/8 f/2 ^f/2 z/8 =f ^c ^d z/8 ^c3 z23/2 [^g5/8f5/8]
+[^g/2f/2] [f^g] [^f^d] [=f9/8^c9/8] [^d^f] [=f13/8^g13/8] [^f/2^d/2]
+[=f^c] [^d13/8=c13/8] [^A/2^c/2] [=c^G] [^G9/8^D9/8] [^F^G]
+[^c3/2=F3/2] [=c5/8^D5/8] [F^c] [^G^d] [f9/8^G9/8] [^f^G] [=f^c]
+[=c9/8^d9/8] [^c^A] [^d17/8^G17/8] [^g=c] [f13/8^g13/8] [^g/2f/2]
+[^f/2^d/2] [^c/2=f/2] [^f^d] z/8 [^g3/2=f3/2] [^d/2^f/2] [^c=f] z/8
+[^d=c] [^c^A] [=c9/8^G9/8] [^D/2^G/2] [^G/2^D/2] [^G/2^D/2]
+[^G/2^F/2] [=F9/8^c9/8] [=c^D] [^cF] [^d9/8^G9/8] [^G3/2f3/2]
+[^f/2^A/2] [=f9/8^G9/8] [^cF] [^d^F] [^c25/8=F25/8] z16 z16 z16
+z117/8 [^d17/8=G17/8] [=d/2F/2] [G/2^d/2] [f9/8^A9/8] [^A=g] [^g=c]
+[^A9/8=g9/8] [^dG] [f^G] [^d17/8=G17/8] ^a z/8 ^a ^g =g z/8 ^g ^a3/2
+^g5/8 =g f ^d/2 ^d5/8 =d ^A ^A9/8 ^d3/2 =d/2 ^d9/8 f g ^g9/8 =g f
+^d9/8 f2 z/8 ^a/2 ^a/2 ^a ^g z/8 =g ^g ^a13/8 ^g/2 =g f9/8 ^d =d
+^A9/8 ^A/2 ^A/2 ^d =d9/8 ^d f g13/8 ^g/2 =g ^d9/8 f ^d25/8 ^d z/8 =d
+^d z/8 f g13/8 ^g5/8 =g9/8 ^d9/8 f9/8 ^d7/2 

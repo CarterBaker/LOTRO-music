@@ -1,0 +1,135 @@
+X: 31
+T: TosstheFeathersV3_Multi10 [Theorbo] (2:40)
+%%part-name Theorbo
+C: Corrs
+Z: Arranged by Finarphin
+M: 4/4
+Q: 115
+K: C maj
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 F,3 z |
++mf+ C2 z C +mp+ C2 z2 |
+% Bar 10 (0:18)
++mf+ C +mp+ C3/2 z/ C3/2 z/ C +mf+ C3/2 z/ |
+C +mp+ C3/2 z/ C3/2 z/ C +mf+ C3/2 z/ |
++f+ ^A, +p+ A,/ z/ +mf+ A,2 +f+ F,2 F,2 |
++mf+ C3/2 z3/2 +mp+ C3/2 z/ +mf+ C/ z/ +mp+ C3/2 z/ |
++mf+ C2- C/ z/ +mp+ C3/2 z/ C/ z/ C3/2 z/ |
++mf+ C2- C/ z/ C- C z C2 |
+^A,3/2 z/ A,2 F,3/2 z/ F,3/2 z/ |
+C3/2 z3/2 C/ z/ +mp+ C2 z C |
++mf+ G,2- G,/ z/ G,/ z/ G,3/2 z/ G, z |
++f+ F,2- F,/ z/ ^A,- A,3 z |
+% Bar 20 (0:39)
+^A,3/2 z/ +mf+ F,3/2 z/ +f+ F,2 +mf+ F,3/2 z/ |
+C/ z/ C/ z/ C3/2 z/ C2- C/ z/ C |
+G,2 z G,- G, z +f+ G, z |
+F,2 z ^A,- A,3 z |
+^A, z +mf+ F, z +f+ F,3/2 z/ +mf+ F,3/2 z/ |
+C2 z C +mp+ C2 z2 |
++mf+ C +mp+ C3/2 z/ C3/2 z/ C +mf+ C3/2 z/ |
+C +mp+ C3/2 z/ C3/2 z/ C +mf+ C3/2 z/ |
++f+ ^A, +p+ A,/ z/ +mf+ A,2 +f+ F,2 F,2 |
++mf+ C3/2 z3/2 +mp+ C3/2 z/ +mf+ C/ z/ +mp+ C3/2 z/ |
+% Bar 30 (1:00)
++mf+ C2- C/ z/ +mp+ C3/2 z/ C/ z/ C3/2 z/ |
++mf+ C2- C/ z/ C- C z C2 |
+^A,3/2 z/ A,2 F,3/2 z/ F,3/2 z/ |
+C3/2 z3/2 C/ z/ +mp+ C2 z C |
++mf+ G,2- G,/ z/ G,/ z/ G,3/2 z/ G, z |
++f+ F,2- F,/ z/ ^A,- A,3 z |
+^A,3/2 z/ +mf+ F,3/2 z5/2 F,// z7/4 |
+C/ z/ C/ z/ C3/2 z/ C2- C/ z/ C |
+G,2 z G,- G, z +f+ G, z |
+F,2 z ^A,- A,3 z |
+% Bar 40 (1:21)
++mp+ F, z +f+ ^A,3/2 z/ +mf+ c d/ +mp+ c/ ^A/ +mf+ G/ F/ D/ |
+C2 z2 z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:42)
+z8 |
+z8 |
+z8 |
+C2 z C +mp+ C2 z2 |
++mf+ C +mp+ C3/2 z/ C3/2 z/ C +mf+ C3/2 z/ |
+C +mp+ C3/2 z/ C3/2 z/ C +mf+ C3/2 z/ |
++f+ ^A, +p+ A,/ z/ +mf+ A,2 +f+ F,2 F,2 |
++mf+ C3/2 z3/2 +mp+ C3/2 z/ +mf+ C/ z/ +mp+ C3/2 z/ |
++mf+ C2- C/ z/ +mp+ C3/2 z/ C/ z/ C3/2 z/ |
++mf+ C2- C/ z/ C- C z C2 |
+% Bar 60 (2:03)
+^A,3/2 z/ A,2 F,3/2 z/ F,3/2 z/ |
+C3/2 z3/2 C/ z/ +mp+ C2 z C |
++mf+ G,2- G,/ z/ G,/ z/ G,3/2 z/ G, z |
++f+ F,2- F,/ z/ ^A,- A,3 z |
+^A,3/2 z/ +mf+ F,3/2 z/ +f+ F,2 +mf+ F,3/2 z/ |
+C/ z/ C/ z/ C3/2 z/ C2- C/ z/ C |
+G,2 z G,- G, z +f+ G, z |
+F,2 z ^A,- A,3 z |
+^A, z +mf+ F, z +f+ F,3/2 z/ +mf+ F,3/2 z/ |
+C/ z/ C/ z/ C3/2 z/ C2- C/ z/ C |
+% Bar 70 (2:23)
+G,2 z G,- G, z +f+ G, z |
+F,2 z ^A,- A,3 z |
++mp+ F, z
+	%%Q: 113
+	+f+ ^A,115/226-
+	%%Q: 112
+	A,115/448-
+	%%Q: 110
+	A,23/88-
+	%%Q: 108
+	A,115/432-
+	%%Q: 107
+	A,115/428
+	%%Q: 106
+	z115/424
+	%%Q: 105
+	z23/84
+	%%Q: 104
+	+mf+ C115/416-
+	%%Q: 103
+	C115/412-
+	%%Q: 102
+	C115/408-
+	%%Q: 101
+	C115/404
+	%%Q: 100
+	D23/80-
+	%%Q: 98
+	D115/392
+	%%Q: 96
+	+mp+ C115/192
+	%%Q: 94
+	A,115/376-
+	%%Q: 93
+	A,115/372
+	%%Q: 91
+	+mf+ G,115/364-
+	%%Q: 90
+	G,23/72
+	%%Q: 89
+	F,115/178
+	%%Q: 88
+	D,115/352-
+	%%Q: 86
+	D,115/344 |
+%%Q: 98
+c460/49- |
+c460/49- |
+c115/49- c115/196 z1265/196 |
+z230/49 +f+ C115/49 z115/49 |]

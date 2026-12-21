@@ -1,0 +1,94 @@
+X: 3
+T: The Celts (2:52) - Basic Theorbo
+%%part-name Basic Theorbo
+C: Enya
+Z: Raymiond of Gladden
+M: 4/4
+Q: 108
+K: C maj
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+C,2 z3/2 C,7/2 z/ C,/ |
++ff+ C,2 z3/2 C,7/2 z/ +f+ C,/ |
+C,2 z3/2 +ff+ C,7/2 z/ +f+ C,/ |
++ff+ G,2 z3/2 G,7/2 z/ +f+ G,/ |
+D,2 z3/2 D,7/2 z/ D,/ |
+% Bar 10 (0:20)
++ff+ G,2 z3/2 G,3 z +f+ G,/ |
++ff+ C,2 z3/2 C,7/2 z/ +f+ C,/ |
+G,2 z3/2 +ff+ G,7/2 z/ +f+ G,/ |
+D,2 z3/2 D,3 z +mf+ D,/ |
++f+ A,/ z F,/ G,2- G,2 z3/2 G,/ |
++ff+ F,3/2 z2 F,3 z +f+ F,/ |
++ff+ F,2 z3/2 F,3 z F,/ |
+G,2 z3/2 G,2 z2 E,// z// |
+F, z D, z G,2 z3/2 G,/- |
+G,2- G,/ z G,/ F,2 z3/2 F,/- |
+% Bar 20 (0:42)
+F,3 z/ +mf+ F,/ +f+ F,2 z3/2 +ff+ F,/- |
+F,3 z/ F,/ G,2 z G,- |
+G,3/2 z2 E,// z// F,/ z3/2 D,/ z3/2 |
+G,2 z3/2 G,3 z G,/ |
++f+ C,2 z3/2 +ff+ C,7/2 z/ +f+ C,/ |
++ff+ G,2 z3/2 G,7/2 z/ +f+ G,/ |
+D,2 z3/2 D,7/2 z/ D,/ |
++ff+ G,2 z3/2 G,3 z +f+ G,/ |
++ff+ C,2 z3/2 C,7/2 z/ +f+ C,/ |
+G,2 z3/2 +ff+ G,7/2 z/ +f+ G,/ |
+% Bar 30 (1:04)
+D,2 z3/2 D,3 z +mf+ D,/ |
++f+ A,/ z F,/ G,2- G,2 z3/2 G,/ |
+C,2 z3/2 C,7/2 z/ C,/ |
++ff+ C,2 z3/2 C,7/2 z/ +f+ C,/ |
++ff+ F,2- F,/ z F,/ G,2- G,/ z G,/ |
+A,2 z3/2 A,5/2 +f+ D, z |
++ff+ E,3/2 z/ F,2- F,3/2 z/ G,2- |
+G,/ z G,7/2 z/ G,/ F,2- |
+F,/ z/ F,/ z/ G,2- G,/ z G,/ A,2 |
+z3/2 A,5/2 D, z G,2- |
+% Bar 40 (1:26)
+G,/ z G,7/2 z/ G,/ F,2- |
+F,/ z F,/ G,2- G,/ z G,/ A,2- |
+A,/ z A,5/2 +f+ D,3/2 z/ +ff+ E, z |
+F,2- F,3/2 z/ G,2- G,/ z G,/- |
+G,3 z/ G,/ F,2- F,/ z F,/ |
+G,2- G,/ z G,/ A,2 z3/2 A,/- |
+A,2- [D,/-A,/] D, z/ G,2 z3/2 G,/- |
+G,3 z/ G,/ +f+ C,2 z3/2 C,/- |
+C,3 z/ C,/ +ff+ C,2 z3/2 C,/- |
+C,3 z/ +f+ C,/ C,2 z3/2 +ff+ C,/- |
+% Bar 50 (1:48)
+C,3 z/ +f+ C,/ +ff+ G,2 z3/2 G,/- |
+G,3 z/ +f+ G,/ D,2 z3/2 D,/- |
+D,3 z/ D,/ +ff+ G,2 z3/2 G,/- |
+G,2- G,/ z +f+ G,/ +ff+ C,2 z3/2 C,/- |
+C,3 z/ +f+ C,/ G,2 z3/2 +ff+ G,/- |
+G,3 z/ +f+ G,/ D,2 z3/2 D,/- |
+D,2- D,/ z +mf+ D,/ +f+ A,/ z F,/ G,2- |
+G,2 z3/2 G,/ +ff+ F,3/2 z2 F,/- |
+F,2- F,/ z +f+ F,/ +ff+ F,2 z3/2 F,/- |
+F,2- F,/ z F,/ G,2 z3/2 G,/- |
+% Bar 60 (2:11)
+G,3/2 z2 E,// z// F, z D, z |
+G,2 z3/2 G,3 z G,/ |
+F,2 z3/2 F,7/2 z/ +mf+ F,/ |
++f+ F,2 z3/2 +ff+ F,7/2 z/ F,/ |
+G,2 z G,- G,3/2 z2 E,// z// |
+F,/ z3/2 D,/ z3/2 G,2 z3/2 G,/- |
+G,2- G,/ z G,/ +f+ C,2 z3/2 +ff+ C,/- |
+C,3 z/ +f+ C,/ +ff+ G,2 z3/2 G,/- |
+G,3 z/ +f+ G,/ D,2 z3/2 D,/- |
+D,3 z/ D,/ +ff+ G,2 z3/2 G,/- |
+% Bar 70 (2:33)
+G,2- G,/ z +f+ G,/ +ff+ C,2 z3/2 C,/- |
+C,3 z/ +f+ C,/ G,2 z3/2 +ff+ G,/- |
+G,3 z/ +f+ G,/ D,2 z3/2 D,/- |
+D,2- D,/ z +mf+ D,/ +f+ A,/ z F,/ G,2- |
+G,2 z3/2 G,/ C,2 z3/2 C,/- |
+C,3 z/ C,/ +ff+ C,2 z3/2 C,/- |
+C,3 z/ +f+ C,/ C,2 z3/2 C,/- |
+C,3 z/ C,/ +ff+ C,3 z |
+C,2- C,3/2 z9/2 |]

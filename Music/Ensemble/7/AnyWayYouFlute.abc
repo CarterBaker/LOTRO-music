@@ -1,0 +1,135 @@
+X: 51
+T: Any Way You Want It (3:20) - Flute
+%%part-name Flute
+C: Journey
+Z: Linaric
+M: 4/4
+Q: 137
+K: C maj
+
++p+ z4 z3 [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [B,2D2] +pp+ [B,D] +p+ [A,-D-] |
+[A,D] +pp+ [A,D] [A,D] [A,D] +p+ [A,-D] +pp+ [A,E] [A,D] +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [CE] +pp+ [B,D] +p+ [B,D] z |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:15)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:33)
+z8 |
+z8 |
+z4 z3 [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [B,2D2] +pp+ [B,D] +p+ [A,-D-] |
+[A,D] +pp+ [A,D] [A,D] [A,D] +p+ [A,-D] +pp+ [A,E] [A,D] +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [CE] +pp+ [B,D] [B,D] z |
+z4 z3 +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [B,2D2] +pp+ [B,D] +p+ [A,-D-] |
+[A,D] +pp+ [A,D] [A,D] [A,D] +p+ [A,-D] +pp+ [A,E] [A,D] +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [CE] +pp+ [B,D] [B,D] z |
+% Bar 30 (0:50)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:08)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 z3 +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [B,2D2] +pp+ [B,D] +p+ [A,-D-] |
+[A,D] +pp+ [A,D] [A,D] [A,D] +p+ [A,-D] +pp+ [A,E] [A,D] +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [CE] +pp+ [B,D] [B,D] z |
+% Bar 50 (1:25)
+z4 z3 +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [B,2D2] +pp+ [B,D] +p+ [A,-D-] |
+[A,D] +pp+ [A,D] [A,D] [A,D] +p+ [A,-D] +pp+ [A,E] [A,D] +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [CE] +pp+ [B,D] [B,D] z |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:43)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:00)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 z3 +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [B,2D2] +pp+ [B,D] +p+ [A,-D-] |
+% Bar 80 (2:18)
+[A,D] +pp+ [A,D] [A,D] [A,D] +p+ [A,-D] +pp+ [A,E] [A,D] +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [CE] +pp+ [B,D] [B,D] z |
+z4 z3 +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [B,2D2] +pp+ [B,D] +p+ [A,-D-] |
+[A,D] +pp+ [A,D] [A,D] [A,D] +p+ [A,-D] +pp+ [A,E] [A,D] +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [CE] +pp+ [B,D] [B,D] z |
+z4 z3 +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [B,2D2] +pp+ [B,D] +p+ [A,-D-] |
+[A,D] +pp+ [A,D] [A,D] [A,D] +p+ [A,-D] +pp+ [A,E] [A,D] +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [CE] +pp+ [B,D] [B,D] z |
+% Bar 90 (2:35)
+z4 z3 +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [B,2D2] +pp+ [B,D] +p+ [A,-D-] |
+[A,D] +pp+ [A,D] [A,D] [A,D] +p+ [A,-D] +pp+ [A,E] [A,D] +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [CE] +pp+ [B,D] [B,D] z |
+z4 z3 +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [B,2D2] +pp+ [B,D] +p+ [A,-D-] |
+[A,D] +pp+ [A,D] [A,D] [A,D] +p+ [A,-D] +pp+ [A,E] [A,D] +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [CE] +pp+ [B,D] [B,D] z |
+z4 z3 +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [B,2D2] +pp+ [B,D] +p+ [A,-D-] |
+% Bar 100 (2:53)
+[A,D] +pp+ [A,D] [A,D] [A,D] +p+ [A,-D] +pp+ [A,E] [A,D] +p+ [B,-D-] |
+[B,D] +pp+ [B,D] [B,D] [B,D] +p+ [CE] +pp+ [B,D] [B,D] B- |
+B A2 B2 A2- +p+ [B,-D-A-] |
+[B,DA-] +pp+ [B,DA-] [B,DA-] [B,DA-] +p+ [B,2D2A2-] +pp+ [B,DA-] +p+ [A,-D-A-] |
+[A,DA-] +pp+ [A,DA-] [A,DA-] [A,DA-] +p+ [A,-DA-] +pp+ [A,EA-] [A,DA-] +p+ [B,-D-A-] |
+[B,DA-] +pp+ [B,DA-] [B,DA-] [B,DA-] +p+ [CEA-] +pp+ [B,/-D/-A/] [B,/D/] [B,D] B- |
+B c2 B2 A2 +p+ [B,-D-B-] |
+[B,DB-] +pp+ [B,DB-] [B,DB-] [B,DB-] +p+ [B,2D2B2-] +pp+ [B,DB-] +p+ [A,-D-B-] |
+[A,DB-] +pp+ [A,DB-] [A,DB-] [A,DB-] +p+ [A,-DB-] +pp+ [A,EB-] [A,DB-] +p+ [B,-D-B-] |
+[B,DB-] +pp+ [B,DB-] [B,DB-] [B,DB-] +p+ [CEB-] +pp+ [B,/-D/-B/] [B,/D/] [B,D] B- |
+% Bar 110 (3:10)
+B A2 A2 +ppp+ G2- +p+ [B,-D-G-] |
+[B,DG-] +pp+ [B,DG-] [B,DG-] [B,DG-] +p+ [B,2D2G2-] +pp+ [B,DG-] [A,-D-G] |
+[A,D] +ppp+ [A,D] [A,D] [A,D] +pp+ [A,-D] +ppp+ [A,E] [A,D] [B,-D-] |
+[B,D] +pppp+ [B,D] [B,D] [B,D] [CE] [B,D] [B,D] z |
+z4 z3 [B,D] |
+z8 |]

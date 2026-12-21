@@ -1,0 +1,109 @@
+%abc-2.1
+%%song-title       Lazarus
+%%song-duration    3:58
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 8
+T: Lazarus (3:58) - Basic Drum
+%%part-name Basic Drum
+Z: Kaoss & Ruin
+M: 4/4
+Q: 84
+K: C maj
+
++ffff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:25)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+^A2 B2 z2 B A |
+^A2 B2 z2 B A |
+% Bar 20 (0:54)
+^A2 B2 z2 B A |
+^A2 B2 z B/ B/ +ff+ c c |
++ffff+ ^A2 B2 z2 B A |
+^A2 B2 z2 B A |
+^A2 B2 z2 B A |
+^A2 B2 z [^FB] [F/A/] A,/ ^d |
+[^AB] B [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [Ac] [FB] B |
+[^AB] [A/B/-] [A/B/] [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [AB] [FB] +ff+ c |
+% Bar 30 (1:22)
++ffff+ [^AB] B [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [AB] [FB] +ff+ c |
++ffff+ [^AB] [A/B/-] [A/B/] [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [AB] [F/B/] F/ A |
+[A^AB] B [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [Ac] [FB] B |
+[A^AB] [A/B/-] [A/B/] [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [AB] [FB] +ff+ c |
++ffff+ [A^AB] B [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [AB] [FB] +ff+ c |
+% Bar 40 (1:51)
++ffff+ [A^AB] [A/B/-] [A/B/] [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [AB] [FB] +ff+ c |
++ffff+ [A^AB] B [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [Ac] [FB] B |
+[A^AB] [A/B/-] [A/B/] [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [AB] [FB] +ff+ c |
++ffff+ [A^AB] B [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [AB] [FB] +ff+ c |
++ffff+ [^AB] [A/B/-] [A/B/] [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B [A/B/] F/ A/ A/ F/ A/ A |
+% Bar 50 (2:20)
+[^AB] B [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [AB] [FB] +ff+ c |
++ffff+ [^AB] [A/B/-] [A/B/] [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [AB] [FB] +ff+ c |
++ffff+ [A^AB] B [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [AB] [FB] +ff+ c |
++ffff+ [A^AB] [A/B/-] [A/B/] [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [AB] [FB] +ff+ c |
++ffff+ [A^AB] B [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [AB] [FB] +ff+ c |
+% Bar 60 (2:48)
++ffff+ [A^AB] [A/B/-] [A/B/] [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [AB] [FB] +ff+ c |
++ffff+ [A^AB] B [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [AB] [FB] [=Ac] |
+[A^AB] [A/B/-] [A/B/] [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B/ F/ F/ B,/ B,// z// F/ F/ ^d/ G,/ A,/ |
+A8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (3:17)
+z8 |
+z8 |
+z8 |
+z/ B,/ ^F/ F F B,/ F/ F B,/ F/ B,/ B, |
+[A^AB] B [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [Ac] [FB] B |
+[^AB] [A/B/-] [A/B/] [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B [A/B/] F/ [A/B/] z/ [F/B/] z/ B |
+[A^AB] B [^FB] B B [AB] [FB] B |
+[^AB] [AB] [^FB] B B [AB] [FB] +ff+ c |
+% Bar 80 (3:45)
++ffff+ [A^AB] B [^FB] B B [AB] [FB] B |
+[A^AB] B [^FB] B B [AB] [FB] B |
+[^AB] B [^FB] B B [AB] [FB] B |
+[A^AB] B [^FB] B B [AB] [FB] [B,/B/] B,/ |
+A8 |
+z8 |]
+

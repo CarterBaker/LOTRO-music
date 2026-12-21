@@ -1,0 +1,229 @@
+X: 2
+T: Nightwish - Elan (4:32) - Misty Mountain Harp
+Z: Turinthi of Gladden
+%%part-name Misty Mountain Harp
+M: 4/4
+Q: 130
+K: C maj
+
++f+ [cg-] +mf+ [^dg] +f+ [g2c'2] g2- [fg-] [dg-] |
+[fg] g- [g2c'2] g2- [fg-] [^dg] |
+[c^a-] +mf+ [^da] +f+ [^g-a] [=g^g-] [fg-] [dg-] [fg-] [=g^g] |
++ff+ [df] +mf+ f +ff+ d2 +fff+ c'2 ^a2 |
++f+ [cg-] +mf+ [^dg] +f+ [g2c'2] g2- [fg-] [dg-] |
+[fg] g- [g2c'2] g2- [fg-] [^dg] |
+[cc'-] +mf+ [^dc'] +f+ [^g-c'] [=g^g-] [fg-] [dg-] [fg-] [=g^g] |
++ff+ [df] +mf+ f +ff+ d2 +fff+ c'2 ^a2 |
+z8 |
+% Bar 10 (0:16)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:35)
+z8 |
++mf+ D2 z2 z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:53)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:11)
+z8 |
+z8 |
+z2 +f+ [d/e/] +mf+ [f/g/a/^a/] +mp+ [d/e/c'/] +p+ [f/g/=a/^a/] +pp+ [d/c'/] z7/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:30)
+z2 +f+ [d/e/] +mf+ [f/g/a/^a/] +mp+ [d/e/c'/] +p+ [f/g/=a/^a/] +pp+ [d/c'/] z7/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z +mp+ [d/e/] +p+ [f/g/a/^a/] +f+ [d/e/c'/] +mf+ [f/g/=a/^a/] +mp+ [d/e/c'/] +p+ [f/g/=a/^a/] +pp+ [d/c'/] z7/2 |
+z8 |
+% Bar 60 (1:48)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 +mf+ D2 z2 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:07)
+z8 |
+z8 |
+z8 |
+z8 |
+z4 +ff+ [^A,^Af] [De] [Fd] [Cc] |
+[Ed] [Ge] [D,A,Dd] +f+ [F,A] [A,d] [DA] +ff+ [A,d] +f+ [Df] |
+[Ae] [Fd] +ff+ [F,CFfa] +f+ [A,d] +ff+ [Ca] +f+ [F^a] +ff+ [E,e-g-] +f+ [Ceg] |
++ff+ [Eg-^a-] +f+ [Cga] +ff+ [D,A,Dd-f-=a-] +f+ [F,dfa] [A,d] [DA] +ff+ [^A,F^Ad] +f+ f |
+[De] [F^Ad] +ff+ [F,CFfa] +f+ [A,d] [Cfa] [F^a] +ff+ [CGcf=a] g |
++f+ [Ef] [Gcg] +ff+ [D,A,DAda] +f+ [F,A] [A,df] [DA] +ff+ [A,d] +f+ [Df] |
+% Bar 80 (2:25)
+[Ae] [Fd] +ff+ [F,CFfa] +f+ [A,d] [Cfa] [F^a] +ff+ [E,egc'] +f+ [Cc] |
++ff+ [Eeg^a] +f+ G +ff+ [F,CFcf=a] +f+ [A,A] [Cc] +ff+ [CFfa-] a [Ca] |
++f+ [FAg] f +ff+ [G,DGdg] +f+ [^A,f] [Dd] G [Dd] ^A |
+[Gd] [De] +ff+ [^A,^Af] +f+ [De] [Fd] +ff+ [Cf] +f+ [Ee] +mf+ [Gd] |
+z8 |
+z8 |
+z8 |
+z6 +f+ [d/e/] +mf+ [f/g/a/^a/] +mp+ [d/e/c'/] +p+ [f/g/=a/^a/] |
++pp+ [d/c'/] z15/2 |
+z8 |
+% Bar 90 (2:44)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z6 +f+ [d/e/] +mf+ [f/g/a/^a/] +mp+ [d/e/c'/] +p+ [f/g/=a/^a/] |
++pp+ [d/c'/] z15/2 |
+z8 |
+z8 |
+z8 |
+% Bar 100 (3:02)
+z8 |
+z8 |
+z8 |
+z4 z +mp+ [d/e/] +p+ [f/g/a/^a/] +f+ [d/e/c'/] +mf+ [f/g/=a/^a/] +mp+ [d/e/c'/] +p+ [f/g/=a/^a/] |
++f+ [D/-F/-d/a/-c'/] [D/F/a/-] +mf+ [Aa] +f+ d2- [d2-a2] [d-g] [d-f] |
+[d-g] [da] d2- [d2-a2] [d-g] [df] |
+[Cg-] +mf+ [Eg] +f+ [G-g] [G-f] [G2-g2] [G-g] [G-f] |
+[G2-g2] [G-g] [Ga] [F^a] [G=a] [cg-] +mf+ [Gg] |
++f+ [DFd-a-] +mf+ [Ada] +f+ d2- [d2-a2] [Dd-g] [Edf] |
+[Fga] [Aa-] [cfa-] [ef-a-] [d2f2-a2-] [f-ac'] [fa] |
+% Bar 110 (3:21)
+[Cg-] +mf+ [Eg] +f+ [G-g-] [G-fg] [G2-g2] [G-g-] [G-fg] |
+[G2-g2] [G-g] [Ga] [E^a] [G=a] [c2g2] |
++mf+ ^f2 b2 f2 e d |
+^f2 b2 f2 e d |
+e2 e d e2 e d |
+e2 e ^f g f e2 |
+^f2 b2 f2 e d |
+e ^f b2 f2 e d |
+e2 e d e2 e d |
+e2 e ^f g f e2 |
+% Bar 120 (3:39)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 +fff+ [^d/^g/-] g3/2 =g d |
+^a8 |
+z8 |
+z8 |
+% Bar 130 (3:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 140 (4:16)
+z8 |
+z8 |
+z/
+	%%Q: 128
+	z65/128
+	%%Q: 126
+	z65/126
+	%%Q: 124
+	z65/124
+	%%Q: 122
+	z65/122
+	%%Q: 120
+	z13/24
+	%%Q: 118
+	z65/118
+	%%Q: 116
+	z65/116
+	%%Q: 114
+	z65/114
+	%%Q: 112
+	z65/112
+	%%Q: 110
+	z13/22
+	%%Q: 108
+	z65/108
+	%%Q: 106
+	z65/106
+	%%Q: 104
+	z5/8
+	%%Q: 102
+	z65/102
+	%%Q: 100
+	z13/20 |
+%%Q: 98
+z65/98
+	%%Q: 97
+	z65/97
+	%%Q: 95
+	z13/19
+	%%Q: 93
+	z65/93
+	%%Q: 91
+	z5/7
+	%%Q: 89
+	z65/89
+	%%Q: 87
+	z65/87
+	%%Q: 85
+	z13/17
+	%%Q: 83
+	z65/83
+	%%Q: 81
+	z65/81
+	%%Q: 79
+	z65/79
+	%%Q: 77
+	z65/77
+	%%Q: 75
+	z13/15
+	%%Q: 73
+	z65/73
+	%%Q: 71
+	z65/71
+	%%Q: 69
+	z65/69 |
+%%Q: 65
+z16 |
+z16 |]

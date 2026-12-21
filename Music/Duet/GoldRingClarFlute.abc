@@ -1,0 +1,18 @@
+X:1
+T:The Gold Ring part 1
+C:Arranged by Meldowen
+Q:1/4=184
+M:3/4
+L:1/8
+K:D
+z6 |z6 |[D^F][A,D] [DA,][DF] [FA][Ad] |[^fd][af] [fd][eg] [df][Ad] |[Bd][d^f] [dB][Ad] [AF][DF] |[EG][^FD] [EG][AF] [DF][B,D] |[DA,][G,D] [A,D][D^F] [FA][Ad] |[^fd][fa] [df][ge] [df][dA] |[Bd][^fd] [Bd][dA] [FA][GE] |
+[^FA][DF] [DF] [F2D2] [B,F] |[D^F][A,D] [A,D][DF] [FA][Ad] |[d^f][fa] [df][eg] [df][Ad] |[Bd][d^f] [Bd][dA] [FA][DF] |[EG][D^F] [EG][FA] [DF][B,D] |[A,D][G,D] [A,D][D^F] [FA][Ad] |[d^f][fa] [df][eg] [df][Ad] |
+[Bd][d^f] [Bd][Ad] [FA][EG] |[^FA][DF] [DF] [D2F2] [GB] |[^FA][DF] [FA][Ad] [df][fa] |[gb][eg] [gb][^fa] [df][Ad] |[eg][^fa] [eg][df] [fa][df] |[^ce][Bd] [ce][d^f] [Bd][GB] |[^FA][DF] [FA][Ad] [df][fa] |
+[gb][eg] [bg][^fa] [df][Ad] |[GB][Bd] [GB][^FA] [DF][FA] |[GB][Bd] [Ad] [^F2d2] [GB] |[^FA][DF] [FA][Ad] [df][fa] |[gb][eg] [gb][^fa] [df][Ad] |[eg][^fa] [eg][df] [fa][df] |[^ce][Bd] [ce][d^f] [Bd][GB] |
+[^FA][DF] [FA][Ad] [df][fa] |[gb][eg] [gb][^fa] [df][Ad] |[GB][Bd] [GB][^FA] [DF][FA] |[GB][Bd] [Ad] [^F2d2] [Ge] |[^Fd][DF] [DF][FA] [DF][^CE] |[B,D][D^F] [^CE][B,D] [DF][FA] |[^Fd][Af] [Fd][Ge] [Fd][Ge] |
+[A^f][Fd] [DB][DB] [^CA][DB] |[^Fd][DF] [DF][FA] [DF][^CE] |[B,D][D^F] [^CE][B,D] [DF][FA] |[^Fd][Af] [Fd][Ge] [Fd][Ge] |[A^f][Fd] [Fd] [F2d2] [Ge] |[^Fd][DF] [DF][FA] [DF][^CE] |[B,D][D^F] [^CE][B,D] [DF][FA] |
+[^Fd][Af] [Fd][Ge] [Fd][Ge] |[A^f][dF] [DB][DB] [^CA][DB] |[^Fd][DF] [DF][FA] [DF][^CE] |[B,D][D^F] [^CE][B,D] [DF][FA] |[^Fd][Af] [Fd][Ge] [Fd][Ge] |[A^f][Fd] [Fd] [F2d2] [GB] |[^FA][DF] [FA][Ad] [df][Bd] |
+[GB][^FA] [GB][Bd] [FA][DF] |[D^F][EG] [FA][EG] [DF][EG] |[^FA][DF] [B,D][B,D] [Bd][A^c] |[^FA][DF] [FA][Ad] [df][Bd] |[GB][^FA] [GB][Bd] [FA][DF] |[D^F][EG] [FA][EG] [DF][EG] |[^FA][DF] [DF] [D2F2] [GB] |
+[^FA][DF] [FA][Ad] [df][Bd] |[GB][^FA] [GB][Bd] [FA][DF] |[D^F][EG] [FA][EG] [DF][EG] |[^FA][DF] [B,D][B,D] [Bd][A^c] |[^FA][DF] [FA][Ad] [df][Bd] |[GB][^FA] [GB][Bd] [FA][DF] |[D^F][EG] [FA][EG] [DF][EG] |
+[^FA][DF] [DF] [D3-F3-] |[D4^F4] z2 |]
+     %End of file

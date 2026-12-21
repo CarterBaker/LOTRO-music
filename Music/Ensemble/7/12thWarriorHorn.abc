@@ -1,0 +1,182 @@
+X: 61
+T: 12thWarrior_Multi7 [Horn] (4:21)
+%%part-name Horn
+Z: Arranged by Fin
+M: 4/4
+Q: 120
+K: C maj
+
++f+ z2 c +mp+ c +f+ d- +mp+ [cd-] +f+ [d^d-] [c-d-] |
+[c-^d] +mp+ [cd-] [c2-d2] +f+ [c=d-] +mp+ [cd-] +f+ [d^d-] [^A-d-] |
+[^A-^d] +mp+ [Ad-] [A2-d2] +f+ [A=d-] +mp+ [Ad-] +f+ [d^d-] [c-d-] |
+[c-^d] +mp+ [cd-] [c2-d2] [c-d] +f+ [F-c] [FG-] [G^A-] |
+^A2 c +mp+ c +f+ d- +mp+ [cd-] +f+ [d^d-] [c-d-] |
+[c-^d] +mp+ [cd-] [c2-d2] +f+ [c=d-] +mp+ [cd-] +f+ [d^d-] [^A-d-] |
+[^A-^d] +mp+ [Ad-] [A2-d2] +f+ [A=d-] +mp+ [Ad-] d +f+ ^d- |
+^d +mp+ d +f+ =d/- [d/^d/-] [=d-^d] [c2-=d2] [B-c] +mp+ [Bc] |
++f+ [C3-c3] +mp+ [Cc-] [C3-c3] [Cc-] |
+% Bar 10 (0:18)
++p+ [C3/2-c3/2-]
+	%%Q: 45
+	[C4/3-c4/3] [C16/3c16/3-] [C8/3-c8/3] [C4/3-c4/3] C20/3 |
+%%Q: 40
++pp+ C9/2
+	%%Q: 60
+	z z4 z8 |
+z8 z4 z
+	%%Q: 55
+	z12/11 z24/11 |
+%%Q: 120
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:45)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++f+ c2 c2 d2 ^d c- |
+c2 +mp+ c2 +f+ d2 ^d ^A- |
+^A2 +mp+ A2 +f+ d2 ^d c- |
+c2 +mp+ c3 +f+ F G ^A |
+c2 c2 d2 ^d c- |
+% Bar 30 (1:05)
+c2 +mp+ c2 +f+ d2 ^d ^A- |
+^A2 +mp+ A2 +f+ d2 ^d2 |
+^d2 =d/ ^d/ =d c2 ^A2 |
+c8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:25)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:45)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (2:05)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:25)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (2:45)
+z8 |
+z8 |
+z8 |
+z4 z2 z3/2
+	%%Q: 180
+	z/3 |
+z8/3 z4/3 z/3
+	%%Q: 60
+	+mp+ G- G +p+ c |
+z +f+ ^A d- +mp+ [A-d] +f+ [Ag-] +p+ [A-g] +f+ [Ad-] [d-g-] [dg-] [A-g] [Ad-] +mp+ [A-d] +f+ [Ac-] +p+ [A-c] +f+ [Ad-] [d-g-] |
+[dg-] [c-g] [cg-] [c-g] [cd-] +p+ [d^d-] +f+ [c-d] [c-g-] [cg-] [c-g] [c=d-] [d^d-] [dg-] +p+ [c-g] +f+ [cd-] [=d-^d-] |
+[d-^d] [=dg-] [^d-g] +p+ [^A-d] +f+ [Ag-] [f-g] [d-f] [d-g-] [dg-] [A-g] [Ac-] +p+ [cd-] +f+ [df-] +p+ [fg-] +f+ [d-g] [=d-^d-] |
+[d-^d] [^A-=d] [Ad-] d +mp+ f +f+ ^d- [df-] [A-f] [A^g-] [A-g] [A=g-] [f-g] [fg-] [A-g] [Af-] [d-f-] |
+[^df-] [fg-] [d-g] +p+ [^A-d] +f+ [Ag-] [d-g] [=d-^d] [A-=d] [Ag-] [^d-g] [=d-^d] [=d^d-] [A-d] [Ad-] [df-] [d-f] |
+% Bar 90 (3:14)
+[^dg-] [c-g] [cd-] [=d-^d] [c-=d] +p+ [c^d-] +f+ [=d-^d] [c-=d] [c^d-] [=d-^d] [c-=d] [cf-] [fg-] [g^a-] [d-a] [d^d-] |
+[c-^d] [cd-] [^G-d] G c
+	%%Q: 55
+	d12/11-
+	%%Q: 60
+	[G-d]
+	%%Q: 51
+	G20/17
+	%%Q: 48
+	c5/4
+	%%Q: 45
+	G4/3-
+	%%Q: 42
+	[G10/7^g10/7-]
+	%%Q: 40
+	[=g3/2-^g3/2]
+	%%Q: 37
+	[f60/37-=g60/37]
+	%%Q: 36
+	[G5/3-f5/3]
+	%%Q: 32
+	[G15/8d15/8-]
+	%%Q: 30
+	[G2d2] |
+%%Q: 48
+[c5/2-e5/2] +p+ [c5/4e5/4-] [c5/4-e5/4] [c5/2e5/2] +pp+ [c5/2-e5/2]
+	%%Q: 120
+	[c/e/-] [c/e/] +f+ F G ^A |
+c2 c2 d2 ^d c- |
+c2 +mp+ c2 +f+ d2 ^d ^A- |
+^A2 +mp+ A2 +f+ d2 ^d c- |
+c2 +mp+ c3 +f+ F G ^A |
+c2 c2 d2 ^d c- |
+c2 +mp+ c2 +f+ d2 ^d ^A- |
+^A2 +mp+ A2 +f+ d2 ^d2 |
+% Bar 100 (3:41)
+^d2 =d/ ^d/ =d c2 ^A2 |
+c8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++ff+ c2 c2 d2 ^d c- |
+% Bar 110 (4:01)
+c2 +mf+ c2 +ff+ d2 ^d ^A- |
+^A2 +mf+ A2 +ff+ d2 ^d c- |
+c2 +mf+ c3 +ff+ F G ^A |
+c2 c2 d2 ^d c- |
+c4 d2 ^d ^A- |
+%%Q: 102
+^A80/17 d40/17 ^d20/17-
+	%%Q: 80
+	d3/2 |
+^d3 =d3/4 ^d3/4 =d3/2
+	%%Q: 60
+	c4 +f+ ^A4- |
+^A2
+	%%Q: 120
+	c- c2- c4- |
+c8 |
+z8 |]

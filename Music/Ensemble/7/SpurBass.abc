@@ -1,0 +1,95 @@
+X: 3
+T: Spur of the moment (2:35) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+Z: k&r
+M: 4/4
+Q: 120
+K: C maj
+L: 1/8
+
++ffff+ z8 |
+z7 z/ E/ |
+E,/3 z2/3 z/ E, E,// z// E,/3 z5/3 E,- E,// z// E,// z// z |
+z3 A,- A,// z// B,/- B, D2 |
+z/ E,/ z E,/3 z2/3 z/ E,/ z z/ E,/ z E,2/3 z/3 |
+z2 z/ A,5/4 z// B,- B,// z// D5/4 z// E3/4 z// |
+E,3/4 z// z E/3 z2/3 E/ E,/ z z/ E,5/4 z// E3/4 z// |
+z/ E,5/4 z// E,// z// E,// z// E,/3 z2/3 A, B, D/ E/- E/3 z2/3 |
+z/ E,5/4 z// E,- E,// z// E,/ z z/ E,/ z E,3/4 z// |
+% Bar 10 (0:18)
+z G,- G,3/4 z// A,- A,3/4 z// B,2- B,3/4 z// |
+z/ E,/- E, E/3 z2/3 E/ E,/ z z/ E,5/4 z// E3/4 z// |
+z/ E,5/4 z// E,// z// E,// z// E,/ z/ A,3/4 z// B,3/4 z// D// z// E3/4 z// E// z// |
+E,// z5/4 E,5/4 z// E,/ z/ z z/ E// z// z2 |
+z7 z/ ^F,/ |
+G,/ B,/ D/3 z8/3 z/ G,// z3/4 G,// z// z2 |
+G,- G,// z// G,// z// z2 z/ G,// z// G,/ z/ z z/ ^F,/ |
+G,/ B,/ D/3 z8/3 z/ G,// z3/4 G,// z// z2 |
+G,- G,// z// G,// z// z2 z/ G,// z// G,3/4 z// z z/ ^F,/ |
+G,/ B,/ D/3 z8/3 z/ G,/ z/ G,// z// z2 |
+% Bar 20 (0:38)
+G,3/4 z3/4 G,// z// z2 z/ G,// z// G,/ z/ z z/ ^F,/ |
+G,/ B,/ D/3 z20/3 |
+z8 |
+D,2/3 z4/3 D,2/3 D,/3- D,// z3/4 z2/3 D,2/3 D,2/3 z z/ D,/ |
+z8 |
+z5 E, F, ^F, |
+G,/ G,/ G,/ F3/4 z// G// z// G,/ G,/ z/ G,// z// F, G,/3 z5/3 |
+G, G,/ F G// z3/4 +ff+ G// z// +ffff+ G,/ G,/ E/3 z2/3 F2/3 z4/3 |
+G,/ G,/ z/ +ff+ F +ffff+ G// z// G,// z// G,// z// +ff+ G,// z// +ffff+ F,/- F, G,2/3 z4/3 |
+G,2 E,2 F,2 ^F,2 |
+% Bar 30 (0:58)
+G,/ G,/ z/ F G// z// G,// z// G,// z3/4 F,/- F, G,2/3 z4/3 |
+G,/ G,/ z/ F G// z// G,// z// G,// z// G,/ G,/ E/3 z2/3 F2/3 z4/3 |
+G,/ G,/ G,// z// F G// z// G,// z// G,// z3/4 F,/- F, G,2/3 z/3 F/ F/- |
+F/ [C,/-C/-] [C,C] [D,-D-] [D,/D/] [^D,/-^D/-] [D,-D-] [D,/D/] [F,/-F/-] [F,-F-] [F,/F/] [G,/G/-] |
+[G,/G/-] [G,/G/-] [G,/G/] F G// z// G,/ G,/ z/ G,// z// F, G,2/3 z4/3 |
+G, G,/ F G/ z/ G// z// G,/ G,/ E/3 z2/3 F2/3 z4/3 |
+G,/ G,/ z/ F G// z// G,// z// G,// z// G,// z// F,/- F, G,2/3 z4/3 |
+G,2 E,2 F,2 ^F,2 |
+G,/ G,/ z/ F G// z// G,// z// G,// z3/4 F,/- F, G,2/3 z4/3 |
+G,/ G,/ z/ F G// z// G,// z// G,// z// G,/ G,/ E/3 z2/3 F2/3 z4/3 |
+% Bar 40 (1:18)
+G,/ G,/ G,// z// F G// z// G,// z// G,// z3/4 F,/- F, G,2/3 z/3 F/ F/- |
+F/ [C,/-C/-] [C,C] [D,-D-] [D,/D/] [^D,/-^D/-] [D,-D-] [D,/D/] [F,/-F/-] [F,-F-] [F,/F/] [^G,/^G/] |
+z z/ ^A,/- A,3- A,/ ^F,/ z z/ ^G,/- |
+^G,- G,/ G,/ z G,/3 z2/3 ^D,- D,/ ^F,/ z/ ^G/ ^F/ =F/ |
+z z/ F/- F3- F/ ^C/ z z/ D/- |
+D3- D/ D/ D/ D D/ D/ D D/ |
+z z/ [^A,/-^A/-] [A,3-A3-] [A,/A/] [^F,/-^F/] F,- F,/ [^G,/-^G/-] |
+[^G,-^G-] [G,/G/] ^A/ ^F +ff+ G,/ G,/ z z/ +ffff+ [^F,/F/] z/ [=F,/=F/] z/ [^D,/^D/] |
+z z/ [F,/-F/-] [F,3-F3-] [F,/F/] [^F,/^F/] z z/ [^D,/-^D/-] |
+[^D,3-^D3-] [D,/D/] [=D,/-=D/-] [D,10/3D10/3] z2/3 |
+% Bar 50 (1:38)
+z/ D/ z/ D/ z/ D/ z/ [^C,/-^C/-] [C,3-C3-] [C,/C/] +fff+ E,/- |
+E,4/3 z20/3 |
+z7 z/ +ffff+ E,/ |
+E,/ E,/ z E,- E,/ E,/ z z/ E,/- E, E, |
+z3 A,- A,// z// B,/- B, D- D/- [E,/D/] |
+E,/ E,/ E,// z// E,// z3/4 E,/ E,3/4 z3/4 E,/ E,3/4 z3/4 E,5/4 z// |
+z2 z/ G,/ G,3/4 z// z A,/ A,3/4 z// D5/4 z// |
+E,/ E,/ z2 d/ d// z// ^c/- [B//-c//] B//- [A//-B//] A//- [D,//-D//-A//] [D,D] z// [E,3/4E3/4] z// |
+z3 [E,/E/] [E,/E/] [D,/D/] [E,3/4E3/4] z// [A,/A/] [G,/G/] [D,/D/] z/ ^F,/ |
+G,/ B,/ D/3 z8/3 z/ G,// z3/4 G,// z// z2 |
+% Bar 60 (1:58)
+G,- G,// z// G,// z// z2 z/ G,// z// G,/ z/ z z/ ^F,/ |
+G,/ B,/ D/3 z8/3 z/ G,// z3/4 G,// z// z2 |
+G,- G,// z// G,// z// z2 z/ G,// z// G,3/4 z// z z/ ^F,/ |
+G,/ B,/ D/3 z8/3 z/ G,// z3/4 G,// z// z2 |
+G,3/4 z3/4 G,// z// z2 z/ G,// z// G,/ z/ z z/ ^F,/ |
+G,/ B,/ D/3 z20/3 |
+z7 z/ [^G,/^G/] |
+z z/ ^A,/- A,3- A,/ ^F,/ z z/ ^G,/- |
+^G,- G,/ G,/ z G,/3 z2/3 ^D,- D,/ ^F,/ z/ ^G/ ^F/ =F/ |
+z z/ F/- F3- F/ ^C/ z z/ D/- |
+% Bar 70 (2:18)
+D3- D/ D/ D/ D D/ D/ D D/ |
+z z/ [^A,/-^A/-] [A,3-A3-] [A,/A/] [^F,/-^F/] F,- F,/ [^G,/-^G/-] |
+[^G,-^G-] [G,/G/] ^A/ ^F G,/ G,/ z z/ [^F,/F/] z/ [=F,/=F/] z/ [^D,/^D/] |
+z z/ [F,/-F/-] [F,3-F3-] [F,/F/] [^F,/^F/] z z/ [^D,/-^D/-] |
+[^D,3-^D3-] [D,/D/] [=D,/-=D/-] [D,10/3D10/3] z2/3 |
+z/ D/ z/ D/ z/ D/ z/ [^C,/-^C/-] [C,3-C3-] [C,/B,/C/] B,/ |
+z2 B,2/3 B,/3- B,// z3/4 z2/3 B,2/3 B,2/3 B,- B,/- [B,/-B/] |
+[B,//-B//] B,//- [B,/-A/] [B,2/3-G2/3] B,/3- B,/- [B,3/4-E3/4] B,//- [D,/-B,/D/-] [D,/3D/3-] D2/3 z z/ [D,/D/] z/ [E,/E/] |
+z4 |]

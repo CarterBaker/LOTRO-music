@@ -1,0 +1,133 @@
+%abc-2.1
+%%song-title       Flight Of The Raven - Bruce Deboer
+%%song-duration    3:35
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 4
+T: Flight Of The Raven - Bruce Deboer (3:35) - Basic Flute
+%%part-name Basic Flute
+Z: Kaoss of Gladden
+M: 4/4
+Q: 120
+K: C maj
+
++mf+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:18)
+z8 |
+z2 z/ E11/4 +mp+ F3/4- +f+ [E//-F//] E7/4- |
+E8- |
+E3/4 z/ E5/2 F3/4- [E//-F//] E13/4- |
++mp+ [D//-E//] D7/4- D- D/- +mf+ [C//-D//] C3/4- +f+ [C//D//-] D13/4- |
+D2- D3/4 +mf+ E +f+ D15/4 +mf+ C/- |
+C2- +f+ [B,//-C//] B,/ z// +mf+ C- C4- |
+C2- C3/2 A,9/2- |
+A,4- A,/ z3 +f+ A,/- |
+A,5/2- [A,/B,/-] B,/ +mf+ C15/4 D3/4- |
+% Bar 20 (0:38)
+D2- D//- [D//E//-] E11/2- |
+E/ z// F3/4- +f+ [E//-F//] E25/4- |
+E D- D2- D4- |
+D4- +mf+ [D/E/-] E3/2- E3/4 F3/4- +f+ [E//-F//] E//- |
+E8- |
+E8- |
+E4- E- E3/4 z E5/4- |
+E z// +mf+ F3/4- +f+ [E//-F//] E7/4- E2- E//- [D//-E//] D5/4 z// |
++mp+ C4- C2- C- +mf+ [C//D//-] D/ +mp+ E//- |
+E4- +mf+ [D//-E//] D3/4- D3/4 C9/4- |
+% Bar 30 (0:58)
++f+ [C//D//-] D31/4- |
+D5/2- +mf+ [C/-D/] C9/4 +mp+ B, +mf+ A,7/4- |
+A,8- |
+A,4- A,/ z7/2 |
+z2 A,2- A,- +f+ [A,3/4B,3/4-] B,// z// C7/4- |
+C4- C3/4 z9/4 +mp+ C- |
+C2- C- C3/4 +f+ D13/4 z// E3/4- |
+E8- |
+E3/4 z// +mf+ F E2- E2- E- E/- +f+ [D//-E//] D//- |
+D/ z// +mf+ C/ z// D5 z// +mp+ C +mf+ B,//- |
+% Bar 40 (1:18)
+B, A,- A,2- A,2- A,3/2 z/ |
+z8 |
+z8 |
+z// +f+ E +ff+ F3/4 G11/4- +mf+ [F//-G//] F3/4 +f+ E9/4- |
+E4- E2- E3/2 z/ |
+z8 |
+z4 z z// +mf+ D11/4- |
+D3/4 C +f+ B,- [A,//-B,//] A,5- |
+A,2- A,- A,3/4 z/ A,3/4- [A,//B,//-] B,3/4 +mf+ C2- |
+C2- C3/4 z// +ff+ C +f+ D3/4 +ff+ E13/4- |
+% Bar 50 (1:38)
+E/ z// +mf+ D11/2 E3/4 +f+ D3/4 z// |
+E11/4- [D//-E//] D/ +mf+ C9/2- |
+C/ z// +f+ C D3/4 E19/4 z/ E//- |
+E/ F E3/4 D3/4 +ff+ C +mf+ E D- D2- |
+D2- D// +f+ C B,5/4 A,7/2- |
+A,8- |
+A,4- A,2- A,//- [A,/B,/-] B, C//- |
+C- C3/4 D25/4- |
+D3/4 z// E- E2- E// z// +mf+ F7/2- |
+F//- +f+ [E//-F//] E15/2- |
+% Bar 60 (1:58)
+E2- E3/4 z/ +mp+ F/ +f+ E5/4 z// +p+ D// z// +mf+ C3/4 +f+ E +mf+ D/- |
+D4- D/ z// +mp+ C3/4 z// B, A,5/4- |
+A,8- |
+A,4- A,2- A,// z7/4 |
++mf+ A,4- A, G,- G,2- |
+G,4- G,/- [G,//A,//-] A,13/4- |
+A,4- A,3/4 z3/4 +f+ A, +mf+ B,3/4 z// C/- |
+C4- C// z// +f+ C +mp+ D/ +f+ E2- |
+E// D/ z// +ff+ C +f+ D2- D3 +mf+ C3/4 z// |
+B,/ z/ C- C2 z/ +mp+ B,7/2- |
+% Bar 70 (2:18)
+B,// +mf+ A,31/4- |
+A,- A,/- +f+ [A,//B,//-] B,/ z// +mp+ C15/4- +f+ [C//D//-] D3/2- |
+D2- D- [D/E/-] E/ +mf+ F3/4 z// +f+ G- G2 |
++mf+ F3/4 z// +f+ E- E2- E- E3/4 z// +ff+ E +mf+ F |
++f+ E3/4 +mf+ D3/4 +ff+ C15/4- +f+ [C//F//-] F2 E/- |
+E2- E3/4 +mf+ D5/2- +f+ [D//E//-] E3/4 +mf+ D3/2 z// |
+C3/4 z// +mp+ B,/ z// +mf+ C7/2 +mp+ A,11/4- |
+A,8- |
+A,/ z/ +f+ A,3/4- [A,//-B,//-] [A,//B,//-] B,/ +mf+ C15/4- +ff+ [C/D/-] D- |
+D- D3/4 +mf+ E7/4- +f+ [E//F//-] F7/4 +mf+ E5/2 |
+% Bar 80 (2:38)
+F E3/4- +f+ [D//-E//] D/ C3/4- [C/D/-] D/ E15/4- |
+E4- E2- E// +mf+ F E3/4- |
+E// D3/4 C3/4- [C//E//-] E3/4 D21/4- |
+D// C z// B,- +ff+ [A,//-B,//] A,21/4- |
+A,2- A,- A,// z19/4 |
+z8 |
+z z// +f+ A,27/4- |
+A,3/4- +mf+ [A,//B,//-] B,/ z// C25/4- |
+C/ z7/2 A,4- |
+A,3 z// G,19/4- |
+% Bar 90 (2:58)
+G,2- G,//- [G,//A,//-] A,11/2- |
+A,2 z2 z4 |
+z2 z/ +f+ E5/4 +ff+ F/ +f+ E7/4 D/- +ff+ [C//-D//] C3/4 +f+ D/- |
+D4- D3/4- [D//-E//-] [D//E//-] E/ z// +mp+ F/ +f+ E3/2- |
+E- E3/4 z// +mp+ F/ +f+ E5 z/ |
++ff+ E3/4 z// +mf+ F3/4 +ff+ E7/4- +f+ [D//-E//] D/ C D3/2 z// +ff+ E- |
+E// z/ +mf+ D7/4 z// C3/2 +mp+ B,15/4- |
+B,3/2 z// +mf+ C3/4 B,3/4 z// A,9/2- |
+A,2- A,/ z9/4 +ff+ A, +p+ B,/- +mf+ [B,//C//-] C3/2- |
+C- C3/4 z9/4 +f+ A,3/4 +ff+ B,3/4 z// +f+ C3/2- +ff+ [B,//-C//] B,/ |
+% Bar 100 (3:18)
+z// +f+ A,3/4 B,3/4 z B,3/4 z// C3/4 z// +mf+ B,3/4 A,3/4 +ff+ G,3/2 z// |
++mf+ A,2- A,- A,// z3/4 A,4- |
+A,/ z3/4 +f+ A,3/4 +mf+ B,3/4 z// +f+ C- C2- C3/4 z5/4 |
+z// A,- [A,//B,//-] B,/ z// C3/4 +mf+ B,3/4 +ff+ A,3/4 z// +f+ C5/4 +mf+ B,2- |
+B,2- B,/ z/ C/ z// B, z// A,- A,2- |
+A,8- |
+A,4- [G,/-A,/] G,7/2- |
+G,4- G,- +mp+ [G,/A,/-] A,/- A,2- |
+A,4- A,2- A,3/2 z/ |]
+

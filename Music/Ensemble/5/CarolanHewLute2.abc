@@ -1,0 +1,19 @@
+X: 1
+T: Hewlett-lute2 (Turlough O'Carolan) (1:14)
+Z: Transcribed by LotRO MIDI Player: http://lotro.acasylum.com/midi
+%  Original file: Hewlett.mid
+%  Transpose: 0
+L: 1/4
+Q: 120
+K: C
+
+z23/8 [g/8b/8] [d3b3g3] [d3a3^f3] [g3b3d3] [a3e3c'3] [b3g3d3]
+[e3a3c'3] [b3g3d3z2] [ac'e] [g23/8d3b23/8] [g/8b/8] [d3g3b3]
+[^f3d3a3] [b3d3g3] [c'3e3a3] [g3d3b3] [e3a3c'3] [g3b3d3z2] [aec']
+[b11/4d23/8g21/8] [g3/8z/8] b/8 d/8 [d3b3e3g3] [e2g2c'2] z [d2b2g2] z
+[e2b2g2] z [c'2e2g2] z [g2c'2e2] z [c'2e2g2] z [g3b2d2e2] z [d2b2g2]
+z [^f2c'2a2c3] z [g3b3e3] [a3c'3e3] [d3b3g3] [e2c'2g2] z [g3d3b3z2]
+[c'ea] [b11/4g21/8d23/8] g/8 b/8 d/8 [e3g3d3b3] [c'2g2e2] z [g2b2d2]
+z [e2g2b2] z [e2g2c'2] z [e2c'2g2] z [c'2e2g2] z [g2b2e2d2] z
+[g2d2b2] z [c'2^f2a2c3] z [e3g3b3] [c'3e3a3] [d3g3b3] [e2c'2g2] z
+[d3b3g3z2] [aec'] [d4g4b4] 

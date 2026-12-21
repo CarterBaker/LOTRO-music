@@ -1,0 +1,68 @@
+X: 7
+T: Evacuee (2:16) - Basic Bassoon
+%%part-name Basic Bassoon
+C: Enya
+Z: Raymiond of Gladden
+M: 4/4
+Q: 95
+K: C maj
+
++mf+ D4 B,4 |
+^F,4 A,4 |
+D4 B,4 |
+^F,4 A,4 |
++f+ D,4 z4 |
+z8 |
++mf+ D4 B,4 |
+^F,4 A,4 |
++mp+ D4 +mf+ B,4 |
+% Bar 10 (0:22)
++f+ ^F,4 +mf+ A,4 |
++f+ D4 B,4 |
++mf+ ^F,4 +f+ A,4 |
+D,8 |
+D4 B,4 |
++mf+ ^F,4 +f+ A,4 |
++mf+ D4 +f+ B,4 |
+^F,4 A,4 |
+D4 B,4 |
+^F,4 A,4 |
+% Bar 20 (0:48)
+D,8 |
++ff+ G,4 +f+ ^F,4 |
+B,4 C4 |
++mf+ G,8 |
++f+ E,4 +mf+ ^F,4 |
++f+ B,4 +mf+ C4 |
++f+ G,4 A,4 |
+D4 B,4 |
+^F,4 +mf+ A,4 |
++f+ D4 B,4 |
+% Bar 30 (1:13)
+^F,4 A,4 |
++mf+ D4 +f+ B,4 |
+^F,4 A,4 |
+D,8 |
+D4 B,4 |
+^F,4 A,4 |
+D4 B,4 |
+^F,4 A,4 |
++ff+ D4 B,4 |
++f+ ^F,4 A,4 |
+% Bar 40 (1:38)
+D,8 |
+G,4 ^F,4 |
+B,4 C4 |
+G,8 |
+E,4 ^F,4 |
+B,4 C4 |
+G,4 +mf+ A,4 |
++f+ D4 B,4 |
+^F,4 A,4 |
+D4 B,4 |
+% Bar 50 (2:03)
+^F,4 A,4 |
+D4 +ff+ B,4 |
++f+ ^F,4 A,4 |
+D,8 |
+D,8 |]

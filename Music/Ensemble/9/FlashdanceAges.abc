@@ -1,0 +1,127 @@
+X: 1
+T: Flashdance (What A Feeling) (3:33) - Lute of Ages
+%%part-name Lute of Ages
+C: Irene Cara
+Z: Faninreth of Gladden
+M: 4/4
+Q: 126
+K: C maj
+
+%%Q: 96
++f+ z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+% Bar 10 (0:22)
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+% Bar 20 (0:47)
+%%Q: 126
+z8 |
+z8 |
+z8 |
+z8 |
+z2 [^Adf] z2 [A3/2d3/2f3/2] z3/2 |
+z2 [Acf] z2 [A3/2c3/2f3/2] z3/2 |
+z2 [c^dg] z2 [c3/2d3/2g3/2] z3/2 |
+z2 [^Adg] z2 [A3/2d3/2g3/2] z3/2 |
+z2 [^A^dg] z2 [A3/2d3/2g3/2] z3/2 |
+z2 [^Adf] z2 [A3/2d3/2f3/2] z3/2 |
+% Bar 30 (1:06)
+z2 [^Gc^d] z2 [G3/2c3/2d3/2] z3/2 |
+z2 [G^A^d] z [=Acf] [A3/2c3/2f3/2] z3/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:25)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2 [^Adf] z2 [A3/2d3/2f3/2] z3/2 |
+z2 [Acf] z2 [A3/2c3/2f3/2] z3/2 |
+% Bar 50 (1:44)
+z2 [c^dg] z2 [c3/2d3/2g3/2] z3/2 |
+z2 [^Adg] z2 [A3/2d3/2g3/2] z3/2 |
+z2 [^A^dg] z2 [A3/2d3/2g3/2] z3/2 |
+z2 [^Adf] z2 [A3/2d3/2f3/2] z3/2 |
+z2 [^Gc^d] z2 [G3/2c3/2d3/2] z3/2 |
+z2 [G^A^d] z [GAd] [=A3/2c3/2f3/2] z3/2 |
+z2 [^Adf] z2 [A3/2d3/2f3/2] z3/2 |
+z2 [Acf] z2 [A3/2c3/2f3/2] z3/2 |
+z2 [c^dg] z2 [c3/2d3/2g3/2] z3/2 |
+z2 [^Adg] z2 [A3/2d3/2g3/2] z3/2 |
+% Bar 60 (2:03)
+z2 [^A^dg] z2 [A3/2d3/2g3/2] z3/2 |
+z2 [^Adf] z2 [A3/2d3/2f3/2] z3/2 |
+z2 [^Gc^d] z2 [G3/2c3/2d3/2] z3/2 |
+z2 [G^A^d] z [=Acf] [A3/2c3/2f3/2] z3/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:22)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (2:41)
+z2 +ff+ [^d2^g2] z [dg] [dg] z |
+[^d2^g2] z [dg] z3 [^Ad] |
+[cf] c d c [c^d] z3 |
+[c^d] c =d c z d c A |
+z2 [^d2^g2] z [dg] [dg] z |
+[^d2^g2] z [dg] z3 [^Ad] |
+[cf] c d c [c^d] z3 |
+[c^d] c =d c z4 |
++mf+ [g^a] [ga] z3 [f=a] [fa] z |
+[^dg] [dg] [dg] z2 [fa] [fa] z |
+% Bar 90 (3:00)
+[g^a] [ga] z3 [f=a] [fa] z |
+[^dg] [dg] [dg] z2 [fa] [fa] z |
++f+ [d3f3] [^d5g5] |
+[d3f3] [^d5g5] |
+[^Acf] z [A2c2f2] z [A2c2f2] z |
+[Acf] z [A3c3f3] z3 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 100 (3:19)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |]

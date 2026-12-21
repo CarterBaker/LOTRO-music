@@ -1,0 +1,114 @@
+%abc-2.1
+%%song-title       My Last Resort
+%%song-duration    2:58
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 7
+T: My Last Resort (2:58) - Basic Bassoon
+%%part-name Basic Bassoon
+Z: Kaoss of Gladden
+M: 4/4
+Q: 92
+K: C maj
+
++mp+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:23)
+E/ +mf+ G/ ^F/ +mp+ G/ B/ G/ +mf+ F/ +mp+ G/ D/ G/ +mf+ F/ +mp+ G/ +mf+ B/ +mp+ G/ F/ G/ |
+C/ G/ +mf+ ^F/ G/ B/ +mp+ G/ F/ G/ B,/ +mf+ G/ +mp+ F/ G/ +mf+ B/ +mp+ G/ F/ +mf+ G/ |
+E/ G/ +mp+ ^F/ +mf+ G/ B/ G/ +mp+ F/ +mf+ G/ D/ G/ +mp+ F/ +mf+ G/ +mp+ B/ +mf+ G/ F/ +mp+ G/ |
+C/ G/ ^F/ G/ B/ +mf+ G/ F/ G/ B,/ +mp+ G/ +mf+ F/ +mp+ G/ B/ +mf+ G/ +mp+ F/ G/ |
++mf+ E/ +mp+ G/ ^F/ G/ B/ G/ +mf+ F/ G/ D/ +mp+ G/ +mf+ F/ G/ +mp+ B/ G/ +mf+ F/ G/ |
+C/ +mp+ G/ ^F/ G/ +mf+ B/ G/ F/ +mp+ G/ B,/ +mf+ G/ +mp+ F/ G/ B/ G/ F/ +mf+ G/ |
++mp+ E/ +mf+ G/ ^F/ +mp+ G/ +mf+ B/ +mp+ G/ +mf+ F/ +mp+ G/ +mf+ D/ G/ +mp+ F/ G/ +mf+ B/ G/ +mp+ F/ +mf+ G/ |
+C/ G/ ^F/ G/ B/ +mp+ G/ F/ +mf+ G/ z4 |
+%%Q: 184
+z4 |
+z4 |
+% Bar 20 (0:46)
+z4 |
+z4 |
+z4 |
+z4 |
+z4 |
+z4 |
+%%Q: 92
+z8 |
+z8 |
++mp+ E/ +mf+ G/ ^F/ +mp+ G/ B/ G/ +mf+ F/ +mp+ G/ D/ G/ +mf+ F/ +mp+ G/ +mf+ B/ +mp+ G/ F/ G/ |
+C/ G/ +mf+ ^F/ G/ B/ +mp+ G/ F/ G/ B,/ +mf+ G/ +mp+ F/ G/ +mf+ B/ +mp+ G/ F/ +mf+ G/ |
+% Bar 30 (1:05)
+E/ G/ +mp+ ^F/ +mf+ G/ B/ G/ +mp+ F/ +mf+ G/ D/ G/ +mp+ F/ +mf+ G/ +mp+ B/ +mf+ G/ F/ +mp+ G/ |
+C/ G/ ^F/ G/ B/ +mf+ G/ F/ G/ B,/ +mp+ G/ +mf+ F/ +mp+ G/ B/ +mf+ G/ +mp+ F/ G/ |
++mf+ E/ +mp+ G/ ^F/ G/ B/ G/ +mf+ F/ G/ D/ +mp+ G/ +mf+ F/ G/ +mp+ B/ G/ +mf+ F/ G/ |
+C/ +mp+ G/ ^F/ G/ +mf+ B/ G/ F/ +mp+ G/ B,/ +mf+ G/ +mp+ F/ G/ B/ G/ F/ +mf+ G/ |
++mp+ E/ +mf+ G/ ^F/ +mp+ G/ +mf+ B/ +mp+ G/ +mf+ F/ +mp+ G/ +mf+ D/ G/ +mp+ F/ G/ +mf+ B/ G/ +mp+ F/ +mf+ G/ |
+C/ G/ ^F/ G/ B/ +mp+ G/ F/ +mf+ G/ z4 |
+%%Q: 184
+z4 |
+z4 |
+z4 |
+z4 |
+% Bar 40 (1:26)
+z4 |
+z4 |
+z4 |
+z4 |
+%%Q: 92
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:46)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (2:13)
+z8 |
+z8 |
+z8 |
+z8 |
+%%Q: 184
+z4 |
+z4 |
+z4 |
+z4 |
+z4 |
+z4 |
+% Bar 70 (2:31)
+z4 |
+z4 |
+z4 |
+z4 |
+z4 |
+z4 |
+z4 |
+z4 |
+z4 |
+z4 |
+% Bar 80 (2:44)
+%%Q: 92
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+D/ D/ D/ D/ D/ +mp+ D/ D/ +mf+ D/ z4 |]
+

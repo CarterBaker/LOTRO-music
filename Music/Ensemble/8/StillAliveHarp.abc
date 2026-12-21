@@ -1,0 +1,92 @@
+X:2
+T:Still Alive (Portal Theme) - Harp [Digero.v1]
+C:Jonathan Coulton
+M:4/4
+Q:120
+K:C maj
+z8 | +mp+ [A2z] +p+ d +mp+ ^f +p+ d +mp+ [B9/4z] +p+ d +mp+ [f2z] +p+ d | 
++mp+ [A11/4z] +p+ d +mp+ [^f2z] +p+ d +mp+ [B9/4z] d [f2z] d | 
+[A11/4z] d [^f5/4z] d +p+ [B5/4z] d [f2z] d | 
++mp+ [A9/4z] d +mf+ [^f7/4z] +p+ d +mp+ [B5/4z] d3/4 z/4 +mf+ [f7/4z] +p+ d3/4 z/4 | 
++mp+ [B2z] e [g9/4z] +p+ e +mp+ [B11/4z] e3/4 z/4 [g2z] e | 
+[A9/4z] e [g9/4z] +p+ e +mp+ [A11/4z] e [g7/4z] e3/4 z/4 | 
++p+ [A2z] d +mp+ [^f7/4z] +p+ d3/4 z/4 +mp+ [B9/4z] d +mf+ [f2z] +p+ d | 
++mp+ [A9/4z] +p+ d +mf+ [^f5/4z] +p+ d +mp+ [B7/4z] d [f2z] d | 
++p+ [A11/4z] d [^f7/4z] d +mp+ [B9/4z] +p+ d +mp+ [f7/4z] +p+ d | 
++mp+ [A9/4z] d [^f7/4z] +p+ d +mp+ [B9/4z] +p+ d +mp+ [f2z] +p+ d | 
++mp+ [A11/4z] +p+ d +mp+ [^f7/4z] +p+ d +mp+ [B9/4z] d [f2z] +p+ d | 
++mp+ [A9/4z] +p+ d +mp+ [^f2z] d [B5/4z] d [f5/4z] d3/4 z/4 | 
+[B2z] +p+ e +mf+ [g9/4z] +p+ e +mf+ [B11/4z] +p+ e [g2z] e | 
++mp+ [A11/4z] e +p+ [g2z] e +mp+ [A9/4z] e [g5/4z] +p+ e | 
++mf+ [^A19/4z] +p+ [d15/4z] +mp+ f11/4 z13/4 | 
++mf+ [F2z] +mp+ c5/4 z3/4 +mf+ f3/4 z/4 +f+ [c3g] z g z | 
++mf+ [^A2f] z f A3/4 z/4 [F2f5/4] z3/4 [c7/4f3/4] z5/4 | 
++f+ [F2f] z f3/4 z/4 +mp+ c3/4 z/4 +mf+ [g5/4c11/4] z7/4 g3/4 z/4 | 
+[^A7/4f] z +f+ f3/4 z/4 +mf+ A3/4 z/4 F5/4 z3/4 f5/4 z3/4 | 
+[G3f13/4] z [g5/4c13/4] z3/4 +mp+ g5/4 z3/4 | f7/4 z/4 +mf+ e z d13/4 z3/4 | 
+[^A15/4f] z +f+ f3/4 z5/4 +mf+ [=A9/4z2] +f+ e3/4 z5/4 | 
++ff+ [D13/4A] +f+ d +ff+ ^f3/4 z/4 +mf+ d3/4 z/4 +ff+ [B,9/4B] d [Bf5/4] +f+ [dB,] | 
++ff+ [AD9/4] d [^f2A] +f+ [dD] +ff+ [B,9/4B] d [f2B] +f+ [B,d] | 
++ff+ [AD9/4] d [^f5/4A] +f+ [dD3/4] z/4 +ff+ [B,4B] d [f5/4B] d | 
+[DA] d ^f d3/4 z/4 +fff+ [B,2B5/4] z3/4 +f+ B3/4 z5/4 | 
++ff+ [D2^f5/4z] +mf+ A d A3/4 z/4 +f+ [fB,5/4] +mf+ [^F7/4z] +f+ [f2-z] +mf+ B | 
++f+ [D2^f] +mf+ A +ff+ [df] +f+ A3/4 z/4 +ff+ [B,7/4z] +f+ ^F [B7/4z] F3/4 z/4 | 
++ff+ [^f5/4D2z] +f+ A +ff+ [fd] +f+ A3/4 z/4 B, ^F +ff+ [B7/4f2-z] +f+ F3/4 z/4 | 
+[D2^f3/4] z/4 +mf+ A +f+ [d3/4f3/4] z/4 +mf+ A3/4 z/4 +f+ [B,5/4d] [^F7/4z] +ff+ [d3/4f3/4] z/4 +mf+ B3/4 z/4 | 
++ff+ [E13/4z] +mf+ e z2 +ff+ e z2 +p+ E3/4 z/4 | 
++ff+ [eA,] +mf+ E3/4 z5/4 +fff+ e3/4 z/4 +ff+ [^c2z] +fff+ e3/4 z/4 +ff+ A2 | 
+[D2^f] +mf+ A +ff+ [df9/4] +mf+ A3/4 z/4 +f+ [B,5/4z] [^F7/4z] +ff+ [f2-z] +mf+ B3/4 z/4 | 
++f+ [D7/4^f] A +ff+ [df3/4] z/4 A3/4 z/4 [B,7/4z] +f+ ^F +fff+ [B7/4g3/4] z/4 [F3/4g] z/4 | 
++f+ [D2z] A d +ff+ [^f2A3/4] z/4 +f+ [B,7/4z] +mf+ [^F2z] +ff+ [f2-z] +mf+ B3/4 z/4 | 
++f+ [D2^f3/4] z/4 A +fff+ [f3/4d] z/4 +f+ A3/4 z/4 +ff+ [B,5/4z] +f+ ^F +fff+ [B7/4g3/4] z/4 [F3/4g-] z/4 | 
++f+ [D2g/4] z3/4 A +ff+ d +fff+ [^f5/4A3/4] z/4 +ff+ [B,2z] +f+ ^F +fff+ [B5/4g3/4] z/4 [F3/4d-] z/4 | 
++ff+ [D2d/4] z3/4 +f+ A [d^f3/4] z/4 +mf+ A3/4 z/4 +f+ [B,5/4d] +mf+ [^F2z] +ff+ [f3/4d3/4] z/4 +f+ B3/4 z/4 | 
++ff+ [E7/4z] +f+ e5/4 z7/4 +ff+ e z2 +f+ E3/4 z/4 | 
++fff+ [e5/4A,] +ff+ E3/4 z5/4 +fff+ e3/4 z/4 ^c7/4 z/4 +ff+ A c3/4 z/4 | 
++f+ [^A5/4f5/4^A,5/4] z3/4 +fff+ [A,5/4A5/4f] z [A,5/4A5/4f] z +ff+ [Af3/4] z/4 F | 
++fff+ [F,f] F3/4 z/4 [c2z] +ff+ A3/4 z/4 +fff+ [Cg5/4] +ff+ c3/4 z/4 +fff+ [eg] +ff+ c3/4 z/4 | 
++fff+ [^A,11/4f5/4] z3/4 f3/4 z/4 +ff+ ^A3/4 z/4 +fff+ [F,f] +ff+ F3/4 z/4 +fff+ [=Af3/4] z/4 +ff+ c3/4 z/4 | 
++fff+ [F,f] +ff+ C3/4 z/4 +fff+ [f3/4c2] z/4 +f+ A3/4 z/4 +fff+ [Cg5/4] +ff+ c3/4 z/4 +fff+ [ge] +ff+ c3/4 z/4 | 
++fff+ [^A,7/4f] z [f3/4^A] z5/4 F, +ff+ F3/4 z/4 =A c3/4 z/4 | 
++fff+ [^A,7/4^A7/4] z5/4 +ff+ A3/4 z/4 +fff+ [C3z] +f+ c z +ff+ c3/4 z/4 | 
++fff+ [F5/4f5/4] z3/4 [E5/4e] z [Dd] z [g3/4cC] z5/4 | 
+[f3/4^A,^A] z5/4 [f3/4F3/4] z5/4 [=A,3/4=A] z5/4 [e3/4E3/4] z5/4 | 
+[D13/4z] +ff+ d ^f3/4 z/4 d3/4 z/4 [BB,9/4] d [f2B] [dB,] | 
+[D9/4A] d [^f2A] [dD3/4] z/4 [BB,15/4] d [f2B] +f+ d | 
++ff+ [D4A] +f+ d +ff+ [A^f9/4] +f+ d +ff+ [B3B,] +f+ d +ff+ [f2z] +f+ d- | 
+[A9/4d/4] z3/4 +p+ d +f+ [^f7/4z] +mp+ d [B7/4z] d3/4 z/4 +mf+ [f2-z] +mp+ d | 
+[A3^f/4] z3/4 +p+ d +mf+ [f2z] +mp+ d [B11/4z] +p+ d +mp+ [f2z] d | 
+[A11/4z] +p+ d +mp+ [^f5/4z] d [B5/4z] d [f2z] +p+ d | 
++mp+ [A11/4z] d +mf+ [^f2z] +mp+ d [B7/4z] d [f2z] +p+ d | 
++mp+ [A11/4z] d +mf+ [^f7/4z] +mp+ d [B5/4z] d3/4 z/4 [f5/4z] +p+ d3/4 z/4 | 
++mp+ [B2z] +mf+ e +mp+ [g9/4z] e +mf+ [B9/4z] +mp+ e3/4 z/4 +mf+ [g2z] +mp+ e | 
+[A9/4z] e +mf+ [g2z] +p+ e +mp+ [A11/4z] +mf+ e [g7/4z] +mp+ e3/4 z/4 | 
++mf+ [A9/4z] +mp+ d [^f5/4z] +mf+ d [B9/4z] +mp+ d +mf+ [f2z] +mp+ d | 
++f+ [A9/4z] +mf+ d3/4 z/4 [^f5/4z] +mp+ d3/4 z/4 +f+ [B5/4z] +mf+ d3/4 z/4 [f2z] d | 
+[A9/4z] d [^f2z] +mp+ d +mf+ [B2z] d [f2z] d | 
++f+ [A9/4z] +mf+ d3/4 z/4 [^f5/4z] d3/4 z/4 B +f+ d3/4 z/4 +mf+ [f2z] d | 
++f+ [A9/4z] +mf+ d3/4 z/4 +f+ [^f2z] +mp+ d +mf+ [B11/4z] d3/4 z/4 +f+ [f2z] +mf+ d | 
++f+ [A3z] +mf+ d +f+ [^f2z] +mf+ d +f+ [B13/4z] +mf+ d +f+ [f5/4z] +mf+ d3/4 z/4 | 
+[A2z] +f+ d [e5/4z] +ff+ d +f+ [A5/4z] d +ff+ [e5/4z] +f+ d3/4 z/4 | 
+[A2z] ^c +ff+ [e2z] c3/4 z/4 [A5/4z] c [e5/4z] +fff+ c3/4 z/4 | 
+[^A7/4z] +ff+ f11/4 z17/4 | 
++fff+ F, +ff+ F3/4 z/4 A c3/4 z/4 +fff+ [Cg] +ff+ c3/4 z/4 +fff+ [eg] +ff+ c3/4 z/4 | 
++fff+ [f^A,11/4] z f3/4 z/4 +ff+ ^A3/4 z/4 +fff+ [F,f] +ff+ F3/4 z/4 [=Af3/4] z/4 c3/4 z/4 | 
++fff+ [F,f] C3/4 z/4 [f3/4c2] z/4 +f+ A3/4 z/4 +fff+ [g5/4C] +f+ G3/4 z/4 +fff+ [g5/4e] +f+ c3/4 z/4 | 
++fff+ [f^A,11/4] z f3/4 z5/4 F, z +ff+ A c3/4 z/4 | 
++fff+ [^A5/4^A,7/4] z7/4 +ff+ A3/4 z/4 +fff+ [C3z] +f+ c z +ff+ c3/4 z/4 | 
++fff+ [f5/4F5/4] z3/4 [Ee] z [Dd] z [c3/4C3/4f3/4] z5/4 | 
+[f3/4^A,3/4^A] z5/4 [f3/4F3/4] z5/4 [=A,=A] z [e3/4E3/4] z5/4 | 
+[D3z] +ff+ d +fff+ [^f5/4z] +f+ d3/4 z/4 +fff+ [B,9/4z] +ff+ ^F [B5/4z] F3/4 z/4 | 
+[D2z] A d A3/4 z/4 +fff+ [B,7/4z] [^Fg3/4] z/4 +ff+ [B7/4z] F3/4 z/4 | 
+[D9/4z] A [d^f2] +f+ A3/4 z/4 +ff+ [B,2z] +f+ ^F [B5/4z] +ff+ F3/4 z/4 | 
+[D2z] A d A3/4 z/4 +fff+ [B,2z] [g3/4^F] z/4 +ff+ [B7/4z] F3/4 z/4 | 
+[D5/4z] A3/4 z/4 +f+ d A3/4 z/4 +ff+ [B,7/4z] ^F +f+ [B5/4z] +ff+ F3/4 z/4 | 
+[D7/4z] A3/4 z/4 d A3/4 z/4 [B,7/4z] +fff+ [^Fg3/4] z/4 +ff+ [B7/4z] F3/4 z/4 | 
+[D2z] A d +f+ A3/4 z/4 +ff+ [B,2z] +f+ ^F +ff+ [B5/4z] +f+ F3/4 z/4 | 
++ff+ [D7/4z] +f+ A d +ff+ A3/4 z/4 +fff+ [B,5/4z] +ff+ [^Fg3/4] z/4 [B2z] F3/4 z/4 | 
+[D2z] +f+ A3/4 z/4 d A3/4 z/4 +ff+ [B,2z] +f+ ^F +ff+ [B5/4z] F3/4 z/4 | 
+[D2z] A +f+ d A3/4 z/4 +ff+ [B,11/4z] +fff+ [^Fg3/4] z/4 +ff+ [B7/4z] F3/4 z/4 | 
+[D4z] A d +f+ A3/4 z/4 [B,5/4z] +mf+ ^F [B7/4z] +f+ F3/4 z/4 | 
++mf+ [D7/4z] +f+ A3/4 z/4 +mf+ d A3/4 z/4 +f+ [B,9/4z] ^F [B5/4z] F3/4 z/4 | 
++mf+ [D4d4A4] z4 |]

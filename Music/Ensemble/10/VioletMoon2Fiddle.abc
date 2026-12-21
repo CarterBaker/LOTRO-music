@@ -1,0 +1,212 @@
+%abc-2.1
+%%song-title       Under A Violet Moon
+%%song-composer    Blackmore's Night
+%%song-duration    4:18
+%%song-transcriber Converted by Kellinore of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 9
+T: Under A Violet Moon (4:18) - Basic Fiddle
+%%part-name Basic Fiddle
+C: Blackmore's Night
+Z: Converted by Kellinore of Gladden
+M: 4/4
+Q: 165
+K: C maj
+
++mp+ z6 G, ^A, |
+C8- |
+C8- |
+C8- |
+C6 G, ^A, |
+C8- |
+C8- |
+C8- |
+C8 |
+% Bar 10 (0:13)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z6 [Gc] [F^A] |
+[G8-c8-] |
+% Bar 20 (0:27)
+[G8c8] |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z6 [Gc] [F^A] |
+% Bar 30 (0:42)
+[G8-c8-] |
+[G8c8] |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (0:56)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:11)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:25)
+z8 |
+z8 |
+z8 |
+[^D8G8c8] |
+[F4^G4c4] [D4F4^A4] |
+[D8F8^A8] |
+[^D8G8c8] |
+[^D4^G4c4] [D4=G4^A4] |
+[C4F4^G4] [C4^D4=G4] |
+[^D4G4c4] [=D4G4B4] |
+% Bar 70 (1:40)
+[^D8G8c8] |
+[^D8G8c8] |
+[F4^G4c4] [D4F4^A4] |
+[D8F8^A8] |
+[^D8G8c8] |
+[^D4^G4c4] [D4=G4^A4] |
+[C4F4^G4] [C4^D4=G4] |
+[^D4G4c4] [=D4G4B4] |
+[^D8G8c8] |
+[^A,^DG] z [A,DG] z [A,DG] z [A,DG] z |
+% Bar 80 (1:54)
+[^A,DF] z [A,DF] z [A,DF] z [A,DF] z |
+[C^DG] z [CDG] z [CDG] z [CDG] z |
+[^A,DF] z [A,DF] z [G,B,D] z [G,B,D] z |
+[^A,^DG] z [A,DG] z [A,DG] z [A,DG] z |
+[^A,DF] z [A,DF] z [A,DF] z [A,DF] z |
+[C^DG] z [CDG] z [^A,=DF] z [A,DF] z |
+[C^DG] z [CDG] z [CDG] z [CDG] z |
+^G2 F =G ^G =G F ^G |
+G2 ^D F G F D G |
+F2 D F G2 D F |
+% Bar 90 (2:09)
+^D F =D ^D C =D ^D C |
+^G2 F =G ^G/ ^A/ G/ =G/ F ^G |
+G ^A, ^D F G F D G |
+F2 D F G2 D F |
+^D2 =D ^D C2 z2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 100 (2:23)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+c8 |
+^A8 |
+% Bar 110 (2:38)
+c8 |
+^A8 |
+c4 ^d4 |
+d4 ^A4 |
+^d4 =d4 |
+c8- |
+c8- |
+c6 ^A2 |
+c8 |
+[^D8G8c8] |
+% Bar 120 (2:53)
+[F4^G4c4] [D4F4^A4] |
+[D8F8^A8] |
+[^D8G8c8] |
+[^D4^G4c4] [D4=G4^A4] |
+[C4F4^G4] [C4^D4=G4] |
+[^D4G4c4] [=D4G4B4] |
+[^D8G8c8] |
+[^D8G8c8] |
+[F4^G4c4] [D4F4^A4] |
+[D8F8^A8] |
+% Bar 130 (3:07)
+[^D8G8c8] |
+[^D4^G4c4] [D4=G4^A4] |
+[C4F4^G4] [C4^D4=G4] |
+[^D4G4c4] [=D4G4B4] |
+[^D8G8c8] |
+[^D8G8c8] |
+[F4^G4c4] [F4^A4d4] |
+[^Ad] [c^d] [=df] [^dg] [=df] [c^d] [A=d] [^Gc] |
+^A/ c A/ ^G/ =G F/ ^D4 |
+[^G2c2] d ^d [=G2^A2] d2 |
+% Bar 140 (3:22)
+F/ G ^G/ ^A/ c d/ ^d4 |
+c/ G ^D/ G/ D C/ G/ =D B,/ D/ B, G,/ |
+G/ ^D C/ G/ D =D/ C4 |
+C/ ^D G/ C/ D G/ c/ G D/ c/ G D/ |
+C/ F ^G/ C/ F G/ ^A4 |
+D/ ^D ^A,/ F/ D A,/ G/ F A,/ F/ D A,/ |
+G/ F ^D/ G/ F D/ C4 |
+^G/ c D/ G/ F G/ =G/ ^A ^D/ G/ D G/ |
+F/ G ^G/ F/ G D/ ^D4 |
+^D/ F G/ F/ D =D/ c/ B ^G/ =G/ F ^D/ |
+% Bar 150 (3:36)
+D/ C B,/ ^G/ =G F/ ^D4 |
+[C8^D8G8c8] |
+[F4^G4c4f4] [^A,4D4F4^A4] |
+[^A,8D8F8^A8] |
+[C8^D8G8c8] |
+[^G,4^D4^G4c4^g4] [=G,4D4=G4^A4=g4] |
+[F,4C4F4^G4f4] [^D,4C4^D4=G4^d4] |
+[C,4C4^D4G4c4] [G,4=D4G4B4g4] |
+[C,8C8^D8G8c8] |
+[C8^D8G8c8] |
+% Bar 160 (3:51)
+[F4^G4c4f4] [^A,4D4F4^A4] |
+[^A,8D8F8^A8] |
+[C8^D8G8c8] |
+[^G,4^D4^G4c4^g4] [=G,4D4=G4^A4=g4] |
+[F,4C4F4^G4f4] [^D,4C4^D4=G4^d4] |
+[C,4C4^D4G4c4] [G,4=D4G4B4g4] |
+[C,8C8^D8G8c8] |
+[C8^D8G8c8] |
+[F4^G4c4f4] [^A,4D4F4^A4] |
+[^A,8D8F8^A8] |
+% Bar 170 (4:05)
+[C8^D8G8c8] |
+[^G,4^D4^G4c4^g4] [=G,4D4=G4^A4=g4] |
+[F,4C4F4^G4f4] [^D,4C4^D4=G4^d4] |
+[C,4C4^D4G4c4] [G,4=D4G4B4g4] |
+[C,8C8^D8G8c8] |
+[C4F4^G4c4] [^A,4^D4=G4^A4] |
+[^G,4^D4^G4c4] [=G,4=D4=G4B4] |
+[^D2-G2-^A2c2-^a2] [D2-G2^G2c2-^g2] [D2-=G2-c2-=g2] [D2F2G2-c2-f2] |
+[^D2G2c2^d2] [=D2G2B2=d2] [C2^D2G2c2] z2 |]

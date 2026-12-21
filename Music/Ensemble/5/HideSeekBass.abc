@@ -1,0 +1,84 @@
+X: 3
+T: Hide and Seek (SeeU) v2 (2:18) - Basic Theorbo
+%%part-name Basic Theorbo
+C: Ho-ong-i
+Z: Raymiond of Gladden
+M: 4/4
+Q: 120
+K: C maj
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+^G,4 ^F,4 |
+F,4 ^D,4 |
+^C,4 ^D,4 |
+E,4 ^D,2 ^C,2 |
+^G,4 ^F,4 |
+% Bar 10 (0:18)
+A,4 ^G,2 z2 |
+^G,4 ^F,4 |
+^C4 =C2 ^G,2 |
+^G,4 ^F,4 |
+A,4 ^G,2 z2 |
+^G,4 ^F,4 |
+^C4 =C2 ^G,2 |
+^G,4 ^F,4 |
+F,4 ^D,4 |
+^C,4 ^D,4 |
+% Bar 20 (0:38)
+E,4 ^D,2 ^C,2 |
+^G,4 ^F,4 |
+F,4 ^D,4 |
+^C,4 ^D,4 |
+E,4 ^D,2 ^C,2 |
+^G,4 ^F,4 |
+A,4 ^G,2 z2 |
+^G,4 ^F,4 |
+^C4 =C2 ^G,2 |
+^G,4 ^F,4 |
+% Bar 30 (0:58)
+A,4 ^G,2 z2 |
+^G,4 ^F,4 |
+^C4 =C2 ^G,2 |
+^G, G, G, G, ^F, F, F, F, |
+F, F, F, F, ^D, D, D, D, |
+D, D, D, D, ^D, D, D, D, |
+E, E, E, E, ^D, D, ^C, C, |
+^G, G, G, G, ^F, F, F, F, |
+F, F, F, F, ^D, D, D, D, |
+D, D, D, D, ^D, D, D, D, |
+% Bar 40 (1:18)
+E, E, E, E, ^D, D, ^C, C, |
+^G,4 ^F,4 |
+F,4 ^D,4 |
+^C,4 ^D,4 |
+E,4 ^D,2 ^C,2 |
+^G,4 ^F,4 |
+F,4 ^D,4 |
+^C,4 ^D,4 |
+E,4 ^D,2 ^C,2 |
+^G,4 ^F,4 |
+% Bar 50 (1:38)
+A,4 ^G,2 z2 |
+^G,4 ^F,4 |
+^C4 =C2 ^G,2 |
+^G,4 ^F,4 |
+A,4 ^G,2 z2 |
+^G,4 ^F,4 |
+^C4 =C2 ^G,2 |
++mf+ ^G, G, G, G, ^F, F, F, F, |
++fff+ ^G, G, G, G, ^F, F, F, F, |
+F, F, F, F, ^D, D, D, D, |
+% Bar 60 (1:58)
+D, D, D, D, ^D, D, D, D, |
+E, E, E, E, ^D, D, ^C, C, |
+^G, G, G, G, ^F, F, F, F, |
+F, F, F, F, ^D, D, D, D, |
+D, D, D, D, ^D, D, D, D, |
+E, E, E, E, ^D, D, ^C, C, |
++mf+ ^G, G, G, G, ^F, F, F, F, |
+F, F, F, F, ^D, D, D, D, |
+D, D, D, D, ^D, D, D, D, |
+E, E, E, E, ^D, D, ^C, =D, |]

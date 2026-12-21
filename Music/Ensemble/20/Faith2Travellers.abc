@@ -1,0 +1,196 @@
+X: 90
+T: Faith5 [Traveller's Trusty Fiddle] (3:15)
+%%part-name Traveller's Trusty Fiddle
+C: George Michael
+Z: Larksong of Crickhollow
+M: 4/4
+Q: 187
+K: C maj
+
+%%Q: 93
++f+ z1496/93 |
+z1496/93 |
+z374/93
+	%%Q: 88
+	z17/4 z17/32
+	%%Q: 84
+	z187/48
+	%%Q: 91
+	z187/364
+	%%Q: 93
+	z1309/372 |
+z1496/93 |
+z1496/93 |
+z374/93 z187/124
+	%%Q: 89
+	z187/356
+	%%Q: 90
+	z187/90 z187/90
+	%%Q: 88
+	z17/8 z17/4 |
+%%Q: 94
+z187/47 z561/188
+	%%Q: 85
+	z11/20
+	%%Q: 86
+	z561/86
+	%%Q: 90
+	z187/72 |
+z187/45 z187/360
+	%%Q: 92
+	z935/368
+	%%Q: 86
+	z187/344
+	%%Q: 87
+	z935/116
+	%%Q: 93
+	z187/186 |
+z1496/93 |
+% Bar 10 (0:23)
+z1496/93 |
+z1496/93 |
+z748/93 z374/93 z187/372
+	%%Q: 89
+	z1309/356 |
+z748/89 z374/89 z561/178
+	%%Q: 187
+	z/ |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:41)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:54)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:07)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:20)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:33)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (1:45)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (1:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (2:11)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2 [^C3/2^F3/2-^c3/2] [D/F/-d/] [C2F2-c2] +mf+ [B,2-F2-B2-] |
+[B,-^FB-] [B,-F-B-^f-] +mp+ [B,2-^D2F2B2-^d2f2] [B,-F-B-f-] [B,-DFB-d-f] [B,/F/-B/d/f/-] [F/f/] +mf+ [Ff] |
++mp+ [^G^g] [^F2^f2] +mf+ [^F,/-^D/-F/-G/^d/-g/] [F,/D/F/d/] [^G,F-Gf-] [B,=DF-B=df-] [B,^C-F-B^c-f-] +p+ [B,-C-F-B-c-f-] |
+% Bar 100 (2:24)
+[B,^C-^FB^c-^f] +mp+ [CFcf] +mf+ [^D-^d-f] [Dd] [F-f-] [DFcdef] [Ff] [Ff] |
+[^GB-^d-^gb-] +mp+ [^F/-B/-d/^f/-b/-] +pp+ [F/-B/=d/f/b/] [F/-A/^A/^c/a/^a/] F/- +mf+ [^F,F-] +mp+ [^G,F-] +mf+ [B,F-] +mp+ [G,/-F/] G,/ F, |
+E,2 +mf+ [B,2-D2-E2-B2-d2-e2-] [B,DE-Bde-] [^G,/-E/^G/-e/] [G,3/2B,3/2-E3/2-G3/2B3/2-e3/2-] [B,EBe] |
+[B,3D3E3B3d3e3] [^G,5/2B,5/2-E5/2-^G5/2B5/2-e5/2-] [B,/E/-B/e/-] [B,/-D/-E/B/-d/-e/] +mp+ [B,DEBde] z/ |
++mf+ [^F,-B,^F-] [F,/F/] z3/2 [F,B,F] z2 [F,B,F] z |
+z [^F,B,^F] [F,2B,2F2] +f+ [F,3/2-B,3/2F3/2-] [F,/F/] +mf+ A,- [A,/D/-d/-] [^A,/D/d/] |
+[A,/^D/-^d/-] [B,/-D/d/] [B,/-=D/^F/-=d/^f/-] [B,3/2-F3/2-f3/2-] +p+ [B,-^DF^df] +mf+ [B,/-D/=F/^F/-d/=f/] [B,/-F/-] +p+ [B,-DFd] +mf+ [B,/F/-^f/-] [F/f/] [Ff] |
++mp+ [^G^g] [^F2^f2] +mf+ [DF-df-] +mp+ [^DF^df] +mf+ [F2-f2-] [=DF-=df] |
+[^D/-^F/-^c/^d/-^f/-] [D/F/=d/-^d/f/] [D/F/-=d/^d/f/-] [F/d/f/] +mp+ [F/-d/f/-] [F/-f/] +mf+ [D/-F/-c/d/f/-] [D/F/d/-f/] [F/-d/f/-] [F/f/] +mp+ [F/-=d/f/-]
+	[F/f/] +mf+ [^G/-c/f/-^g/-] [G/d/-f/g/] [Fdf] |
+[^D^F^d^f] [=D^c=df-] [^Ccdf] [B,/-C/-D/B/-c/-f/] [B,/-C/-B/-c/-] [B,/-C/-B/-c/d/] [B,/-C/B/-c/-] [B,/-B/-c/] [B,/-B/] [B,-B-b] +mp+ [B,/^G/-B/^g/-] [G/-g/-] |
+% Bar 110 (2:37)
+[E,/^G/^g/] [E,-Gg] E,/ +mf+ [B,2-D2-E2-B2-d2-e2-] [B,DE-Bde-] [^G,/-E/G/-e/] [G,3/2B,3/2-E3/2-G3/2B3/2-e3/2-] [B,EBe] |
+[B,3D3E3B3d3e3] [^G,5/2B,5/2-E5/2-^G5/2B5/2-e5/2-] [B,/E/-B/e/-] [B,/-D/-E/B/-d/-e/] +mp+ [B,DEBde] z/ |
++mf+ [^F,-B,^F-^A] +p+ [F,/F/B/-] B/ [A/B/-] B/ +mf+ [F,B,FA] +p+ B [A/B/-] B/ +mf+ [F,B,FA] +p+ B |
+[^A/B/-] B/ +mf+ [^F,B,^FA] [F,/-B,/-F/-B/] +p+ [F,/-B,/-F/-=A/] [F,B,FB] +f+ [F,-B,-F-^A] +p+ [F,/-B,/F/-B/] [F,/F/A/] z2 |
++mf+ [B-g] [B^g] b [B-=g] [B^g] [=g/b/-] b/ [B-g] [B-^g] |
+[B/g/b/-] b/- [B/-g/-b/] [B/-g/] [B^g] b [B/-=g/] [B-^g] [B/^f/] z2 |
+z4 z3 ^F- |
+^F/ ^G/ B2 +pp+ G +mf+ B2- B/ z3/2 |
+[B-g] [B^g] b [B-=g] [B^g] [=g/b/-] b/ [B-g] [B-^g] |
+[B/g/b/-] b/- [B/-g/-b/] [B/-g/] [B^g] b [B/-=g/] [B-^g] [B/^f/] z2 |
+% Bar 120 (2:50)
++f+ ^A B [A/B/-] B/ A B [A/B/-] B/ A B |
+[^A/B/-] B/ +mf+ A B/ =A/ B +f+ ^A B/ A/ z2 |
++mf+ [B-g] [B^g] b [B-=g] [B^g] [=g/b/-] b/ [B-g] [B-^g] |
+[B/g/b/-] b/- [B/-g/-b/] [B/-g/] [B^g] b [B/-=g/] [B-^g] [B/^f/] z2 |
+z8 |
+z4 z +p+ ^G +mf+ B z |
+^c4- c2- c/ z3/2 |
+z8 |
+z8 |
+z8 |
+% Bar 130 (3:02)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |]

@@ -1,0 +1,70 @@
+%abc-2.1
+%%song-title       Oran
+%%song-duration    2:44
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 7
+T: Oran (2:44) - Basic Bassoon
+%%part-name Basic Bassoon
+M: 12/8
+Q: 110
+K: C maj
+
++mf+ z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 10 (0:29)
+z6 |
+z6 |
+z6 |
+^A2 c +f+ ^d- d d |
+^d +mf+ =d ^A A/ d/- d2 |
+^A2 A +f+ ^d- d d |
+g2 a +mf+ a/ ^a/- a2 |
+^a2 a +f+ =a- a g |
+a/ ^a/- a +mf+ a ^d- d2 |
+d2 d ^d- d +f+ d |
+% Bar 20 (1:02)
+f ^d +mf+ d =d/ ^A/- A2- |
+^A2 z2 z2 |
+z6 |
+^A2 c +f+ ^d- d d |
+^d +mf+ =d ^A A/ d/- d2 |
+^A2 A +f+ ^d- d d |
+g2 a +mf+ a/ ^a/- a2 |
+^a2 a +f+ =a- a g |
+a/ ^a/- a +mf+ a ^d- d2 |
+d2 d ^d- d +f+ d |
+% Bar 30 (1:34)
+f ^d +mf+ d =d/ ^A/- A2- |
+^A2 z2 z2 |
+z6 |
+^A2 c +f+ ^d- d d |
+^d +mf+ =d ^A A/ d/- d2 |
+^A2 A +f+ ^d- d d |
+g2 a +mf+ a/ ^a/- a2 |
+^a2 +f+ a =a- a g |
+a/ ^a/- a +mf+ a ^d- d2 |
+d2 d ^d- d +f+ d |
+% Bar 40 (2:07)
+f ^d +mf+ d =d/ ^A/- A2- |
+^A- A/- A3/8 z33/8 |
+z6 |
+^A2 c +f+ ^d- d d |
+^d +mf+ =d ^A A/ d/- d2 |
+^A2 A +f+ ^d- d d |
+g2 a +mf+ a/ ^a/- a2 |
+^a2 +f+ a =a- a g |
+a/ ^a/- a +mf+ a ^d- d2 |
+d2 d ^d- d +f+ d |
+% Bar 50 (2:40)
+f ^d +mf+ d =d/ ^A/- A2- |
+^A- A/- A3/8 z33/8 |]
+

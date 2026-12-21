@@ -1,0 +1,118 @@
+%abc-2.1
+%%song-title       FRKSTEIN
+%%song-duration    3:45
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 9
+T: FRKSTEIN (3:45) - Bardic Fiddle
+%%part-name Bardic Fiddle
+Z: Kaoss of Gladden
+M: 4/4
+Q: 100
+K: C maj
+
++f+ z8 |
+[D/G/] [D/G/] z/ [D/G/] z/ [D/G/] z/ [C/F/] [DG] [DG] [F2^A2] |
+[D/G/] [DG] [D/G/] z/ [C/F/] [D/G/] z9/2 |
+[D/G/] [DG] [D/G/] z/ [D/G/] z/ [C/F/] [DG] [DG] [F/^A/] [G/c/] [FA] |
+[D/G/] [DG] [D/G/] z/ [C/F/] [D/G/] z9/2 |
+E/ F/ ^F/ G3/2 ^A/ G/ c/ A/ G/ A3/2 c/ A/ |
+d [c//d//] c/ ^A// G A- A [G,G-] [^G,G-] [A,G] |
+^A, A, ^C D ^D D =C ^C |
+G// ^A3/4 F, ^F, G,- G,2 F2 |
+% Bar 10 (0:21)
+A/ ^A/ B/ c3/2 ^d/ c/ f/ d/ c/ d3/2 f/ d/ |
+g [f//g//] f/ ^d// c d- d c- c2 |
+B/ c/ ^c/ d3/2 d/ f/ g/ f/ d/ f3/2 g/ f/ |
+g// a3/4 a/ g/ d f- f d- d2 |
+a// ^a3/4 z =a// ^a3/4 =a/ g/ a// ^a3/4 =a/ g/ a// ^a3/4 =a/ g/ |
+a ^a =a// ^a/ =a// g- g4 |
+a// ^a3/4 z =a// ^a3/4 =a/ g/ a// ^a3/4 =a/ g/ a// ^a3/4 =a/ g/ |
+a ^a =a// ^a/ =a// g- g4 |
+[D/G/] [D/G/] z/ [D/G/] z/ [D/G/] z/ [C/F/] [DG] [DG] [F2^A2] |
+[D/G/] [DG] [D/G/] z/ [C/F/] [D/G/] z9/2 |
+% Bar 20 (0:45)
+[D/G/] [DG] [D/G/] z/ [D/G/] z/ [C/F/] [DG] [DG] [F/^A/] [G/c/] [FA] |
+[D/G/] [DG] [D/G/] z/ [C/F/] [D/G/] z9/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:09)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+D/ E/ F/ G/ A/ ^A/ c/ A/ z/ G3 z/ |
+G/ A/ ^A/ c/ d/ e/ f/ e15/4 z3/4 |
+% Bar 40 (1:33)
+^A/ c/ d/ e/ f/ g/ a/ g/ z/ e13/4 z// |
+d// z// e/ f// z// g/ a// z// ^a// z// c'/ a15/4 z3/4 |
+D// z// C/ D/ E/ F/ E// z// F/ G/ A/ G// z// A/ ^A/ c// z// A// z// c// z// d/ |
+z// A// +mp+ ^A/ +f+ G G/ G/ z/ G3/4 z// F D/ F/ F z/ |
+z// [c//^c//] d3/4 [=c//f//-] f// d// [^d//e//-] e/ g/ [e//^f//] =f3/4- [f/a/] f// [^f//g//-] g// z// ^a/ [g//^g//] =a3/4 c'// z/ |
+[a//^a//-] a/- [d//-a//-] [d//-a//] d//- [d//a//] z// c'// z// d/ f/ g/ =a4 |
++ff+ F,// z// +mf+ G,7/4 +ff+ G, F,/ +mf+ G,// z// ^A,// z// G,/ C// +f+ A,/ z/ D/ +mf+ C/ +f+ F/ |
+D/ z/ +ff+ G/ +f+ F// z// +mf+ ^A/ +ff+ G3/4 z// +mf+ c/ A/ z// d// c// z// +ff+ f3/2 +f+ g/ z/ |
+G,2 +ff+ G,3/4 z// F,/ +mf+ G,/ ^A,/ z// +f+ G,// C/ A,/ z/ D/ +mf+ C/ +ff+ F/ |
++f+ D/ z/ +ff+ G// z// F// z// +f+ ^A/ +ff+ G/ z/ +mf+ c/ A/ +p+ d/ +mf+ c// z// +ff+ f3/2 z// g// z/ |
+% Bar 50 (1:57)
+z// G5/4 F/ +mf+ G/ +ff+ G,3/4 z9/2 +fff+ G//- |
+G- G// z// +f+ F// z// +ff+ G/ +mf+ ^A z9/2 |
++ff+ G3/2 F/ +f+ G/ G, z9/2 |
++fff+ G3/2 +ff+ F/ G/ z// +mf+ ^A z17/4 |
++ff+ g2- g3/2 z/ a2- a3/2 z/ |
+^a2- a- a// z3/4 c'2- c'- c'// z3/4 |
+d2- d3/2 z/ +fff+ e2- e3/2 z/ |
++ff+ f2- f- f3/4 z// +fff+ g2- g- g3/4 z// |
+^a z z2 z4 |
+z8 |
+% Bar 60 (2:21)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z6 +ff+ G,/ z// G,/ z// G,/ |
+z6 G,3/4 G,3/4 +fff+ G,/- |
+G,// z23/4 +ff+ G,/ z// G,/ z// +fff+ G,/ |
+z6 +ff+ G,/ z// G,/ z// G,/ |
+z6 G,/ z// G,/ +fff+ ^A,3/4- |
+% Bar 70 (2:45)
+^A,// z23/4 G,3/4 G,/ z// +ff+ F,/- |
+F,// z23/4 G,/ z// +fff+ G,/ z// ^A,/- |
+^A,// z6 G,/ +ff+ G,/ z// +fff+ F,/ |
+z4 z2 z// G,/ G,/ z// ^A,/- |
+^A,// z6 G,/ G,/ z// +ff+ F,/ |
+z4 z2 z// +fff+ G,/ G,/ z// +ff+ ^A,/ |
+z// +fff+ G,31/4- |
+G,// z31/4 |
++f+ [D/G/] [D/G/] z/ [D/G/] z/ [D/G/] z/ [C/F/] [DG] [DG] [F2^A2] |
+[D/G/] [DG] [D/G/] z/ [C/F/] [D/G/] z9/2 |
+% Bar 80 (3:09)
+[D/G/] [DG] [D/G/] z/ [D/G/] z/ [C/F/] [DG] [DG] [F/^A/] [G/c/] [FA] |
+[D/G/] [DG] [D/G/] z/ [C/F/] [D/G/] z9/2 |
+E/ F/ ^F/ G3/2 ^A/ G/ c/ A/ G/ A3/2 c/ A/ |
+d [c//d//] c/ ^A// G A- A [G,G-] [^G,G-] [A,G] |
+E/ F/ ^F/ G3/2 ^A/ G/ c/ A/ G/ A3/2 c/ A/ |
+d [c//d//] c/ ^A// G d [c//d//] c/ A// G d [c//d//] c/ A// |
+G +ff+ ^A,//- [A,3/4-F3/4-^A3/4-] [A,2-F2-A2-] [A,4-F4-A4-] |
+[^A,8F8^A8] |
+[^A,8-F8-^A8-] |
+[^A,3/4F3/4^A3/4] z7/2 [C15/4-G15/4-c15/4-] |
+% Bar 90 (3:33)
+[C8-G8-c8-] |
+[C4-G4-c4-] [C2-G2-c2-] [C3/4-G3/4-c3/4] [C//-G//-] [C//-G//] C// z/ |
+z3 +fff+ [D//-G//-] [G,3/4-D3/4-G3/4-] [G,4-D4-G4-] |
+[G,8-D8-G8-] |
+[G,4-D4-G4-] [G,2-D2-G2-] [G,3/4-D3/4G3/4-] [G,//G//] z |]
+

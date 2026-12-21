@@ -1,0 +1,96 @@
+%abc-2.1
+%%song-title       WhatsGoingOn
+%%song-composer    Evan
+%%song-duration    4:12
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 40
+T: WhatsGoingOn (4:12) - Basic Flute
+%%part-name Basic Flute
+C: Evan
+M: 4/4
+Q: 67
+K: C maj
+
++fff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z ^C// z// C// z// C3/4 z// C/ E,// z// C/ C E3/2 z |
+B,3/4 z// B,/ B, A,5/4 z// ^C/ E B, B,/ C3/4 z// |
+% Bar 10 (0:32)
+A,- A,// z15/4 A,/ ^F,/ A,/ A, ^C/- |
+^C/ A,5/4 z23/4 E,// z// |
+^C// z// C3/4 z// C3/4 z// C// z// C/ E,// z// C// z// C E3/4 z// E// z// E// z// C/ |
+B,// z// B,3/4 z// B,3/4 z// B,// z// A,3/4 z// E// z// E3/4 z// B, ^C A,/- |
+A, z z3 A,/ ^F,// z// A,/ A,// z// ^C |
+A,2 z2 z2 z/ E// z// E// z// E/ |
+^c3/4 z// c3/4 z// A3/4 z// A// z// A// z// E3/4 z// E// z// ^C3/4 z// C// z// C |
+D// z// D// z// ^c/ B D3/4 z// D c B B/ c |
+z3/2 A// z// A// z// A z2 A// z// A// z// A/ B,// z// B,/- |
+B,/ +ff+ ^C9/4 z15/4 +fff+ E// z// E// z// E/ |
+% Bar 20 (1:08)
+^c3/4 z// c// z// c// z// A// z// A// z// A// z// A// z// E// z// E// z// E// z// ^C3/4 z// C// z// C3/4 z// |
+D// z// D// z// ^c/ B3/4 z// D// z// D3/4 z// c// z// c A ^F/ A |
+z A/ ^F/ A/ F/ A/ A5/4 z// B B/ ^c A/- |
+A3/2 z7/2 E/ ^F E5/4 z// |
+^c2 A2 E3/2 D ^C5/4 z// |
+^c2 A- A3/4 z// D- D3/4 z3/4 B/ c/ A/- |
+A3/2 z7/2 B/ z/ B/ ^c A/- |
+A- A3/4 z13/4 E/ ^F E5/4 z// |
+^c2 A2 E3/2 D ^C5/4 z// |
+^c2 A- A3/4 z// D- D3/4 z3/4 B/ c/ A/- |
+% Bar 30 (1:43)
+A3/2 z7/2 B/ z/ B/ ^c A/- |
+A- A3/4 z25/4 |
+z E/ ^D/ +ff+ E3/2 z5/2 +fff+ A3/2 z/ |
+z ^F,3/2 E D ^C B, +f+ A, z/ |
+z +ff+ ^F,3/2 +fff+ E D ^C +ff+ A,5/2- |
+A,2 z2 z2 z/ +fff+ E// z// E// z// E/ |
+E3/2 z5/2 ^c// z// c/ z/ e/ z/ e// z// e/ ^F/- |
+^F3/2 z2 F/ B- B// z// B3/4 z// ^c A/- |
+A/ +ff+ ^F/ z z2 z/ +fff+ A// z// A3/4 z// A// z// A ^c/- |
+^c/ A3/4 z21/4 E// z// E// z// E/- |
+% Bar 40 (2:19)
+E3/2 z5/2 ^c// z// c/ z/ e/ z/ e// z// e/ ^F/- |
+^F3/2 z2 F// z// e ^c// z// e/ z/ e d/- |
+d/ +f+ ^c/ z z3 +fff+ e3/4 z// e// z// e c/- |
+^c/ A/ B- B z z2 z/ E// z// E// z// E/ |
+^c3/4 z// c3/4 z// A3/4 z// A// z// A// z// E3/4 z// E// z// ^C3/4 z// C// z// C |
+D// z// D// z// ^c/ B D3/4 z// D c B B/ c |
+z3/2 A// z// A// z// A z2 A// z// A// z// A/ B,// z// B,/- |
+B,/ +ff+ ^C9/4 z15/4 +fff+ E// z// E// z// E/ |
+^c3/4 z// c// z// c// z// A// z// A// z// A// z// A// z// E// z// E// z// E// z// ^C3/4 z// C// z// C3/4 z// |
+D// z// D// z// ^c/ B3/4 z// D// z// D3/4 z// B// z// c A ^F/ A |
+% Bar 50 (2:55)
+z A/ ^F/ A/ F/ A/ A5/4 z// e/ z/ e// z// e ^c/- |
+^c/ A5/4 z13/4 E/ ^F E5/4 z// |
+^c2 A2 E3/2 D ^C5/4 z// |
+^c2 A- A3/4 z// D- D3/4 z3/4 B/ c/ A/- |
+A3/2 z7/2 e/ z/ e// z// e ^c/- |
+^c/ A7/4 z11/4 E/ ^F E5/4 z// |
+[^C3/4^c3/4-] c//- [C//c//-] c//- [C//c//-] c// [C3/4A3/4-] A//- [C//A//-] A//- [C//A//-] A// [C//E//-] E//- [C//E//-] E//- [C//E//-] E// [DE] C5/4 z// |
+[D//^c//-] c//- [D//c//-] c//- [E//c//-] c//- [D/-c/] [D//A//-] A//- [D//A//-] A//- [D//A//-] A//- [D//A//] z// D/- [D3/4-E3/4] D// D3/4 z// [D//B//-] B//
+	[D/-c/] [D//A//-] A//- |
+A3/2 z7/2 [D//B//-] B// z/ [D/B/] [E^c] [^C/-A/-] |
+[^C-A-] [C/A/-] A// z13/4 E/ ^F E5/4 z// |
+% Bar 60 (3:31)
+[^C3/4^c3/4-] c//- [C//c//-] c//- [C//c//-] c// [C3/4A3/4-] A//- [C//A//-] A//- [C//A//-] A// [C//E//-] E//- [C//E//-] E//- [C//E//-] E// [DE] C5/4 z// |
+[D//^c//-] c//- [D//c//-] c//- [E//c//-] c//- [D/-c/] [D//A//-] A//- [D//A//-] A//- [D//A//] z// [D//A//] z// [D//e//] z// [E3/4e3/4] z// [D3/4d3/4] z//
+	[D//=c//-] c// [D3/4A3/4-] A// |
+z4 z [D//B//-] B// z/ [D/B/] [E^c] [^C/-A/-] |
+[^C-A-] [C/A/-] A// z13/4 E/ ^F E5/4 z// |
+z +ff+ E/ ^D/ E- E3/4 z5/4 A- A3/4 z5/4 |
+z +fff+ ^F,3/2 E D ^C +ff+ B, +f+ A,5/4 z// |
+z +fff+ ^F,3/2 E D ^C +ff+ A,9/4 z// |
+z8 |
+z +fff+ ^C/ z// C// C3/4 z// C/ z// E,// C/ z// C3/4 z// E3/2 z3/4 |
+B,3/4 z// B,/ z// B,3/4 z// A,5/4 E/ z// E3/4 z// B,/ z/ B,// ^C/ z// +ff+ A,//- |
+% Bar 70 (4:07)
+A,- A,// z15/4 +fff+ A,/ z// ^F,// A,/ z// A,3/4 z// ^C//- |
+^C A,- A,2- A,3/4 z13/4 |]
+

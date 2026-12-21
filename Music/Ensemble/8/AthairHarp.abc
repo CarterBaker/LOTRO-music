@@ -1,0 +1,257 @@
+X: 2
+T: Athair Ar Neamh (3:39) - Basic Harp
+%%part-name Basic Harp
+C: Enya
+Z: Raymiond of Gladden
+M: 4/4
+Q: 78
+K: C maj
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+G, +f+ D +ff+ G D, +f+ A, D +ff+ F2 |
+^A,- +f+ [A,-F-] +ff+ [A,2-F2-^A2-] [A,FA] z =A, z |
++fff+ G, +ff+ D G D, A, D F z |
+% Bar 10 (0:27)
+^D,- +f+ [D,^A,-] +fff+ [A,2-^D2] A, z F, z |
++ff+ G, D G D, A, D F z |
+^A,- +f+ [A,-F-] +ff+ [A,2-F2-^A2-] [A,FA] z =A, z |
+G, D G +f+ F, C +fff+ F- F2 |
+G,- +ff+ [G,-D-] +fff+ [G,2-D2-G2-] [G,3D3G3] z |
++ff+ G, +f+ D +ff+ G D, +f+ A, D +ff+ F2 |
+^A,- +f+ [A,-F-] +ff+ [A,2-F2-^A2-] [A,FA] z =A, z |
++fff+ G, +ff+ D G D, A, D F z |
+^D,- +f+ [D,^A,-] +fff+ [A,2-^D2] A, z F, z |
++ff+ G, D G D, A, D F z |
+% Bar 20 (0:58)
+^A,- +f+ [A,-F-] +ff+ [A,2-F2-^A2-] [A,FA] z =A, z |
+G, D G +f+ F, C +fff+ F- F2 |
+G,- +ff+ [G,-D-] +fff+ [G,2-D2-G2-] [G,3D3G3] z |
++ff+ ^D, +f+ ^A, ^D A, +ff+ D +f+ A, +ff+ D +f+ A, |
+^A, F ^A F +ff+ A +f+ F A F |
+F, C +ff+ F +f+ C +ff+ F +f+ C F C |
+^A, F +ff+ ^A +f+ F A F A F |
++ff+ ^D, +f+ ^A, +ff+ ^D +f+ A, +ff+ D +f+ A, +ff+ D +f+ A, |
+^A, F ^A F +ff+ A +f+ F +ff+ A +f+ F |
+F, C F C +ff+ F +f+ C +ff+ F +f+ C |
+% Bar 30 (1:29)
+D, +ff+ A, D2- D4- |
+D4 z2 G, +f+ D |
++ff+ G D, +f+ A, D +ff+ F2 ^A,- +f+ [A,-F-] |
++ff+ [^A,3F3^A3] z =A, z +fff+ G, +ff+ D |
+G D, A, D F z ^D,- +f+ [D,^A,-] |
++fff+ [^A,2-^D2] A, z F, z +ff+ G, =D |
+G D, A, D F z ^A,- +f+ [A,-F-] |
++ff+ [^A,3F3^A3] z =A, z G, D |
+G +f+ F, C +fff+ F- F2 G,- +ff+ [G,-D-] |
++fff+ [G,4-D4-G4-] [G,DG] z +ff+ G, +f+ D |
+% Bar 40 (2:00)
++ff+ G D, +f+ A, D +ff+ F2 ^A,- +f+ [A,-F-] |
++ff+ [^A,3F3^A3] z =A, z +fff+ G, +ff+ D |
+G D, A, D F z ^D,- +f+ [D,^A,-] |
++fff+ [^A,2-^D2] A, z F, z +ff+ G, =D |
+G D, A, D F z ^A,- +f+ [A,-F-] |
++ff+ [^A,3F3^A3] z =A, z G, D |
+G +f+ F, C +fff+ F- F2 G,- +ff+ [G,-D-] |
++fff+ [G,4-D4-G4-] [G,DG] z +ff+ ^D, +f+ ^A, |
+^D ^A, +ff+ D +f+ A, +ff+ D +f+ A, A, F |
+^A F +ff+ A +f+ F A F F, C |
+% Bar 50 (2:30)
++ff+ F +f+ C +ff+ F +f+ C F C ^A, F |
++ff+ ^A +f+ F A F A F +ff+ ^D, +f+ ^A, |
++ff+ ^D +f+ ^A, +ff+ D +f+ A, +ff+ D +f+ A, A, F |
+^A F +ff+ A +f+ F +ff+ A +f+ F F, C |
+F C +ff+ F +f+ C +ff+ F +f+ C D, +ff+ A, |
+D8- |
+D4 z2 G, +f+ D |
++ff+ G D, +f+ A, D +ff+ F2 ^A,- +f+ [A,-F-] |
++ff+ [^A,3F3^A3] z =A, z +fff+ G, +ff+ D |
+G D, A, D F z ^D,- +f+ [D,^A,-] |
+% Bar 60 (3:01)
++fff+ [^A,2-^D2] A, z F, z +ff+ G, =D |
+G D, A, D F z ^A,- +f+ [A,-F-] |
++ff+ [^A,3F3^A3] z =A, z G, D |
+G +f+ F, C +fff+ F- F2 G,- +ff+ [G,-D-] |
++fff+ [G,4-D4-G4-] [G,DG] z +ff+ G, D |
+G +f+ D G3/2-
+	%%Q: 77
+	G39/154-
+	%%Q: 76
+	G39/152-
+	%%Q: 74
+	G39/148-
+	%%Q: 72
+	G13/48-
+	%%Q: 70
+	G39/140-
+	%%Q: 69
+	G13/46
+	%%Q: 67
+	z39/134
+	%%Q: 65
+	z3/10
+	%%Q: 64
+	z39/128
+	%%Q: 62
+	z39/124
+	%%Q: 79
+	+ff+ F,78/79 +f+ C78/79 |
++ff+ F78/79 +f+ C117/158-
+	%%Q: 78
+	C//
+	%%Q: 77
+	+ff+ F39/154-
+	%%Q: 76
+	F39/152-
+	%%Q: 74
+	F39/148-
+	%%Q: 73
+	F39/146-
+	%%Q: 72
+	F13/48-
+	%%Q: 71
+	F39/142-
+	%%Q: 70
+	F39/140-
+	%%Q: 68
+	F39/136-
+	%%Q: 67
+	F39/134-
+	%%Q: 66
+	F13/44-
+	%%Q: 65
+	F3/10-
+	%%Q: 64
+	F39/128
+	%%Q: 62
+	z39/124
+	%%Q: 61
+	z39/122
+	%%Q: 60
+	z13/40
+	%%Q: 59
+	z39/118
+	%%Q: 80
+	+f+ D39/40 A39/40 |
+%%Q: 78
++ff+ d//-
+	%%Q: 76
+	d39/152-
+	%%Q: 73
+	d39/146-
+	%%Q: 71
+	d39/142
+	%%Q: 69
+	+f+ A13/46-
+	%%Q: 67
+	A39/134-
+	%%Q: 65
+	A3/10-
+	%%Q: 63
+	A13/42
+	%%Q: 61
+	d39/122-
+	%%Q: 59
+	d39/118-
+	%%Q: 58
+	d39/232-
+	%%Q: 57
+	d13/76-
+	%%Q: 56
+	d39/224-
+	%%Q: 55
+	d39/220-
+	%%Q: 54
+	d13/72-
+	%%Q: 53
+	d39/212-
+	%%Q: 52
+	d3/16-
+	%%Q: 51
+	d13/68-
+	%%Q: 50
+	d39/200-
+	%%Q: 49
+	d39/196-
+	%%Q: 48
+	d13/64-
+	%%Q: 47
+	d39/188-
+	%%Q: 46
+	d39/184-
+	%%Q: 45
+	d13/60-
+	%%Q: 44
+	d39/176-
+	%%Q: 43
+	d39/172-
+	%%Q: 42
+	d13/56-
+	%%Q: 41
+	d39/164-
+	%%Q: 40
+	d39/160-
+	%%Q: 39
+	d//-
+	%%Q: 38
+	d39/152
+	%%Q: 37
+	z39/148
+	%%Q: 36
+	z13/48
+	%%Q: 35
+	z39/140
+	%%Q: 34
+	z39/136
+	%%Q: 33
+	z13/44
+	%%Q: 32
+	z39/128
+	%%Q: 31
+	z39/124
+	%%Q: 30
+	z13/40
+	%%Q: 29
+	z39/116
+	%%Q: 68
+	+ff+ G,39/34 +f+ D117/136- |
+D39/136 G39/34 D39/136-
+	%%Q: 67
+	D117/134 G39/134-
+	%%Q: 66
+	G39/44 D13/22-
+	%%Q: 65
+	D3/5 G9/10-
+	%%Q: 64
+	G39/128 D39/32
+	%%Q: 63
+	+ff+ G,26/21-
+	%%Q: 62
+	G,117/124- |
+G,39/62-
+	%%Q: 61
+	G,195/122-
+	%%Q: 60
+	G,13/10-
+	%%Q: 59
+	G,195/118-
+	%%Q: 58
+	G,429/232-
+	%%Q: 57
+	G,65/38-
+	%%Q: 56
+	G,39/32 z117/224
+	%%Q: 55
+	z39/220 |
+% Bar 70 (3:35)
+z78/55 z39/220
+	%%Q: 54
+	z65/36
+	%%Q: 53
+	z195/106
+	%%Q: 52
+	z105/16 |]

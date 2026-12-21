@@ -1,0 +1,127 @@
+X: 5
+T: Send Me On My Way (3:13) - Basic Clarinet (7)
+%%part-name Basic Clarinet (7)
+%%made-for Basic Clarinet
+C: Rusted Root
+Z: Raymiond of Gladden
+M: 4/4
+Q: 120
+K: C maj
+L: 1/8
+
++mf+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+C,2 G, G, z D,2 z |
+% Bar 10 (0:18)
+C3/2 C3/2 C z G,3 |
+z G,2 G, D2 C2 |
+z G,2 G, D3/2 B, B,/ C- |
+C z7 |
+z5 G,/ G,/ A, F,/ F,/ |
+G,2 z6 |
+z7 G, |
+C,2 G, G, z D, E,2 |
+z E,2 E, E, D, C,2 |
+z G,2 G, D2 C2 |
+% Bar 20 (0:38)
+z G,2 G, D C B, B,/ C/- |
+C2 z6 |
+z5 G,/ G,/ A, F,/ F,/ |
+G,2 z6 |
+z8 |
+z E2 E E2 E2 |
+E2/3 D2/3 C2/3 z C z C/ C/ C z |
+z C C/ C [G,3/2G3/2] C C C |
+z A, A,/ A, [A,3/2A3/2] A, A, A, |
+z E2 E E2 E2 |
+% Bar 30 (0:58)
+E2/3 D2/3 C2/3 z C z C/ C/ C z |
+z C C/ C [G,3/2G3/2] C C C |
+z B, B,/ B, [G,4G4] [A,/A/] |
+[G,8G8] |
+%%Q: 60
+z7/2
+	%%Q: 120
+	z// E/ D/ B,/ G,/ C2 z2 |
+z2 E/ D/ B,/ G,/ C2 z2 |
+z2 E/ E/ E/ E/ E D C2 |
+z2 G,/ G,/ G,/ D3/2 C3 |
+z2 E/ D/ B,/ G,/ C2 z2 |
+z2 E/ D/ B,/ G,/ C2 z2 |
+% Bar 40 (1:18)
+z2 G,/ G,/ G,/ D3/2 C3 |
+z2 G,2 D C3 |
+z8 |
+z +p+ D,/ C,/ D, D, C,2 z2 |
+z/ D, C,/ D, D, C,4 |
+z D,/ C,/ D, D, C,2 z2 |
+z/ D, C,/ D, D, C,4 |
+z D,/ C,/ D, D, C,2 z2 |
+z/ D, C,/ D, D, C,4 |
+z D,/ C,/ D, D, C,2 z2 |
+% Bar 50 (1:38)
+z/ D, C,/ D, D, z4 |
+z D,/ C,/ D, D, C,2 z2 |
+z/ D, C,/ D, D, C,4 |
+z D,/ C,/ D, D, C,2 z2 |
+z/ D, C,/ D, D, C,4 |
+z D,/ C,/ D, D, C,2 z2 |
+z/ D, C,/ D, D, C,4 |
+z D,/ C,/ D, D, C,2 z2 |
+z/ D, C,/ D, D, +mf+ C,2 G, G, |
+z D,3 C3/2 C3/2 C |
+% Bar 60 (1:58)
+z G,3 z G,2 G, |
+D2 C2 z G,2 G, |
+D3/2 B, B,/ C2 z3 |
+z8 |
+z G,/ G,/ A, F,/ F,/ G,2 z2 |
+z8 |
+z3 G, C,2 G, G, |
+z D, E,2 z E,2 E, |
+E, D, C,2 z G,2 G, |
+D2 C2 z G,2 G, |
+% Bar 70 (2:18)
+D2 D D D/ E3 z/ |
+z8 |
+z G,/ G,/ A, F,/ F,/ G,2 z2 |
+z8 |
+z5 E2 E |
+E2 E2 E3/4 D/ C3/4 z C |
+z C/ C/ C z2 C C/ C [G,/-G/-] |
+[G,G] C C C z A, A,/ A, [A,/-A/-] |
+[A,A] A, A, A, z E2 E |
+E2 E2 E3/4 D/ C3/4 z C |
+% Bar 80 (2:38)
+z C/ C/ C z2 C C/ C [G,/-G/-] |
+[G,G] C C C z B, B,/ B, [G,/-G/-] |
+[G,7/2G7/2] [A,/A/] [G,4-G4-] |
+[G,2G2] E/ D/ B,/ G,/ C4 |
+z2 E/ D/ B,/ G,/ C4 |
+z2 G,/ G,/ G,/ D3/2 C3 |
+z2 G,2 D C3 |
+z5 E2 E |
+E2 E2 E3/4 D/ C3/4 z C |
+z C/ C/ C z2 C C/ C [G,/-G/-] |
+% Bar 90 (2:58)
+[G,G] C C C z A, A,/ A, [A,/-A/-] |
+[A,A] A, A, A, z E2 E |
+E2 E2 E2/3 D2/3 C2/3 z C |
+z C/ C/ C z
+	%%Q: 113
+	z120/113 C120/113 C60/113 C120/113 [G,60/113-G60/113-] |
+[G,120/113G120/113] C120/113 C120/113 C120/113
+	%%Q: 105
+	z8/7 B,8/7 B,4/7 B,8/7 [G,4/7-G4/7-] |
+[G,4G4] [A,4/7A4/7]
+	%%Q: 97
+	[G,480/97-G480/97-] |
+[G,480/97G480/97]
+	%%Q: 90
+	[C,8/3C8/3] z8/3 |]

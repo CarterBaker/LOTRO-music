@@ -1,0 +1,153 @@
+%abc-2.1
+%%song-title       Oldfield Mike - Moonlight Shadow2
+%%song-duration    4:13
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: Oldfield Mike - Moonlight Shadow2 (4:13) - Basic Theorbo
+%%part-name Basic Theorbo
+M: 4/4
+Q: 120
+K: C maj
+
++ff+ z8 |
+E3 E3/4 z// E4 |
+B,2- B,// z3/4 +f+ B,/ z/ B,3 z |
++fff+ ^C2- C/ z/ +ff+ C/ z/ A,2- A,/ z/ +mf+ A,/ z/ |
++f+ B,- B,3/4 z// +mf+ B,/ z/ +f+ B,/ z/ +ff+ B,/ z/ +fff+ B,/ z/ B,/ z/ B,/ z/ |
+^C2- C// z3/4 C// z3/4 C2- C/ z3/2 |
+A,2 z A,// z3/4 A,2- A,- A,// z3/4 |
+B,2- B,/ z/ B,// z3/4 B,2- B,// z7/4 |
+E2- E// z3/4 +ff+ E// z3/4 +fff+ B,2- B,3/2 z/ |
+% Bar 10 (0:18)
+^C2 z C// z3/4 C2- C3/4 z5/4 |
+A,2 z A,// z3/4 A,2- A,// z7/4 |
+B,2 z +ff+ B,// z3/4 +fff+ B,2- B,// z7/4 |
+E2- E// z3/4 +ff+ E// z3/4 +fff+ B,2- B,/ z/ +f+ B,// z3/4 |
++fff+ E2- E// z3/4 E// z3/4 E2- E3/4 z5/4 |
+B,2- B,// z3/4 B,// z3/4 B,2- B,/ z3/2 |
+^C2- C// z3/4 +ff+ C// z3/4 +fff+ A,2- A,// z3/4 +ff+ A,// z3/4 |
++fff+ B,2 z +ff+ B,// z3/4 +fff+ B,2- B,/ z3/2 |
+E2- E// z3/4 E/ z/ E2- E3/4 z5/4 |
+B,2 z B,/ z/ B,2- B,/ z3/2 |
+% Bar 20 (0:38)
+^C2 z +ff+ C// z3/4 +fff+ A,2- A,// z3/4 +ff+ A,// z3/4 |
++fff+ B,2 z B,// z3/4 B,/ z/ B,- B,// z3/4 B,3/4 z// |
+^C2 z C// z3/4 C2- C/ z3/2 |
+A,2 z A,// z3/4 A,3 z |
+B,- B,// z3/4 ^C- C// z3/4 ^D2 B,3/2 z/ |
+E- E3/4 z// ^F- F3/4 z// B,2- B,// z3/4 B,3/4 z// |
+^C2- C// z3/4 C// z3/4 C2- C3/4 z5/4 |
+A,2 z A,// z3/4 A,2- A,/ z/ +ff+ A,/ z/ |
++fff+ B,3/2 z/ ^C3/2 z/ ^D3/2 z/ B,3/2 z/ |
+E- E3/4 z// ^F- F3/4 z// B,2 z B,/ z/ |
+% Bar 30 (0:58)
+E2- E// z3/4 E/ z/ E2- E/ z/ +mf+ E// z3/4 |
++fff+ B,2- B,// z3/4 B,// z3/4 B,2 z +ff+ B,// z3/4 |
++fff+ ^C2- C// z3/4 C// z3/4 A,2- A,// z3/4 A,/ z/ |
+B,2 z B,// z3/4 B,/ z/ B,- B,// z3/4 B,3/4 z// |
+E2- E// z3/4 E/ z/ E2- E/ z/ E/ z/ |
+B,2- B,// z3/4 B,// z3/4 B,2- B,// z3/4 +ff+ B,// z3/4 |
++fff+ ^C2- C// z3/4 C// z3/4 A,2- A,// z3/4 A,// z3/4 |
+B,2- B,// z3/4 B,// z3/4 B,/ z/ B,- B,// z3/4 B, |
+B,3/4 z// B,- B,// z3/4 B,/ z/ B,2- B,// z3/4 B,/ z/ |
+B,/ z/ B,- B,// z3/4 B,// z3/4 B,/ z/ B,- B,// z3/4 B,/ z/ |
+% Bar 40 (1:18)
+E3/4 z// E3/2 z/ E3/4 z// A,/ z/ A,3/2 z/ A,/ z/ |
+B,/ z/ B, z B,// z3/4 B,/ z/ B,- B,// z3/4 B,/ z/ |
+B,/ z/ B,- B,// z3/4 +ff+ B,/ z/ +fff+ B,/ z/ B,- B,// z3/4 +ff+ B,// z3/4 |
++fff+ B,/ z/ B,- B,// z3/4 B,// z3/4 B,/ z/ B,3/2 z/ B,/ z/ |
+E2 z E3/4 z// A,/ z/ A,- A,// z3/4 A,// z3/4 |
+B,/ z/ B,- B,// z3/4 B,// z3/4 B,2 z B,3/4 z// |
+^C2 z C// z3/4 C2- C3/4 z5/4 |
+A,2 z A,/ z/ A,2- A,/ z3/2 |
+B,- B,// z3/4 ^C3/2 z/ ^D2 B,- B,// z3/4 |
+E2 ^F2 B,2 z B,3/4 z// |
+% Bar 50 (1:38)
+^C2 z C// z3/4 C2- C3/4 z5/4 |
+A,2 z A,// z3/4 A,2- A,- A,// z3/4 |
+B,3/2 z/ ^C- C// z3/4 ^D- D3/4 z// B,- B,// z3/4 |
+E3/2 z/ ^F- F3/4 z// B,2- B,// z3/4 B,/ z/ |
+E2 z E// z3/4 E3/2 z/ ^F- F3/4 z// |
+B,2 z B,// z3/4 B,2- B,// z3/4 +ff+ B,// z3/4 |
++fff+ ^C2- C// z7/4 A,2- A,// z3/4 +ff+ A,// z3/4 |
++fff+ B,2 z B,// z3/4 B,// z3/4 B,- B,// z3/4 B,/ z/ |
+E2- E// z3/4 E// z3/4 E2 ^F2 |
+B,2 z B,// z3/4 B,2 z B,// z3/4 |
+% Bar 60 (1:58)
+^C2- C// z3/4 +f+ B,// z3/4 +fff+ A,2- A,// z3/4 +ff+ A,// z3/4 |
++fff+ B,2 z B,// z3/4 B,2- B,// z3/4 B,// z3/4 |
+B,/ z/ B,- B,// z3/4 B,// z3/4 B,/ z/ B,- B,// z3/4 B,// z3/4 |
+B,/ z/ B,- B,// z3/4 B,// z3/4 B,/ z/ B,- B,// z3/4 B,- |
+[E,//-B,//] E,// z/ E,3/2 z/ E, A,/ z/ A,- A,// z3/4 A,/ z/ |
+B,3/4 z// B,- B,// z3/4 +ff+ B,// z3/4 +fff+ B,/ z/ B,- B,// z3/4 B,/ z/ |
+B,/ z/ B,3/2 z/ +ff+ B,/ z/ +fff+ B,/ z/ B,- B,// z3/4 B,// z3/4 |
+B,/ z/ B,3/2 z/ +ff+ B,// z3/4 +fff+ B,/ z/ B,- B,// z3/4 B,/ z/ |
+E,/ z/ E,- E,// z3/4 E, A,/ z/ A,- A,// z3/4 A,// z3/4 |
+B,/ z/ B,- B,// z3/4 +ff+ B,// z3/4 +fff+ B,/ z/ B,- B,// z3/4 B,// z3/4 |
+% Bar 70 (2:18)
+^C2 z C// z3/4 C2- C/ z3/2 |
+A,2 z A,// z3/4 A,2- A,// z3/4 A,- |
+[A,//B,//-] B,3/4- B,3/4 z// ^C- C3/4 z// ^D- D3/4 z// B,3/2 z/ |
+E2- E/ z/ ^F B,2- B,// z3/4 B,3/4 z// |
+^C2 z C// z3/4 C2- C/ z/ +ff+ B,// z3/4 |
++fff+ A,2 z A,// z3/4 A,2- A,// z3/4 A,/ z/ |
+B,3/2 z/ ^C3/2 z/ ^D- D3/4 z// B,- B,// z3/4 |
+E2 ^F- F3/4 z// B,/ z/ B,- B,// z3/4 B,/ z/ |
+E2- E// z3/4 E/ z/ E2 ^F- F3/4 z// |
+B,2 z B,// z3/4 B,/ z/ B,- B,// z3/4 B,3/4 z// |
+% Bar 80 (2:38)
+^C2- C// z3/4 B, A,2- A,// z3/4 A,3/4 z// |
+B,/ z/ B,- B,// z3/4 B,// z3/4 B,/ z/ B,- B,// z3/4 B,3/4 z// |
+E2- E// z3/4 E/ z/ E- E3/4 z// ^F- F3/4 z// |
+B,2- B,// z3/4 B,// z3/4 B,/ z/ B, z B,// z3/4 |
+^C2- C// z3/4 +ff+ C// z3/4 +fff+ A,2- A,// z3/4 A,/ z/ |
+B,/ z/ B,- B,// z3/4 B,/ z/ B,// z3/4 B,- B,// z3/4 B,/ z/ |
+^C2- C// z3/4 C// z3/4 C2- C3/4 z5/4 |
+A,2 z A,// z3/4 A,/ z/ A,- A,// z3/4 A,3/4 z// |
+B,2 ^C2 ^D- D3/4 z// B,3/2 z/ |
+E2 ^F2 B,/ z/ B,- B,// z3/4 B,3/4 z// |
+% Bar 90 (2:58)
+^C2 z C// z3/4 C2- C3/4 z// +f+ C/ z/ |
++fff+ A,2 z A,// z3/4 A,2- A,- A,// z3/4 |
+B,2 ^C3/2 z/ ^D2 B,3/2 z/ |
+E2 ^F2 B,/ z/ B,- B,// z3/4 B,3/4 z// |
+^C2 z C// z3/4 C2- C3/4 z5/4 |
+A,2 z A,/ z/ A,2- A,/ z3/2 |
+B,- B,// z3/4 ^C3/2 z/ ^D2 B,- B,// z3/4 |
+E2 ^F2 B,2 z B,3/4 z// |
+^C2 z C// z3/4 C2- C3/4 z5/4 |
+A,2 z A,// z3/4 A,2- A,- A,// z3/4 |
+% Bar 100 (3:18)
+B,3/2 z/ ^C- C// z3/4 ^D- D3/4 z// B,- B,// z3/4 |
+E3/2 z/ ^F- F3/4 z// B,2- B,// z3/4 B,/ z/ |
+E2 z E// z3/4 E3/2 z/ ^F- F3/4 z// |
+B,2 z B,// z3/4 B,2- B,// z3/4 +ff+ B,// z3/4 |
++fff+ ^C2- C// z7/4 A,2- A,// z3/4 +ff+ A,// z3/4 |
++fff+ B,2 z B,// z3/4 B,// z3/4 B,- B,// z3/4 B,/ z/ |
+E2- E// z3/4 E// z3/4 E2 ^F2 |
+B,2 z B,// z3/4 B,2 z B,// z3/4 |
+^C2- C// z3/4 +f+ B,// z3/4 +fff+ A,2- A,// z3/4 +ff+ A,// z3/4 |
++fff+ B,2 z B,// z3/4 B,2- B,// z3/4 B,// z3/4 |
+% Bar 110 (3:38)
+^C2- C// z3/4 C/ z/ C2- C/ z3/2 |
+A,2 z A,/ z/ A,2- A,// z7/4 |
+B,2 ^C- C3/4 z// ^D2 B,3/2 z/ |
+E2- E// z3/4 E B,/ z/ B,- B,// z3/4 B,3/4 z// |
+^C2 z C// z3/4 C3 z |
+A,2- A,// z3/4 A,/ z/ A,2- A,- A,// z3/4 |
+B,2 ^C- C3/4 z// ^D- D3/4 z// B,3/2 z/ |
+E2 ^F- F3/4 z// B,2- B,// z3/4 B,3/4 z// |
+E2- E// z3/4 E/ z/ E2- E3/4 z5/4 |
+B,2- B,- B,// z3/4 B,/ z/ B,- B,// z3/4 B,/ z/ |
+% Bar 120 (3:58)
+^C2- C// z3/4 +ff+ B,// z3/4 +fff+ A,2- A,// z3/4 A,3/4 z// |
+B,3/4 z// B,- B,// z7/4 B,3/4 z// B,- B,// z3/4 B, |
+^C2- C// z3/4 C// z3/4 C2- C3/4 z5/4 |
+A,2- A,// z3/4 A,/ z/ A,2- A,- A,// z3/4 |
+B,2 ^C- C3/4 z// ^D2 B,3/2 z/ |
+E2 ^F- F3/4 z// B,/ z/ B,- B,// z3/4 B,3/4 z// |
+E2- E// z3/4 E3/4 z// E- E3/4 z// B, ^C |
+E,4- E,2- E,- E,// z3/4 |]
+

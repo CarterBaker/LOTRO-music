@@ -1,0 +1,110 @@
+X: 2
+T: The Last Goodbye (4:02) - Harp
+%%part-name Harp
+C: Billy Boyd
+Z: Rossdryt
+M: 4/4
+Q: 90
+K: C maj
+
++pppp+ z8 |
+[C8-e8-] |
+[C8e8] |
+z8 |
+z8 |
+[G,8-C8-] |
+[G,8C8] |
+[G,8-C8-] |
+[G,8C8] |
+% Bar 10 (0:24)
+A,- [A,-E] [A,-A] [A,E] [C,-F,] [C,-C] [C,-F] [C,C] |
+A,- [A,-E] [A,-A] [A,E] [C,-F,] [C,-C] [C,-F] [C,C] |
+[G,-C] [G,-G] [G,-c] [G,G] [C-F] [C-c] [C-f] [CF] |
+[C8G8c8] |
+[A,EA] [A,EA] [A,EA] [A,-E-A-] [A,EA] +pp+ [A,EA] [A,EA] [A,EA] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+[CGc] [CGc] [CGc] [C-G-c-] [CGc] [CGc] [CGc] [CGc] |
+[B,DG] [B,DG] [B,DG] [B,-D-G-] [B,DG] [B,DG] [B,DG] [B,DG] |
+[A,EA] [A,EA] [A,EA] [A,-E-A-] [A,EA] [A,EA] [A,EA] [A,EA] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+% Bar 20 (0:50)
+[CGc] [CGc] [CGc] [C-G-c-] [CGc] [CGc] [CGc] [CGc] |
+[B,DG] [B,DG] [B,DG] [B,-D-G-] [B,DG] [B,DG] [B,DG] [B,DG] |
+A, E A [A,-E-A-] [A,EA] E A E |
+F, C F [A,-C-F-] [A,CF] C F C |
+D, A, D [D,-A,-D-] [D,A,D] A, D A, |
+F, C F [A,-C-F-] [A,CF] C F C |
+C G c [C-G-c-] [CGc] G c G |
+A, C F [A,-C-F-] [A,CF] G E D |
+B, D G [B,-D-G-] [B,DG] D G D |
+[B,DG] [B,DG] [B,DG] [B,-D-G-] [B,DG] [B,DG] [B,DG] [B,DG] |
+% Bar 30 (1:17)
+[A,EA] [A,EA] [A,EA] [A,-E-A-] [A,EA] [A,EA] [A,EA] [A,EA] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+[D,A,D] [D,A,D] [D,A,D] [D,-A,-D-] [D,A,D] [D,A,D] [D,A,D] [D,A,D] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+[CGc] [CGc] [CGc] [C-G-c-] [CGc] [CGc] [CGc] [CGc] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+[B,DG] [B,DG] [B,DG] [B,-D-G-] [B,DG] [B,DG] [B,DG] [B,DG] |
+[B,DG] [B,DG] [B,DG] [B,-D-G-] [B,DG] [B,DG] [B,DG] [B,DG] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+% Bar 40 (1:44)
+[A,EA] [A,EA] [A,EA] [A,-E-A-] [A,EA] [A,EA] [A,EA] [A,EA] |
+[B,DG] [B,DG] [B,DG] [B,-D-G-] [B,DG] [B,DG] [B,DG] [B,DG] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+[A,EA] [A,EA] [A,EA] [A,-E-A-] [A,EA] [A,EA] [A,EA] [A,EA] |
+[CGc] [CGc] [CGc] [C-G-c-] [CGc] [CGc] [CGc] [CGc] |
+[B,DG] [B,DG] [B,DG] [B,-D-G-] [B,DG] [B,DG] [B,DG] [B,DG] |
+[B,8D8G8] |
+[A,EA] [A,EA] [A,EA] [A,EA] [F,CF] [F,CF] [F,CF] [F,CF] |
+[G,CG] [G,CG] [G,CG] [G,-C-G-] [G,CG] [G,CG] [G,CG] [G,CG] |
+[A,EA] [A,EA] [A,EA] [A,EA] [F,CF] [F,CF] [F,CF] [F,CF] |
+% Bar 50 (2:10)
+[G,CG] [G,CG] [G,CG] [G,-C-G-] [G,CG] [G,CG] [G,CG] [G,CG] |
+[A,EA] [A,EA] [A,EA] [A,EA] [F,CF] [F,CF] [F,CF] [F,CF] |
+[A,EA] [A,EA] [A,EA] [A,EA] [F,CF] [F,CF] [F,CF] [F,CF] |
+[CGc] [CGc] [CGc] [C-G-c-] [CGc] [CGc] [CGc] [CGc] |
+[CGc] [CGc] [CGc] [C-G-c-] [CGc] [CGc] [CGc] [CGc] |
++pppp+ [A,EA] [A,EA] [A,EA] [A,-E-A-] [A,EA] +pp+ [A,EA] [A,EA] [A,EA] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+[CGc] [CGc] [CGc] [C-G-c-] [CGc] [CGc] [CGc] [CGc] |
+[B,DG] [B,DG] [B,DG] [B,-D-G-] [B,DG] [B,DG] [B,DG] [B,DG] |
+[A,EA] [A,EA] [A,EA] [A,-E-A-] [A,EA] [A,EA] [A,EA] [A,EA] |
+% Bar 60 (2:37)
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+[CGc] [CGc] [CGc] [C-G-c-] [CGc] [CGc] [CGc] [CGc] |
+[B,DG] [B,DG] [B,DG] [B,-D-G-] [B,DG] [B,DG] [B,DG] [B,DG] |
+[A,EA] [A,EA] [A,EA] [A,-E-A-] [A,EA] [A,EA] [A,EA] [A,EA] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+[D,A,D] [D,A,D] [D,A,D] [D,-A,-D-] [D,A,D] [D,A,D] [D,A,D] [D,A,D] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+[CGc] [CGc] [CGc] [C-G-c-] [CGc] [CGc] [CGc] [CGc] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+[B,DG] [B,DG] [B,DG] [B,-D-G-] [B,DG] [B,DG] [B,DG] [B,DG] |
+% Bar 70 (3:04)
+[B,DG] [B,DG] [B,DG] [B,-D-G-] [B,DG] [B,DG] [B,DG] [B,DG] |
+[A,EA] [A,EA] [A,EA] [A,-E-A-] [A,EA] [A,EA] [A,EA] [A,EA] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+[D,A,D] [D,A,D] [D,A,D] [D,-A,-D-] [D,A,D] [D,A,D] [D,A,D] [D,A,D] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+[CGc] [CGc] [CGc] [C-G-c-] [CGc] [CGc] [CGc] [CGc] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+[B,DG] [B,DG] [B,DG] [B,-D-G-] [B,DG] [B,DG] [B,DG] [B,DG] |
+[B,DG] [B,DG] [B,DG] [B,-D-G-] [B,DG] [B,DG] [B,DG] [B,DG] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+% Bar 80 (3:30)
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+[A,EA] [A,EA] [A,EA] [A,-E-A-] [A,EA] [A,EA] [A,EA] [A,EA] |
+[B,DG] [B,DG] [B,DG] [B,-D-G-] [B,DG] [B,DG] [B,DG] [B,DG] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-] [A,CF] [A,CF] [A,CF] [A,CF] |
+[A,EA] [A,EA] [A,EA] [A,-E-A-] [A,EA] [A,EA] [A,EA] [A,EA] |
+[CGc] [CGc] [CGc] [C-G-c-] [CGc] [CGc] [CGc] [CGc] |
+[B,DG] [B,DG] [B,DG] [B,-D-G-] [B,DG] [B,DG] [B,DG] [B,DG] |
+[B,8D8G8] |
+[A,8C8F8] |
+[A,8C8E8] |
+% Bar 90 (3:57)
+[A,8C8F8] |
+C,//- [C,//-G,//-] [C,15/2G,15/2-C15/2-] |
+[G,//C//-] C// z15/2 |]

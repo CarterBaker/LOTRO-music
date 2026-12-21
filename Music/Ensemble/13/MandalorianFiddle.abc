@@ -1,0 +1,159 @@
+X: 9
+T: Mandalorian Theme (3:16) - Basic Fiddle
+%%part-name Basic Fiddle
+C: Ludwig Göransson
+Z: Raymiond of Gladden
+M: 4/4
+Q: 166
+K: C maj
+
++pp+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:13)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:27)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:41)
+z8 |
+z8 |
+z8 |
+z8 |
+C,8- |
+C,8- |
+C,8- |
+C,4- C,3 z |
++p+ C,8- |
+C,8- |
+% Bar 40 (0:56)
+C,8- |
+C,8 |
++ff+ C,8- |
+C,4 z2 +mp+ F,- +mf+ [F,/G,/-] G,/- |
+[G,/^G,/-] G,7/2- G, z2 +mp+ ^A,- |
++mf+ [F,/-^A,/] F,7/2- F, z3 |
++ff+ C,8- |
+C,4 z2 +mf+ F,- [F,/G,/-] G,/- |
+[G,/^G,/-] G,7/2- G,2- G,/ z/ +mp+ ^A,- |
++mf+ [F,/-^A,/] F,7/2- F,2- F,/ z3/2 |
+% Bar 50 (1:10)
++ff+ C,8- |
+C,4 z2 +mf+ F,- [F,/G,/-] G,/- |
+[G,/^G,/-] G,7/2- G, z2 ^A,- |
+[F,/-^A,/] F,7/2- F, z3 |
++ff+ C,8- |
+C,4 z2 +mf+ F,- [F,/G,/-] G,/- |
+[G,/^G,/-] G,7/2- G,2- G,/ z/ ^A,- |
+[F,/-^A,/] F,7/2- F,2- F,/ z3/2 |
+z8 |
+z8 |
+% Bar 60 (1:25)
+z4 z3/2 [C,/^G,/-] G,/ [F,3/2=G,3/2^G,3/2] |
++f+ [F,^G,-^C-] [G,/C/] [D,=G,B,] [G,-B,D-] [G,/D/] +fff+ [G,2-D2-G2-] [G,3/2D3/2-G3/2-] [D/G/] |
++f+ c8- |
+c8- |
+c8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (1:39)
+z2 +mf+ D/ z/ D/ z/ ^D z =D/ z/ D/ z/ |
+F z ^D +f+ =D +mf+ ^A,/ z3/2 +f+ [F,F] +ff+ [G,-G] |
+[G,/^G,/-^G/] G,/ z +f+ F +mf+ =G +f+ ^G/ z3/2 D +mf+ ^D |
+F/ z3/2 D ^D/ z/ +mp+ F +mf+ D =D ^D |
+C z +f+ C/ z/ +mf+ C/ z/ +f+ D z +mf+ C/ z/ +f+ C |
++mf+ ^D/ z3/2 +f+ C/ z/ C/ z/ =D/ z3/2 [F,F] [G,-G] |
++ff+ [G,/^G,/-^G/] G,/ z +f+ ^D/ z/ +mf+ F/ z/ =G/ z3/2 +mp+ =D/ z/ +f+ ^D/ z/ |
++mf+ F/ z5/2 +f+ F +mf+ ^D +f+ =D +mf+ C/ z3/2 |
+z8 |
+z8 |
+% Bar 80 (1:54)
+z4 z3/2 [C,/^G,/-] G,/ [F,3/2=G,3/2^G,3/2] |
++f+ [F,^G,-^C-] [G,/C/] [D,=G,B,] [G,-B,D-] [G,/D/] +fff+ [G,2-D2-G2-] [G,3/2D3/2-G3/2-] [D/G/] |
++f+ c8- |
+c4 z2 +mf+ ^A +f+ c |
+[^A,/^c/-] c5/2 +mf+ =c- +f+ [A,/c/^c/-] c5/2 +mf+ =c- |
++f+ [E,/c/^c/-] c5/2 ^d- +ff+ [E,/c/-d/] c/- +f+ [=c/-^c/] =c/ ^A/ z3/2 |
++mp+ E,2- +p+ [E,/-e/] E,/- +mp+ [E,/-e/] E,/- [E,/-e/] E,3/2- [E,/-e/] E,/- [E,/-e/] E,/- |
+[E,/-e/] E,3/2- [E,/-e/] E,/- [E,/-e/] E,/- +mf+ [E,/-e/] E, +mp+ ^G,/- +mf+ [G,/-e/] G,/- [G,-e] |
+[F,/-^G,/f/] F,3/2- +f+ [F,/-f/] F,/- +mf+ [F,/-f/] F,/- [F,/-f/] F,3/2- [F,/-f/] F,/- [F,/-f/] F,/- |
++f+ [F,/-f/] F,3/2- [F,/-f/] F,/- +mf+ [F,/-f/] F,/- +f+ [D,/-F,/f/] D,3/2- [D,/f/] z/ f/ z/ |
+% Bar 90 (2:08)
+[^A,/-f/] A, z/ f/ z/ +mf+ f/ z/ +f+ [F,/-f/] F,/ z f/ z/ +ff+ f/ z/ |
++pp+ g/ z/ +p+ g/ z/ g/ z/ g/ z/ g/ z/ g/ z/ +f+ [G,/g/] z/ [G,/g/] z/ |
+[G,/g/] z/ [G,/g/] z/ [G,/-g/] G,/- +mp+ [G,/-g/] G,/- +p+ [G,/-g/] G,/- +mp+ [G,/-g/] G,/- +p+ [G,/-g/] G,/- +mp+ [G,/-g/] G,/- |
+[G,/-g/] G,/- [G,/-g/] G,/- [G,/-g/] G,/- [G,/-g/] G,/ g/ z/ g/ z/ +f+ [G,/-g/] G,/- +mp+ [G,/g/] z/ |
++f+ [G,/g/] z/ [G,/g/] z/ +mf+ [G,/-g/] G,/- [G,/-g/] G,/- [G,/-g/] G,/- [G,/-g/] G,/- +mp+ [G,/-g/] G,/- +p+ [G,/-g/] G,/- |
+[G,/-f/] G,/- [G,/-f/] G,/- [G,/-f/] G,/- [G,/-f/] G,/- [G,/-f/] G,/ +mp+ f/ z/ +f+ [F,/f/] z/ [F,/f/] z/ |
++p+ f/ z/ f/ z/ +mp+ f/ z/ +p+ f/ z/ f/ z/ f/ z/ f/ z/ f/ z/ |
++mf+ [F,/f/] z/ +p+ f/ z/ f/ z/ f/ z/ +f+ [G,/-f/] G,/- +mp+ [G,/-f/] G,/- [G,/-f/] G,/- [G,/f/] z/ |
++f+ [^G,/-f/] G,7/2 B,4 |
+[C,-C-e] +p+ [C,-C-g] [C,-C-e] +mp+ [C,-C-c'] +mf+ [C,-C-e] [C,/-C/-c'/] [C,/-C/-] [C,-C-f] +f+ [C,/-C/-e/] [C,/-C/-] |
+% Bar 100 (2:23)
+[C,-C-d] +mf+ [C,-C-e] [C,-C-c'] +f+ [C,-C-g-] [C,/-C/-f/-g/] [C,/-C/-f/-] +ff+ [C,/-C/-e/f/] [C,/-C/-] +f+ [C,-C-d] +ff+ [C,/-C/-e/] [C,/C/] |
+[C,-C-e] [C,-C-g] +mf+ [C,-C-e] +f+ [C,-C-c'] +ff+ [C,-C-e] [C,-C-c'] [C,-C-f] +fff+ [C,/-C/-e/] [C,/-C/-] |
+[C,-C-d] +f+ [C,-C-e] +ff+ [C,-C-c'] [C,-C-g-] [C,/-C/-f/-g/] [C,/-C/-f/-] +fff+ [C,/-C/-e/f/] [C,/-C/-] +f+ [C,-C-d] +ff+ [C,/-C/-e/] [C,/C/] |
+[^A,-e] [A,-f-] +f+ [A,/-e/-f/] [A,/-e/-] +ff+ [A,/-d/e/] A,/- +f+ [A,-c'] [A,-d] +ff+ [A,-^a] [A,-e] |
+[^A,-d] [A,/-c'/] A,/- +fff+ [A,-d-] +ff+ [A,/-d/e/-] [A,/-e/] [A,-f-] [A,/-e/f/] A,/- [A,-c'] [A,d] |
+^a- [^g/-a/] g/- [=g/-^g/] =g/- [f/g/] z9/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 110 (2:37)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 120 (2:52)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 130 (3:06)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |]

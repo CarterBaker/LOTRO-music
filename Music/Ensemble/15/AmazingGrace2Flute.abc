@@ -1,0 +1,103 @@
+X: 51
+T: Harperella's Grace (2:51) - [Flute]
+%%part-name [Flute]
+C: Aegthil
+M: 4/4
+Q: 120
+K: C maj
+
++mp+ D6 ^F E |
+D ^F- F2- F3 E- |
+E2 [D2-G2-] [D4G4] |
+[B,3G3] [A,-^F-] [A,2-F2-] [A,3/2F3/2] z/ |
+z A,3/2 D3/2 D4- |
+D2 ^F E D F- F2- |
+^F3 E3/2 [D3/2F3/2] [^C2-A2-] |
+[^C8-A8-] |
+[^C2-A2-] [C3/2A3/2] z3/2 ^F3/2 A3/2 |
+% Bar 10 (0:18)
+A6 ^F E |
+D ^F- F2- F3 E- |
+E2 [D2-G2-] [D4G4] |
+[B,3G3] [A,-^F-] [A,2-F2-] [A,3/2F3/2] z/ |
+z A,3/2 D3/2 D4- |
+D2 ^F E D [F-A-] [F2-A2-] |
+[^F3A3] [E-G-] [E2G2] [D2-F2-] |
+[D4-^F4-] [D3F3] z |
+z8 |
+z8 |
+% Bar 20 (0:38)
+z8 |
+z8 |
+z2 +ffff+ D G z G- G2- |
+G z ^A =A G B- B2- |
+B2 z A- A G- G2- |
+G z z E z D- D2- |
+D z D G z G- G2- |
+G z ^A =A G B- B2- |
+B2 z A B d- d2- |
+d3 z z4 |
+% Bar 30 (0:58)
+z2 B d z d- d2- |
+d z ^A =A G B- B2- |
+B2 z A- A G- G2- |
+G z z E z D- D2- |
+D z D G z G- G2- |
+G z ^A =A G B- B2- |
+B2 z A z G- G2- |
+G3 z z4 |
+z6 c2- |
+c z ^d =d c e- e2 |
+% Bar 40 (1:18)
+z3 e c A G2 |
+z2 G E D G- G2- |
+G4- G z A2 |
+z A- A ^c e g z ^f |
+z e z ^c z d- d2- |
+d8- |
+d z B d z d- d2- |
+d z ^A =A G B- B2- |
+B2 z A- A G- G2- |
+G z z E z D- D2- |
+% Bar 50 (1:38)
+D z D G z G- G2- |
+G z ^A =A G B- B2- |
+B2 z A z G- G2- |
+G3 z z4 |
+z3 D G [G-B-] [G2-B2-] |
+[GB] z [Bd] [Ac] [GB] [B-d-] [B2-d2-] |
+[B2d2] z A- A [C-G-] [C2-G2-] |
+[CG] z z [EG] z [D-G-] [D2-G2-] |
+[DG] z [DG] [GB] z [G-B-] [G2-B2-] |
+[GB] z [Bd] [Ac] [GB] [B-d-] [B2-d2-] |
+% Bar 60 (1:58)
+[B2d2] z [Ac] [GB] [^F-A-d-] [F2-A2-d2-] |
+[^F4-A4-d4-] [F3A3d3] z |
+z2 [GB] [Bd] z [B-d-] [B2-d2-] |
+[Bd] z [GB] [EA] [DG] [G-B-] [G2-B2-] |
+[G2B2] z A- A [E-G-] [E2-G2-] |
+[EG] z z [CE] z [B,-D-] [B,2-D2-] |
+[B,D] z [DG] [GB] z [G-B-] [G2-B2-] |
+[GB] z [GB] [EA] [DG] [G-B-] [G2-B2-] |
+[G2B2] z [DA] z [D-G-B-] [D2-G2-B2-] |
+[D3G3B3] z z4 |
+% Bar 70 (2:18)
+z6 [G2-c2-] |
+[Gc] z [c^d] [A=d] [Gc] [c-e-] [c2e2] |
+z3 [ce] c [Ac] [G2B2] |
+z2 [GB] [EA] [DG] [G-B-] [G2-B2-] |
+[G4-B4-] [GB] z [A2^c2] |
+z A- A ^c e [eg] z [d^f] |
+z [^ce] z [Ac] z [^F-d-] [F2-d2-] |
+[^F8-d8-] |
+[^Fd] z [GB] [Bd] z [B-d-] [B2-d2-] |
+[Bd] z [GB] [EA] [DG] [G-B-] [G2-B2-] |
+% Bar 80 (2:38)
+[G2B2] z A- A [E-G-] [E2-G2-] |
+[EG] z z [CE] z [B,-D-] [B,2-D2-] |
+[B,D] z [DG] [GB] z [G-B-] [G2-B2-] |
+[GB] z [GB] [EA] [DG] [G-B-] [G2-B2-] |
+[G2B2] z [DA] z [DGB] z g |
+e d ^A =A G E ^A, =A, |
+G, G,- G, z z4 |
+z8 |]

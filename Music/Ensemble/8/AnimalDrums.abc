@@ -1,0 +1,143 @@
+X: 8
+T: Animal (3:57) - Basic Drum
+%%part-name Basic Drum
+%%made-for Basic Drum
+Z: k&r
+M: 4/4
+Q: 122
+K: C maj
+L: 1/8
+
++ff+ [D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,DA] [D,DA] +fff+ [E-^ac'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+% Bar 10 (0:17)
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+% Bar 20 (0:37)
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,DA] [D,DA] +fff+ [D,E-c'-] +ff+ [D,DEAc'] |
+[D,D^A] [D,DA] D, [D,DA] [D,DA] [D,DA] +fff+ [D,Ec'] [D,Ec'] |
++ff+ [D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+% Bar 30 (0:57)
+[D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,Ec'] [D,Ec'] D, D, [D,D-^A-] [DA^a] +fff+ [E-ac'-] +ff+ [Eac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+% Bar 40 (1:16)
+[D2^A2] [E2c'2] [D2A2] [E2c'2] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+% Bar 50 (1:36)
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,DA] [D,DA] +fff+ [D,E-c'-] +ff+ [D,DEAc'] |
+[D,D^A] [D,DA] D, [D,DA] [D,DA] [D,DA] +fff+ [D,Ec'] [D,Ec'] |
++ff+ [D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+% Bar 60 (1:56)
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,Ec'] [D,Ec'] D, D, [D,D-^A-] [DA^a] +fff+ [E-ac'-] +ff+ [Eac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+% Bar 70 (2:15)
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D2^A2] [E2c'2] [D2A2] [E2c'2] |
+[D^A] [DA] [DA] [DA] [DA] [DA] [DA] [DA] |
+[D^A] [DA] [DA] [DA] [DA] [DA] [DA] [DA] |
+[D^A] [DA] [DA] [DA] [DA] [DA] [DA] [DA] |
+[D^A] [DA] [DA] [DA] [DA] [DA] [DA] [DA] |
+[D^A] [DA] [DA] [DA] [DA] [DA] [DA] [DA] |
+[D^A] [DA] [DA] [DA] [DA] [DA] [DA] [DA] |
+[D^A] [DA] [DA] [DA] [DA] [DA] [DA] [DA] |
+% Bar 80 (2:35)
+[D^A] [DA] [DA] [DA] [DA] [DA^a] [DA] [DAa] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+% Bar 90 (2:55)
+[D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D-^A-^a] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [D,Ec'] |
+[D,Ec'] [D,Ec'] D, D, [D,D-^A-] [DA^a] +fff+ [E-ac'-] +ff+ [Eac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+% Bar 100 (3:14)
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+% Bar 110 (3:34)
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[Ec'] [Ec'] [Ec'] [Ec'] [Ec'] [Ec'] z2 |
+z6 [D^A] [DA] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+[D,D-^A-] [D,DA] D, D, [D,D-A-] [D,DA] +fff+ [D,E-c'-] +ff+ [E^ac'] |
+% Bar 120 (3:54)
+[D,D-^A-] [D,DA] D, D, [D,DA] +fff+ [D,DEAc'] [D,DEAc'] [D,Ec'] |
+z8 |]

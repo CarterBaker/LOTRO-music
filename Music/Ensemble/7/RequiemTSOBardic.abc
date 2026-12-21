@@ -1,0 +1,231 @@
+X: 4
+T: Requiem (2:36) - Bardic Fiddle
+%%part-name Bardic Fiddle
+%%made-for Bardic Fiddle
+C: Trans Siberian Orchestra
+Z: Leneriel of Gladden
+M: 1/4
+Q: 80
+K: C maj
+L: 1/16
+
++mp+ [G,-D-G-] [G,/3D/3G/3] [G,4/3D4/3G4/3] [G,/3-D/3-G/3-] [G,DG] |
+[^D,4-^A,4-^D4-] |
+[^D,4-^A,4-^D4-] |
+[^D,4-^A,4-^D4-] |
+[^D,4-^A,4-^D4-] |
+[^D,4^A,4^D4] |
+%%Q: 70
+[F,8/7-C8/7-F8/7-] [F,8/21C8/21F8/21] [F,32/21C32/21F32/21] [F,8/21-C8/21-F8/21-] [F,8/7C8/7F8/7] |
+[D,32/7-A,32/7-D32/7-] |
+[D,32/7-A,32/7-D32/7-] |
+% Bar 10 (0:07)
+[D,32/7-A,32/7-D32/7-] |
+[D,32/7-A,32/7-D32/7-] |
+[D,32/7A,32/7D32/7] |
+[D,32/7A,32/7D32/7] |
+%%Q: 80
+C D ^D =D |
+^D F D =D |
+G F ^D =D |
+^D F D =D |
+C D ^D =D |
+^D F D =D |
+% Bar 20 (0:15)
+G F ^D =D |
+^D F D =D |
+C D ^D =D |
+^D F D =D |
+G F ^D =D |
+^D F D =D |
+C D ^D =D |
+^D F D =D |
+G F ^D =D |
+^D F D =D |
+% Bar 30 (0:22)
+C D ^D =D |
+^D F D =D |
+G F ^D =D |
+^D F D =D |
+C D ^D =D |
+^D F D =D |
+G F ^D =D |
+^D F D =D |
+C3 G,- |
+G,2 D2- |
+% Bar 40 (0:30)
+D G,3 |
+^D2 G,2 |
+F3 G,- |
+G,2 G ^G |
+G F ^D F |
+^D =D C2- |
+C G,3 |
+D3 G,- |
+G,2 ^D2 |
+G,2 F2- |
+% Bar 50 (0:37)
+F G,3 |
+G ^G =G F |
+^D F D =D |
+C D ^D =D |
+^D F D =D |
+G F ^D =D |
+^D F D =D |
+C D ^D =D |
+^D F D =D |
+G F ^D =D |
+% Bar 60 (0:45)
+^D F D =D |
+C D ^D =D |
+^D F D =D |
+G F ^D =D |
+^D F D =D |
+C D ^D =D |
+^D F D =D |
+G F ^D =D |
+^D F D =D |
+C D ^D =D |
+% Bar 70 (0:52)
+^D F D =D |
+G F ^D =D |
+^D F D =D |
+C D ^D =D |
+^D F D =D |
+G F ^D =D |
+^D F D =D |
+C D ^D =D |
+^D F D =D |
+G F ^D =D |
+% Bar 80 (1:00)
+^D F D =D |
+C D ^D =D |
+^D F D =D |
+G F ^D =D |
+^D F D =D |
+C/ D/ ^D D D |
+^D/ =D/ C C C |
+C/ D/ ^D D D |
+^D/ =D/ C C C |
+D/ ^D/ F F F |
+% Bar 90 (1:07)
+F/ ^D/ =D D D |
+D/ ^D/ F F F |
+F/ ^D/ =D D D |
+^D/ F/ G G G |
+G/ F/ ^D D D |
+^D/ F/ G G G |
+G/ F/ ^D D D |
+F/ G/ ^G G G |
+^G/ =G/ F F F |
+F/ G/ ^G G G |
+% Bar 100 (1:15)
+^G/ =G/ F F F |
+G/ ^G/ d d d |
+d/ ^G/ =G G G |
+G/ ^G/ ^d d d |
+^d/ ^G/ =G G G |
+%%Q: 45
+z64/9 |
+z64/9 |
+z64/9 |
+z64/9 |
+z64/9 |
+% Bar 110 (1:25)
+z64/9 |
+z64/9 |
+%%Q: 80
+C/ D/ ^D D D |
+^D/ =D/ C C C |
+C/ D/ ^D D D |
+^D/ =D/ C C C |
+%%Q: 45
+z64/9 |
+z64/9 |
+z64/9 |
+z64/9 |
+% Bar 120 (1:36)
+z64/9 |
+z64/9 |
+z64/9 |
+%%Q: 80
+C/ D/ ^D D D |
+^D/ =D/ C C C |
+C/ D/ ^D D D |
+^D/ =D/ C C C |
+D/ ^D/ F F F |
+F/ ^D/ =D D D |
+D/ ^D/ F F F |
+% Bar 130 (1:45)
+F/ ^D/ =D D D |
+^D/ F/ G G G |
+G/ F/ ^D D D |
+^D/ F/ G G G |
+G/ F/ ^D D D |
+F/ G/ ^G G G |
+^G/ =G/ F F F |
+F/ G/ ^G G G |
+^G/ =G/ F F F |
+G/ ^G/ d d d |
+% Bar 140 (1:53)
+d/ ^G/ =G G G |
+G/ ^G/ ^d d d |
+^d/ ^G/ =G G G |
+G/ ^G/ d d d |
+d/ ^G/ =G G G |
+C D ^D =D |
+^D F D =D |
+G F ^D =D |
+^D F D =D |
+C D ^D =D |
+% Bar 150 (2:00)
+^D F D =D |
+G F ^D =D |
+^D F D =D |
+C D ^D =D |
+^D F D =D |
+G F ^D =D |
+^D F D =D |
+C D ^D =D |
+^D F D =D |
+G F ^D =D |
+% Bar 160 (2:08)
+^D F D =D |
+C3 G,- |
+G,2 D2- |
+D G,3 |
+^D2 G,2 |
+F3 G,- |
+G,2 G ^G |
+G F ^D F |
+^D =D C2- |
+C G,3 |
+% Bar 170 (2:15)
+D3 G,- |
+G,2 ^D2 |
+G,2 F2- |
+F G,3 |
+G ^G =G F |
+^D F D =D |
+%%Q: 35
+G16/7 ^G16/7 =G16/7 F16/7 |
+^D16/7 F16/7 D16/7 =D16/7- |
+D64/7- |
+D64/7 |
+% Bar 180 (2:27)
+%%Q: 85
+[G,64/51D64/51G64/51] [G,64/51D64/51G64/51] [G,64/51D64/51G64/51] |
+[^D,64/17-^A,64/17-^D64/17-] |
+[^D,64/17-^A,64/17-^D64/17-] |
+[^D,64/17-^A,64/17-^D64/17-] |
+[^D,64/17-^A,64/17-^D64/17-] |
+[^D,64/17^A,64/17^D64/17] |
+%%Q: 75
+[F,16/15-C16/15-F16/15-] [F,16/45C16/45F16/45] [F,64/45C64/45F64/45] [F,16/45-C16/45-F16/45-] [F,16/15C16/15F16/15] |
+[D,64/15-A,64/15-D64/15-] |
+[D,64/15-A,64/15-D64/15-] |
+[D,64/15-A,64/15-D64/15-] |
+% Bar 190 (2:34)
+[D,64/15-A,64/15-D64/15-] |
+[D,64/15-A,64/15-D64/15-] |
+[D,64/15A,64/15D64/15] |]

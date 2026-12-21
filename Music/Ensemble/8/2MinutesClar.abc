@@ -1,0 +1,326 @@
+%abc-2.1
+%%song-title       Iron_Maiden_-_Two_minutes_to_midnight.abc
+%%song-duration    6:01
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 5
+T: Iron_Maiden_-_Two_minutes_to_midnight.abc (6:01) - Basic Clarinet
+%%part-name Basic Clarinet
+Z: Turinthi of Gladden
+M: 4/4
+Q: 188
+K: C maj
+
++fff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:11)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:24)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+a3/2 z/ a a5/2 z/ e3/2 z/ |
+g3/2 z/ g a5/2 z3/2 e |
+e3/2 z/ g3/2 z/ e3/2 z/ g3/2 z/ |
+e d3/2 z/ d5/2 z3/2 e |
+a3/2 z/ a a5/2 z/ e3/2 z/ |
+% Bar 30 (0:37)
+d3/2 z/ c e5/2 z/ e3/2 z/ |
+e e3/2 z/ e2 g5/2 z/ |
+e d3/2 z/ d5/2 z5/2 |
+a a3/2 z/ a5/2 z/ e3/2 z/ |
+d3/2 z/ c3/2 z/ e3/2 z/ e3/2 z/ |
+g3/2 z/ e3/2 z/ g e3/2 z/ g- |
+g a5/2 z9/2 |
+a3/2 z/ a3/2 z/ a3/2 z/ e e |
+d c c e2 z e e |
+g3/2 z/ e3/2 z/ g e3/2 z/ a- |
+% Bar 40 (0:49)
+a2- a/ z9/2 f |
+e3/2 z/ e2- e3/2 z/ e f- |
+f2- f/ z3/2 f3/2 z/ f3/2 z/ |
+g2- g3/2 z/ a2- a3/2 z/ |
+g2- g3/2 z7/2 f |
+f3/2 z/ f3/2 z3/2 a3/2 z/ a |
+f3/2 z/ d3 d3/2 z/ e- |
+e3/2 z/ d e7/2 z3/2 |
+z4 d3/2 z/ d3/2 z/ |
+e2- e3/2 z/ e3/2 z/ f2- |
+% Bar 50 (1:02)
+f3/2 z5/2 f3/2 z/ f3/2 z/ |
+g2- g3/2 z/ a2- a3/2 z/ |
+g2- g3/2 z3/2 e3/2 z/ e |
+f2- f/ z/ f f2- f/ z/ d- |
+d3/2 z7/2 d c3/2 z/ |
+B c B2- B4- |
+B3/2 z11/2 a- |
+a3/2 z11/2 g- |
+g a z2 z2 d e- |
+e4- e d3/2 z/ d- |
+% Bar 60 (1:15)
+d2- d3/2 z5/2 d ^f- |
+^f2- f3/2 z3/2 =f3/2 z/ d |
+g3/2 z/ f2- f3/2 z3/2 f- |
+f4- f d3- |
+d3/2 z11/2 a- |
+a3/2 z11/2 g- |
+g a z2 z2 d e- |
+e4- e d3/2 z/ d- |
+d2- d3/2 z5/2 d ^f- |
+^f2- f3/2 z5/2 =f3/2 z/ |
+% Bar 70 (1:28)
+g3/2 z/ f3/2 z/ e3/2 z/ d3/2 z/ |
+a4- a2- a/ z/ b- |
+b2- b3/2 z9/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (1:40)
+z8 |
+a3/2 z/ a3/2 z/ a3/2 z/ d d |
+e3/2 z/ d f2 d f3/2 z/ |
+e3/2 z/ e e2 g5/2 z/ |
+e d3/2 z/ d5/2 z3/2 e |
+a3/2 z/ a3/2 z/ a3/2 z/ e3/2 z/ |
+d c3/2 z/ e2 z e e |
+e3/2 z/ e3/2 z/ e3/2 z/ g3/2 z/ |
+e3/2 z/ d3/2 z5/2 g a |
+a3/2 z/ a3/2 z/ a3/2 z/ e3/2 z/ |
+% Bar 90 (1:53)
+d3/2 z/ c3/2 z/ e3/2 z/ e3/2 z/ |
+d3/2 z/ d3/2 z/ d3/2 z/ d d- |
+d d5/2 z5/2 a3/2 z/ |
+a3/2 z/ a3/2 z/ a3/2 z/ e e |
+d c c e2 z e3/2 z/ |
+g3/2 z/ e3/2 z/ g e3/2 z/ a- |
+a a5/2 z7/2 f |
+e3/2 z/ e2- e3/2 z/ e f- |
+f2- f/ z3/2 f3/2 z/ f3/2 z/ |
+g2- g3/2 z/ a2- a3/2 z/ |
+% Bar 100 (2:06)
+g2- g3/2 z7/2 f |
+f3/2 z/ f3/2 z3/2 a3/2 z/ a |
+f3/2 z/ d3 d3/2 z/ e- |
+e4- e d c B- |
+B3/2 z5/2 d3/2 z/ d3/2 z/ |
+e2- e3/2 z/ e3/2 z/ f2- |
+f3/2 z5/2 f3/2 z/ f3/2 z/ |
+g2- g3/2 z/ a2- a3/2 z/ |
+g2- g3/2 z3/2 e3/2 z/ e |
+f2- f/ z/ f f2- f/ z/ d- |
+% Bar 110 (2:19)
+d3/2 z7/2 d c3/2 z/ |
+B c B2- B4- |
+B3/2 z11/2 a- |
+a3/2 z11/2 g- |
+g a z2 z2 d e- |
+e4- e d3/2 z/ d- |
+d2- d3/2 z5/2 d ^f- |
+^f2- f3/2 z3/2 =f3/2 z/ d |
+g3/2 z/ f2- f3/2 z3/2 f- |
+f4- f d3- |
+% Bar 120 (2:31)
+d3/2 z11/2 a- |
+a3/2 z11/2 g- |
+g a z2 z2 d e- |
+e4- e d3/2 z/ d- |
+d2- d3/2 z5/2 d ^f- |
+^f2- f3/2 z5/2 =f3/2 z/ |
+g3/2 z/ f3/2 z/ e3/2 z/ d3/2 z/ |
+a4- a2- a/ z/ b- |
+b2- b3/2 z9/2 |
+z8 |
+% Bar 130 (2:44)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 140 (2:57)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 150 (3:10)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 160 (3:22)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 170 (3:35)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 180 (3:48)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 190 (4:01)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 200 (4:14)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+a3/2 z/ a a5/2 z/ e3/2 z/ |
+g3/2 z/ g a5/2 z3/2 e |
+e3/2 z/ g3/2 z/ e3/2 z/ g3/2 z/ |
+e d3/2 z/ d5/2 z3/2 e |
+a3/2 z/ a a5/2 z/ e3/2 z/ |
+% Bar 210 (4:26)
+d3/2 z/ c e5/2 z/ e3/2 z/ |
+e e3/2 z/ e2 g5/2 z/ |
+e d3/2 z/ d5/2 z5/2 |
+a a3/2 z/ a5/2 z/ e3/2 z/ |
+d3/2 z/ c3/2 z/ e3/2 z/ e3/2 z/ |
+g3/2 z/ e3/2 z/ g e3/2 z/ g- |
+g a5/2 z9/2 |
+a3/2 z/ a3/2 z/ a3/2 z/ e e |
+d c c e2 z e e |
+g3/2 z/ e3/2 z/ g e3/2 z/ a- |
+% Bar 220 (4:39)
+a2- a/ z9/2 f |
+e3/2 z/ e2- e3/2 z/ e f- |
+f2- f/ z3/2 f3/2 z/ f3/2 z/ |
+g2- g3/2 z/ a2- a3/2 z/ |
+g2- g3/2 z7/2 f |
+f3/2 z/ f3/2 z3/2 a3/2 z/ a |
+f3/2 z/ d3 d3/2 z/ e- |
+e3/2 z/ d e7/2 z3/2 |
+z4 d3/2 z/ d3/2 z/ |
+e2- e3/2 z/ e3/2 z/ f2- |
+% Bar 230 (4:52)
+f3/2 z5/2 f3/2 z/ f3/2 z/ |
+g2- g3/2 z/ a2- a3/2 z/ |
+g2- g3/2 z3/2 e3/2 z/ e |
+f2- f/ z/ f f2- f/ z/ d- |
+d3/2 z7/2 d c3/2 z/ |
+B c B2- B4- |
+B3/2 z11/2 a- |
+a3/2 z11/2 g- |
+g a z2 z2 d e- |
+e4- e d3/2 z/ d- |
+% Bar 240 (5:05)
+d2- d3/2 z5/2 d ^f- |
+^f2- f3/2 z3/2 =f3/2 z/ d |
+g3/2 z/ f2- f3/2 z3/2 f- |
+f4- f d3- |
+d3/2 z11/2 a- |
+a3/2 z11/2 g- |
+g a z2 z2 d e- |
+e4- e d3/2 z/ d- |
+d2- d3/2 z5/2 d ^f- |
+^f2- f3/2 z5/2 =f3/2 z/ |
+% Bar 250 (5:17)
+g3/2 z/ f3/2 z/ e3/2 z/ d3/2 z/ |
+a4- a2- a/ z/ b- |
+b2- b3/2 z9/2 |
+a2- a/ z/ g5- |
+g2- g3/2 z9/2 |
+a2- a/ z/ g5- |
+g2- g3/2 z9/2 |
+a2- a/ z/ g5- |
+g2- g3/2 z9/2 |
+e2- e/ z/ c5/2 z5/2 |
+% Bar 260 (5:30)
+z8 |
+a2- a/ z/ g5- |
+g2- g3/2 z9/2 |
+a2- a/ z/ g5- |
+g2- g3/2 z9/2 |
+a2- a/ z/ g5- |
+g2- g3/2 z9/2 |
+g2- g/ z/ a9/2 z/ |
+z8 |
+z8 |
+% Bar 270 (5:43)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 280 (5:56)
+z8 |
+g2- g/ z/ a5- |
+a4- a3/2 z5/2 |
+a2- a/ z/ a3/2 z7/2 |]

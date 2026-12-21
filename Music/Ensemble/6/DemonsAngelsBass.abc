@@ -1,0 +1,76 @@
+X: 3
+T: demons and angels (2:38) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+Z: K&R
+M: 4/4
+Q: 90
+K: C maj
+L: 1/8
+
++ffff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:24)
+z8 |
+z8 |
+z8 |
+z8 |
+^A,6- A,/ z/ A, |
+F,6- F,/ z/ F, |
+^A,6- A,/ z/ A, |
+F,6- F,/ z/ F, |
+^A,6- A,/ z/ +fff+ A, |
++ffff+ F6- F/ z/ +fff+ F |
+% Bar 20 (0:50)
++ffff+ ^D7 +ff+ D |
++fff+ F,7 z |
++ffff+ F,4 ^C4 |
+^A,4 C3 C |
+F,4 +fff+ ^C2- C/ z/ +ffff+ C |
+^A,8 |
++fff+ C4 +ffff+ F,2- F,/ z/ F, |
+^C3 C ^A,2- A,/ z/ +fff+ A, |
++ffff+ C4 F,3 F, |
+^C4 ^A,4- |
+% Bar 30 (1:17)
+^A,8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+^A,6- A,/ z/ A, |
+% Bar 40 (1:44)
+F,6- F,/ z/ F, |
+^A,6- A,/ z/ A, |
+F,6- F,/ z/ F, |
+^A,6- A,/ z/ +fff+ A, |
++ffff+ F6- F/ z/ +fff+ F |
++ffff+ ^D7 +ff+ D |
++fff+ F,7 z |
++ffff+ F,4 ^C4 |
+^A,4 C3 C |
+F,4 +fff+ ^C2- C/ z/ +ffff+ C |
+% Bar 50 (2:10)
+^A,8 |
++fff+ C4 +ffff+ F,2- F,/ z/ F, |
+^C3 C ^A,2- A,/ z/ +fff+ A, |
++ffff+ C4 F,3 F, |
+^C4 ^A,4- |
+^A,8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (2:37)
+F,8 |]

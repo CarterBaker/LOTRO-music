@@ -1,0 +1,143 @@
+X: 5
+T: Animal (3:57) - Basic Clarinet
+%%part-name Basic Clarinet
+%%made-for Basic Clarinet
+Z: k&r
+M: 4/4
+Q: 122
+K: C maj
+L: 1/8
+
++mf+ [^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+% Bar 10 (0:17)
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+% Bar 20 (0:37)
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^F3B3] F2 F3 |
+^C ^F C E C F2 z |
+^C ^G C ^F C G3- |
+^G z [^CE] [C3^F3] [C2G2] |
+[^F3B3] F2 F3 |
+% Bar 30 (0:57)
+^C ^F C E C F2 z |
+^C ^G C ^F C G3- |
+^G z [^CE] [C3^F3] [C2G2] |
+^F, [^C^F] F, F, [CF] F, B, C |
+E, [B,E] E, E, [B,E] E, B, ^C |
+B, [^FB] B, B, [FB] B, B, B, |
+A, [EA] A, A, [EA] A, B, ^C |
+^F, [^C^F] F, F, [CF] F, B, C |
+E, [B,E] E, E, [B,E] E, B, ^C |
+B, [^FB] B, B, [FB] B, B, ^C |
+% Bar 40 (1:16)
+[A,8E8] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+% Bar 50 (1:36)
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] [A,F] |
+[CG] [CG] [CG] [DA] [DA] [DA] [CG] [CG] |
+[^F3B3] F2 F3 |
+^C ^F C E C F2 z |
+^C ^G C ^F C G3- |
+% Bar 60 (1:56)
+^G z [^CE] [C3^F3] [C2G2] |
+[^F3B3] F2 F3 |
+^C ^F C E C F2 z |
+^C ^G C ^F C G3- |
+^G z [^CE] [C3^F3] [C2G2] |
+^F, [^C^F] F, F, [CF] F, B, C |
+E, [B,E] E, E, [B,E] E, B, ^C |
+B, [^FB] B, B, [FB] B, B, B, |
+A, [EA] A, A, [EA] A, B, ^C |
+^F, [^C^F] F, F, [CF] F, B, C |
+% Bar 70 (2:15)
+E, [B,E] E, E, [B,E] E, B, ^C |
+B, [^FB] B, B, [FB] B, B, ^C |
+[A,2E2] z2 ^A,2 ^F,2 |
+G,6 z A,- |
+A,2 z2 [C2G2] [^F,2^C2] |
+G,2 z5 G, |
+G,2 z2 G,2 [D2d2] |
+[E,2B,2] z5 [E,B,] |
+[E,2B,2] z2 G,2 [D2d2] |
+[E,2B,2] z5 [E,B,] |
+% Bar 80 (2:35)
+[E,2B,2] z6 |
+d4 d c d e |
+e- e/ d/- d c- c/ c/- c3 |
+d- d/ d/- d d/ d/ d c2 d |
+d/ e/- e e2 f4 |
+d3 d d c2 d |
+a- a/ g/- g f e3 e |
+d- d/ d/- d d/ d/ d- d/ c/- c d |
+c'2- [^a2c'2-] [=a2c'2-] [g2c'2] |
+[^F3B3] F2 F3 |
+% Bar 90 (2:55)
+^C ^F C E C F2 z |
+^C ^G C ^F C G3- |
+^G z [^CE] [C3^F3] [C2G2] |
+[^F3B3] F2 F3 |
+^C ^F C E C F2 z |
+^C ^G C ^F C G3- |
+^G z [^CE] [C3^F3] [C2G2] |
+^F, [^C^F] F, F, [CF] F, B, C |
+E, [B,E] E, E, [B,E] E, B, ^C |
+B, [^FB] B, B, [FB] B, B, B, |
+% Bar 100 (3:14)
+A, [EA] A, A, [EA] A, B, ^C |
+^F, [^C^F] F, F, [CF] F, B, C |
+E, [B,E] E, E, [B,E] E, B, ^C |
+B, [^FB] B, B, [FB] B, B, ^C |
+A, [EA] A, A, [EA] A, [EA] [EA] |
+^F, [^C^F] F, F, [CF] F, B, C |
+E, [B,E] E, E, [B,E] E, B, ^C |
+B, [^FB] B, B, [FB] B, B, B, |
+A, [EA] A, A, [EA] A, B, ^C |
+^F, [^C^F] F, F, [CF] F, B, C |
+% Bar 110 (3:34)
+E, [B,E] E, E, [B,E] E, B, ^C |
+B, [^FB] B, B, [F2B2] B, ^C |
+A, [EA] A, A, [E2A2] B, E |
+^F, [^C^F] F, F, [C2F2] B, C |
+E, [^FB] E, E, [B,2E2] B, ^C |
+B, [^FB] B, B, [FB] [FB] [FB] [FB] |
+[A,EA] [A,EA] [A,EA] [A,3E3A3] z2 |
+z8 |
+^F, [^C^F] F, F, [C2F2] B, C |
+E, [B,E] E, E, [B,2E2] B, ^C |
+% Bar 120 (3:54)
+B, [^FB] B, B, [FB] [A,EA] [A,EA] [A,EA] |
+z8 |]

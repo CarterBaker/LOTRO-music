@@ -1,0 +1,249 @@
+%abc-2.1
+%%song-title       MY IMMORTAL
+%%song-duration    4:16
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 1
+T: MY IMMORTAL (4:16) - Lute of Ages
+%%part-name Lute of Ages
+Z: Kaoss & Ruin
+M: 4/4
+Q: 149
+K: C maj
+
++ffff+ [^c2a2-] [e2-a2] [e2a2-] [e2-a2-] |
+[^c2e2a2-] [e2-a2] [e2a2-] [e2a2] |
+^c2- [c2e2^g2] [c2-g2-] [c2e2-g2-] |
+[^c8e8^g8] |
+[^c2a2-] [e2-a2] [e2a2-] [e2-a2-] |
+[e2a2-b2] [e2-a2] [e2a2-] [e3/2-a3/2] e/ |
+^c2- [c2e2-^g2] [c-eg-] [c-g-] [c2e2-g2-] |
+[^c4-e4-^g4-] [c2-e2-g2-] [c3/2-e3/2-g3/2] [c/e/] |
+[^c2a2-] [e2-a2] [e2a2-] [e2-a2-] |
+% Bar 10 (0:14)
+[^c2e2a2-] [e2-a2] [e2a2-] [e2a2] |
+^c2- [c2e2^g2] [c2-g2-] [c2e2-g2-] |
+[^c4-e4-^g4-] [c2-e2-g2-] [c3/2-e3/2g3/2-] [c/g/] |
+[^c2a2-] [e2-a2] [e2a2-] [e2-a2-] |
+[e2a2-b2] [e2-a2] [e2a2-] [e2a2] |
+^c2- [c2-e2-^g2] [c-eg-] [c-g-] [c2e2-g2-] |
+[^c8e8^g8] |
+[^c/a/-] a3/2- [e2-a2] [e2a2-] [e2-a2-] |
+[^c2e2a2-] [e2-a2] [e2a2-] [e2a2] |
+^c2- [c2e2^g2] [c2-g2-] [c2e2-g2-] |
+% Bar 20 (0:30)
+[^c4-e4-^g4-] [c2-e2-g2-] [c3/2-e3/2g3/2] c/ |
+[^c2a2-] [e2-a2] [e2a2-] [e2-a2-] |
+[e2a2-b2] [e2-a2] [e2a2-] [e3/2-a3/2] e/ |
+^c2- [c2e2-] [c-e^g-] [c-g] [c2e2-] |
+[^c4-e4-] [c2-e2-^g2-] [c/-e/^f/-g/-] [c/-f/-g/] [cfg] |
+[^f-a-] [^c-fa-] [cf-a] [f-a-] [f^g-a] [fg] [c2-e2-] |
+[^c4-e4-] [c2-e2-] [c-e-^f-] [c/-e/f/-^g/-] [c/-f/g/] |
+[^c^f-a-] [c-fa] [cf-] f [cfa] f- [c/-e/-f/-^g/] [c/-e/-f/] [c-e-] |
+[^c6-e6-] [c-e-^f] [ce-^g] |
+[e^f-a-] [^c-fa-] [cf-a] [f-a] [f^g-a] [fgb] [c2-e2-] |
+% Bar 30 (0:46)
+[^c4e4-] [c2-e2-^g2-] [c/-e/g/-] [c/g/-] [c/-g/-] [c/-g/-b/] |
+[^c/e/-^g/] e/- [eb-] [e2-b2] [e2g2b2-] [c/-e/-a/-b/] [c3/2-e3/2a3/2-] |
+[^cab-] b [d2-^f2b2-] [de-b-] [eb] [d^g-b] [cga] |
+[^c^f-a-] [c-fa-] [cf-a] [c-f] [c-f] [ca] [d-^g-] [dg-a] |
+[d^g-] [dga] [d-a] [da-] [d-a] [da] [d/-^f/g/-a/-] [d/g/a/] [da] |
+[e-b] [eb] e- [eb] [e-b] [eab] [^c-e-^g] [ce-g-] |
+[^ce-^g] [e-g-] [ce-g] [e-g] [c/-e/] c/ [cg] [cf-^f-] [=f^fg] |
+[^f-a-] [^cfa-] [f-a-] [cfa-] [fa] [ca] [d-^g-a] [dg-a-] |
+[d-^g-a] [dga] [d-a] [da-] [da] [da] [d^f] a |
+[e-b] [eb-] [e-b] [eb] [eb] [ab] [^c-^g] [cg-] |
+% Bar 40 (1:02)
+[^c-^g] [cg] [c-g] [cg] [c-g] [cg-b] [c-ga] [cg] |
+[^f-a-] [^cfa-] [f-a-] [cfa-] [fa] [ca] [d-^g-a] [dg-a-] |
+[d-^g-a] [dga] [d-a] [da-] [da] [da] [d^f] a |
+[e-b] [eb-] [e-b] [eb] [eb] [ab] [^c-^g] [cg-] |
+[^c-^g] [cg] [c-g] [cg] c [cg] [cf-^f-] [=f^fg] |
+[^f-a-] [^cfa-] [f-a-] [cfa-] [f/-a/] f/ [ca] [d-^g-a] [dg-a-] |
+[d-^g-a] [dga] [d-a] [da-] [da] [da] [de] a |
+[e-ab-] [e7-^g7b7-] |
+[e4-b4] [e-a] [e^g-] [eg] [eb] |
+[e8-b8-] |
+% Bar 50 (1:18)
+[e4-b4-] [e2-b2-] [e3/2-b3/2] e/ |
+[^c2e2a2-] [e2-a2] [e2a2-] [e2-a2-] |
+[^c2e2a2-] [e2-a2] [e2a2-] [e3/2-a3/2] e/ |
+^c2- [c2e2^g2] [c2-g2-] [c2e2-g2-] |
+[^c4-e4-^g4-] [c2-e2-g2-] [c3/2-e3/2g3/2] c/ |
+[^c2a2-] [e2-a2] [e2a2-] [e2-a2-] |
+[e2a2-b2] [e2-a2] [e2a2-] [e3/2-a3/2] e/ |
+^c2- [c2e2-^g2] [c-eg-] [c-g-] [c2e2-g2-] |
+[^c4-e4-^g4-] [c2-e2-g2-] [c3/2-e3/2g3/2] c/ |
+[^c2a2-] [e2-a2] [e2a2-] [e2-a2-] |
+% Bar 60 (1:35)
+[^c2e2a2-] [e2-a2] [e2a2-] [e2-a2] |
+[^c/-e/] c3/2- [c2e2^g2] [c2-g2-] [c2e2-g2-] |
+[^c8e8^g8] |
+[^c2a2-] [e2-a2] [e2a2-] [e2-a2-] |
+[e2a2-b2] [e2-a2] [e2a2-] [e3/2-a3/2] e/ |
+^c2- [c2-e2-^g2] [c-eg-] [c-g-] [c2e2-g2-] |
+[^c8e8^g8] |
+[^c/a/-] a3/2- [e2-a2] [e2a2-] [e2-a2-] |
+[^c2e2a2-] [e2-a2] [e2a2-] [e2a2] |
+^c2- [c2e2^g2] [c2-g2-] [c2e2-g2-] |
+% Bar 70 (1:51)
+[^c4-e4-^g4-] [c2-e2-g2-] [c3/2-e3/2g3/2-] [c/g/] |
+[^c2a2-] [e2-a2] [e2a2-] [e2-a2-] |
+[e2a2-b2] [e2-a2] [e2a2-] [e2a2] |
+^c2- [c2e2-] [c-e^g-] [c-g] [c2e2-] |
+[^c4-e4-] [c2-e2-^g2-] [c/-e/^f/-g/-] [c/-f/-g/] [cfg] |
+[^f-a-] [^c-fa-] [cf-a] [f-a-] [f^g-a] [fg] [c2-e2-] |
+[^c4-e4-] [c2-e2-] [c-e-^f-] [c/-e/f/-^g/-] [c/-f/g/] |
+[^c^f-a-] [c-fa] [cf-] f [cf^g-a] [f-g] [c-e-fg-] [c-e-g-] |
+[^c4-e4-^g4] [c2-e2-] [c-e-^f] [ce-g] |
+[e^f-a-] [^c-fa-] [cf-a] [f-a] [f^g-a] [fgb] [c2-e2-] |
+% Bar 80 (2:07)
+[^c4e4-] [c2-e2-^g2-] [c/-e/g/-] [c/g/-] [c/-g/-] [c/-g/-b/] |
+[^c/e/-^g/] e/- [eb-] [e2-b2] [e2g2b2-] [c/-e/-a/-b/] [c3/2-e3/2a3/2-] |
+[^cab-] b [d2-^f2b2-] [de-b-] [eb] [d^g-b] [cga] |
+[^c^f-a-] [c-fa-] [cf-a] [c-f] [c-f] [ca] [d-^g-] [dg-a] |
+[d^g-] [dga] [d-a] [da-] [d-a] [da] [d/-^f/g/-a/-] [d/g/a/] [da] |
+[e-b] [eb] e- [eb] [e-b] [eab] [^c-e-^g] [ce-g-] |
+[^ce-^g] [e-g-] [ce-g] [e-g] [c/-e/] c/ [cg] [cf-^f-] [=f^fg] |
+[^f-a-] [^cfa-] [f-a-] [cfa-] [fa] [ca] [d-^g-a] [dg-a-] |
+[d-^g-a] [dga] [d-a] [da-] [da] [da] [d^f] a |
+[e-b] [eb-] [e-b] [eb] [eb] [ab] [^c-^g] [cg-] |
+% Bar 90 (2:23)
+[^c^g] g [cg] g c- [cgb] [ca] g |
+[^f-a-] [^cfa-] [f-a-] [cfa-] [fa] [ca] [d-^g-a] [dg-a-] |
+[d-^g-a] [dga] [d-a] [da-] [da] [da] [d^f] a |
+[e-b] [eb-] [e-b] [eb] [eb] [ab] [^c-^g] [cg-] |
+[^c-^g] [cg] [c-g] [cg] c [cg] [cf-^f-] [=f^fg] |
+[^f-a-] [^cfa-] [f-a-] [cfa-] [f/-a/] f/ [ca] [d-^g-a] [dg-a-] |
+[d-^g-a] [dga] [d-a] [da-] [da] [da] [de] a |
+[e-ab-] [e7-^g7b7-] |
+[e4-b4] [e-a] [e^g-] [eg] [eb] |
+[e8-b8-] |
+% Bar 100 (2:39)
+[e4-b4-] [e2-b2-] [e-ab-] [e/-^g/-b/] [e/g/] |
+[d-^f-] [dfa-] [df-a] [d-f^g-] [d-ga] [da-] [d-a] [df-a-] |
+[d-^f-a] [df-a] [df-a-] [f-^g-a] [f-ga] [dfa-] [d/a/-] a/ [efa] |
+^f- [^c-f^g] [cfa] f- [cf] [cf-g] [fa] [c-f] |
+[^c^f-] [c-f-] [cfa] [cf] [c-fb] [cfa] [f-^g] [c-fa] |
+[^ce-] [eb-] [eb] [e-^gb] [egb-] [e^f-a-b] [efa] [eg-b-] |
+[e-^g-b] [eg-b-] [egb] e [e/-g/b/-] [e/b/] [e^f-b-] [e-fb] [eb] |
+[d-a] [dea-] [d/^f/-a/-] [f/a/] [da] [d2a2] [da] [d/e/-a/-] [e/-a/-] |
+[d-ea] [da-] [da] d- [^cde-a-] [ce-a-] [c2e2a2] |
+[db-] [d-b-] [d^fb] [^c-a] [c-b-] [cd-b] [de-f-] [e-fa] |
+% Bar 110 (2:55)
+[eb-] [d-^fb-] [d-b] [d-a] [db] [d/-f/] d/- [d-f-b] [^cdfa] |
+[e-a-b] [e-a-b-] [^c-eab] [ce-b-] [e-a-b] [eab-] [c-a-b] [cea] |
+[e-a-] [e-a-b-] [^c-eab] [ce] [e-^g-a-] [e-g-a-b-] [c-eg-a-b-] [cegab] |
+e- [ea-] [da] [d/-e/-^g/] [d/e/-] [e-a-] [dea] [d-^f-] [df-a-] |
+[d-^f-a] [dfa-] [da] d [de-a-] [de-a-] [d-e-a] [dea] |
+[^c-b-] [c-e-b] [ce-a] [eb-] [c-b] [cb] [d-b] [d/-e/] d/ |
+e- [eb] e e- [e^fb-] [e^gb] [e-a] [eb] |
+[^c^f-] [c-f] [cfa-] [f-a-] [c-fa-] [cfa] [d-f-] [df-a-] |
+[d^f-a] [d-f-] [df-a-] [df-a] [d-fa] [da-] [d^ga] [da] |
+[e-^g-b] [eg-b-] [eg-b-] [e-gb] [egb-] [e^fb] [^c-e-] [ce-g-] |
+% Bar 120 (3:11)
+[^ce-^g] [c-e-] [ceg-] [cg] [c-e] [cdg-b] [c-ga] [cgb] |
+[^c^f-a-] [cef^gab] [c-fa-] [cefgab] [c-fa] [cefgb] [d-f-a] [df-a-] |
+[d^f-a-] [d-f-a] [df-a-] [df-a-] [d-f-a] [dfa-] [dfa] [da] |
+[e-b] [eb-] [eb-] [e-b] [^ceb-] [deb] [c-e-] [ce^g-] |
+[^c^g] c- [cg-] [cg] c- [cg-] [c-g] [cg] |
+[^c^f-a-] [c-fa-] [cf-a] [c-f] [c-f-] [cf-a] [d-f-^g-] [df-g-a] |
+[d^f^g-] [dga] [d2a2] d- [da] [d/-f/g/-a/] [d/g/] [da] |
+[e-b] [eb] e- [eb] [e-b] [eab] [^c-e-^g] [ce-g-] |
+[^ce-^g] [e-g-] [ce-g] [e-g] [c/-e/] c/ [cg] [cf-^f-] [=f^fg] |
+[^f-a-] [^cfa-] [f-a-] [cfa-] [fa] [ca] [d-^g-a] [dg-a-] |
+% Bar 130 (3:27)
+[d-^g-a] [dga] [d-a] [da-] [da] [da] [d^f] a |
+[e-b] [eb-] [e-b] [eb] [eb] [ab] [^c-^g] [cg-] |
+[^c-^g] [cg-] [c-g] [cg] [c/-g/] c/- [cgb] [c-a] [cg] |
+[^f-a-] [^cfa-] [f-a-] [cfa-] [fa] [ca] [d-^g-a] [dg-a-] |
+[d-^g-a] [dga] [d-a] [da-] [da] [da] [d^f] a |
+[e-b] [eb-] [e-b] [eb] [eb] [ab] [^c-^g] [cg-] |
+[^c-^g] [cg] [c-g] [cg] c [cg] [cf-^f-] [=f^fg] |
+[^f-a-] [^cfa-] [f-a-] [cfa-] [f/-a/] f/ [ca] [d-^g-a] [dg-a-] |
+[d-^g-a] [dga] [d-a] [da-] [da] [da] [de] a |
+[e-ab-] [e7-^g7b7-] |
+% Bar 140 (3:43)
+[e4-b4] [e-a] [e^g-] [eg] [eb] |
+[e8-b8-] |
+[e4-b4-] [e2-b2-] [e3/2-b3/2] e/ |
+[^c2e2a2-] [e2-a2] [e2a2-] [e2-a2-] |
+[^c2e2a2-] [e2-a2] [e2a2-] [e2a2] |
+^c2- [c2e2^g2] [c2-g2-] [c2e2-g2-] |
+[^c8e8^g8] |
+[^c2a2-] [e2-a2] [e2a2-] [e2-a2-] |
+[e2a2-b2] [e2-a2] [e2a2-] [e3/2-a3/2] e/ |
+^c2- [c2e2-^g2] [c-eg-] [c-g-] [c2e2-g2-] |
+% Bar 150 (4:00)
+[^c4-e4-^g4-] [c2-e2-g2-] [c3/2e3/2-g3/2] e/ |
+[^c2e2a2-] [e2-a2] [e2a2-] [e2-a2-] |
+[^c2e2a2-] [e2-a2] [e2a2-] [e-a] e |
+^c2- [c2e2^g2] [c2-g2-] [c2e2-g2-] |
+[^c8e8^g8] |
+[^c2-a2-] [c2e2-a2] [e2a2-] [e2-a2-] |
+[^c2-e2a2-] [c2e2-a2] [e2a2-] [e3/2-a3/2] e/ |
+^c/-
+	%%Q: 143
+	c149/286-
+	%%Q: 141
+	c149/282-
+	%%Q: 139
+	c149/278-
+	%%Q: 137
+	[c149/274-e149/274-^g149/274-]
+	%%Q: 135
+	[c149/270-e149/270-g149/270-]
+	%%Q: 134
+	[c149/268-e149/268-g149/268-]
+	%%Q: 131
+	[c149/262-e149/262g149/262]
+	%%Q: 130
+	[c149/260-g149/260-]
+	%%Q: 128
+	[c149/256-g149/256-]
+	%%Q: 126
+	[c149/252-g149/252-]
+	%%Q: 125
+	[c149/500-g149/500-]
+	%%Q: 124
+	[c149/496-g149/496-]
+	%%Q: 123
+	[c149/492-e149/492-g149/492-] [c149/492-e149/492-g149/492-]
+	%%Q: 121
+	[c149/484-e149/484-g149/484-] [c149/484-e149/484-g149/484-]
+	%%Q: 120
+	[c149/480-e149/480-g149/480-]
+	%%Q: 119
+	[c149/476-e149/476-g149/476-]
+	%%Q: 117
+	[c149/468-e149/468-g149/468-] [c149/468e149/468g149/468-] |
+%%Q: 116
+[^c149/58-^g149/58-] [c149/58-e149/58-g149/58-] [c149/116-e149/116g149/116-b149/116-] [c149/116-g149/116-b149/116-] [c149/116-e149/116-g149/116-b149/116]
+	%%Q: 118
+	[c149/236-e149/236-g149/236-] [c149/472e149/472-g149/472-]
+	%%Q: 117
+	[e149/468g149/468] |
+[A149/468-e149/468-a149/468-] [A149/468-e149/468-a149/468-] [A149/468-e149/468-a149/468-]
+	%%Q: 116
+	[A149/232-e149/232-a149/232-] [A149/464-e149/464-a149/464-]
+	%%Q: 115
+	[A149/460-e149/460-a149/460-] [A149/230-e149/230-a149/230-] [A149/460-e149/460-a149/460-]
+	%%Q: 114
+	[A149/114-e149/114-a149/114-]
+	%%Q: 115
+	[A447/230-e447/230-a447/230-] [A447/230-e447/230-a447/230-] [A447/230-e447/230-a447/230-] |
+% Bar 160 (4:17)
+[A149/460-e149/460-a149/460-]
+	%%Q: 114
+	[A745/456-e745/456-a745/456-] [A1043/456-e1043/456-a1043/456-]
+	%%Q: 113
+	[A447/226-e447/226-a447/226-] [A1043/452-e1043/452-a1043/452-] [A447/226e447/226a447/226] |
+%%Q: 112
+z447/224 z447/224
+	%%Q: 111
+	z149/111 z596/111 |
+z1192/111 |
+z149/37 z149/111 z596/111 |]
+

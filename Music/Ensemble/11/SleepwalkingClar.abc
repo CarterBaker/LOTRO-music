@@ -1,0 +1,95 @@
+%abc-2.1
+%%song-title       Sleepwalking
+%%song-composer    Lindsey Stirling
+%%song-duration    2:55
+%%song-transcriber Secada Buttons
+%%abc-creator Maestro v3.1.8
+%%export-timestamp 2024-03-09 17:08:12
+%%swing-rhythm false
+%%mix-timings true
+%%abc-version 2.1
+
+X: 5
+T: Sleepwalking (2:55) - Basic Clarinet
+%%part-name Basic Clarinet
+%%made-for Basic Clarinet
+C: Lindsey Stirling
+Z: Secada Buttons
+M: 4/4
+Q: 89
+K: C maj
+L: 1/8
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:24)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:51)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:18)
+z7 ^G |
+A A A4 E2 |
+^F8 |
+^F2 ^G2 A2 B2 |
+^F6 ^G2 |
+A2 B ^c/ B3/2 E3 |
+A z A ^G ^F z2 G |
+A4 E4 |
+z8 |
+z8 |
+% Bar 40 (1:45)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (2:12)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (2:39)
+z8 |
+z8 |
++fff+ [^F,4^F4A4^c4^f4] [D4A4d4] |
++ff+ [E,6A,6E6] +fff+ [E2B2e2] |
+[^F,4^F4A4^c4^f4] [D4A4d4] |
++ff+ [E,6A,6E6] +fff+ [E2B2e2] |
+z8 |]
+

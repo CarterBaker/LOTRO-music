@@ -1,0 +1,127 @@
+X: 11
+T: Send Me On My Way (3:13) - Basic Lute
+%%part-name Basic Lute
+%%made-for Basic Lute
+C: Rusted Root
+Z: Raymiond of Gladden
+M: 4/4
+Q: 120
+K: C maj
+L: 1/8
+
++mf+ z8 |
+z8 |
+z8 |
+z7 g/ b/ |
++mp+ c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// z3 +p+ g/ b/ |
+c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// z3 c'/ g/ |
+f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// z3 c' |
+f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f/3 f/3 f/3 z g/ b/ |
+c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// z3 g/ b/ |
+% Bar 10 (0:18)
+c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// z4 |
+c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// z g a g |
+c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// z3 c'/ g/ |
+f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// z3 c' |
+f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f/3 f/3 f/3 z2 |
+c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// z g a g |
+c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// z4 |
+c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// z3 g/ b/ |
+c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// z4 |
+c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// z g a g |
+% Bar 20 (0:38)
+c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// z3 c'/ g/ |
+f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// z3 c' |
+f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f/3 f/3 f/3 z2 |
+c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// z g a g |
+c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// z4 |
+a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// |
+g3 f2 g a2 |
+a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// |
+g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// |
+a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// |
+% Bar 30 (0:58)
+g3 f2 g a2 |
+a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// |
+g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// |
+z8 |
+%%Q: 60
+z7/2
+	%%Q: 120
+	z9/4 c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// |
+z3 g/ b/ c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// |
+z3 c'/ g/ f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// |
+z3 c' f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// |
+f// f// f// f/3 f/3 f/3 f// z g/ b/ c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// |
+z3 g/ b/ c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// |
+% Bar 40 (1:18)
+z3 c'/ g/ f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// |
+z3 c' f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// |
+f// f// f// f/3 f/3 f/3 f// z +mf+ G/ B/ c3/2 g/ z2 |
+z3 c c3/2 g/ z2 |
+a a g a f3/2 c'/ z2 |
+z3 f f3/2 c'/ z2 |
+a a g e c3/2 g/ z2 |
+z3 c c3/2 g/ z2 |
+a a g a f3/2 c'/ z2 |
+z3 f f3/2 c'/ z2 |
+% Bar 50 (1:38)
+a a e g c3/2 g/ z2 |
+z3 c c3/2 g/ z2 |
+a a g a f3/2 c'/ z2 |
+z3 f f3/2 c'/ z2 |
+a a g e c3/2 g/ z2 |
+z3 c c3/2 g/ z2 |
+a a g a f3/2 c'/ z2 |
+z3 f f3/2 c'/ z2 |
+a a e g c3/2 g/ z2 |
+z3 c c3/2 g/ z2 |
+% Bar 60 (1:58)
+a a g a f3/2 c'/ z2 |
+z3 f f3/2 c'/ z2 |
+a a g e c3/2 g/ z2 |
+z3 c c3/2 g/ z2 |
+a a g a f3/2 c'/ z2 |
+z3 f f3/2 c'/ z2 |
+a a e g c3/2 g/ z2 |
+z3 c c3/2 g/ z2 |
+a a g a f3/2 c'/ z2 |
+z3 f f3/2 c'/ z2 |
+% Bar 70 (2:18)
+a a g e c3/2 g/ z2 |
+z3 c c3/2 g/ z2 |
+a a g a f3/2 c'/ z2 |
+z3 f f3/2 c'/ z2 |
+a a e g +p+ A// A// A// A// A// A// A// A// A// A// A// A// A// A// A// A// |
+A// A// A// A// A// A// A// A// A// A// A// A// A// A// A// A// g3 f- |
+f g a2 a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// |
+a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// |
+f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// |
+a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// g3 f- |
+% Bar 80 (2:38)
+f g a2 +mp+ a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// |
+a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// |
+g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// z4 |
+z4 c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// |
+z3 g/ b/ c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// c'// |
+z3 c'/ g/ f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// |
+z3 c' f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// |
+f// f// f// f/3 f/3 f/3 f// z g/ b/ a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// |
+a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// g3 f- |
+f g a2 a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// |
+% Bar 90 (2:58)
+a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// g// |
+f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// f// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// |
+a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// a// g3 f- |
+f g a2
+	%%Q: 113
+	a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 |
+a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113 a30/113
+	%%Q: 105
+	g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 |
+g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7 g2/7
+	%%Q: 97
+	z480/97 |
+z480/97
+	%%Q: 90
+	[c8/3c'8/3] z8/3 |]

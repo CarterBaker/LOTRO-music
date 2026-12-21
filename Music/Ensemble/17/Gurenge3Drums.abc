@@ -1,0 +1,64 @@
+X: 8
+T: Gurenge (multi-9) (1:28) - Basic Drum
+%%part-name Basic Drum
+C: LiSA
+Z: Raymiond of Gladden
+M: 4/4
+Q: 135
+K: C maj
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z3 [E,/A/^A/] z A/ [E/=A/] z/ ^A/ z/ =A/ E/ |
+^A/ z/ [E/=A/] z3/2 [E,/A/^A/] z A/ [E/=A/] z/ ^A/ z/ =A/ E/ |
+^A/ z/ [E/=A/] z3/2 [E,/A/^A/] z A/ [E/=A/] z/ ^A/ z/ =A/ E/ |
+% Bar 10 (0:15)
+^A/ z/ [E/=A/] z3/2 [E/^F/A/] z/ ^A/ [E/F/] [=A/^A/] z/ E/ E/ [E/=A/] E/ |
+E/ E/ [E,/A/^A/] z3/2 [E,/=A/^A/] z/ A/ z/ [E/F/] z/ A/ z [E/F/] |
+^A/ z/ [E/F/] z3/2 A/ z/ A/ z/ [E/F/] z/ A/ [E/F/] A/ [E/F/] |
+^A/ z/ [E/F/] z3/2 A/ z/ A/ z/ [E/F/] z/ A/ [E/F/] A/ [E/F/] |
+^A/ z/ [E/F/] z3/2 A/ z/ A/ z/ [E/F/] z/ A/ z/ E/ E/ |
+^A/ z/ [E/F/] z/ A/ E/ E/ z/ A/ z/ [E/F/] z/ A/ z [E/F/] |
+^A/ z/ [E/F/] z3/2 A/ z/ A/ z/ [E/F/] z/ A/ [E/F/] A/ [E/F/] |
+^A/ z/ [E/F/] z3/2 A/ z/ A/ z/ [E/F/] z/ A/ [E/F/] A/ [E/F/] |
+^A/ z/ [E/F/] z3/2 A/ z/ A/ z/ [E/F/] z/ A/ [E/F/] A/ [E/F/] |
+^A/ z/ [E/F/] z/ E/ E/ A/ z/ A/ z/ [E/F/] z/ A/ [E/F/] A/ [E/F/] |
+% Bar 20 (0:33)
+^A/ z/ [E/F/] z3/2 A/ z/ A/ z/ [E/F/] z/ A/ [E/F/] A/ [E/F/] |
+^A/ z/ [E/F/] z3/2 A/ z/ A/ z/ [E/F/] z/ A/ [E/F/] A/ [E/F/] |
+^A/ z/ [E/F/] z3/2 A/ z/ A/ z/ [E/F/] z/ A/ [E/F/] A/ [E/F/] |
+^A/ z/ [E/F/] z E/ [E/A/] z/ A/ z/ [E/F/] z/ A/ [E/F/] A/ [E/F/] |
+^A/ z/ [E/F/] z3/2 A/ z/ A/ z/ [E/F/] z/ A/ [E/F/] A/ [E/F/] |
+^A/ z/ [E/F/] z3/2 A/ z/ A/ z/ [E/F/] z/ A/ [E/F/] A/ [E/F/] |
+^A/ z/ [E/F/] z/ [E/^F/] z/ [E/F/] B,/ a/ [E/F/] B,/ a/ [E/F/] a/ [E/F/] z/ |
+^A/ A/ [E,/E/^F/=A/] z/ E/ E/ ^A/ z5/2 A/ z/ ^D/ z/ |
+z3 ^A/ z5/2 A/ z/ ^D/ z/ |
+z3 ^A/ z5/2 A/ z/ ^D/ z/ |
+% Bar 30 (0:51)
+z3 ^A/ z5/2 A/ z/ ^D/ z/ |
+z3 [E/^F/] z3/2 [E/F/] z3/2 [E/F/] z/ |
+z [E/^F/] z3/2 [E/F/] z3/2 [E/F/] z3/2 [E/F/] z/ |
+z [E/^F/] z3/2 [E/F/] z/ [E/F/] z/ [E/F/] z/ [E/F/] z/ [E/F/] z/ |
+[E/^F/] z/ [E/F/] z/ [E/F/] z11/2 |
+z3 [E,/A/^A/] z/ A/ z/ [E,/E/=A/] z/ ^A/ E/ [=A/^A/] E/ |
+^A/ z/ [E,/E/=A/] z/ ^F/ z/ [E,/A/^A/] z/ A/ z/ [E,/E/=A/] z/ ^A/ E/ [=A/^A/] E/ |
+^A/ z/ [E,/E/=A/] z/ E/ z/ [E,/A/^A/] z/ A/ z/ [E,/E/=A/] z/ ^A/ E/ [=A/^A/] E/ |
+^A/ z/ [E,/E/=A/] z/ ^F/ z/ [E,/A/^A/] z/ A/ z/ [E,/E/=A/] z/ ^A/ E/ [=A/^A/] E/ |
+^A/ z/ [E,/E/=A/] z/ ^F/ F/ [E,/A/^A/] z/ A/ z/ [E,/E/=A/] z/ ^A/ E/ [=A/^A/] E/ |
+% Bar 40 (1:09)
+^A/ z/ [E,/E/=A/] z/ ^F/ z/ [E,/A/^A/] z/ A/ z/ [E,/E/=A/] z/ ^A/ E/ [=A/^A/] E/ |
+^A/ z/ [E,/E/=A/] z/ ^F/ z/ [E,/A/^A/] z/ ^d/ B,/ [=A/a/] ^C/ E/ ^A/ E/ A/ |
+E/ z/ [E,/A/^A/] z/ [E,/=A/^A/] z/ G,/ ^d/ B,/ a/ [E/^F/] z/ [E/F/] z/ A,/ G,/ |
+^d/ B,/ [E,/A/^A/] z3/2 [E,/=A/^A/] z/ A/ z/ [E,/E/=A/] z/ ^A/ E/ [=A/^A/] E/ |
+^A/ z/ [E,/E/=A/] z/ ^F/ z/ [E,/A/^A/] z/ A/ z/ [E,/E/=A/] z/ ^A/ E/ [=A/^A/] E/ |
+^A/ z/ [E,/E/=A/] z/ ^F/ z/ [E,/A/^A/] z/ A/ z/ [E,/E/=A/] z/ ^A/ E/ [=A/^A/] E/ |
+^A/ z/ [^C,/E/=A/] z/ ^F/ z/ [E,/A/^A/] z/ A/ z/ [E,/E/=A/] z/ ^A/ E/ [=A/^A/] E/ |
+^A/ z/ [E,/E/=A/] z/ ^F/ F/ [E,/A/^A/] z/ A/ z/ [E,/E/=A/] z/ B,/ E/ a/ E/ |
+^C/ z/ E/ z/ ^A/ A/ [E,/E/=A/] z9/2 |
+z3 [E,/E/A/] z/ B,/ a/ ^C/ z/ [E,/E/A/] z/ ^d/ B,/ |
+% Bar 50 (1:27)
+a/ ^C/ [E,/E/A/] z/ [E,/E/A/] z11/2 |]

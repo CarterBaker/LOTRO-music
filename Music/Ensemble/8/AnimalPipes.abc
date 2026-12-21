@@ -1,0 +1,143 @@
+X: 7
+T: Animal (3:57) - Basic Bagpipe
+%%part-name Basic Bagpipe
+%%made-for Basic Bagpipe
+Z: k&r
+M: 4/4
+Q: 122
+K: C maj
+L: 1/8
+
++p+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:17)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z c F [F5-c5-] |
+[F8c8] |
+z c F [F5-c5-] |
+% Bar 20 (0:37)
+[F8c8] |
+z c F [F5-c5-] |
+[F8c8] |
+z c F [F5-c5-] |
+[F8c8] |
+[B,^FB-] +pp+ [F-B-] [B,F-B-] [EF-B-] [B,FB-] [F3B3] |
+^C ^F C E C F2 z |
+^C ^G C ^F C G3- |
+^G z [^CE] [C3^F3] [C2G2] |
++p+ [B,^FB-] +pp+ [F-B-] [B,F-B-] [EF-B-] [B,FB-] [F3B3] |
+% Bar 30 (0:57)
+^C ^F C E C F2 z |
+^C ^G C ^F C G3- |
+^G z [^CE] [C3^F3] [C2G2] |
+z ^c ^F c- [^G4-c4] |
+^G ^c ^F- [F5c5] |
+^F ^c F c- [F4-c4] |
+^F F ^c- [F5-c5] |
+^F ^c F c- [^G4-c4] |
+^G ^c ^F- [F5c5] |
+^F ^c F c- [F4-c4] |
+% Bar 40 (1:16)
+^F z7 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z +p+ c F [F5-c5-] |
+% Bar 50 (1:36)
+[F8c8] |
+z c F [F5-c5-] |
+[F8c8] |
+z c F [F5-c5-] |
+[F8c8] |
+z c F [F5-c5-] |
+[F8c8] |
+[B,^FB-] +pp+ [F-B-] [B,F-B-] [EF-B-] [B,FB-] [F3B3] |
+^C ^F C E C F2 z |
+^C ^G C ^F C G3- |
+% Bar 60 (1:56)
+^G z [^CE] [C3^F3] [C2G2] |
++p+ [B,^FB-] +pp+ [F-B-] [B,F-B-] [EF-B-] [B,FB-] [F3B3] |
+^C ^F C E C F2 z |
+^C ^G C ^F C G3- |
+^G z [^CE] [C3^F3] [C2G2] |
+z ^c ^F c- [^G4-c4] |
+^G ^c ^F- [F5c5] |
+^F ^c F c- [F4-c4] |
+^F F ^c- [F5-c5] |
+^F ^c F c- [^G4-c4] |
+% Bar 70 (2:15)
+^G ^c ^F- [F5c5] |
+^F ^c F c- [F4-c4] |
+^F z3 ^A,2 ^F,2 |
+G,6 z A,- |
+A,2 z2 [C2G2] [^F,2^C2] |
+[E,7-E7-] [E,G,E] |
+G,2 z2 G,2 [D2d2] |
+[E,2B,2] z5 [E,B,] |
+[E,2B,2] z2 G,2 [D2d2] |
+z2 E F ^F- F/ G/- G ^G |
+% Bar 80 (2:35)
+A B- B/ c/- c c ^c- c/ d/- d |
+^A, A, A, A, A, A, A, A, |
+C C C C D D D D |
+^A, A, A, A, A, A, A, A, |
+C C C C D D C C |
+^A, A, A, A, A, A, A, A, |
+C C C C D D D D |
+^A, A, A, A, A, A, A, A, |
+C C C C D D C C |
++p+ [^F-B-] +pp+ [F-B^f] [F-B-] [F-Be] [F-B-] [F2-B2-f2] [FB] |
+% Bar 90 (2:55)
+^C ^F C E C F2 z |
+^C ^G C ^F C G3- |
+^G z [^CE] [C3^F3] [C2G2] |
++p+ [B,^FB-] +pp+ [F-B-] [B,F-B-] [EF-B-] [B,FB-] [F3B3] |
+^C ^F C E C F2 z |
+^C ^G C ^F C G3- |
+^G z [^CE] [C3^F3] [C2G2] |
+z ^c ^F c- [^G4-c4] |
+^G ^c ^F- [F5c5] |
+^F ^c F c- [F4-c4] |
+% Bar 100 (3:14)
+^F F ^c- [F5-c5] |
+^F ^c F c- [^G4-c4] |
+^G ^c ^F- [F5c5] |
+^F ^c F c- [F4c4] |
+^F ^c F [c5^f5] |
+z ^c ^F c- [^G4-c4] |
+^G ^c ^F- [F5c5] |
+^F ^c F c- [F4-c4] |
+^F F ^c- [F5-c5] |
+^F ^c F c- [^G4-c4] |
+% Bar 110 (3:34)
+^G ^c ^F- [F5c5] |
+^F ^c F c [Fc] [Fc] [Fc] [Fc] |
+[^F^c^f] [Fcf] [Fcf] [Fcf] [Fcf] [Fcf] F c |
+^F [^c^f] F [c5-f5-] |
+[^F^c^f] c F [c5-f5-] |
+[^F^c^f] [cf] F [cf] F [cf] [cf] [cf] |
+[Aea] [^F^c] [Fc] [F3e3a3] z2 |
+z8 |
+^F ^c F [F5-c5-] |
+[^F^c] c F [F5-c5-] |
+% Bar 120 (3:54)
+[^F^c] c F c [Fc] [Fc] [Fc] [Fc] |
+z8 |]

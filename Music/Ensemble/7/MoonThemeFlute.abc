@@ -1,0 +1,193 @@
+X: 4
+T: moon theme (5:32) - Basic Flute
+%%part-name Basic Flute
+%%made-for Basic Flute
+Z: K&R
+M: 4/4
+Q: 120
+K: C maj
+L: 1/8
+
++fff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[E,3B,3] +mp+ B,3- [B,2-E2-] |
+[B,2E2-] +fff+ [E,2E2-] [^F,2E2-] [A,2E2] |
+[D,3A,3] +mp+ A,- +fff+ [^G,A,-] [G,-A,] +mp+ [G,2-D2-] |
+[^G,4D4-] +fff+ [^F,2D2-] [E,2D2] |
+[^C,3B,3-] +mp+ [^G,3B,3] +fff+ [E,2-^C2-] |
+% Bar 20 (0:38)
+[E,4^C4-] [C4E4-] |
++mp+ [C,3E3-] [G,3E3-] [C2-E2-] |
+[C4-E4] +fff+ [C2-^F2] [C-E] [CB-] |
++mp+ [EB-] [E2B2-] [EB-] [EB-] [EB-] [EB-] [E-B-] |
+[EB-] [EB-] [EB-] [EB-] [EB-] [EB-] [EB-] [EB] |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:58)
+z8 |
+z8 |
+z ^f e ^d z f e d |
++f+ B8 |
+A8 |
+^G8 |
+G8 |
+E8 |
+^F4 ^D4 |
+E3 ^F3 ^G2- |
+% Bar 40 (1:18)
+^G6 z2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z5 B,/ z/ D,/ z/ +fff+ E,/ z/ |
+z6 E,/ z/ z |
+^D,/ z/ z4 D,/ z/ D,/ z/ E,/ z/ |
+z8 |
+% Bar 50 (1:38)
+z4 [C,/-G,/] C,/- C, [D,/-A,/] D,/- D, |
+[E,/-B,/] E,/- E, z6 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z +mp+ ^f e ^d z f e d |
++f+ B8 |
+% Bar 60 (1:58)
+A8 |
+^G8 |
+G8 |
+E8 |
+^F4 ^D4 |
+E3 ^F3 ^G2- |
+^G6 z2 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:18)
+z8 |
+z8 |
+z5 B,/ z/ D,/ z/ +fff+ E,/ z/ |
+z6 E,/ z/ z |
+^D,/ z/ z4 D,/ z/ D,/ z/ E,/ z/ |
+z8 |
+z4 [C,/-G,/] C,/- C, [D,/-A,/] D,/- D, |
+[E,/-B,/] E,/- E, z6 |
+z8 |
+z8 |
+% Bar 80 (2:38)
+z8 |
+z8 |
+z8 |
+z8 |
+z +mp+ ^f e ^d z f e d |
++f+ B8 |
+A8 |
+^G8 |
+G8 |
+E8 |
+% Bar 90 (2:58)
+^F4 ^D4 |
+E3 ^F3 ^G2- |
+^G6 z2 |
+E, E, z2 ^F, F, z D,- |
+D,3 B,2 D, A,3/4 ^A,// =A,// G,3/4 |
+A,2 G, A, z G, z B,- |
+B,8 |
+E, E, z2 ^F, F, z G,- |
+G, D,2 D,2 D, G, A,- |
+A,5 z G, B,- |
+% Bar 100 (3:18)
+B,7 B,- |
+B,8- |
+B,4 z4 |
++p+ E,2 z6 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 110 (3:38)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 120 (3:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 130 (4:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 140 (4:38)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 150 (4:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 160 (5:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |]

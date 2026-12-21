@@ -1,0 +1,161 @@
+%abc-2.1
+%%song-title       The Lost Vikings
+%%song-duration    4:24
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 8
+T: The Lost Vikings (4:24) - Basic Drum
+%%part-name Basic Drum
+Z: Kaoss & Ruin
+M: 4/4
+Q: 120
+K: C maj
+
++mf+ [^CA] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CA] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CFA] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^Cc] C/ C/ [Ec] E/ E/ [CA] E/ E/ [CA] E/ E/ |
+[^CA] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+% Bar 10 (0:18)
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CA] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CFA] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^Cc] C/ C/ [Ec] E/ B,/ B,/ a/ a [EA] z |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CFA] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+% Bar 20 (0:38)
+[^Cc] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CFA] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^Cc] C/ C/ [E/c/] z/ E/ E/ [C2A2] [C2A2] |
+[^CA] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CA] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+% Bar 30 (0:58)
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CFA] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^Cc] C/ C/ [Ec] E/ E/ B,/ B,/ a/ a/ [C2A2] |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CFA] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^Cc] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CFA] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+% Bar 40 (1:18)
+^d/ d/ d/ d/ B, B,/ B,/ B,/ B,/ a a/ a/ a |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CFA] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^Cc] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CFA] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^C/E/] E/ E/ E/ E/ E/ E/ E/ B,/ B,/ B,/ B,/ a/ a/ C/ C/ |
+[^C/A/] C/ C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+% Bar 50 (1:38)
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [CEA] [C/^d/] [B,/C/] |
+[^C/A/] [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/A/] [C/^d/] [B,/C/] [B,/C/] |
+[^C/A/] C/ C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+% Bar 60 (1:58)
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [CEA] [C/^d/] [B,/C/] |
+[^C/A/] [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+E/ E E E/ E/ E/ E/ E/ E/ E/ E/ E/ E/ E/ |
+[^CA] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CA] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+% Bar 70 (2:18)
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CFA] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^Cc] C/ C/ [Ec] E/ E/ [CA] E/ E/ [CA] E/ E/ |
+[^CA] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CA] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CF] C/ C/ [E/F/] C/ C/ C/ [CF] C/ C/ [E/F/] C/ C/ C/ |
+[^CFA] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+% Bar 80 (2:38)
+[^Cc] C/ C/ [Ec] E/ E/ ^d/ d/ B,/ B,/ a2 |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CFA] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^Cc] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CFA] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+E/ E/ B,/ B,/ B, E/ E/ B,/ B,/ B, E/ E/ B,/ B,/ |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+% Bar 90 (2:58)
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CFA] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^Cc] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CA] C/ C/ [E/A/] C/ C/ C/ [CA] C/ C/ [E/A/] C/ C/ C/ |
+[^CFA] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+E E/ E E/ E E/ E/ B,/ B,/ a/ a/ ^C/ C/ |
+[^C/A/] C/ C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+% Bar 100 (3:18)
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+[^C/A/] C/ C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+[^C/A/] C/ C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [CEA] [C/^d/] [B,/C/] |
+[^C/A/] C/ C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+% Bar 110 (3:38)
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+^C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] C/ [C/a/] C/ [C/a/] [C/E/] [C/a/] C/ [C/a/] |
+E/ E E E/ E/ E/ E/ E/ E/ E/ E/ E/ E/ E/ |
+[^C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ [C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ |
+[^C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ [C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ |
+[^C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ [C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ |
+[^C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ [C/A/] C/ C/ C/ [C/E/A/] C/ [G,/C/] [C/^d/] |
+[^C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ [C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ |
+[^C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ [C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ |
+[^C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ [C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ |
+% Bar 120 (3:58)
+[^C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ [C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ |
+[^C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ [C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ |
+[^C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ [C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ |
+[^C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ [C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ |
+[^C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ [C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ |
+[^C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ [C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ |
+[^C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ [C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ |
+[^C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ [C/A/] C/ C/ C/ [C/E/A/] C/ C/ C/ |
+E/ E/ ^C/ E/ C/ E/ E/ C/ E/ C/ E/ E/ E/ E/ E/ E/ |
+[^CA] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+% Bar 130 (4:18)
+[^Cc] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^Cc] C/ C/ [E/c/] z/ C/ C/ [C/c/] C/ C [Ec] C/ C/ |
+[^CE] [C/E/] [C/E/] [CE] [C/E/] [C/E/] [C/E/] [C/E/] [C-E-] [CE] z |]
+

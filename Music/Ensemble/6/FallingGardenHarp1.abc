@@ -1,0 +1,61 @@
+X: 2
+T: Falling in the Garden (2:44) - Basic Harp 1
+%%part-name Basic Harp
+C: Ray Lynch
+Z: Raymiond of Gladden
+M: 4/4
+Q: 69
+K: C maj
+
++mp+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:31)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+B/- [B/^f/-] +p+ [B/-f/] [B/-f/-] [B2f2-] +mp+ [B/-f/-] [B/e/-f/] +p+ [B/-e/] [B/-e/-] [B2-e2-] |
++mp+ [^A/-B/e/-] [A/^d/-e/] +p+ [A/-d/] [A/-d/-] [A2-d2] +mp+ [A/d/-] [d/^f/-] +p+ [d/-f/] [d/-f/-] [d2-f2-] |
++mp+ [^G/-^d/^f/-] [G/d/-f/] +p+ [G/-d/] [G/-d/-] [G2-d2-] +mp+ [G/d/^g/] d/- +p+ [d/g/] d5/2- |
++mp+ [^G/^d/] d/- [G/d/^g/-] +p+ [d/-g/] [d2-g2-] +mp+ [G/-d/g/-] [G/d/-g/] [G/-d/g/-] +p+ [G/-d/-g/] [G2-d2-g2-] |
+% Bar 20 (1:06)
++mp+ [^G/^d/-e/-^g/] [d/e/g/-] [e/-g/b/-] +p+ [e/-g/-b/] [e2g2-b2-] +mp+ [egb-] +p+ [e/-b/] e/- e2- |
+e/ z7/2 +mp+ ^g +p+ g- g2- |
++mp+ [B/-^g/] [B/^f/-] +p+ [B/-f/] [B/-f/-] [B2f2-] +mp+ [B/-f/-] [B/e/-f/] +p+ [B/-e/] [B/-e/-] [B2e2-] |
++mp+ [B/-e/-] [B/^d/-e/] +p+ [B/-d/] [B/-d/-] [B2d2-] [B/-d/-] [B/d/e/-] +pp+ [B/-e/] [B/-e/-] [B2e2-] |
++mp+ [B/-e/-] [B/e/^f/-] +p+ [B/-f/] [B/-f/-] [B2f2-] [B/-f/-] [B/e/-f/] +pp+ [B/-e/] [B/-e/-] [B2-e2-] |
++mp+ [^G/-B/e/-] [G/^d/-e/] +p+ [G/-d/] [G/-d/-] [G2-d2] +mp+ [G/d/-] [d/^g/-] +p+ [d/-g/] [d/-g/-] [d2-g2-] |
++mp+ [^A/-^d/^g/-] [A/d/-g/] +p+ [A/-d/] [A/-d/-] [A2-d2] +mp+ [A/d/-] [d/^f/-] +p+ [d/-f/] [d/-f/-] [d2-f2-] |
++mp+ [^c/-^d/^f/] [c/f/-] +p+ [c/-f/] [c/-f/-] [c2-f2] +mp+ [c/f/-] [f/^a/-] +p+ [f/-a/] [f/-a/-] [f2a2-] |
++mf+ [^f/^a/-] [f/a/] [^c/-f/] +p+ [c/f/-] [c2-f2-] +mf+ [^F/-c/-f/] [F/c/f/-] [F/-c/-f/] +p+ [F/-c/f/-] [F2-c2-f2-] |
++mp+ [^F/B/-^c/-^f/-] [B/c/-e/-f/] [B/-c/e/^g/-] +p+ [B/-e/-g/] [B2-e2g2-] +mp+ [B/e/-g/] [e/g/-] [e/-g/b/-] +p+ [e/-g/-b/] [e2-g2-b2-] |
+% Bar 30 (1:40)
++mp+ [^G/-e/^g/-b/-] [G/B/-g/b/-] [G/-B/e/-b/] +p+ [G/-B/-e/] [G2-B2e2-] +mp+ [G/B/-e/] [B/e/-] [B/-e/g/-] [B/-e/-g/b/-] +p+ [B/-e/-g/-b/] [B3/2e3/2-g3/2-b3/2-] |
++mp+ [B/-e/-^g/-b/-] [B/e/^f/-g/-b/-] +p+ [B/-f/g/b/-] [B/-f/-b/] [B2f2-] +mp+ [B/-f/-] [B/e/-f/] +p+ [B/-e/] [B/-e/-] [B2e2-] |
++mp+ [B/-e/-] [B/^d/-e/] +p+ [B/-d/] [B/-d/-] [B2d2-] +mp+ [B/-d/-] [B/d/e/-] +p+ [B/-e/] [B/-e/-] [B2e2-] |
++mp+ [B/-e/-] [B/e/^f/-] +p+ [B/-f/] [B/-f/-] [B2f2-] +mp+ [B/-f/-] [B/e/-f/] +p+ [B/-e/] [B/-e/-] [B2e2-] |
++mp+ [B/-e/-] +p+ [B/^d/-e/] +pp+ [B/-d/] [B/-d/-] [B2d2-] +p+ [B/-d/-] [B/d/e/-] +pp+ [B/-e/] [B/-e/-] [B2e2-] |
++p+ [B/-e/-] [B/e/^f/-] +pp+ [B/-f/] [B/-f/-] [B2f2-] +p+ [B/-f/-] [B/e/-f/] +pp+ [B/-e/] [B/-e/-] [B2e2-] |
++p+ [B/-e/-] [B/e/^f/-] +pp+ [B/-f/] [B/-f/-] [B2f2-] +p+ [B/-f/-] [B/e/-f/] +pp+ [B/-e/] [B/-e/-] [B2e2-] |
++p+ [B/-e/-] [B/^d/-e/] +pp+ [B/-d/] [B/-d/-] [B2d2-] +p+ [B/-d/-] [B/d/e/-] +pp+ [B/-e/] [B/-e/-] [B2-e2-] |
++mp+ [^A/-B/e/-] [A/^d/-e/] +p+ [A/-d/] [A/-d/-] [A2-d2] +mp+ [A/d/-] [d/^f/-] +p+ [d/-f/] [d/-f/-] [d2-f2-] |
++mp+ [^G/-^d/^f/-] [G/d/-f/] +p+ [G/-d/] [G/-d/-] [G2-d2-] +mp+ [G/d/^g/] d/- +p+ [d/g/] d5/2- |
+% Bar 40 (2:15)
++mp+ [^G/^d/] d/- [G/d/^g/-] +p+ [d/-g/] [d2-g2-] +mp+ [E/-d/-g/-] [E/B/-d/g/-] [E/-B/e/-g/] +p+ [E/-B/-e/] [E2-B2e2-] |
++mp+ [E/B/-e/-] [B/e/-^f/-] +p+ [B/-e/f/] [B/-f/-] [B2f2-] +mp+ [B/-f/-] [B/e/-f/] +p+ [B/-e/] [B/-e/-] [B2e2-] |
++mp+ [B/-e/-] [B/^d/-e/] +p+ [B/-d/] [B/-d/-] [B2d2-] [B/-d/-] [B/d/e/-] +pp+ [B/-e/] [B/-e/-] [B2e2-] |
++p+ [B/-e/-] [B/e/^f/-] +pp+ [B/-f/] [B/-f/-] [B2f2-] +p+ [B/-f/-] [B/e/-f/] +pp+ [B/-e/] [B/-e/-] [B2e2-] |
++p+ [B/-e/-] [B/^d/-e/] +pp+ [B/-d/] [B/-d/-] [B2d2-] +p+ [B/-d/-] [B/d/e/-] +pp+ [B/-e/] [B/-e/-] [B2e2-] |
++p+ [B/-e/-] [B/e/^f/-] +pp+ [B/-f/] [B/-f/-] [B2f2-] +p+ [B/-f/-] [B/e/-f/] +pp+ [B/-e/] [B/-e/-] [B2e2-] |
+[B/-e/-] [B/^d/-e/] [B/-d/] [B/-d/-] [B2d2-] [B/-d/-] [B/d/e/-] [B/-e/] [B/-e/-] [B2e2-] |
+[B/-e/-] [B/e/^f/-] +ppp+ [B/-f/] [B/-f/-] [B2f2-] [B/-f/-] [B/e/-f/] [B/-e/] [B/-e/-] [B2-e2-] |
+[B/e/-] e/ z z2 z4 |]

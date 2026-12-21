@@ -1,0 +1,195 @@
+X: 11
+T: Take Me Home, Country Roads [lute of ages 1] (2:56)
+C: John Denver
+Z: Keli
+M: 4/4
+Q: 172
+K: C maj
+
++mp+ z8 |
+z8 |
+z8 |
+z8 |
+D2 [A,2D2-^F2-] [A,-DF] A, [A,2-D2F2-] |
+[A,D-^F] D [A,2D2-F2-] [A,-DF] A, [A,2-D2-F2-] |
+[A,/-B,/-D/-^F/] [A,/B,/-D/] B, [B,2-D2-F2-] [^F,-B,DF] F,- [F,3/2B,3/2-D3/2-F3/2-] [B,/D/-F/-] |
+[B,-D^F-] [B,/-F/] B,/ [B,2D2-F2-] [B,-DF] B, +p+ [B,2-D2-F2-] |
++mp+ [A,-B,D^F] A, [A,2-^C2-E2-] [E,-A,-CE] [E,/-A,/] E,/- [E,3/2A,3/2-C3/2-E3/2-] [A,/C/-E/-] |
+% Bar 10 (0:13)
+[A,3/2-^C3/2E3/2] A,/ [A,2-C2-E2-] [E,A,CE] z [A,2-C2-E2-] |
+[A,/^C/-E/G/-] [C/G/-] G [B,2-D2-G2] [B,DG] z [B,-D-EG-] [B,-DG-] |
+[B,D-G] D [A,2D2-^F2-] [A,-DF] A, [A,2-D2F2-] |
+[A,3/2D3/2-^F3/2] D/ [A,2D2-F2-] [A,-DF] A, [A,2-D2F2-] |
+[A,3/2D3/2-^F3/2] D/ [A,2D2-F2-] [A,-D-F] [A,/-D/] A,/ [A,2-D2F2-] |
+[A,3/2D3/2-^F3/2] D/ [A,2D2-F2-] [A,-DF] A,/ z/ [A,2-D2-F2-] |
+[A,3/2B,3/2-D3/2^F3/2] B,/ [B,2-D2-F2] [B,3/2D3/2F3/2-] F/ [B,2D2-F2-] |
+[B,-D-^F] [B,/-D/] B,/ [B,2D2-F2-] [B,3/2-D3/2F3/2] B,/ [B,2-D2-F2-] |
+[A,-B,D^F] A, [A,2-^C2-E2] [A,3/2C3/2E3/2-] E/ [A,2C2-E2-] |
+[A,-^CE] A, [A,2-C2-E2] [A,-CE] A,/ z/ [A,2-C2-E2-] |
+% Bar 20 (0:27)
+[G,/-A,/^C/E/] G,3/2- [G,3/2B,3/2-D3/2-G3/2-] [B,/-D/-G/-] [B,D^FG] z [B,-D-EG-] [B,-DG-] |
+[B,/D/-G/-] [D/-G/] D [A,2D2-^F2-] [A,3/2-D3/2F3/2] A,/ [A,2-D2F2-] |
+[A,3/2D3/2-^F3/2] D/ [A,2D2-F2-] [A,-D-F] [A,/-D/] A,/ [A,2-D2F2-] |
+[A,D-^F] D [A,2-D2-F2] [A,DF-] F/ z/ [A,-D-F-A] [A,D-F-] |
+[A,-D^F] A, [A,2-^C2-E2] [A,CE-] E [A,2C2-E2-] |
+[A,-^CE] A, [A,2-C2-E2] [A,CE-] E [A,2-C2-E2-] |
+[A,/B,/-^C/E/] B,3/2 [B,2-D2-^F2] [B,DF-] F [B,2D2-F2-] |
+[B,3/2-D3/2^F3/2] B,/ [B,2D2-F2-] [B,3/2D3/2F3/2] z/ [B,2-D2-F2-] |
+[B,/D/^F/G/-] G3/2 [B,2-D2G2-] [B,D-G] D [B,2-D2-G2] |
+[B,-DG-] [B,/G/-] G/ [B,2-D2-G2] [B,DG] z [B,3/2-D3/2-E3/2G3/2-] [B,/-D/G/-] |
+% Bar 30 (0:41)
+[B,/D/-G/-] [D/-G/] D [A,2D2-^F2-] [A,/-D/-F/] [A,/-D/] A, [A,2-D2F2-] |
+[A,D-^F] D [A,2-D2-F2] [A,DF] z [A,-D-F-G] [A,-D-F-] |
+[A,/D/^F/A/-] A3/2- [A,3/2-^C3/2-E3/2-A3/2] [A,/-C/-E/] [A,CE-] E [A,2-C2-E2-] |
+[A,^CEA-] A- [A,-C-E-A] [A,-C-E] [A,/-C/E/-] [A,/E/] z [A,-C-E-^F] [A,-C-E-] |
+[A,/^C/E/G/-] G3/2 [B,2-D2G2-] [B,D-G] D [B,2-D2-G2] |
+[B,DG-] G [B,2-D2-G2-] [B,D^FG] z [B,3/2-D3/2-E3/2G3/2-] [B,/-D/G/-] |
+[B,/D/-G/] D3/2 [A,2D2-^F2-] [A,-DF] A, [A,2-D2F2-] |
+[A,D-^F] D [A,2D2-F2-] [A,/-D/-F/] [A,/-D/] A, [A,2-D2F2-] |
+[A,D-^F] D [A,2D2-F2-] [A,/-D/F/-] [A,/-F/] A, [A,2-D2F2-] |
+[A,D-^F] D [A,2D2-F2-] [A,-DF] A, [A,2-D2-F2-] |
+% Bar 40 (0:56)
+[A,/B,/-D/^F/] B,3/2 [B,2-D2-F2] [B,DF-] F [B,2D2-F2-] |
+[B,-D^F] B, [B,2-D2F2-] [B,D-F] D/ z/ [B,2-D2-F2-] |
+[A,/-B,/D/^F/] A,3/2 [A,2-^C2-E2] [A,CE-] E [A,2C2-E2-] |
+[A,-^CE] A, [A,2-C2-E2] [A,CE] z [A,2-C2-E2-] |
+[G,/-A,/^C/E/] G,3/2- [G,3/2B,3/2-D3/2-G3/2-] [B,/-D/-G/-] [B,D^FG] z [B,-D-EG-] [B,-DG-] |
+[B,/-D/-G/] [B,/D/-] D [A,2D2-^F2-] [A,3/2-D3/2F3/2] A,/ [A,2-D2F2-] |
+[A,D-^F] D [A,2D2-F2-] [A,-D-F] [A,/-D/] A,/ [A,2-D2F2-] |
+[A,D-^F] D [A,2D2-F2-] [A,-DF] A, [A,2-D2F2-] |
+[A,D-^F] D [A,2D2-F2-] [A,DF] z [A,2-D2-F2-] |
+[A,/B,/-D/^F/] B,3/2 [B,2-D2-F2] [B,DF-] F [B,2D2-F2-] |
+% Bar 50 (1:10)
+[B,-D^F] B, [B,2-D2-F2] [B,DF] z [B,2-D2-F2-] |
+[A,/-B,/D/^F/] A,3/2 [A,2-^C2-E2] [A,CE-] E [A,2C2-E2-] |
+[A,-^CE] A, [A,2-C2-E2] [A,CE] z [A,2-C2-E2-] |
+[G,/-A,/^C/E/-] [G,/-E/] G,- [G,2B,2-D2-G2-] [B,D^FG] z [B,-D-EG-] [B,-DG-] |
+[B,D-G] D [A,2D2-^F2-] [A,-DF] A, [A,2-D2F2-] |
+[A,D-^F] D [A,2D2-F2-] [A,-DF] A, [A,2-D2F2-] |
+[A,D-^F] D [A,2-D2-F2] [A,DF] z [A,3/2-D3/2-F3/2-G3/2] [A,/-D/-F/-] |
+[A,/D/^F/A/-] A3/2- [A,-^C-E-A] [A,-C-E] [A,CE-] E [A,2-C2-E2-] |
+[A,/-^C/-E/A/-] [A,/C/A/-] A- [A,-C-E-A] [A,-C-E-] [^F,A,CE] z [A,2-C2-E2-] |
+[A,/B,/-^C/E/] B,3/2 [B,2-D2-^F2] [B,DF-] F [B,2D2-F2-] |
+% Bar 60 (1:25)
+[B,-D^F] B, [B,2-D2-F2] [B,DF] z [B,-D-F-A] [B,-D-F-] |
+[B,/D/-^F/G/-] [D/G/-] G [B,2-D2G2-] [B,D-G] D [B,2-D2-G2] |
+[B,DG-] G [B,2-D2-G2] [B,DG] z [B,-D-EG-] [B,-DG-] |
+[B,/D/-G/] D3/2 [A,2D2-^F2-] [A,-DF] A, [A,2-D2F2-] |
+[A,/-D/-^F/] [A,/D/-] D [A,2-D2-F2] [A,/D/F/-] F/ z [A,-D-F-G] [A,-D-F] |
+[A,/D/A/-] A3/2- [A,3/2-^C3/2-E3/2-A3/2] [A,/-C/-E/] [A,/C/-E/-] [C/E/-] E [A,2-C2-E2-] |
+[A,^CEA-] A- [A,3/2-C3/2-E3/2-A3/2] [A,/-C/-E/] [A,CE-] E/ z/ [A,-C-E-A] [A,-C-E-] |
+[A,/^C/E/G/-] G3/2 [B,2-D2G2-] [B,/D/-G/] D3/2 [B,2-D2-G2] |
+[B,DG-] G [B,2-D2-G2-] [B,D^FG] z [B,-D-EG-] [B,-DG-] |
+[B,/D/-G/] D3/2 [A,2D2-^F2-] [A,/-D/F/] A,3/2 [A,2-D2F2-] |
+% Bar 70 (1:39)
+[A,/-D/-^F/] [A,/D/-] D [A,2D2-F2-] [A,DF] z [A,-^A,D-F-] [=A,-D-F] |
+[A,/B,/-D/] B,3/2 [B,2-D2-^F2] [B,/-D/F/-] [B,/F/] z [B,2-D2-F2-] |
+[A,/-B,/D/^F/] A,3/2 [A,2^C2-E2-] [A,-CE] A, [A,2-C2-E2-] |
+[A,/^C/-D/-E/] [C/D/-] D [A,2-D2-^F2-] [A,DFA-] A- [A,3/2-D3/2-F3/2-A3/2] [A,/-D/F/-] |
+[A,D-^F] D [A,2-D2-F2-] [A,/D/-E/-F/] [D/E/] z [A,2-D2-F2-] |
+[A,/D/-^F/G/-] [D/G/-] G [B,2-D2-G2] [B,DG-] G [B,2-D2G2-] |
+[B,/D/-G/-] [D/-G/] D [A,2-D2^F2-] [A,D-F] D/ z/ [A,-D-F-] [A,D-F-A] |
+[A,/-D/^F/] A,3/2 [A,2-^C2-E2] [A,CE-] E [A,2-C2-E2-] |
+[A,^CEA-] A- [A,-C-E-A] [A,C-E-] [A,CE] z [A,-^A,C-E-] [=A,-C-E-] |
+[A,/B,/-^C/E/] B,3/2 [B,2D2-^F2-] [B,-DF] B, [B,2-D2-F2-] |
+% Bar 80 (1:54)
+[B,C-D^F] C [G,2-C2-E2] [G,CE] z [G,-C-E-G] [G,-C-E-] |
+[G,/-C/-E/G/-] [G,/C/G/-] G- [G,-B,-D-G] [G,-B,-D-] [G,B,D^F] z [G,-B,-D-E] [G,-B,-D] |
+[G,/B,/D/-] D3/2 [A,2-D2^F2-] [A,D-F] D [A,2-D2-F2-] |
+[A,D^FA-] A- [A,-^C-E-A] [A,-C-E] [A,CE-] E +p+ [A,2-C2-E2-] |
++mp+ [A,^CEA-] A- [A,3/2-C3/2-E3/2-A3/2] [A,/-C/-E/] [A,CE] z [A,2-C2-E2-] |
+[A,^CEA-] A- [A,-C-E-A] [A,-C-E] [A,/C/-E/-] [C/E/-] E [A,2-C2-E2-] |
+[A,^C-EA-] [C/A/-] A/- [A,6-C6-E6-A6-] |
+[A,/-^C/-D/-E/-A/] [A,/C/D/-E/] D [A,2D2-^F2-] [A,-DF] A, [A,2-D2F2-] |
+[A,-D-^F] [A,/D/-] D/ [A,2-D2-F2] [A,/-D/F/-] [A,/F/] z [A,-D-F-A] [A,D-F-] |
+[A,/-D/^F/] A,3/2 [A,2-^C2-E2] [A,/C/E/-] E3/2 [A,2C2-E2-] |
+% Bar 90 (2:08)
+[A,/-^C/E/] A,3/2 [A,2-C2-E2] [A,CE-] E [A,2-C2-E2-] |
+[A,/B,/-^C/E/] B,3/2 [B,2-D2-^F2] [B,DF-] F [B,2D2-F2-] |
+[B,-D^F] B, [B,2D2-F2-] [B,DF] z [B,2-D2-F2-] |
+[B,/D/-^F/-G/-] [D/F/G/-] G [B,2-D2G2-] [B,D-G] D [B,2-D2-G2] |
+[B,DG-] G [B,2-D2-G2] [B,DG] z [B,3/2-D3/2-E3/2G3/2-] [B,/-D/G/-] |
+[B,/D/-G/-] [D/-G/] D [A,2D2-^F2-] [A,-DF] A, [A,2-D2F2-] |
+[A,D-^F] D [A,2-D2-F2] [A,DF] z [A,-D-F-G] [A,-D-F-] |
+[A,/D/^F/A/-] A3/2- [A,3/2-^C3/2-E3/2-A3/2] [A,/-C/-E/] [A,CE-] E [A,2-C2-E2-] |
+[A,^CEA-] A- [A,-C-E-A] [A,-C-E] [A,CE] z [A,-C-E-^F] [A,-C-E-] |
+[A,/^C/-E/-G/-] [C/E/G/-] G [B,2-D2G2-] [B,D-G] D [B,2-D2-G2] |
+% Bar 100 (2:23)
+[B,3/2D3/2G3/2-] G/ [B,2-D2-G2-] [B,D^FG] z [B,3/2-D3/2-E3/2G3/2-] [B,/-D/G/-] |
+[B,-D-G] [B,/D/-] D/ [A,2D2-^F2-] [A,-DF] A, [A,2-D2F2-] |
+[A,D-^F] D [A,2D2-F2-] [A,-DF] A, [A,2-D2F2-] |
+[A,D-^F] D [A,2D2-F2-] [A,/-D/F/] A,3/2 [A,2-D2F2-] |
+[A,D-^F] D [A,2-D2-F2] [A,DF-] F/ z/ [A,-D-F-A] [A,D-F-] |
+[A,/-D/^F/] A,3/2 [A,2-^C2-E2] [A,/C/-E/-] [C/E/-] E [A,2C2-E2-] |
+[A,/-^C/-E/] [A,/-C/] A, [A,2-C2-E2] [A,/C/E/-] E3/2 [A,2-C2-E2-] |
+[A,/B,/-^C/E/] B,3/2 [B,2-D2-^F2] [B,/D/F/-] F3/2 [B,2D2-F2-] |
+[B,-D^F] B, [B,2D2-F2-] [B,/-D/F/-] [B,/F/] z [B,2-D2-F2-] |
+[B,/D/^F/G/-] G3/2 [B,2-D2G2-] [B,D-G] D [B,2-D2-G2] |
+% Bar 110 (2:37)
+[B,DG-] G [B,2-D2-G2] [B,DG] z [B,3/2-D3/2-E3/2G3/2-] [B,/-D/G/-] |
+[B,/D/-G/-] [D/-G/] D [A,2D2-^F2-] [A,-DF] A, [A,2-D2F2-] |
+[A,D-^F] D [A,2-D2-F2] [A,DF] z [A,-D-F-G] [A,-D-F-] |
+[A,/D/^F/A/-] A3/2- [A,3/2-^C3/2-E3/2-A3/2] [A,/-C/-E/] [A,CE-] E [A,2-C2-E2-] |
+[A,/^C/E/A/-] A3/2- [A,-C-E-A] [A,-C-E] [A,/C/E/-] E/ z [A,-C-E-^F] [A,-C-E-] |
+[A,/^C/E/G/-] G3/2 [B,2-D2G2-] [B,D-G] D [B,2-D2-G2] |
+[B,DG-] G [B,2-D2-G2-] [B,D^FG] z [B,3/2-D3/2-E3/2G3/2-] [B,/-D/G/-] |
+[B,/D/-G/-] [D/-G/] D [A,2D2-^F2-] [A,-DF] A, [A,2-D2F2-] |
+[A,D^F] z [A,2-D2-F2-] [A,^CDF] z [A,-B,D-F-] [A,D-F-] |
+[A,/-D/^F/] A,3/2 [A,2-^C2-E2] [A,CE-] E [A,2-C2-E2-] |
+% Bar 120 (2:52)
+[A,^CEA] z [A,2-C2-E2-] [A,B,CE] z [A,2-C2-E2-] |
+[A,/^C/D/-E/] D3/2 [A,2-D2-^F2-] [A,/-D/-F/A/-] [A,/D/A/-] A- [A,-D-F-A] [A,-DF-] |
+[A,D^F] z [A,2-D2-F2-] [A,^CDF] z [A,-B,D-F-] [A,D-F-] |
+[A,/-D/^F/] A,3/2 [A,2-^C2-E2] [A,CE-] E [A,2C2-E2-] |
+[A,^CE] z [A,2-C2-E2-] [A,/-B,/-C/-E/] [A,/B,/C/] z [A,2-C2-E2-] |
+[A,^CD-E] D [A,2D2-^F2-] [A,-DF] A, [A,2-D2F2-] |
+[A,D^F] z [A,^CE] z [A,7/2D7/2-F7/2] [z/D/] |
+z8 |] 
+
+%Lyrics - Larksong of Second Breakfast
+
+%Almost hidden
+%West of Bree-land
+%Green Hill Country
+%Brandywine River
+
+%Never cold there
+%Sun's up in the sky
+%Soft and gentle rains come
+%To grow the pipe-weed high
+
+%Great East Road, take me home
+%To the place I belong
+%Little Delving, in the Shire
+%Take me home, Great East Road
+
+%All my memories
+%Gather round them:
+%Bird and Baby, Hobbiton-Bywater
+%Stock and Scary
+%Overhill nearby
+%The Marish in the moonshine
+%Golden fields of rye
+
+%Great East Road, take me home
+%To the place I belong
+%A cozy burrow by the fire
+%Take me home, Great East Road
+
+%I hear the laughter in the evenings at the Green Dragon
+%A coney pie reminds me of my home far away
+%Riding down the road I hear my Gaffer saying,
+%"Should have been home yesterday, yesterday . . ."
+
+%Great East Road, take me home
+%To the place I belong
+%Little Delving, in the Shire
+%Take me home, Great East Road
+
+%Great East Road, take me home
+%To the place I belong
+%Little Delving, in the Shire
+%Take me home, Great East Road
+%Take me home, Great East Road
+%Take me home, Great East Road
+

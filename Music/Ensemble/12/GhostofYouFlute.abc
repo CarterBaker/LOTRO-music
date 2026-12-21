@@ -1,0 +1,100 @@
+X: 9
+T: Ghost Of You (3:02) - Basic Fiddle
+%%part-name Basic Fiddle
+%%made-for Basic Fiddle
+C: 5 Seconds of Summer
+Z: Kellinore of Gladden
+M: 3/4
+Q: 160
+K: C maj
+L: 1/8
+
++ffff+ z8 d c ^A2 z8 =A2 ^A2 |
+%  (0:05)
+z8 d c ^A2 z8 =A2 ^A2 z76/3 |
+%  (0:14)
+z76/3 z76/3 z76/3 z56/3 +f+ ^A6 f6 A6 f6 |
+%  (0:36)
+A6 f6 A6 f6 G6 ^d6 G6 d6 |
+%  (0:45)
+^A6 f6 A6 f6 [^A,D-A-] [D-A-] [A,D-A-] [D-A-] |
+%  (0:51)
+[^A,D-^A-] [D-A] [A,D-f-] [D-f-] [A,D-f-] [D-f-] [A,D-f-] [D-f] |
+%  (0:52)
+[^A,D-^A-] [D-A-] [A,D-A-] [D-A-] [A,D-A-] [D-A] [A,D-f-] [D-f-] |
+%  (0:54)
+[^A,D-f-] [D-f-] [A,D-f-] [Df] [=A,2A2-] [A,A-] [A,A-] [A,A-] |
+%  (0:55)
+[A,A] [A,f-] [A,f-] [A,f-] [A,f-] [A,f-] [A,f] [A,A-] |
+%  (0:57)
+[A,A-] [A,A-] [A,A-] [A,A-] [A,A] [A,f-] [A,f-] [A,f-] |
+%  (0:58)
+[A,f-] [A,f-] [A,f] [G,2G2-] [G,G-] [G,G-] [G,G-] [G,G] |
+%  (1:00)
+[G,^d-] [G,d-] [G,d-] [G,d-] [G,d-] [G,d] [G,G-] [G,G-] |
+%  (1:02)
+[G,G-] [G,G-] [G,G-] [G,G] [G,^d-] [G,d-] [G,d-] [G,d-] |
+%  (1:03)
+[G,^d-] [G,d] [^A,2^A2-] [A,A-] [A,A-] [A,A-] [A,A] [A,f-] |
+%  (1:05)
+[^A,f-] [A,f-] [A,f-] [A,f-] [A,f] [A,^A-] [A,A-] [A,A-] |
+%  (1:06)
+[^A,^A-] [A,A-] [A,A] z14 +ffff+ d c A2 z8 |
+%  (1:12)
+A2 ^A2 z76/3 z76/3 z76/3 z20 +f+ A6 f6 |
+%  (1:33)
+^A6 f6 =A6 f6 A6 f6 G6 ^d6 |
+%  (1:42)
+G6 ^d6 ^A6 f6 A6 f6 [^A,D-A-] [D-A-] |
+%  (1:49)
+[^A,D-^A-] [D-A-] [A,D-A-] [D-A] [A,D-f-] [D-f-] [A,D-f-] [D-f-] |
+%  (1:50)
+[^A,D-f-] [D-f] [A,D-^A-] [D-A-] [A,D-A-] [D-A-] [A,D-A-] [D-A] |
+%  (1:52)
+[^A,D-f-] [D-f-] [A,D-f-] [D-f-] [A,D-f-] [Df] [=A,2A2-] [A,A-] |
+%  (1:54)
+[A,A-] [A,A-] [A,A] [A,f-] [A,f-] [A,f-] [A,f-] [A,f-] |
+%  (1:55)
+[A,f] [A,A-] [A,A-] [A,A-] [A,A-] [A,A-] [A,A] [A,f-] |
+%  (1:57)
+[A,f-] [A,f-] [A,f-] [A,f-] [A,f] [G,2G2-] [G,G-] [G,G-] |
+%  (1:58)
+[G,G-] [G,G] [G,^d-] [G,d-] [G,d-] [G,d-] [G,d-] [G,d] |
+%  (2:00)
+[G,G-] [G,G-] [G,G-] [G,G-] [G,G-] [G,G] [G,^d-] [G,d-] |
+%  (2:01)
+[G,^d-] [G,d-] [G,d-] [G,d] [^A,2^A2-] [A,A-] [A,A-] [A,A-] |
+%  (2:03)
+[^A,^A] [A,f-] [A,f-] [A,f-] [A,f-] [A,f-] [A,f] [A,A-] |
+%  (2:04)
+[^A,^A-] [A,A-] [A,A-] [A,A-] [A,A] [A,f-] [A,f-] [A,f-] |
+%  (2:06)
+[^A,f-] [A,f-] [A,f] +ffff+ ^A2 [G,A-] A [G,A-] A |
+%  (2:08)
+f2 [G,f-] f [G,f-] f ^A2 [G,A-] A |
+%  (2:09)
+[G,^A-] A f2 [G,=A-f-] [Af] [G,^A-f-] [Af] A2 |
+%  (2:11)
+[^A,^A-] A [A,A-] A f2 [A,f-] f [A,f-] |
+%  (2:13)
+f ^A2 [F,=A-] A [F,F-] F ^A2 [F,=A-] |
+%  (2:15)
+A [F,F-^A-] [FA] A2 [G,A-] A [G,A-] A |
+%  (2:17)
+f2 [G,f-] f [G,f-] f ^A2 [G,A-] A |
+%  (2:18)
+[G,^A-] A f2 [G,=A-f-] [Af] [G,^A-f-] [Af] A2 |
+%  (2:20)
+[^A,^A-] A [A,A-] A f2 [A,f-] f [A,f-] |
+%  (2:22)
+f ^A2 [F,=A-] A [F,F-] F ^A2 [F,=A-] |
+%  (2:24)
+A [F,F-^A-] [FA] +f+ A6 f6 A6 f6 =A6 |
+%  (2:30)
+f6 A6 f6 G6 ^d6 G6 d6 ^A6 |
+%  (2:39)
+f6 ^A6 f6 A6- [A6f6] A6 [A6f6] =A6- |
+%  (2:48)
+[A6f6] A6 [A6f6] G6- [G6^d6] G6 [G6d6] ^A6- |
+%  (2:57)
+[^A6f6] A6 [A6f6] |]

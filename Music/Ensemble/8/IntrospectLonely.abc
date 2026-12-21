@@ -1,0 +1,109 @@
+%abc-2.1
+%%song-title       Epica_-_Introspect
+%%song-duration    4:00
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v3.1.5
+%%export-timestamp 2024-03-23 16:25:39
+%%swing-rhythm true
+%%mix-timings true
+%%abc-version 2.1
+
+X: 29
+T: Epica_-_Introspect (4:00) - Lonely Mountain Fiddle
+%%part-name Lonely Mountain Fiddle
+%%made-for Lonely Mountain Fiddle
+Z: Turinthi of Gladden
+M: 4/4
+Q: 80
+K: C maj
+L: 1/8
+
++mp+ z8 |
+z8 |
+z8 |
+z8 |
+B,4 C4 |
+z8 |
+z8 |
+z8 |
+B,4 ^C4 |
+% Bar 10 (0:27)
+z8 |
+[B,8E8] |
+z8 |
++p+ [B,4E4e4] +mp+ c4 |
+A4 B4 |
+z8 |
+c4 e4 |
+^d8 |
+e8 |
+z8 |
+% Bar 20 (0:57)
+z8 |
+E4 ^D2 C2 |
+^D C B,6 |
+z8 |
+z8 |
+z8 |
+z8 |
++pp+ G/ ^F/ G/ E/ G/ F/ G/ E/ G/ F/ G/ E/ +p+ G/ +pp+ F/ G/ E/ |
++p+ G/ +pp+ ^F/ +p+ G/ +pp+ E/ G/ F/ G/ E/ +p+ G/ F/ G/ E/ G/ F/ G/ E/ |
+G/ ^F/ G/ E/ G/ F/ G/ E/ G/ F/ G/ E/ G/ F/ G/ E/ |
+% Bar 30 (1:27)
++mp+ G/ +p+ ^F/ G/ E/ +mp+ G/ +p+ F/ +mp+ G/ +p+ E/ G/ F/ G/ E/ +mp+ G/ +p+ F/ G/ E/ |
++mp+ G/ +p+ ^F/ +mp+ G/ +p+ E/ G/ F/ G/ A/ +mp+ B/ +p+ A/ B/ G/ +mp+ B/ +p+ A/ +mp+ B/ +p+ G/ |
+A/ ^F/ A/ F/ +mp+ G/ +p+ F/ G/ E/ +mp+ G/ +p+ F/ +mp+ G/ +p+ E/ G/ F/ G/ E/ |
++mp+ G/ +p+ ^F/ +mp+ G/ +p+ E/ G/ F/ G/ E/ +mp+ G/ +p+ F/ +mp+ G/ +p+ A/ +mp+ B/ +p+ A/ B/ G/ |
++mp+ B/ +p+ A/ +mp+ B/ +p+ G/ A/ ^F/ A/ F/ +mp+ G/ +p+ F/ G/ E/ +mp+ G/ +p+ F/ +mp+ G/ +p+ E/ |
+G/ ^F/ G/ E/ +mp+ G/ +p+ F/ G/ E/ +mp+ G/ +p+ F/ +mp+ G/ +p+ E/ G/ F/ G/ E/ |
++mp+ G/ +p+ ^F/ G/ E/ +mp+ G/ +p+ F/ +mp+ G/ +p+ E/ G/ F/ G/ E/ +mp+ G/ +p+ F/ G/ E/ |
++mp+ G/ +p+ ^F/ +mp+ G/ +p+ E/ G/ F/ G/ E/ +mp+ E/ z/ B/ z/ A/ z/ G/ z/ |
+^F/ z/ E/ z/ E/ z/ B/ z/ A/ z/ G/ z/ F/ z/ E/ z/ |
+G/ +p+ ^F/ G/ E/ +mp+ G/ +p+ F/ +mp+ G/ +p+ E/ G/ F/ G/ E/ +mp+ G/ +p+ F/ +mp+ G/ +p+ E/ |
+% Bar 40 (1:57)
+G/ ^F/ G/ E/ +mp+ G/ +p+ F/ +mp+ G/ +p+ A/ +mp+ B/ +p+ A/ B/ G/ +mp+ B/ +p+ A/ +mp+ B/ +p+ G/ |
+A/ ^F/ A/ F/ +mp+ G/ +p+ F/ G/ E/ G/ F/ G/ E/ +mp+ G/ +p+ F/ +mp+ G/ +p+ A/ |
++mp+ B/ +p+ A/ B/ G/ +mp+ B/ +p+ A/ +mp+ B/ +p+ G/ A/ ^F/ A/ F/ +mp+ G/ +p+ F/ G/ E/ |
++mp+ G/ +p+ ^F/ G/ E/ +mp+ G/ +p+ F/ G/ E/ +mp+ G/ +p+ F/ G/ E/ +mp+ G/ +p+ F/ +mp+ G/ +p+ E/ |
+G/ ^F/ G/ E/ +mp+ G/ +p+ F/ G/ E/ +mp+ G/ +p+ F/ +mp+ G/ +p+ E/ G/ F/ G/ E/ |
++mp+ G/ +p+ ^F/ G/ E/ +mp+ G/ +p+ F/ +mp+ G/ +p+ E/ G/ F/ G/ E/ +mp+ G/ +p+ F/ G/ E/ |
++mp+ G/ +p+ ^F/ +mp+ G/ +p+ E/ G/ F/ G/ E/ +mp+ E/ z/ B/ z/ A/ z/ G/ z/ |
+^F/ z/ E/ z/ E/ z/ B/ z/ A/ z/ G/ z/ F/ z/ E/ z/ |
+[E,/B,/E/B/] [E,/B,/E/B/] z/ [E,/B,/E/B/] z/ [E,/B,/E/B/] [E,/B,/E/B/] z/ +p+ [E,B,E] +mp+ [^D,B,^D] [E,/B,/E/B/] [E,/B,/E/B/] z/ [E,/B,/E/B/] |
+z/ [E,/B,/E/B/] [E,/B,/E/B/] z5/2 [E,/B,/E/B/] [E,/B,/E/B/] z/ [E,/B,/E/B/] z/ [E,/B,/E/B/] [E,/B,/E/B/] z/ |
+% Bar 50 (2:27)
+[E,B,E] [^D,B,^D] [B,/B/] [G,/G/] [B,/B/] [A,/A/] [^F,/^F/] [A,/A/] [G,/G/] [E,/E/] [G,/G/] [F,/F/] [D,/D/] [F,/F/] |
+E6 z2 |
+z8 |
+z8 |
+z8 |
+z4 +p+ [E3g3] [E^f] |
+z2 e3 [B3b3] |
+d3 [E3^f3] [E2g2] |
+z4 [E3g3] [Ea] |
+z2 b3 b [Ea] [Eg] |
+% Bar 60 (2:57)
+e3 e [E^f] [Eg] b2 |
+z b [Ea] b c'3 [Eg] |
+z2 b3 [E3^f3] |
+e6 z2 |
+z4 +mp+ [^D^d] [B,B] [Dd] [^F^f] |
+[^D^d] [^F^f] [Ee] [Dd] [Ee] [Gg] [Ff] [Gg] |
+[^F^f] [^D^d] [Ff] [Aa] [Gg] [Aa] [Gg] [Ff] |
+[Gg] [Bb] [cc'] [Bb] [cc'] [Aa] [Ff] [Cc] |
+[Ff] [Aa] [^D^d] [^F^f] [Gg] [Aa] [Bb] [cc'] |
+[B6b6] z2 |
+% Bar 70 (3:27)
+z4 A/ +p+ ^G/ A/ ^F/ +mp+ A/ +p+ G/ +mp+ A/ +p+ F/ |
+A/ ^G/ A/ ^F/ +mp+ A/ +p+ G/ +mp+ A/ +p+ F/ A/ G/ A/ F/ +mp+ A/ +p+ G/ +mp+ A/ +p+ B/ |
++mp+ ^c/ +p+ B/ c/ A/ +mp+ c/ +p+ B/ +mp+ c/ +p+ A/ B/ ^G/ B/ G/ +mp+ A/ +p+ G/ A/ ^F/ |
+A/ ^G/ A/ ^F/ +mp+ A/ +p+ G/ +mp+ A/ +p+ B/ +mp+ ^c/ +p+ B/ c/ A/ +mp+ c/ +p+ B/ +mp+ c/ +p+ A/ |
+B/ ^G/ B/ G/ +mp+ A/ +p+ G/ A/ ^F/ +mp+ A/ +p+ G/ A/ F/ +mp+ A/ +p+ G/ A/ F/ |
++mp+ A/ +p+ ^G/ A/ ^F/ +mp+ A/ +p+ G/ +mp+ A/ +p+ F/ A/ G/ A/ F/ +mp+ A/ +p+ G/ A/ F/ |
++mp+ A/ +p+ ^G/ +mp+ A/ +p+ ^F/ A/ G/ A/ F/ +mp+ A/ +p+ G/ A/ F/ +mp+ A/ +p+ G/ +mp+ A/ +p+ F/ |
+A/ ^G/ A/ ^F/ +mp+ A/ +p+ G/ A/ F/ +mp+ A/ +p+ G/ +mp+ A/ +p+ F/ A/ G/ A/ F/ |
+z8 |
+z8 |
+% Bar 80 (3:57)
+z8 |]
+

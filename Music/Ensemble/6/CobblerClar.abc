@@ -1,0 +1,219 @@
+%abc-2.1
+%%song-title       The Cobbler
+%%song-duration    2:46
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 5
+T: The Cobbler (2:47) - Basic Clarinet
+%%part-name Basic Clarinet
+Z: Kaoss of Gladden
+M: 3/4
+Q: 200
+K: C maj
+
++ff+ z6 |
+z4 z E/ z/ |
++fff+ E2 +ff+ G z G2 |
+D2 +fff+ G z +ff+ G/ z +fff+ G/ |
+E3/2 z/ +ff+ C2- C2- |
+C2- C/ z5/2 E/ z/ |
++fff+ E2 G z +ff+ G/ z/ G |
+D3/2 z/ G z G/ z/ G/ z/ |
++fff+ E3/2 z/ +ff+ C2- C2- |
+% Bar 10 (0:08)
+C2- C3/2 z/ +fff+ G2 |
+c3/2 z/ c3/2 z/ c3/2 z/ |
+c2 G2 A2 |
+^A6- |
+^A3/2 z/ =A2- A/ ^A c/- |
+c3/2 z/ G3/2 z/ G2 |
+A2 F2 A z/ +f+ A/ |
++ff+ A3/2 z/ G2- G2- |
+G2- G3/2 z/ E z/ E/ |
+E2 G3/2 z/ +fff+ G3/2 z/ |
+% Bar 20 (0:17)
+D3/2 z/ G3/2 z/ G3/2 z/ |
++ff+ C6- |
+C3 z +fff+ E/ z/ E/ z/ |
++ff+ E2 G z G/ z/ G/ z/ |
++fff+ D2 G z G/ z/ G |
++ff+ E3/2 z/ +fff+ C2- C2- |
+C2- C3/2 z/ G/ z +ff+ G/ |
++fff+ c3/2 z/ c3/2 z/ c/ z/ c/ z/ |
+c3/2 z/ G2 A2 |
+^A6- |
+% Bar 30 (0:26)
+^A3/2 z/ =A3/2 z/ ^A3/2 z/ |
+c2 G3/2 z/ G2 |
+A2 z/ +ff+ F3/2 z/ +fff+ A z/ |
+A2 G2- G2- |
+G2- G3/2 z/ E/ z/ E/ z/ |
++ff+ E2 G3/2 z/ +fff+ G3/2 z/ |
+D2 G3/2 z/ G2 |
++ff+ C6- |
+C2- C/ z5/2 E/ z/ |
++fff+ E2 G z +ff+ G/ z/ G |
+% Bar 40 (0:35)
+D3/2 z/ G z G/ z/ G/ z/ |
++fff+ E3/2 z/ +ff+ C2- C2- |
+C2- C3/2 z/ +fff+ G2 |
+c3/2 z/ c3/2 z/ c3/2 z/ |
+c2 G2 A2 |
+^A6- |
+^A3/2 z/ =A2- A/ ^A c/- |
+c3/2 z/ G3/2 z/ G2 |
+A2 F2 A z/ +f+ A/ |
++ff+ A3/2 z/ G2- G2- |
+% Bar 50 (0:44)
+G2- G3/2 z/ E z/ E/ |
+E2 G3/2 z/ +fff+ G3/2 z/ |
+D3/2 z/ G3/2 z/ G3/2 z/ |
++ff+ C6- |
+C3 z +fff+ E/ z/ E/ z/ |
++ff+ E2 G z G/ z/ G/ z/ |
++fff+ D2 G z G/ z/ G |
++ff+ E3/2 z/ +fff+ C2- C2- |
+C2- C3/2 z/ G/ z +ff+ G/ |
++fff+ c3/2 z/ c3/2 z/ c/ z/ c/ z/ |
+% Bar 60 (0:53)
+c3/2 z/ G2 A2 |
+^A6- |
+^A3/2 z/ =A3/2 z/ ^A3/2 z/ |
+c2 G3/2 z/ G2 |
+A2 z/ +ff+ F3/2 z/ +fff+ A z/ |
+A2 G2- G2- |
+G2- G3/2 z/ E/ z/ E/ z/ |
++ff+ E2 G3/2 z/ +fff+ G3/2 z/ |
+D2 G3/2 z/ G2 |
++ff+ C6- |
+% Bar 70 (1:02)
+C2- C/ z5/2 E/ z/ |
++fff+ E2 G z +ff+ G/ z/ G |
+D3/2 z/ G z G/ z/ G/ z/ |
++fff+ E3/2 z/ +ff+ C2- C2- |
+C2- C3/2 z/ +fff+ G2 |
+c3/2 z/ c3/2 z/ c3/2 z/ |
+c2 G2 A2 |
+^A6- |
+^A3/2 z/ =A2- A/ ^A c/- |
+c3/2 z/ G3/2 z/ G2 |
+% Bar 80 (1:11)
+A2 F2 A z/ +f+ A/ |
++ff+ A3/2 z/ G2- G2- |
+G2- G3/2 z/ E z/ E/ |
+E2 G3/2 z/ +fff+ G3/2 z/ |
+D3/2 z/ G3/2 z/ G3/2 z/ |
++ff+ C6- |
+C3 z +fff+ E/ z/ E/ z/ |
++ff+ E2 G z G/ z/ G/ z/ |
++fff+ D2 G z G/ z/ G |
++ff+ E3/2 z/ +fff+ C2- C2- |
+% Bar 90 (1:20)
+C2- C3/2 z/ G/ z +ff+ G/ |
++fff+ c3/2 z/ c3/2 z/ c/ z/ c/ z/ |
+c3/2 z/ G2 A2 |
+^A6- |
+^A3/2 z/ =A3/2 z/ ^A3/2 z/ |
+c2 G3/2 z/ G2 |
+A2 z/ +ff+ F3/2 z/ +fff+ A z/ |
+A2 G2- G2- |
+G2- G3/2 z/ E/ z/ E/ z/ |
++ff+ E2 G3/2 z/ +fff+ G3/2 z/ |
+% Bar 100 (1:29)
+D2 G3/2 z/ G2 |
++ff+ C6- |
+C2- C/ z5/2 ^F/ z/ |
++fff+ ^F2 +ff+ A z A2 |
+E2 +fff+ A z +ff+ A/ z +fff+ A/ |
+^F3/2 z/ +ff+ D2- D2- |
+D2- D/ z5/2 ^F/ z/ |
++fff+ ^F2 A z +ff+ A/ z/ A |
+E3/2 z/ A z A/ z/ A/ z/ |
++fff+ ^F3/2 z/ +ff+ D2- D2- |
+% Bar 110 (1:38)
+D2- D3/2 z/ +fff+ A2 |
+d3/2 z/ d3/2 z/ d3/2 z/ |
+d2 A2 B2 |
+c6- |
+c3/2 z/ B2- B/ c d/- |
+d3/2 z/ A3/2 z/ A2 |
+B2 G2 B z/ +f+ B/ |
++ff+ B3/2 z/ A2- A2- |
+A2- A3/2 z/ ^F z/ F/ |
+^F2 A3/2 z/ +fff+ A3/2 z/ |
+% Bar 120 (1:47)
+E3/2 z/ A3/2 z/ A3/2 z/ |
++ff+ D6- |
+D3 z +fff+ ^F/ z/ F/ z/ |
++ff+ ^F2 A z A/ z/ A/ z/ |
++fff+ E2 A z A/ z/ A |
++ff+ ^F3/2 z/ +fff+ D2- D2- |
+D2- D3/2 z/ A/ z +ff+ A/ |
++fff+ d3/2 z/ d3/2 z/ d/ z/ d/ z/ |
+d3/2 z/ A2 B2 |
+c6- |
+% Bar 130 (1:56)
+c3/2 z/ B3/2 z/ c3/2 z/ |
+d2 A3/2 z/ A2 |
+B2 z/ +ff+ G3/2 z/ +fff+ B z/ |
+B2 A2- A2- |
+A2- A3/2 z/ ^F/ z/ F/ z/ |
++ff+ ^F2 A3/2 z/ +fff+ A3/2 z/ |
+E2 A3/2 z/ A2 |
++ff+ D6- |
+D2- D/ z5/2 ^F/ z/ |
++fff+ ^F2 A z +ff+ A/ z/ A |
+% Bar 140 (2:05)
+E3/2 z/ A z A/ z/ A/ z/ |
++fff+ ^F3/2 z/ +ff+ D2- D2- |
+D2- D3/2 z/ +fff+ A2 |
+d3/2 z/ d3/2 z/ d3/2 z/ |
+d2 A2 B2 |
+c6- |
+c3/2 z/ B2- B/ c d/- |
+d3/2 z/ A3/2 z/ A2 |
+B2 G2 B z/ +f+ B/ |
++ff+ B3/2 z/ A2- A2- |
+% Bar 150 (2:14)
+A2- A3/2 z/ ^F z/ F/ |
+^F2 A3/2 z/ +fff+ A3/2 z/ |
+E3/2 z/ A3/2 z/ A3/2 z/ |
++ff+ D6- |
+D3 z +fff+ ^F/ z/ F/ z/ |
++ff+ ^F2 A z A/ z/ A/ z/ |
++fff+ E2 A z A/ z/ A |
++ff+ ^F3/2 z/ +fff+ D2- D2- |
+D2- D3/2 z/ A/ z +ff+ A/ |
++fff+ d3/2 z/ d3/2 z/ d/ z/ d/ z/ |
+% Bar 160 (2:23)
+d3/2 z/ A2 B2 |
+c6- |
+c3/2 z/ B3/2 z/ c3/2 z/ |
+d2 A3/2 z/ A2 |
+B2 z/ +ff+ G3/2 z/ +fff+ B z/ |
+B2 A2- A2- |
+A2- A3/2 z/ ^F/ z/ F/ z/ |
++ff+ ^F2 A3/2 z/ +fff+ A3/2 z/ |
+E2 A3/2 z/ A2 |
++ff+ D6- |
+% Bar 170 (2:32)
+D2- D/ z5/2 ^F/ z/ |
++fff+ ^F2 +ff+ A z A/ z/ A/ z/ |
++fff+ E2 A z A/ z/ A |
++ff+ ^F3/2 z/ +fff+ D2- D2- |
+D2- D3/2 z/ A/ z +ff+ A/ |
++fff+ d3/2 z/ d3/2 z/ d/ z/ d/ z/ |
+d3/2 z/ A2 B2 |
+c6- |
+c3/2 z/ B3/2 z/ c3/2 z/ |
+d2 A3/2 z/ A2 |
+% Bar 180 (2:41)
+B2 z/ +ff+ G3/2 z/ +fff+ B z/ |
+B2 A2- A2- |
+A2- A3/2 z/ ^F/ z/ F/ z/ |
++ff+ ^F2 A3/2 z/ +fff+ A3/2 z/ |
+E2 A3/2 z/ A2 |
++ff+ D6- |
+D2- D/ z7/2 |]
+

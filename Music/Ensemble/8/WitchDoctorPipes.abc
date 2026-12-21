@@ -1,0 +1,110 @@
+X: 41
+T: Witchdoctor_Multi8 [Bagpipe] (2:46)
+%%part-name Bagpipe
+C: David Seville
+Z: Arranged by Fin
+M: 4/4
+Q: 132
+K: C maj
+
++pp+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:16)
+z8 |
+C,3/2 z/ E, z F,/ +ppp+ F,/ +pp+ F,/ +ppp+ F,/ +pp+ E,/ z/ C,/ z/ |
+C,3/2 z/ A, z G,/ +ppp+ G,/ G,/ G,/ +pp+ A,/ z/ B,/ z/ |
+C, z E, z F,/ +ppp+ F,/ F,/ F,/ +pp+ E,/ z/ C,/ z/ |
+G,/ +ppp+ G,/ +pp+ G,/ +ppp+ G,/ +pp+ A,/ z/ B,/ z/ C,3/2 z5/2 |
+C,3/2 z/ E, z F,/ +ppp+ F,/ +pp+ F,/ +ppp+ F,/ +pp+ E,/ z/ C,/ z/ |
+C,3/2 z/ A, z G,/ +ppp+ G,/ G,/ G,/ +pp+ A,/ z/ B,/ z/ |
+C, z E, z F,/ +ppp+ F,/ F,/ F,/ +pp+ E,/ z/ C,/ z/ |
+G,/ +ppp+ G,/ +pp+ G,/ +ppp+ G,/ +pp+ A,/ z/ B,/ z/ C,3/2 z5/2 |
++mp+ G,/ +pp+ A,/ +p+ C/ +mp+ G,/ +pp+ A,/ +p+ C/ +pp+ B, +mp+ [C3/2G3/2] [B,/^F/] [^A,/=F/] z3/2 |
+% Bar 20 (0:34)
+[egc'] [^d/^f/b/] z13/2 |
+z8 |
+[egc'] [^d/^f/b/] z13/2 |
+z8 |
+[dgb] [^c/^f/^a/] z13/2 |
+z4 [egc'] [^d/^f/b/] z5/2 |
++pp+ C,3/2 z/ E, z F,/ +ppp+ F,/ +pp+ F,/ +ppp+ F,/ +pp+ E,/ z/ C,/ z/ |
+C,3/2 z/ A, z G,/ +ppp+ G,/ G,/ G,/ +pp+ A,/ z/ B,/ z/ |
+C, z E, z F,/ +ppp+ F,/ F,/ F,/ +pp+ E,/ z/ C,/ z/ |
+G,/ +ppp+ G,/ +pp+ G,/ +ppp+ G,/ +pp+ A,/ z/ B,/ z/ C,3/2 z5/2 |
+% Bar 30 (0:52)
+C,3/2 z/ E, z F,/ +ppp+ F,/ +pp+ F,/ +ppp+ F,/ +pp+ E,/ z/ C,/ z/ |
+C,3/2 z/ A, z G,/ +ppp+ G,/ G,/ G,/ +pp+ A,/ z/ B,/ z/ |
+C, z E, z F,/ +ppp+ F,/ F,/ F,/ +pp+ E,/ z/ C,/ z/ |
+G,/ +ppp+ G,/ +pp+ G,/ +ppp+ G,/ +pp+ A,/ z/ B,/ z/ C,3/2 z5/2 |
++ppp+ [A6-c'6] [A2e2] |
+[F4a4] [G4b4] |
+[C8-g8-] |
+[C4g4] z4 |
++pppp+ [C8-G8-e8-] |
+[C8G8e8] |
+% Bar 40 (1:10)
+[A,8-c8-e8-] |
+[A,8c8e8] |
+[G8B8d8] |
+[C4G4e4] z2 +mp+ [C3/2G3/2] [B,/^F/] |
+[^A,/-F/] A,/ +pp+ C,/ z/ E, z F,/ +ppp+ F,/ +pp+ F,/ +ppp+ F,/ +pp+ E,/ z/ C,/ z/ |
+C,3/2 z/ A, z G,/ +ppp+ G,/ G,/ G,/ +pp+ A,/ z/ B,/ z/ |
+C, z E, z F,/ +ppp+ F,/ F,/ F,/ +pp+ E,/ z/ C,/ z/ |
+G,/ +ppp+ G,/ +pp+ G,/ +ppp+ G,/ +pp+ A,/ z/ B,/ z/ C,3/2 z5/2 |
+C,3/2 z/ E, z F,/ +ppp+ F,/ +pp+ F,/ +ppp+ F,/ +pp+ E,/ z/ C,/ z/ |
+C,3/2 z/ A, z G,/ +ppp+ G,/ G,/ G,/ +pp+ A,/ z/ B,/ z/ |
+% Bar 50 (1:29)
+C, z E, z F,/ +ppp+ F,/ F,/ F,/ +pp+ E,/ z/ C,/ z/ |
+G,/ +ppp+ G,/ +pp+ G,/ +ppp+ G,/ +pp+ A,/ z/ B,/ z/ C,3/2 z5/2 |
++ppp+ [A6-c'6] [A2e2] |
+[F4a4] [G4b4] |
+[C8-g8-] |
+[C8g8] |
+[A6-c'6] [A2e2] |
+[F4a4] [G4b4] |
+[A6-c'6] [A2e2] |
+[c4g4] z4 |
+% Bar 60 (1:47)
++pp+ [CF] +ppp+ A3/2 [C/F/] F [CF] F/ [CF] F/ [C/F/] z/ |
++pp+ [G,C] +ppp+ E3/2 [G,/C/] C [G,C] C/ [G,C] C/ [G,/C/] z/ |
++pp+ [DG] +ppp+ B3/2 [D/G/] G [DG] G/ [DG] G/ [D/G/] z/ |
++pp+ [G,C] +ppp+ E3/2 [G,/C/] C [G,C] C/ [G,C] C/ [G,/C/] z/ |
++pp+ [CF] +ppp+ A3/2 [C/F/] F [CF] F/ [CF] F/ [C/F/] z/ |
++pp+ [E,A,] +ppp+ C3/2 [E,/A,/] A, [E,A,] A,/ [E,A,] A,/ [E,/A,/] z/ |
++pp+ [A,D] +ppp+ ^F3/2 [A,/D/] D [A,D] D/ [A,D] D/ [A,/D/] z/ |
++pp+ [G,C] z7 |
+z8 |
+z8 |
+% Bar 70 (2:05)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[C,3/2g3/2-c'3/2-] [g/-c'/-] [E,g-c'-] [g-c'-] [F,/g/-c'/-] +ppp+ [F,/g/-c'/-] +pp+ [F,/g/-c'/-] +ppp+ [F,/g/-c'/-] +pp+ [E,/g/-c'/-] [g/-c'/-] [C,/g/-c'/-]
+	[g/-c'/-] |
+[C,3/2g3/2-c'3/2-] [g/-c'/-] [A,g-c'-] [g-c'-] [G,/g/-c'/-] +ppp+ [G,/g/-c'/-] [G,/g/-c'/-] [G,/g/-c'/-] +pp+ [A,/g/-c'/-] [g/-c'/-] [B,/g/-c'/-] [g/-c'/-] |
+[C,g-c'-] [g-c'-] [E,g-c'-] [g-c'-] [F,/g/-c'/-] +ppp+ [F,/g/-c'/-] [F,/g/-c'/-] [F,/g/-c'/-] +pp+ [E,/g/-c'/-] [g/-c'/-] [C,/g/-c'/-] [g/c'/] |
+G,/ +ppp+ G,/ +pp+ G,/ +ppp+ G,/ +pp+ A,/ z/ B,/ z/ C,3/2 z5/2 |
+% Bar 80 (2:23)
+C,3/2 z/ E, z F,/ +ppp+ F,/ +pp+ F,/ +ppp+ F,/ +pp+ E,/ z/ C,/ z/ |
+C,3/2 z/ A, z G,/ +ppp+ G,/ G,/ G,/ +pp+ A,/ z/ B,/ z/ |
+C, z E, z F,/ +ppp+ F,/ F,/ F,/ +pp+ E,/ z/ C,/ z/ |
+G,/ +ppp+ G,/ +pp+ G,/ +ppp+ G,/ +pp+ A,/ z/ B,/ z/ C,3/2 z5/2 |
++ppp+ [A6-c'6] [A2e2] |
+[F4a4] [G4b4] |
+[C8-g8-] |
+[C8g8] |
+[A6-c'6] [A2e2] |
+[F4a4] [G4b4] |
+% Bar 90 (2:41)
+[C8-g8-] |
+[C4g4] z4 |]

@@ -1,0 +1,123 @@
+%abc-2.1
+%%song-title       My Last Resort
+%%song-duration    3:17
+%%song-transcriber Kaoss of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 6
+T: My Last Resort (3:17) - Basic Horn
+%%part-name Basic Horn
+Z: Kaoss of Gladden
+M: 4/4
+Q: 92
+K: C maj
+
++fff+ z8 |
+z E/ z/ +ff+ E/ z/ +fff+ E/ z/ +ff+ G/ z/ G/ z/ D/ z/ D/ z/ |
+z E/ z/ E/ z/ +fff+ E/ z/ +ff+ G/ z/ +fff+ A/ z/ D z |
+z E/ +ff+ E/ E/ z/ +fff+ E/ z3/2 G/ z/ D/ z/ D/ z/ |
+E/ z/ +ff+ E/ +fff+ D/ +ff+ E/ z/ E/ D/ +fff+ G/ G/ +ff+ A/ z/ D/ z/ +fff+ D/ z/ |
+z8 |
+z E/ z/ +ff+ E/ z/ +fff+ E/ z/ G/ z/ A/ z/ D z |
+z8 |
+z E/ z/ +ff+ E/ z/ E/ z/ +fff+ G/ z/ +f+ A/ z/ +fff+ D z |
+% Bar 10 (0:23)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 z2 z/ E/ E/ z/ |
+%%Q: 184
+E/ E/ E +ff+ E z |
++fff+ E/ E/ E E z |
+% Bar 20 (0:46)
++ff+ E E E/ +fff+ D/ +ff+ E |
++fff+ E/ D/ +ff+ E +fff+ E z |
++ff+ E/ +fff+ E/ G +f+ D z |
++fff+ E/ E/ G +ff+ D z |
++fff+ ^F +ff+ F +fff+ F/ E/ G/ z/ |
++ff+ A/ +fff+ E/ +ff+ E +fff+ E z |
+%%Q: 92
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:05)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 z2 z/ +ff+ E/ E/ z/ |
+%%Q: 184
++fff+ E/ E/ +ff+ E E z |
++fff+ E/ E/ E +ff+ E z |
+E +fff+ E E/ D/ E |
++ff+ E/ +fff+ D/ E E z |
+% Bar 40 (1:26)
+E/ E/ +ff+ G +fff+ D z |
+E/ E/ +ff+ G D z |
++fff+ ^F F +ff+ F/ +fff+ E/ G/ z/ |
++ff+ A/ +fff+ E/ +ff+ E +fff+ E z |
+%%Q: 92
+E +ff+ E z G +fff+ D2 z2 |
+G +ff+ E- E +fff+ G +ff+ D2 z2 |
+z3 +fff+ E E/ +ff+ E/ E- E2 |
++fff+ G3/2 +ff+ ^F3/2 +fff+ E- E4 |
+z3 +ff+ E +fff+ G3/2 ^F3/2 +f+ E- |
+E3 +fff+ E +ff+ G3/2 +fff+ ^F3/2 E- |
+% Bar 50 (1:46)
+E3 +ff+ E G3/2 ^F3/2 +fff+ E- |
+E3 +f+ C +ff+ B,3 z |
+z8 |
+z8 |
+z8 |
+z8 |
+z +fff+ E/ z/ +ff+ E/ z/ E/ z/ +fff+ G/ z/ +ff+ G/ z/ D/ z/ D/ z/ |
+z +fff+ E/ z/ E/ z/ E/ z/ G/ z/ A/ z/ +ff+ D z |
+z +fff+ E/ +ff+ E/ E/ z/ +fff+ E/ z3/2 +ff+ G/ z/ +fff+ D/ z/ +ff+ D/ z/ |
++fff+ E/ z/ +ff+ E/ +fff+ D/ E/ z/ E/ +f+ D/ +fff+ G/ G/ +ff+ A/ z/ +fff+ D/ z/ D/ z/ |
+% Bar 60 (2:13)
+z +ff+ E/ D/ +fff+ E/ +ff+ E/ E/ +fff+ D/ +ff+ E2 z E/ +fff+ D/ |
+E/ E/ E/ +ff+ D/ +fff+ E2 +ff+ E/ +fff+ D/ E/ z/ ^F/ G/ E/ z/ |
+z E/ D/ E/ E/ E/ D/ +ff+ E2 z +fff+ E/ +ff+ D/ |
++fff+ E/ D/ E/ G/ E2 z2 z/ E/ E/ z/ |
+%%Q: 184
+E/ +ff+ E/ +fff+ E +ff+ E z |
+E/ +fff+ E/ +ff+ E +fff+ E z |
+E E +ff+ E/ D/ +fff+ E |
+E/ +ff+ D/ E E z |
++fff+ E/ +ff+ E/ +f+ G +fff+ D z |
+E/ +ff+ E/ +fff+ G D z |
+% Bar 70 (2:31)
+^F F +ff+ F/ E/ G/ z/ |
+A/ +fff+ E/ E +ff+ D z |
++f+ E +fff+ E- E +ff+ G |
+D4 |
+G +f+ E- E +fff+ G |
++ff+ D4 |
+z3 E |
+E/ E3/2 +fff+ E2 |
+G3/2 ^F3/2 +ff+ E- |
+E2- E3/2 z/ |
+% Bar 80 (2:44)
+%%Q: 92
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 E2 +fff+ G2 |
+A2 ^F2 z4 |
+z4 E2 +ff+ G2 |
++fff+ A2 ^F2 z4 |
+% Bar 90 (3:10)
+z4 +ff+ E2 +fff+ G2 |
+A2 ^F2 z4 |
+z2 +ff+ B z z4 |]
+

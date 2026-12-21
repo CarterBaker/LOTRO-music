@@ -1,0 +1,171 @@
+X: 51
+T: In the Summertime - [flute] (3:35)
+%%part-name flute
+C: Ray Dorset (Mungo Jerry)
+Z: Keli
+M: 4/4
+Q: 165
+K: C maj
+
++ff+ z6 ^A, +f+ C |
+^D z2 D/ z/ D z ^A, +mf+ C |
++f+ C- [^A,/-C/] A,/ +mf+ ^F, +f+ G, ^D, z A, C |
++ff+ ^D z2 +f+ D/ z/ +ff+ D z +f+ C +mf+ ^A, |
++f+ C ^A, +mf+ ^F, G, +f+ ^D,3/2 z5/2 |
++ffff+ F2- F/ z/ +ff+ ^D3/2 z3/2 +f+ C z |
++fff+ F +f+ ^D C +fff+ F +ff+ D +mf+ C/ z/ +fff+ F z |
++ff+ G2- G/ z/ G z4 |
+G2- G/ z/ +f+ G +mf+ G z3 |
+% Bar 10 (0:13)
++fff+ ^A3/2 z3/2 c2 z A z |
+^A +f+ ^D3/2 z/ +ff+ A +mf+ D3/2 z/ +ff+ ^G3/2 z/ |
++f+ ^D2 z +mf+ D +f+ D z ^A, C/ z/ |
+C +mf+ ^A, +f+ ^F, +mf+ G, +f+ ^D,3/2 z/ +ff+ A, +f+ C |
+^D z2 D/ z/ D z C +mf+ ^A, |
++f+ C- [^A,/-C/] A,/ +mf+ ^F, +f+ G, ^D, z A, C |
++ff+ ^D z2 +f+ D/ z/ +ff+ D z +f+ C +mf+ ^A, |
++f+ C ^A, +mf+ ^F, G, +f+ ^D,3/2 z5/2 |
++ffff+ F2- F/ z/ +ff+ ^D3/2 z3/2 +f+ C z |
++fff+ F +f+ ^D C +fff+ F +ff+ D +mf+ C/ z/ +fff+ F z |
+% Bar 20 (0:27)
++ff+ G2- G/ z/ G z4 |
+G2- G/ z/ +f+ G +mf+ G z3 |
++f+ ^A3/2 z3/2 +ff+ ^G2 z +f+ =G z |
++ff+ F +f+ ^D3/2 z/ F +mf+ D3/2 z/ +f+ C3/2 z/ |
+^D2 z +mf+ D/ z/ +f+ D z C +mf+ ^A,/ z/ |
++f+ C +mf+ ^A, +f+ ^F, +mf+ G, +f+ ^D,3/2 z/ +ff+ A, +f+ C |
+^D z2 D/ z/ D z C +mf+ ^A, |
++f+ C- [^A,/-C/] A,/ +mf+ ^F, +f+ G, ^D, z A, C |
++ff+ ^D z2 +f+ D/ z/ +ff+ D z +f+ C +mf+ ^A, |
++f+ C ^A, +mf+ ^F, G, +f+ ^D,3/2 z5/2 |
+% Bar 30 (0:42)
++ffff+ F2- F/ z/ +ff+ ^D3/2 z3/2 +f+ C z |
++fff+ F +f+ ^D C +fff+ F +ff+ D +mf+ C/ z/ +fff+ F z |
++ff+ G2- G/ z/ G z4 |
+G2- G/ z/ +f+ G +mf+ G z3 |
++f+ ^A3/2 z3/2 +ff+ A2 z +f+ G z |
++ff+ F +f+ ^D3/2 z/ F +mf+ D3/2 z/ +f+ C3/2 z/ |
+^D2 z +mf+ D +f+ D z C +mf+ ^A,/ z/ |
++f+ C +mf+ ^A, +f+ ^F, +mf+ G, +f+ ^D,3/2 z/ +ff+ A, +f+ C |
+^D z2 D/ z/ D z C +mf+ ^A, |
++f+ C- [^A,/-C/] A,/ +mf+ ^F, +f+ G, ^D, z A, C |
+% Bar 40 (0:56)
++ff+ ^D z2 +f+ D/ z/ +ff+ D z +f+ C +mf+ ^A, |
++f+ C ^A, +mf+ ^F, G, +f+ ^D,3/2 z5/2 |
++ffff+ F2- F/ z/ +ff+ ^D3/2 z3/2 +f+ C z |
++fff+ F +f+ ^D C +fff+ F +ff+ D +mf+ C/ z/ +fff+ F z |
++ff+ G2- G/ z/ G z4 |
+G2- G/ z/ +f+ G +mf+ G z3 |
++f+ ^A3/2 z3/2 +ff+ A2 z +f+ G z |
++ff+ F +f+ ^D3/2 z/ F +mf+ D3/2 z/ +f+ C3/2 z/ |
+^D2 z +mf+ D +f+ D z C +mf+ ^A,/ z/ |
++f+ C +mf+ ^A, +f+ ^F, +mf+ G, +f+ ^D,3/2 z/ +ff+ A, +f+ C |
+% Bar 50 (1:11)
+^D z2 D/ z/ D z C +mf+ ^A, |
++f+ C- [^A,/-C/] A,/ +mf+ ^F, +f+ G, ^D, z A, C |
++ff+ ^D z2 +f+ D/ z/ +ff+ D z +f+ C +mf+ ^A, |
++f+ C ^A, +mf+ ^F, G, +f+ ^D,3/2 z5/2 |
++ffff+ F2- F/ z/ +ff+ ^D3/2 z3/2 +f+ C z |
++fff+ F +f+ ^D C +fff+ F +ff+ D +mf+ C/ z/ +fff+ F z |
++ff+ G2- G/ z/ G z4 |
+G2- G/ z/ +f+ G +mf+ G z3 |
++f+ ^A3/2 z3/2 +ff+ A2 z +f+ G z |
++ff+ F +f+ ^D3/2 z/ F +mf+ D3/2 z/ +f+ C3/2 z/ |
+% Bar 60 (1:25)
+^D2 z +mf+ D +f+ D z C +mf+ ^A,/ z/ |
++f+ C +mf+ ^A, +f+ ^F, +mf+ G, +f+ ^D,3/2 z/ +ff+ A, +f+ C |
+^D z2 D/ z/ D z C +mf+ ^A, |
++f+ C- [^A,/-C/] A,/ +mf+ ^F, +f+ G, ^D, z A, C |
++ff+ ^D z2 +f+ D/ z/ +ff+ D z +f+ C +mf+ ^A, |
++f+ C ^A, +mf+ ^F, G, +f+ ^D,3/2 z5/2 |
++ffff+ F2- F/ z/ +ff+ ^D3/2 z3/2 +f+ C z |
++fff+ F +f+ ^D C +fff+ F +ff+ D +mf+ C/ z/ +fff+ F z |
++ff+ G2- G/ z/ G z4 |
+G2- G/ z/ +f+ G +mf+ G z3 |
+% Bar 70 (1:40)
++f+ ^A3/2 z3/2 +ff+ A2 z +f+ G z |
++ff+ F +f+ ^D3/2 z/ F +mf+ D3/2 z/ +f+ C3/2 z/ |
+^D2 z +mf+ D +f+ D z C +mf+ ^A,/ z/ |
++f+ C +mf+ ^A, +f+ ^F, +mf+ G, +f+ ^D,3/2 z/ +ff+ A, +f+ C |
+^D z2 D/ z/ D z C +mf+ ^A, |
++f+ C- [^A,/-C/] A,/ +mf+ ^F, +f+ G, ^D, z A, C |
++ff+ ^D z2 +f+ D/ z/ +ff+ D z +f+ C +mf+ ^A, |
++f+ C ^A, +mf+ ^F, G, +f+ ^D,3/2 z5/2 |
++ffff+ F2- F/ z/ +ff+ ^D3/2 z3/2 +f+ C z |
++fff+ F +f+ ^D C +fff+ F +ff+ D +mf+ C/ z/ +fff+ F z |
+% Bar 80 (1:54)
++ff+ G2- G/ z/ G z4 |
+G2- G/ z/ +f+ G +mf+ G z3 |
++f+ ^A3/2 z3/2 +ff+ A2 z +f+ G z |
++ff+ F +f+ ^D3/2 z/ F +mf+ D3/2 z/ +f+ C3/2 z/ |
++ff+ ^D/ z/ +f+ D z +fff+ C2 +f+ ^A, +ff+ C3/2 z/ |
+^D/ z/ +f+ D z D/ z/ +ff+ D/ z7/2 |
+z8 |
+z8 |
+z6 ^A, +f+ C |
+^D z2 D/ z/ D z ^A, +mf+ C |
+% Bar 90 (2:09)
++f+ C- [^A,/-C/] A,/ +mf+ ^F, +f+ G, ^D, z A, C |
++ff+ ^D z2 +f+ D/ z/ +ff+ D z +f+ C +mf+ ^A, |
++f+ C ^A, +mf+ ^F, G, +f+ ^D,3/2 z5/2 |
++ffff+ F2- F/ z/ +ff+ ^D3/2 z3/2 +f+ C z |
++fff+ F +f+ ^D C +fff+ F +ff+ D +mf+ C/ z/ +fff+ F z |
++ff+ G2- G/ z/ G z4 |
+G2- G/ z/ +f+ G +mf+ G z3 |
++fff+ ^A3/2 z3/2 c2 z A z |
+^A +f+ ^D3/2 z/ +ff+ A +mf+ D3/2 z/ +ff+ ^G3/2 z/ |
++f+ ^D2 z +mf+ D +f+ D z ^A, C/ z/ |
+% Bar 100 (2:23)
+C +mf+ ^A, +f+ ^F, +mf+ G, +f+ ^D,3/2 z/ +ff+ A, +f+ C |
+^D z2 D/ z/ D z C +mf+ ^A, |
++f+ C- [^A,/-C/] A,/ +mf+ ^F, +f+ G, ^D, z A, C |
++ff+ ^D z2 +f+ D/ z/ +ff+ D z +f+ C +mf+ ^A, |
++f+ C ^A, +mf+ ^F, G, +f+ ^D,3/2 z5/2 |
++ffff+ F2- F/ z/ +ff+ ^D3/2 z3/2 +f+ C z |
++fff+ F +f+ ^D C +fff+ F +ff+ D +mf+ C/ z/ +fff+ F z |
++ff+ G2- G/ z/ G z4 |
+G2- G/ z/ +f+ G +mf+ G z3 |
++f+ ^A3/2 z3/2 +ff+ ^G2 z +f+ =G z |
+% Bar 110 (2:38)
++ff+ F +f+ ^D3/2 z/ F +mf+ D3/2 z/ +f+ C3/2 z/ |
+^D2 z +mf+ D/ z/ +f+ D z C +mf+ ^A,/ z/ |
++f+ C +mf+ ^A, +f+ ^F, +mf+ G, +f+ ^D,3/2 z/ +ff+ A, +f+ C |
+^D z2 D/ z/ D z C +mf+ ^A, |
++f+ C- [^A,/-C/] A,/ +mf+ ^F, +f+ G, ^D, z A, C |
++ff+ ^D z2 +f+ D/ z/ +ff+ D z +f+ C +mf+ ^A, |
++f+ C ^A, +mf+ ^F, G, +f+ ^D,3/2 z5/2 |
++ffff+ F2- F/ z/ +ff+ ^D3/2 z3/2 +f+ C z |
++fff+ F +f+ ^D C +fff+ F +ff+ D +mf+ C/ z/ +fff+ F z |
++ff+ G2- G/ z/ G z4 |
+% Bar 120 (2:53)
+G2- G/ z/ +f+ G +mf+ G z3 |
++f+ ^A3/2 z3/2 +ff+ A2 z +f+ G z |
++ff+ F +f+ ^D3/2 z/ F +mf+ D3/2 z/ +f+ C3/2 z/ |
+^D2 z +mf+ D +f+ D z C +mf+ ^A,/ z/ |
++f+ C +mf+ ^A, +f+ ^F, +mf+ G, +f+ ^D,3/2 z/ +ff+ A, +f+ C |
+^D z2 D/ z/ D z C +mf+ ^A, |
++f+ C- [^A,/-C/] A,/ +mf+ ^F, +f+ G, ^D, z A, C |
++ff+ ^D z2 +f+ D/ z/ +ff+ D z +f+ C +mf+ ^A, |
++f+ C ^A, +mf+ ^F, G, +f+ ^D,3/2 z5/2 |
++ffff+ F2- F/ z/ +ff+ ^D3/2 z3/2 +f+ C z |
+% Bar 130 (3:07)
++fff+ F +f+ ^D C +fff+ F +ff+ D +mf+ C/ z/ +fff+ F z |
++ff+ G2- G/ z/ G z4 |
+G2- G/ z/ +f+ G +mf+ G z3 |
++f+ ^A3/2 z3/2 +ff+ A2 z +f+ G z |
++ff+ F +f+ ^D3/2 z/ F +mf+ D3/2 z/ +f+ C3/2 z/ |
+^D2 z +mf+ D +f+ D z C +mf+ ^A,/ z/ |
++f+ C +mf+ ^A, +f+ ^F, +mf+ G, +f+ ^D,3/2 z/ +ff+ A, +f+ C |
+^D z2 D/ z/ D z C +mf+ ^A, |
++f+ C- [^A,/-C/] A,/ +mf+ ^F, +f+ G, ^D, z A, C |
++ff+ ^D z2 +f+ D/ z/ +ff+ D z +f+ C +mf+ ^A, |
+% Bar 140 (3:22)
++f+ C ^A, +mf+ ^F, G, +f+ ^D,3/2 z5/2 |
++ffff+ F2- F/ z/ +ff+ ^D3/2 z3/2 +f+ C z |
++fff+ F +f+ ^D C +fff+ F +ff+ D +mf+ C/ z/ +fff+ F z |
++ff+ G2- G/ z/ G z4 |
+G2- G/ z/ +f+ G +mf+ G z3 |
++f+ ^A3/2 z3/2 +ff+ A2 z +f+ G z |
++ff+ F +f+ ^D3/2 z/ F +mf+ D3/2 z/ +f+ C3/2 z/ |
++ff+ ^D/ z/ +f+ D z +fff+ C2 +f+ ^A, +ff+ C3/2 z/ |
+^D/ z/ +f+ D z D/ z/ +ff+ D/ z7/2 |]

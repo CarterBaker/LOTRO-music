@@ -1,0 +1,116 @@
+%abc-2.1
+%%song-title       TimeAfterTime
+%%song-duration    4:12
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 1
+T: TimeAfterTime (4:12) - Lute of Ages
+%%part-name Lute of Ages
+C: The Beloved
+Z: Kaoss & Ruin
+M: 4/4
+Q: 85
+K: C maj
+
++f+ z8 |
+z [^cf] z/ [cf] z/ [cf] z/ [c^a] z/ [^da] |
+z [^d^a] z/ [da] z/ [^c^f] z/ [cf] z/ [c=f] |
+z [^cf] z/ [cf] z/ [cf] z/ [c^a] z/ [^da] |
+z [^d^a] z/ [da] z/ [^c^f] z/ [cf] z/ [c=f] |
+z [^cf] z/ [cf] z/ [cf] z/ [c^a] z/ [^da] |
+z [^d^a] z/ [da] z/ [^c^f] z/ [cf] z/ [c=f] |
+z [^cf] z/ [cf] z/ [cf] z/ [c^a] z/ [^da] |
+z [^d^a] z/ [da] z/ [^c^g] z/ [cg] z/ [cf] |
+% Bar 10 (0:25)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+^A4 ^G4 |
+^A4 ^G4 |
+% Bar 20 (0:53)
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+z [^cf] z/ [cf] z/ [cf] z/ [c^a] z/ [^da] |
+z [^d^a] z/ [da] z/ [^c^f] z/ [cf] z/ [c=f] |
+z [^cf] z/ [cf] z/ [cf] z/ [c^a] z/ [^da] |
+z [^d^a] z/ [da] z/ [^c^g] z/ [cg] z/ [cf] |
+% Bar 30 (1:21)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+^A4 ^G4 |
+^A4 ^G4 |
+% Bar 40 (1:50)
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^G4 G4 |
+^F4 ^G4 |
+^G4 G4 |
+^F4 z4 |
+% Bar 50 (2:18)
+^A2- A3/2 +ff+ A/ [^G/-^g/] [G/-^f/] [G/-f/] [G-^d] [G-=f] [G/^c/] |
++f+ ^A/ +ff+ A3 A/ [^G/-^g/] [G/-^f/] [G/-f/] [G-^d] [G-=f] [G/d/] |
++f+ ^A/- +ff+ [A3/2-^c3/2-] [A/-c/] A A/ [^G/-^g/] [G/-^f/] [G/-f/] [G-^d] [G-=f] [G/c/] |
++f+ ^A/ +ff+ A3 A/ [^G/-^g/] [G/-^f/] [G/-f/] [G-^d] [G-=f] [G/d/] |
++f+ ^A/- +ff+ [A3/2-^c3/2-] [A/-c/] A A/ [^G/-^g/] [G/-^f/] [G/-f/] [G-^d] [G-=f] [G/c/] |
++f+ ^A/ +ff+ A3 A/ [^G/-^g/] [G/-^f/] [G/-f/] [G-^d] [G-=f] [G/d/] |
++f+ ^A/- +ff+ [A3/2-^c3/2-] [A/-c/] A A/ [^G/-^g/] [G/-^f/] [G/-f/] [G-^d] [G-=f] [G/A/] |
+[^A/-^g/] [A/-^f/] [A/-f/] [A/-^d/-] [A/-d/] [A=f] A/ [^G/-g/] [G/-^f/] [G/-f/] [G-d] [G-=f] [G/d/] |
++f+ ^A/ +ff+ A7/2 +f+ ^G4 |
+^A4 ^G4 |
+% Bar 60 (2:46)
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+% Bar 70 (3:14)
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+^A4 ^G4 |
+% Bar 80 (3:43)
+^A4 ^G4 |
+^A4 ^G4 |
+^A2- A3/2 +ff+ A/ [^G/-^g/] [G/-^f/] [G/-f/] [G-^d] [G-=f] [G/^c/] |
++f+ ^A/ +ff+ A3 A/ [^G/-^g/] [G/-^f/] [G/-f/] [G-^d] [G-=f] [G/d/] |
++f+ ^A/- +ff+ [A3/2-^c3/2-] [A/-c/] A A/ [^G/-^g/] [G/-^f/] [G/-f/] [G-^d] [G-=f] [G/c/] |
++f+ ^A/ +ff+ A3 A/ [^G/-^g/] [G/-^f/] [G/-f/] [G-^d] [G-=f] [G/d/] |
++f+ ^A/- +ff+ [A3/2-^c3/2-] [A/-c/] A A/ [^G/-^g/] [G/-^f/] [G/-f/] [G-^d] [G-=f] [G/c/] |
++f+ ^A/ +ff+ A3 A/ [^G/-^g/] [G/-^f/] [G/-f/] [G-^d] [G-=f] [G/d/] |
++f+ ^A/- +ff+ [A3/2-^c3/2-] [A/-c/] A A/ [^G/-^g/] [G/-^f/] [G/-f/] [G-^d] [G-=f] [G/c/] |
++f+ ^A/ +ff+ A3 A/ [^G/-^g/] [G/-^f/] [G/-f/] [G-^d] [G-=f] [G/d/] |
+% Bar 90 (4:11)
+z/ ^c2 z11/2 |]
+

@@ -1,0 +1,115 @@
+X: 6
+T: Ame Wo Matsu (Waiting for Rain) (4:52) - Basic Horn
+%%part-name Basic Horn
+%%made-for Basic Horn
+C: Minami (MIDI by kesmo)
+Z: Raymiond of Gladden
+M: 4/4
+Q: 75
+K: C maj
+L: 1/8
+
++mf+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+^A4 A4 |
+% Bar 10 (0:28)
+^A4 A4 |
+^A4 A4 |
+F4 F4 |
++p+ ^D4 F4 |
+G4 D4 |
+^D4 F4 |
+G4 D4 |
+^D4 F4 |
+G4 D4 |
+^D4 F4 |
+% Bar 20 (1:00)
+G4 D4 |
+^D4 F4 |
+z8 |
+z8 |
++mf+ ^d4 =d2 f f// z// f// z// |
+g2 g// z// d// z// g// z3/4 f4 |
+^d4 f2 f f// z// f// z// |
+g g g// z// g// z// g// z// g// z// d4 |
+^d4 f2 f f// z// f// z// |
+g g g// z// g// z// g// z// g// z// d2 z2 |
+% Bar 30 (1:32)
+^d4 =d2 f f// z// f// z// |
+g g g// z// g// z// g// z// g// z// d2 z2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (2:04)
+z8 |
+z8 |
++mp+ ^A8 |
+D3 ^A,5 |
+c4 d4 |
+^d4 +mf+ F +mp+ f g =d |
++f+ ^d4 +mf+ =d2 f f// z// f// z// |
+g2 g// z// d// z// g// z3/4 f4 |
+^d4 f2 f f// z// f// z// |
+g g g// z// g// z// g// z// g// z// d4 |
+% Bar 50 (2:36)
+^d4 f2 f f// z// f// z// |
+g g g// z// g// z// g// z// g// z// d2 z2 |
+^d4 =d2 f f// z// f// z// |
+g g g// z// g// z// g// z// g// z// d2 z2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (3:08)
+z8 |
+z8 |
+z5
+	%%Q: 72
+	+f+ ^A,25/24 C25/24 +ff+ D25/24 |
+C25/24 ^A,25/24 C25/24 D125/24 |
+%%Q: 75
+z8 |
+z8 |
++mp+ d2 g2 f2 c2 |
+^A4 z4 |
+^d4 f2 f f// z// f// z// |
+g g g// z// g// z// g// z// g// z// d2 z2 |
+% Bar 70 (3:40)
+z8 |
+z8 |
+^d4 f4 |
+g4 d4 |
+^d4 f4 |
+g4 d4 |
+^d4 f4 |
+g4 d4 |
+^d4 f4 |
+z8 |
+% Bar 80 (4:12)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (4:44)
+z8 |
+z8 |
+z8 |]

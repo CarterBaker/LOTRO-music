@@ -1,0 +1,131 @@
+X: 41
+T: ComeonEileenPunk_Multi10 [Bagpipe 1] (3:25)
+%%part-name Bagpipe 1
+C: Save Ferris
+Z: Arranged by Finarphin
+M: 4/4
+Q: 120
+K: C maj
+
++fff+ G A G A/ G G/ A G A |
+G A G A/ G G/ A G A |
+G A G A/ G G/ A G E/ F/ |
+G/ G G3/2 E/ F/ G/ G G5/2 |
+C z A2 G z z C |
+E z A2 G z z C |
+F z A2 G z z E/ F/ |
+G/ G G3/2 E/ F/ G/ G G5/2 |
+C z A2 G z z C |
+% Bar 10 (0:18)
+E z A2 G z z C |
+F z A2 G z z E/ F/ |
+G/ G G3/2 E/ F/ G/ G G5/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:38)
+z G E/ D G,9/2 |
+z4 z A G/ A z/ |
+z4 z A G/ A z/ |
+z8 |
+z G E/ D G, E/ G/ A/ c A |
+z8 |
+z8 |
+z8 |
+z8 |
+D E D E/ D D/ E D E |
+% Bar 30 (0:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 C z A2 |
+G z z C E z A2 |
+% Bar 40 (1:18)
+G z z C F z A2 |
+G z z E/ F/ G/ G G3/2 E/ F/ |
+G/ G G5/2 z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 z G E/ D G,/- |
+% Bar 50 (1:38)
+G,4 z4 |
+z8 |
+z8 |
+z8 |
+z3/2 A/ c A z4 |
+z8 |
+z8 |
+z8 |
+z4 D E D E/ D/- |
+D/ D/ E D E z4 |
+% Bar 60 (1:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:18)
+z8 |
+z8 |
+z8 |
+%%Q: 110
+z96/11 |
+z96/11 |
+z96/11 |
+z96/11 |
+z48/11 z12/11 ^F18/11 G6/11 F12/11 |
+D6/11 ^F30/11 E12/11- E48/11 |
+^F12/11 E12/11 D6/11 A6- |
+% Bar 80 (2:39)
+A48/11 ^F12/11 E12/11 D6/11 A18/11- |
+A96/11 |
+G18/11 ^F18/11 E18/11 D18/11 G18/11 F6/11- |
+^F12/11 E18/11 D18/11 z48/11 |
+z48/11 z24/11 z6/11
+	%%Q: 115
+	z36/23 |
+%%Q: 117
+D40/13 E40/39- E80/39 ^F80/39- |
+^F40/39 G40/39- G80/39
+	%%Q: 120
+	A3 B- |
+B2 ^c3 d- d2 |
+%%Q: 123
+B320/41- |
+B160/41
+	%%Q: 133
+	A480/133- |
+% Bar 90 (3:00)
+A240/133-
+	%%Q: 139
+	A240/139- A480/139 |
+%%Q: 95
+z96/19 z72/19
+	%%Q: 90
+	z4/3 |
+z32/3 |
+z32/3 |
+z32/3 |
+z32/3 |
+z32/3 |
+z32/3 |
+z32/3 |
+z32/3 |]

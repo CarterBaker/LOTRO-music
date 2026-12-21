@@ -1,0 +1,165 @@
+X: 16
+T: A Mad Russians Christmas (4:41) - Basic Horn 2
+%%part-name Basic Horn 2
+%%made-for Basic Horn
+C: Trans Siberian Orchestra
+Z: Leneriel of Gladden
+M: 4/4
+Q: 138
+K: C maj
+L: 1/8
+
+%%Q: 50
++ffff+ z552/25 |
+z552/25 |
+z552/25 |
+z483/25 [E,69/25B,69/25E69/25] |
+[E,552/25-B,552/25-E552/25-] |
+[E,207/200-B,207/200-E207/200-] [E,3657/200B,3657/200E3657/200] [E,69/25B,69/25E69/25] |
+[E,414/25B,414/25E414/25] [D69/50A69/50] [D69/50A69/50] [D69/25d69/25] |
+[^C69/50^G69/50] [C69/50G69/50] [C69/25^c69/25] [=C69/50=G69/50] [C69/50G69/50] [C69/25=c69/25] A,69/200 ^A,207/200 =A,69/50 G,69/50 ^F,69/50
+	[E,138/25-B,138/25-E138/25-] |
+[E,276/25B,276/25E276/25] A,69/200 ^A,207/200 =A,69/50 G,69/50 ^F,69/50 [E,138/25-B,138/25-E138/25-] |
+% Bar 10 (0:43)
+[E,276/25B,276/25E276/25] A,69/200 ^A,207/200 =A,69/50 G,69/50 ^F,69/50 [E,138/25-B,138/25-E138/25-] |
+[E,276/25B,276/25E276/25] [D69/50A69/50] [D69/50A69/50] [D69/25d69/25] [^C69/50^G69/50] [C69/50G69/50] [C69/25^c69/25] |
+[C69/50G69/50] [C69/50G69/50] [C69/25c69/25] B,69/50 E69/50 C69/50 E69/50 B,69/25 C69/100 B,69/100 A,69/100 G,69/100
+	%%Q: 29
+	[^A,276/29F276/29] |
+[A,276/29E276/29] [G,276/29D276/29] [^F,552/29-^C552/29-] |
+[^F,897/232-^C897/232-] [F,1311/232C1311/232] B,138/29 =C138/29 B,138/29 C138/29 B,138/29 C138/29- |
+%%Q: 50
+C414/25
+	%%Q: 138
+	[G,DG] z |
+z5 [G,DG] [G,DG] z |
+z5 [CGc] z [B,^FB] |
+z [A,EA] z [CGc] z [DAd] z [B,^FB] |
+z [CGc] z [DAd] [G,DG] z [G,DG] z |
+% Bar 20 (1:26)
+z5 [G,DG] [G,DG] z |
+z5 [CGc] z [B,^FB] |
+z [A,EA] z [CGc] z [DAd] z [CGc] |
+z [B,^FB] z [DAd] z [CGc] z [B,FB] |
+z [A,EA] z [CGc] z [DAd] z [CGc] |
+z [B,^FB] z [DAd] z [CGc] z [A,EA] |
+z [B,^FB] z [DAd] z [CGc] z [A,B,EA] |
+z [B,C^FB] z [B,DAd] z [CGc] z [B,FB] |
+z [CGc] z [B,^FB] z [CGc] z [B,FB] |
+z [DAd] z [DAd] [Gdg] z [^F,^C^F] [F,CF] |
+% Bar 30 (1:43)
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+% Bar 40 (2:00)
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [G,DG] z |
+z8 |
+z5 [G,DG] [G,DG] z |
+z8 |
+z6 [G,DG] z |
+% Bar 50 (2:18)
+z8 |
+z5 [G,DG] [G,DG] z |
+z7 +fff+ [G,D] |
+[G,D] +ffff+ [G,D] [G,D] [G,D] [G,D] [G,D] [^F,^C^F] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+% Bar 60 (2:35)
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+% Bar 70 (2:52)
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [F,CF] [F,CF] |
+z [E,^C] [^F,C^F] [F,CF] z [E,C] [G,2D2G2] |
+z8 |
+z3 [G,D] [G,D] [G,D] [G,2D2G2] |
+z8 |
+z3 [G,D] [G,D] [G,D] [E,2-B,2-E2-] |
+% Bar 80 (3:10)
+[E,8-B,8-E8-] |
+[E,2B,2E2] [E,B,] [E,B,] [E,B,] [E,B,] [E,2B,2E2] |
+z8 |
+z6 [^F,2-^C2-^F2-] |
+[^F,8-^C8-^F8-] |
+[^F,6^C6^F6] z2 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (3:27)
+z8 |
+z8 |
+z6
+	%%Q: 80
+	z69/20 |
+z69/5 |
+z207/20 [G,69/20-D69/20-G69/20-] |
+[G,207/20D207/20G207/20]
+	%%Q: 138
+	[G,DG] z |
+z5 [G,DG] [G,DG] z |
+z5 [CGc] z [B,^FB] |
+z [A,EA] z [CGc] z [DAd] z [B,^FB] |
+z [CGc] z [DAd] [G,DG] z [G,DG] z |
+% Bar 100 (3:48)
+z5 [G,DG] [G,DG] z |
+z5 [CGc] z [B,^FB] |
+z [DAd] z [CGc] z [DAd] z [B,^FB] |
+z [CGc] z [CGc] [G,DG] z D2- |
+D2 E,4 A,2- |
+A,2 ^F,2 B,2 E,2 |
+^F,2 G,2 ^G,2 A,2 |
+E,2 D2 A,2 D2- |
+D2 E,4 [A,2-a2-] |
+[A,-a] [A,g] [^F,2^f2] [B,2B2] [E,2g2] |
+% Bar 110 (4:06)
+[^F,2^f2] [G,2e2] [^G,2d2] A,2 |
+B,2 ^C2 D2 ^D z |
+z E,2 ^F,2 D ^D z |
+z E,2 ^F,2 D ^D z |
+z D ^D z2 =D ^D =D |
+^D =D ^D =D ^D2 [G,=DG] z |
+z5 [G,DG] [G,DG] z |
+z5 [CGc] z [B,^FB] |
+z [A,EA] z [CGc] z [DAd] z [B,^FB] |
+z [CGc] z [DAd] [G,DG] z [G,DG] z |
+% Bar 120 (4:23)
+z5 [G,DG] [G,DG] z |
+z5 [CGc] z [B,^FB] |
+z [A,EA] z [CGc] z [DAd] z [CGc] |
+z [B,^FB] z [DAd] z [CGc] z [B,FB] |
+z [A,EA] z [CGc] z [DAd] z [CGc] |
+z [B,^FB] z [DAd] z [CGc] z [A,EA] |
+z [B,^FB] z [DAd] z [CGc] z [A,B,EA] |
+z [B,C^FB] z [B,DAd] z [CGc] z [B,FB] |
+z [CGc] z [B,^FB] z [CGc] z [B,FB] |
+z [DAd] z [DAd] [Gdg] z3 |
+% Bar 130 (4:41)
+z8 |]

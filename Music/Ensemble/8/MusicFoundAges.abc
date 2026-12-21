@@ -1,0 +1,62 @@
+X: 1
+T: Music For A Found Harmonium (Duet) (1:05) - Lute of Ages
+%%part-name Lute of Ages
+C: Simon Jeffes
+Z: Raymiond of Gladden
+M: 4/4
+Q: 180
+K: C maj
+
++fff+ D +mp+ E +fff+ ^F +mp+ D +fff+ G +mp+ D +fff+ F +mp+ D |
++fff+ D +mp+ D +fff+ ^F +mp+ D +fff+ G +mp+ D +fff+ F +mp+ D |
++fff+ D +mp+ D +fff+ ^F +mp+ D +fff+ G +mp+ D +fff+ F +mp+ D |
++fff+ D +mp+ D +fff+ E +mp+ D +fff+ ^C +mp+ D +fff+ ^F +mp+ D |
++fff+ D +mp+ D +fff+ ^F +mp+ D +fff+ G +mp+ D +fff+ F +mp+ D |
++fff+ D +mp+ D +fff+ ^F +mp+ D +fff+ G +mp+ D +fff+ F +mp+ D |
++fff+ D +mp+ D +fff+ ^F +mp+ D +fff+ G +mp+ D +fff+ F +mp+ D |
++fff+ D +mp+ D +fff+ E +mp+ D +fff+ ^C +mp+ D +fff+ ^F +mp+ D |
++fff+ D +mp+ D +fff+ E +mp+ D +fff+ ^C +mp+ D +fff+ E +mp+ D |
+% Bar 10 (0:18)
++fff+ ^C +mp+ D +fff+ ^F +mp+ D +fff+ C +mp+ D +fff+ F +mp+ D |
++fff+ ^C +mp+ D +fff+ G +mp+ D +fff+ E +mp+ D +fff+ C +mp+ D |
++fff+ G +mp+ D +fff+ ^F +mp+ D +fff+ D +mp+ D +fff+ D2 |
+D +mp+ D +fff+ E +mp+ D +fff+ ^C +mp+ D +fff+ E +mp+ D |
++fff+ ^C +mp+ D +fff+ ^F +mp+ D +fff+ C +mp+ D +fff+ F +mp+ D |
++fff+ ^C +mp+ D +fff+ G +mp+ D +fff+ E +mp+ D +fff+ C +mp+ D |
++fff+ G +mp+ D +fff+ ^F +mp+ D +fff+ D +mp+ D +fff+ D2 |
+D +mp+ F +fff+ c +mp+ F +fff+ E +mp+ F +fff+ G +mp+ F |
++fff+ E +mp+ F +fff+ c +mp+ F +fff+ E +mp+ F +fff+ E2 |
+E +mp+ F +fff+ c +mp+ F +fff+ E +mp+ F +fff+ G +mp+ F |
+% Bar 20 (0:38)
++fff+ E +mp+ F +fff+ c +mp+ F +fff+ E +mp+ F +fff+ E2 |
+E +mp+ F +fff+ c +mp+ F +fff+ E +mp+ F +fff+ G +mp+ F |
++fff+ E +mp+ F +fff+ c +mp+ F +fff+ E +mp+ F +fff+ E2 |
+E +mp+ F +fff+ c +mp+ F +fff+ E +mp+ F +fff+ G +mp+ F |
++fff+ E +mp+ F +fff+ c +mp+ F +fff+ E +mp+ F +fff+ E2 |
+E +mp+ F +fff+ ^A +mp+ F +fff+ D +mp+ F +fff+ G +mp+ F |
++fff+ D +mp+ F +fff+ ^A +mp+ F +fff+ D +mp+ F +fff+ G +mp+ F |
++fff+ D +mp+ F +fff+ ^A +mp+ F +fff+ E +mp+ F +fff+ G +mp+ E |
++fff+ E +mp+ G +fff+ ^A +mp+ F +fff+ E +mp+ F +fff+ G +mp+ E |
++fff+ E +mp+ G +fff+ ^c +mp+ G +fff+ E +mp+ G +fff+ c +mp+ G |
+% Bar 30 (0:58)
++fff+ G +mp+ G +fff+ ^c +mp+ G +fff+ E +mp+ G +fff+ c +mp+ G |
++fff+ G +mp+ G +fff+ ^c +mp+ G +fff+ E +mp+ G +fff+ c +mp+ G |
++fff+ G +mp+ G +fff+ e +mp+ G +fff+ G +mp+ G +fff+ e +mp+ ^c |
++fff+ g +mp+ e +fff+ ^f +mp+ d +fff+ g +mp+ d +fff+ f +mp+ d |
++fff+ d +mp+ d +fff+ ^f +mp+ d +fff+ g +mp+ d +fff+ f +mp+ d |
++fff+ d +mp+ d +fff+ ^f +mp+ d +fff+ g +mp+ d +fff+ f +mp+ d |
++fff+ d +mp+ d +fff+ e +mp+ d +fff+ ^c +mp+ d +fff+ ^f +mp+ d |
++fff+ d +mp+ d +fff+ ^f +mp+ d +fff+ g +mp+ d +fff+ f +mp+ d |
++fff+ d +mp+ d +fff+ ^f +mp+ d +fff+ g +mp+ d +fff+ f +mp+ d |
++fff+ d +mp+ d +fff+ ^f +mp+ d +fff+ g +mp+ d +fff+ f +mp+ d |
+% Bar 40 (1:18)
++fff+ d +mp+ d +fff+ e +mp+ d +fff+ ^c +mp+ d +fff+ ^f +mp+ d |
++fff+ d +mp+ d +fff+ e +mp+ d +fff+ ^c +mp+ d +fff+ e +mp+ d |
++fff+ ^c +mp+ d +fff+ ^f +mp+ d +fff+ =c +mp+ d +fff+ f +mp+ d |
++fff+ c +mp+ d +fff+ g +mp+ d +fff+ e +mp+ d +fff+ ^c +mp+ d |
++fff+ e +mp+ d +fff+ ^f +mp+ d +fff+ d +mp+ d +f+ d2- |
+d2 +fff+ e +mp+ d +fff+ ^c +mp+ d +fff+ e +mp+ d |
++fff+ ^c +mp+ d +fff+ ^f +mp+ d +fff+ =c +mp+ d +fff+ f +mp+ d |
++fff+ c +mp+ d +fff+ g +mp+ d +fff+ e +mp+ d +fff+ ^c +mp+ d |
++fff+ e +mp+ d +fff+ ^f +mp+ d +fff+ d +mp+ d +f+ d2- |
+d2 z2 z4 |]

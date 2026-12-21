@@ -1,0 +1,86 @@
+%abc-2.1
+%%song-title       Rocky Mountain High
+%%song-composer    John Denver
+%%song-duration    3:20
+%%song-transcriber Converted by Kellinore of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: Rocky Mountain High (3:20) - Basic Theorbo
+%%part-name Basic Theorbo
+C: John Denver
+Z: Converted by Kellinore of Gladden
+M: 4/4
+Q: 75
+K: C maj
+
++mp+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:28)
+z8 |
+z8 |
+z6 B- B3/4 z// |
++p+ e4- e2- e3/2 z/ |
++mp+ ^F2- F3/2 z/ d- d3/4 z// +mf+ B- B3/4 z// |
++p+ e2- e- e// z// +mp+ B/ e2- e// z// B// z// e3/4 z// |
+^f2- f3/4 z// +p+ ^F/ +mp+ ^G// z// +mf+ A3/2 z/ B- B// z// +p+ e// z// |
++mf+ E4- E- E// z// +pp+ B// z// +p+ e- e3/4 z// |
++mp+ ^F2- F- F// z// +ppp+ ^c// z// +mp+ d3/2 z/ B3/2 +p+ e// z// |
++mp+ E2- E- E3/4 z// e/ z/ +p+ e- e- e3/4 z// |
+% Bar 20 (1:00)
++mp+ ^F2- F- F// z// ^G// z// A3/2 z/ +p+ B3/2 z/ |
++mf+ A3 z/ +p+ A// z// +mp+ B3 z/ +p+ ^c/ |
++mp+ e3 z/ +ppp+ e// z// +p+ E/ z/ +mp+ E- E3/2 z/ |
+A3 z/ +pp+ A// z// +mp+ B3 z/ +p+ e// z// |
++mp+ E3 z/ +p+ e/ E/ z/ +mp+ E- E3/4 z// ^F// z// +p+ ^G// z// |
++mp+ A2- A- A// z// +p+ A// z// B2- B3/2 z/ |
++mp+ E- E3/4 z// +p+ ^F3/4 z// +mp+ ^G/ z/ A4- |
+A8 |
+z4 +p+ E2 e2- |
+e3/4 z// +mp+ E- E- E3/4 z// ^F3 z/ F// z// |
+% Bar 30 (1:32)
++mf+ A- A3/4 z// +mp+ B- B// z// +pp+ e// z// +mp+ E2- E- E// z// +pp+ B// z// |
++mp+ E2- E- E// z3/4 ^F2- F3/2 z/ |
+A- A3/4 z// B3/2 z/ E2- E- E3/4 z// |
++pp+ e/ z/ +p+ e- e3/2 +mp+ E// z// ^F3 z/ +p+ ^c/ |
++mp+ d- d3/4 z// B- B// z// +p+ e// z// +mp+ E3 z/ +p+ B// z// |
++mp+ E/ z/ E- E z/ +pp+ E// z// +mp+ ^F2- F3/4 z// +p+ F// z// +ppp+ ^G/ |
++mf+ A3/2 z/ B3/2 +p+ e// z// +mp+ E3 z/ +ppp+ e/ |
++mp+ E/ z/ E- E z/ +pp+ E// z// +mf+ ^F3 z/ +pp+ ^c/ |
++mp+ d- d3/4 z// B2 E3 z/ +p+ E// z// |
+E/ z/ +mp+ E- E- E// z3/4 ^F3 z/ +p+ ^G// z// |
+% Bar 40 (2:04)
++mp+ A z/ +pp+ A// z// +mp+ B z/ +pp+ B// z// +mp+ e2- e- e// z// +p+ B// z// |
+e/ z/ e- e- e// z// B// z// +mp+ ^F2- F3/4 z// +p+ ^c// z// +mp+ ^f/ |
+d- d3/4 z// B- B// z// +p+ e// z// +mp+ E3 z/ +p+ B// z// |
+e2- e// z// B// z// +mp+ E/ z/ ^F2- F/ z/ +p+ F// z// +mp+ ^G// z// |
+A z/ +ppp+ A// z// +mp+ B z/ e/ E3 z/ +p+ B// z// |
++mp+ E/ z/ +p+ E- E z/ E// z// +mf+ ^F2- F- F// z// +mp+ ^c// z// |
+d z/ +pp+ d/ +mf+ B +mp+ ^c// z// +p+ e// z// +mf+ E3 z/ +mp+ B// z// |
++mf+ E2- E3/4 z3/4 +mp+ E// z// ^F2- F/ z/ F// z// +p+ ^G// z// |
++mp+ A- A// z// +mf+ A// z// +mp+ B z/ B// z// +mf+ A2- A// z// +mp+ a/ +p+ e// z// +mp+ A// z// |
+B2- B3/4 z// +p+ ^c// z// e// z// +mp+ E2 e z/ +pp+ e// z// |
+% Bar 50 (2:36)
++mp+ E/ z/ +mf+ E- E// z// ^F// z// +mp+ ^G/ z/ A3 z/ A// z// |
+B2- B// z// ^c// z// +p+ e3/4 z// +mp+ E2- E3/4 z3/4 e/ |
+E/ z/ E3/2 z/ ^F// z// +p+ ^G// z// +mf+ A3 z/ +mp+ A// z// |
++p+ B/ z/ B- B3/4 z// ^c// z// e// z// +mp+ E3/2 z/ ^F3/4 z// ^G/ z/ |
+A8- |
+A4- A z z2 |
+E3 z/ +p+ e// z// +mp+ E/ z/ E- E z/ E// z// |
++mf+ ^F3 z/ +mp+ F// z// +mf+ A z/ +mp+ A// z// B- B// z// +pp+ e// z// |
++mf+ E3 z/ e// z// +mp+ E/ z/ +p+ E- E +mp+ ^F// z// +pp+ ^G// z// |
++f+ ^F2- F/ z/ +mp+ F// z// ^G// z// +mf+ A- A// z// +pp+ A// z// +mp+ B- B// z// +pp+ e// z// |
+% Bar 60 (3:08)
++mf+ E2- E- E// z// +mp+ B// z// E/ z/ E- E- E3/4 z// |
+^F2- F/ z/ F// z// ^G/ +mf+ A2 +mp+ B2- |
+B/ z/ +p+ e- e2- e4- |
+e4- e2- e- e3/4 z// |]

@@ -1,0 +1,159 @@
+%abc-2.1
+%%song-title       Nightwish_-_Tutankhamen
+%%song-duration    5:03
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v3.1.5
+%%export-timestamp 2024-04-05 10:10:37
+%%swing-rhythm true
+%%mix-timings true
+%%abc-version 2.1
+
+X: 6
+T: Nightwish_-_Tutankhamen (5:03) - Basic Horn
+%%part-name Basic Horn
+%%made-for Basic Horn
+Z: Turinthi of Gladden
+M: 4/4
+Q: 100
+K: C maj
+L: 1/8
+
++p+ [E8-^G8-] |
+[E4^G4] [E4A4] |
+[E8-^G8-] |
+[E4^G4] [E4A4] |
+[E8-G8-] |
+[E8G8] |
+[E8-G8-] |
+[E8G8] |
+[E8-^G8-] |
+% Bar 10 (0:21)
+[E4^G4] [E4A4] |
+[E8-^G8-] |
+[E4^G4] [E4A4] |
+[E8-G8-] |
+[E8G8] |
+[E8-G8-] |
+[E8G8] |
+[E8-^G8-] |
+[E8^G8] |
+[E8-^G8-] |
+% Bar 20 (0:45)
+[E4^G4] [^D4=G4] |
+[E8-G8-] |
+[E8G8] |
+[E8-G8-] |
+[E4G4] [C4F4] |
+[E8-^G8-] |
+[E8^G8] |
+[E8-^G8-] |
+[E4^G4] [^D4=G4] |
+[E8-G8-] |
+% Bar 30 (1:09)
+[E8G8] |
+[E8-G8-] |
+[E4G4] [C4F4] |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:33)
+z8 |
+z [D/G/d/] [D/G/d/] [D3G3d3] [D/G/d/] [D/G/d/] [^DG^d] [CGc] |
+z8 |
+z [D/G/d/] [D/G/d/] [D3G3d3] [D/G/d/] [D/G/d/] [^DG^d] [CGc] |
+z8 |
+z [G/d/g/] [G/d/g/] [G3d3g3] [D/G/d/] [D/G/d/] [^DG^d] [CGc] |
+z8 |
+z [G/d/g/] [G/d/g/] [G3d3g3] [D/G/d/] [D/G/d/] [^DG^d] [CGc] |
+z8 |
+[E8-^G8-] |
+% Bar 50 (1:57)
+[E8^G8] |
+[E8-^G8-] |
+[E4^G4] [^D4=G4] |
+[E8-G8-] |
+[E8G8] |
+[E8-G8-] |
+[E4G4] [C4F4] |
+[E8-^G8-] |
+[E8^G8] |
+[E8-^G8-] |
+% Bar 60 (2:21)
+[E4^G4] [^D4=G4] |
+[E8-G8-] |
+[E8G8] |
+[E8-G8-] |
+[E4G4] [C4F4] |
+z8 |
+z8 |
+z8 |
+z8 |
+z [D/G/d/] [D/G/d/] [D3G3d3] [D/G/d/] [D/G/d/] [^DG^d] [CGc] |
+% Bar 70 (2:45)
+z8 |
+z [D/G/d/] [D/G/d/] [D3G3d3] [D/G/d/] [D/G/d/] [^DG^d] [CGc] |
+z8 |
+z [G/d/g/] [G/d/g/] [G3d3g3] [D/G/d/] [D/G/d/] [^DG^d] [CGc] |
+z8 |
+z [G/d/g/] [G/d/g/] [G3d3g3] [D/G/d/] [D/G/d/] [^DG^d] [CGc] |
+z8 |
+[E8-G8-] |
+[E8G8] |
+[E8-G8-] |
+% Bar 80 (3:09)
+[E8G8] |
+[E8-^G8-] |
+[E8^G8] |
+[E8-^G8-] |
+[E8^G8] |
+[E,8-B,8-E8-G8] |
+[E,8B,8E8^F8] |
+[E,8-B,8-E8-A8] |
+[E,8B,8E8G8] |
+[^C,8-^G,8-^C8-E8-^G8] |
+% Bar 90 (3:33)
+[^C,4-^G,4-^C4-E4-A4] [C,4G,4C4E4^F4] |
+[^C,8-^G,8-^C8-E8-^G8] |
+[^C,4-^G,4-^C4-E4-A4] [C,4G,4C4E4^F4] |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 100 (3:57)
+z8 |
+z [D/G/d/] [D/G/d/] [D3G3d3] [D/G/d/] [D/G/d/] [^DG^d] [CGc] |
+z8 |
+z [D/G/d/] [D/G/d/] [D3G3d3] [D/G/d/] [D/G/d/] [^DG^d] [CGc] |
+z8 |
+z [G/d/g/] [G/d/g/] [G3d3g3] [D/G/d/] [D/G/d/] [^DG^d] [CGc] |
+z8 |
+z [G/d/g/] [G/d/g/] [G3d3g3] [D/G/d/] [D/G/d/] [^DG^d] [CGc] |
+z8 |
+z8 |
+% Bar 110 (4:21)
+[E8G8] |
+[E8-G8-] |
+[E8G8] |
+[E8-G8-] |
+[E8G8] |
+[E8-^G8-] |
+[E8^G8] |
+[E8-^G8-] |
+[E8^G8] |
+[E,8-B,8-E8-G8] |
+% Bar 120 (4:45)
+[E,8B,8E8^F8] |
+[E,8-B,8-E8-A8] |
+[E,8B,8E8G8] |
+[^C,8-^G,8-^C8-E8-^G8] |
+[^C,4-^G,4-^C4-E4-A4] [C,4G,4C4E4^F4] |
+[^C,8-^G,8-^C8-E8-^G8] |
+[^C,4-^G,4-^C4-E4-A4] [C,4G,4C4E4^F4] |
+z8 |]

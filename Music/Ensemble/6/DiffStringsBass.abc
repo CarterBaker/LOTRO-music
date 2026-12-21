@@ -1,0 +1,182 @@
+%abc-2.1
+%%song-title       Rush_-_Different Strings
+%%song-duration    3:16
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v3.1.5
+%%export-timestamp 2024-03-16 09:31:41
+%%swing-rhythm true
+%%mix-timings true
+%%abc-version 2.1
+
+X: 3
+T: Rush_-_Different Strings (3:16) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+Z: Turinthi of Gladden
+M: 3/4
+Q: 135
+K: C maj
+L: 1/8
+
++fff+ A,3 A,3 |
+A,6- |
+A,2 A,3 A,- |
+A,2 A,2 z2 |
+A,5 E- |
+E2 D4- |
+D D3 C2- |
+C2 B,2 C2 |
+D5 D- |
+% Bar 10 (0:11)
+D2 A,4- |
+A, E3 D2- |
+D3 D3 |
+C4 B,2 |
+C2 D4- |
+D D3 A,2- |
+A,3 E3 |
+D5 D- |
+D2 C4 |
+B,2 C2 D2- |
+% Bar 20 (0:25)
+D3 D3 |
+B,3 B,3 |
+B,2 F,4- |
+F,3 A, B,2- |
+B, B,4 A, |
+F,4 G,2- |
+G,2 A,2 E2- |
+E4 A, E- |
+E5 A, |
+B,3 B,3 |
+% Bar 30 (0:38)
+B,2 F,4- |
+F,3 A, B,2- |
+B, B,4 A, |
+F,4 G,2- |
+G,2 A,2 E2- |
+E4 A, E- |
+E5 A, |
+C2- [F,3-C3] [F,-C-] |
+[F,-C] [F,2C2] F,2 C- |
+C F,2 E, A, E, |
+% Bar 40 (0:51)
+C2 z [A,3E3] |
+z A,3- [A,2-E2] |
+[A,2E2] F,3 F,- |
+F,2 G,3 G,- |
+G,2 G,2 A,2- |
+A,4 A,2- |
+A,6 |
+C2- [F,3-C3] [F,-C-] |
+[F,-C] [F,2C2] F,2 C- |
+C F,2 E, A, E, |
+% Bar 50 (1:05)
+C2 z [A,3E3] |
+z A,3- [A,2-E2] |
+[A,2E2] F,3 F,- |
+F,2 G,4 |
+E,2 A,4- |
+A,4 A,2- |
+A, A,3 A,2- |
+A,6 |
+A,3 A,3 |
+A,2 z2 A,2- |
+% Bar 60 (1:18)
+A,3 E3 |
+D5 D- |
+D2 C4 |
+B,2 C2 D2- |
+D3 D3 |
+A,5 E- |
+E2 D4- |
+D D3 C2- |
+C2 B,2 C2 |
+D5 D- |
+% Bar 70 (1:31)
+D2 A,4- |
+A, E3 D2- |
+D3 D3 |
+C4 B,2 |
+C2 D4- |
+D D3 A,2- |
+A,3 E3 |
+D5 D- |
+D2 C4 |
+B,2 C2 D2- |
+% Bar 80 (1:45)
+D3 D3 |
+A,5 E- |
+E2 D4- |
+D D3 C2- |
+C2 B,2 C2 |
+D5 D- |
+D2 B,3 B,- |
+B,2 B,2 F,2- |
+F,5 A, |
+B,3 B,3- |
+% Bar 90 (1:58)
+B, A, F,4 |
+G,4 A,2 |
+E6 |
+A, E5- |
+E A, B,3 B,- |
+B,2 B,2 F,2- |
+F,5 A, |
+B,3 B,3- |
+B, A, F,4 |
+G,4 A,2 |
+% Bar 100 (2:11)
+E6 |
+A, E5- |
+E A, C2- [F,2-C2-] |
+[F,-C] [F,2-C2] [F,2C2] F,- |
+F, C2 F,2 E, |
+A, E, C2 z [A,-E-] |
+[A,2E2] z A,3- |
+[A,2-E2] [A,2E2] F,2- |
+F, F,3 G,2- |
+G, G,3 G,2 |
+% Bar 110 (2:25)
+A,6 |
+A,6- |
+A,2 C2- [F,2-C2-] |
+[F,-C] [F,2-C2] [F,2C2] F,- |
+F, C2 F,2 E, |
+A, E, C2 z [A,-E-] |
+[A,2E2] z A,3- |
+[A,2-E2] [A,2E2] F,2- |
+F, F,3 G,2- |
+G,2 E,2 A,2- |
+% Bar 120 (2:38)
+A,6- |
+A,6- |
+A,2 A,4- |
+A,4 D,2- |
+D,6 |
+C,6 |
+C, z D,4- |
+D,4 A,2- |
+A,6 |
+D,6- |
+% Bar 130 (2:51)
+D,2 +ff+ C,4- |
+C,2 C, z D,2- |
+D,6 |
++f+ A,6- |
+A,2 D,4- |
+D,4 C,2- |
+C,4 +mf+ C, z |
+D,6- |
+D,2 A,4- |
+A,4 +mp+ D,2- |
+% Bar 140 (3:05)
+D,6 |
+C,6 |
++p+ C, z D,4- |
+D,4 +pp+ A,2- |
+A,6 |
+D,6- |
+D,2 +ppp+ C,4- |
+C,2 +pppp+ C, z3 |
+z6 |]

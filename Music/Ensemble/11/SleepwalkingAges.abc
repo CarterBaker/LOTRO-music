@@ -1,0 +1,127 @@
+%abc-2.1
+%%song-title       Sleepwalking
+%%song-composer    Lindsey Stirling
+%%song-duration    4:01
+%%song-transcriber Secada Buttons
+%%abc-creator Maestro v3.1.8
+%%export-timestamp 2024-03-09 17:14:38
+%%swing-rhythm false
+%%mix-timings true
+%%abc-version 2.1
+
+X: 1
+T: Sleepwalking (4:01) - Lute of Ages
+%%part-name Lute of Ages
+%%made-for Lute of Ages
+C: Lindsey Stirling
+Z: Secada Buttons
+M: 4/4
+Q: 89
+K: C maj
+L: 1/8
+
++fff+ ^F A ^c A ^f c A2 |
+D ^F A F d3 d |
+^c A E A c3 c |
+B ^G E G A2 G2 |
+^F A ^c A ^f c A2 |
+D ^F A F d3 d |
+^c A E A c3 c |
+B ^G E G A2 G2 |
+^F A ^c A ^f c A2 |
+% Bar 10 (0:24)
+D ^F A F d3 d |
+^c A E A c3 c |
+B ^G E G A2 G2 |
+z [^F,2^C2] [F,2C2] [F,2C2] [F,-C-b-] |
+[^F,^Cb] [F,2C2] [F,2C2] [F,2C2] [F,-C-] |
+[^F,^C] [F,2C2] [F,2C2] [F,2C2] [F,-C-b] |
+[^F,^C] [F,2C2] [F,2C2] [F,2C2] [F,-C-] |
+[^F,^C] [F,2C2^c2] [F,2C2c2] [F,2C2c2] [F,-C-c-] |
+[^F,^C^c] [F,2C2c2] [F,2C2c2] [F,2C2c2] [F,-C-c-] |
+[^F,^C^c] [F,2C2c2] [F,2C2c2] [F,2C2c2] [F,-C-c-] |
+% Bar 20 (0:51)
+[^F,^C^c] [F,2C2c2] [F,2C2c2] [F,2C2c2] [F,Cc] |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:18)
+A, ^C ^F2 C F3 |
+^C E A2 ^G A3 |
+A, ^C ^F2 C F3 |
+^C E A2 z4 |
+A, ^C ^F2 C F3 |
+^C E A2 z4 |
+A, ^C ^F2 C F3 |
+^C E A2 z4 |
+z [^F,2^C2] [F,2C2] [F,2C2] [F,-C-b-] |
+[^F,^Cb] [F,2C2] [F,2C2] [F,2C2] [F,-C-] |
+% Bar 40 (1:45)
+[^F,^C] [F,2C2] [F,2C2] [F,2C2] [F,-C-b] |
+[^F,^C] [F,2C2] [F,2C2] [F,2C2] [F,-C-] |
+[^F,^C] [F,2C2^c2] [F,2C2c2] [F,2C2c2] [F,-C-c-] |
+[^F,^C^c] [F,2C2c2] [F,2C2c2] [F,2C2c2] [F,-C-c-] |
+[^F,^C^c] [F,2C2c2] [F,2C2c2] [F,2C2c2] [F,-C-c-] |
+[^F,^C^c] [F,2C2c2] [F,2C2c2] [F,2C2c2] [F,Cc] |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (2:12)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (2:39)
+z8 |
+z8 |
+[^F,4A,4^C4^F4] [D,4A,4D4] |
+[E,6A,6] [E,2B,2E2] |
+[^F,4A,4^C4^F4] [D,4A,4D4] |
+[E,6A,6] [E,2B,2E2] |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (3:06)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (3:33)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+%%Q: 589
+z712/589 |
+z712/589 |
+z712/589 |
+%%Q: 89
+^F A ^c A ^f c A2 |
+D ^F A F d3 d |
+% Bar 90 (3:53)
+^c A E A c3 c |
+B ^G E G A2 ^c A |
+^f A ^c A f c A ^F |
+z8 |]
+

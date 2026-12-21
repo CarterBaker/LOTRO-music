@@ -1,0 +1,83 @@
+X: 9
+T: Strength of a Thousand Men (RAY EDIT v2 - midi by Carlo Prato) (2:11) - Sprightly Fiddle
+%%part-name Sprightly Fiddle
+C: Two Steps From Hell
+Z: Raymiond of Gladden
+M: 4/4
+Q: 120
+K: C maj
+
++f+ [G,G] [G,G] [G,G] [G,G] [G,^A] [G,G] [G,G] [G,A] |
+[^D,G] [D,G] [D,A] [D,^A] [D,G] [D,G] [D,G] [D,G] |
+[F,A] [F,A] [F,A] [F,A] [F,c] [F,A] [F,A] [F,c] |
+[D,A] [D,A] [D,^A] [D,c] [D,D] [D,D] [D,F] [D,=A] |
+[G,G] [G,G] [G,G] [G,G] [G,^A] [G,G] [G,G] [G,A] |
+[^D,G] [D,G] [D,A] [D,^A] [D,G] [D,G] [D,G] [D,G] |
+[F,A] [F,A] [F,A] [F,A] [F,c] [F,A] [F,A] [F,d] |
+[D,A] [D,A] [D,f] [D,A] [D,a] [D,A] [D,d] [D,F] |
+[G,^A,Dg] [G,A,Dg] [G,A,Dg] [G,A,Dg] [G,A,D^a] [G,A,Dg] [G,A,Dg] [G,A,Da] |
+% Bar 10 (0:18)
+[^D,G,^A,g] [D,G,A,g] [D,G,A,^a] [D,G,A,g] [D,G,A,a] [D,G,A,c'] [D,G,A,d] [D,G,A,^d] |
+[^A,DFd] [A,DF^a] [A,DFa] [A,DFa] [A,DFd] [A,DFa] [A,DFa] [A,DFc'] |
+[F,A,Cf] [F,A,Cf] [F,A,Cc'] [F,A,Cf] [F,A,Cf] [F,A,Cc'] [F,A,C^a] [F,A,C=a] |
+[G,^A,Dg] [G,A,Dg] [G,A,Dg] [G,A,Dg] [G,A,D^a] [G,A,Dg] [G,A,Dg] [G,A,Da] |
+[^D,G,^A,g] [D,G,A,g] [D,G,A,^a] [D,G,A,g] [D,G,A,a] [D,G,A,c'] [D,G,A,d] [D,G,A,^d] |
+[^A,DFd] [A,DF^a] [A,DFa] [A,DFa] [A,DFf] [A,DFa] [A,DFa] [A,DFf] |
+[F,A,Cf] [F,A,Cf] [F,A,Cf] [F,A,Cf] [F,A,Cf] [F,A,Cf] [F,A,C^a] [F,A,C=a] |
+[G,^A,Dg] [G,A,Dg] [G,A,Dg] [G,A,Dg] [G,A,D^a] [G,A,Dg] [G,A,Dg] [G,A,Da] |
+[^D,G,^A,g] [D,G,A,g] [D,G,A,^a] [D,G,A,g] [D,G,A,g] [D,G,A,=a] [D,G,A,^a] [D,G,A,c'] |
+[^A,DF^a] [A,DFa] [A,DFa] [A,DFa] [A,DFf] [A,DFa] [A,DFa] [A,DFf] |
+% Bar 20 (0:38)
+[F,A,C^a] [F,A,Ca] [F,A,Cf] [F,A,Ca] [F,A,Ca] [F,A,Cf] [F,A,Ca] [F,A,C=a] |
+[^D,G,^A,g] [D,G,A,g] [D,G,A,g] [D,G,A,g] [D,G,A,^a] [D,G,A,g] [D,G,A,g] [D,G,A,a] |
+[C,G,Cg] [C,G,Cg] [C,G,C^a] [C,G,Cg] [C,G,Cg] [C,G,C=a] [C,G,C^a] [C,G,Cc'] |
+[D,A,Da] [D,A,Da] [D,A,Da] [D,A,Da] [D,A,Dd] [D,A,Da] [D,A,Da] [D,A,Dd] |
+[D,A,Da] [D,A,Da] [D,A,Dd] [D,A,Da] [D,A,Da] [D,A,Dd] [D,A,D^f] [D,A,Da] |
+[^A,8^D8G8] |
+[G,8D8G8] |
+[F,8C8F8] |
+[F,8C8F8] |
+[C,8G,8C8] |
+% Bar 30 (0:58)
+[^D,8^A,8^D8] |
+[F,8^A,8] |
+[F,8C8F8] |
+[C,8G,8C8] |
+[^D,8^G,8] |
+[^D,8^A,8^D8] |
+[F,8^A,8] |
+[^D,8^G,8] |
+[C,8F,8] |
+[D,4-G,4-] [D,4-G,4-A,4] |
+% Bar 40 (1:18)
+[D,4-G,4B,4] [D,4G,4] |
+
+z1/2
+
++f+ [G,G] [G,G] [G,G] [G,G] [G,^A] [G,G] [G,G] [G,A] |
+[^D,G] [D,G] [D,A] [D,^A] [D,G] [D,G] [D,G] [D,G] |
+[F,A] [F,A] [F,A] [F,A] [F,c] [F,A] [F,A] [F,c] |
+[D,A] [D,A] [D,^A] [D,c] [D,D] [D,D] [D,F] [D,=A] |
+[G,G] [G,G] [G,G] [G,G] [G,^A] [G,G] [G,G] [G,A] |
+[^D,G] [D,G] [D,A] [D,^A] [D,G] [D,G] [D,G] [D,G] |
+[F,A] [F,A] [F,A] [F,A] [F,c] [F,A] [F,A] [F,d] |
+[D,A] [D,A] [D,f] [D,A] [D,a] [D,A] [D,d] [D,F] |
+[G,^A,Dg] [G,A,Dg] [G,A,Dg] [G,A,Dg] [G,A,D^a] [G,A,Dg] [G,A,Dg] [G,A,Da] |
+% Bar 10 (0:18)
+[^D,G,^A,g] [D,G,A,g] [D,G,A,^a] [D,G,A,g] [D,G,A,a] [D,G,A,c'] [D,G,A,d] [D,G,A,^d] |
+[^A,DFd] [A,DF^a] [A,DFa] [A,DFa] [A,DFd] [A,DFa] [A,DFa] [A,DFc'] |
+[F,A,Cf] [F,A,Cf] [F,A,Cc'] [F,A,Cf] [F,A,Cf] [F,A,Cc'] [F,A,C^a] [F,A,C=a] |
+[G,^A,Dg] [G,A,Dg] [G,A,Dg] [G,A,Dg] [G,A,D^a] [G,A,Dg] [G,A,Dg] [G,A,Da] |
+[^D,G,^A,g] [D,G,A,g] [D,G,A,^a] [D,G,A,g] [D,G,A,a] [D,G,A,c'] [D,G,A,d] [D,G,A,^d] |
+[^A,DFd] [A,DF^a] [A,DFa] [A,DFa] [A,DFf] [A,DFa] [A,DFa] [A,DFf] |
+[F,A,Cf] [F,A,Cf] [F,A,Cf] [F,A,Cf] [F,A,Cf] [F,A,Cf] [F,A,C^a] [F,A,C=a] |
+[G,^A,Dg] [G,A,Dg] [G,A,Dg] [G,A,Dg] [G,A,D^a] [G,A,Dg] [G,A,Dg] [G,A,Da] |
+[^D,G,^A,g] [D,G,A,g] [D,G,A,^a] [D,G,A,g] [D,G,A,g] [D,G,A,=a] [D,G,A,^a] [D,G,A,c'] |
+[^A,DF^a] [A,DFa] [A,DFa] [A,DFa] [A,DFf] [A,DFa] [A,DFa] [A,DFf] |
+% Bar 20 (0:38)
+[F,A,C^a] [F,A,Ca] [F,A,Cf] [F,A,Ca] [F,A,Ca] [F,A,Cf] [F,A,Ca] [F,A,C=a] |
+[^D,G,^A,g] [D,G,A,g] [D,G,A,g] [D,G,A,g] [D,G,A,^a] [D,G,A,g] [D,G,A,g] [D,G,A,a] |
+[C,G,Cg] [C,G,Cg] [C,G,C^a] [C,G,Cg] [C,G,Cg] [C,G,C=a] [C,G,C^a] [C,G,Cc'] |
+[D,A,Da] [D,A,Da] [D,A,Da] [D,A,Da] [D,A,Dd] [D,A,Da] [D,A,Da] [D,A,Dd] |
+[D,A,Da] [D,A,Da] [D,A,Dd] [D,A,Da] [D,A,Da] [D,A,Dd] [D,A,D^f] [D,A,Da] |
+[^A,8^D8G8] |]

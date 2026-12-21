@@ -1,0 +1,240 @@
+X: 1
+T: Home_Multi11.abc [Drums] (3:58)
+%%part-name Drums
+C: Phillip Phillips
+Z: Arranged by Fin
+M: 2/4
+Q: 105
+K: C maj
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:10)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:21)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:33)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+% Bar 40 (0:44)
+[^G4A4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+% Bar 50 (0:56)
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+% Bar 60 (1:07)
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+% Bar 70 (1:18)
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^G4A4^A4] [G4A4] |
+[^G4^A4] [G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+% Bar 80 (1:30)
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+% Bar 90 (1:41)
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
+% Bar 100 (1:53)
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
+% Bar 110 (2:04)
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
+% Bar 120 (2:16)
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-=G^G-A-] +mf+ [A,F=G^GA] +ff+ [A,F-=G^G-A-] +mf+ [A,F-=G^G-A-] +f+ [A,F-=G^G-A-] +ff+ [A,F=G^GA] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+% Bar 130 (2:27)
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+% Bar 140 (2:38)
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,^G-^A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] +ff+ [A,G-A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] |
++ff+ [^A,^G-^A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] +ff+ [A,G-A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] |
++ff+ [^A,^G-^A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] +ff+ [A,G-A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] |
++ff+ [^A,^G-^A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] +ff+ [A,G-A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] |
++ff+ [^A,^G-^A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] +ff+ [A,G-A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] |
++ff+ [^A,^G-^A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] +ff+ [A,G-A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] |
++ff+ [^A,^G-^A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] +ff+ [A,G-A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] |
+% Bar 150 (2:50)
++ff+ [^A,^G-^A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] +ff+ [A,G-A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] |
++ff+ [^A,^G-^A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] +ff+ [A,G-A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] |
++ff+ [^A,^G-^A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] +ff+ [A,G-A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] |
++ff+ [^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,4^G4^A4] [A,4G4A4] |
+[^A,^G-^A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] +ff+ [A,G-A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] |
++ff+ [^A,^G-^A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] +ff+ [A,G-A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] |
+% Bar 160 (3:01)
++ff+ [^A,^G-^A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] +ff+ [A,G-A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] |
++ff+ [^A,^G-^A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] +ff+ [A,G-A-] +mp+ [A,G-A-] [A,G-A-] [A,GA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
+% Bar 170 (3:13)
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] +mf+ [A,F-=G^G-A-] [A,F=G^GA] +ff+ [A,F-=G^G-A-] +mf+ [A,F-=G^G-A-] +f+ [A,F-=G^G-A-] [A,F=G^GA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
+% Bar 180 (3:24)
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
+% Bar 190 (3:36)
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] +ff+ [A,F-G-A-] +mp+ [A,F-G-A-] [A,F-G-A-] [A,FGA] |
++ff+ [^A,F-^G-^A-] +mp+ [A,F-G-A-] [A,F-=G^G-A-] +mf+ [A,F=G^GA] +ff+ [A,F-=G^G-A-] +mf+ [A,F-=G^G-A-] +f+ [A,F-=G^G-A-] [A,F=G^GA] |
++ff+ F4 F4 |
+F4 F4 |
+F4 F4 |
+F4 F4 |
+F4 F4 |
+F4 F4 |
+% Bar 200 (3:47)
+F4 F4 |
+F4 F4 |
+F4 F4 |
+F4 F4 |
+F4 F4 |
+F4 F4 |
+F4 z4 |
+z8 |
+z8 |
+z8 |
+% Bar 210 (3:58)
+z8 |]

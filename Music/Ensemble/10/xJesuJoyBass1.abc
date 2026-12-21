@@ -1,0 +1,100 @@
+%abc-2.1
+%%song-title       Jesu Joy of Man's Desiring
+%%song-composer    Bach
+%%song-duration    3:19
+%%song-transcriber Converted by Kellinore of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: Jesu Joy of Man's Desiring (3:19) - Basic Theorbo 1
+%%part-name Basic Theorbo 1
+C: Bach
+Z: Converted by Kellinore of Gladden
+M: 3/4
+Q: 65
+K: C maj
+
++p+ G,- G,3/4 z// G- G3/4 z// E- E3/4 z// |
+B,- B,3/4 z// E- E3/4 z// E,- E,3/4 z// |
+A,- A,3/4 z// B,- B,3/4 z// C- C3/4 z// |
+D- D3/4 z// ^F- F3/4 z// D- D3/4 z// |
+G- G3/4 z// E- E3/4 z// C- C3/4 z// |
+B,- B,3/4 z// E- E3/4 z// D- D3/4 z// |
+C- C3/4 z// ^C- C3/4 z// D- D3/4 z// |
+G,- G,3/4 z7/4 G// z// D3/2 B,// z// |
+G,- G,3/4 z// ^F- F3/4 z// E- E3/4 z// |
+% Bar 10 (0:24)
+^F- F3/4 z// E- E3/4 z// D- D3/4 z// |
+E- E3/4 z// ^F- F3/4 z// G- G3/4 z// |
+D- D3/4 z7/4 D// z// D3/2 D// z// |
+D,- D,3/4 z7/4 D// z// D3/2 D// z// |
+G- G3/4 z// ^F- F3/4 z// E- E3/4 z// |
+B- B3/4 z// B,- B,3/4 z// E- E3/4 z// |
+C- C3/4 z// D- D3/4 z// D,- D,3/4 z// |
+G,- G,3/4 z// G- G3/4 z// E- E3/4 z// |
+B,- B,3/4 z// E- E3/4 z// E,- E,3/4 z// |
+A,- A,3/4 z// B,- B,3/4 z// C- C3/4 z// |
+% Bar 20 (0:52)
+D- D3/4 z// ^F- F3/4 z// D- D3/4 z// |
+G- G3/4 z// E- E3/4 z// C- C3/4 z// |
+B,- B,3/4 z// E- E3/4 z// D- D3/4 z// |
+C- C3/4 z// ^C- C3/4 z// D- D3/4 z// |
+G,2 ^F- F3/4 z// E- E3/4 z// |
+^F2 E- E3/4 z// D- D3/4 z// |
+E2 ^F- F3/4 z// G- G3/4 z// |
+D- D3/4 z7/4 D// z// D3/2 D// z// |
+D,- D,3/4 z7/4 D// z// D3/2 D// z// |
+G2 ^F- F3/4 z// E- E3/4 z// |
+% Bar 30 (1:20)
+B2 B,- B,3/4 z// E- E3/4 z// |
+C2 D- D3/4 z// D,- D,3/4 z// |
+G,- G,3/4 z// G- G3/4 z// E- E3/4 z// |
+B,- B,3/4 z// E- E3/4 z// E,- E,3/4 z// |
+A,- A,3/4 z// B,- B,3/4 z// C- C3/4 z// |
+D- D3/4 z// ^F- F3/4 z// D- D3/4 z// |
+G- G3/4 z// +mp+ E- E3/4 z// C- C3/4 z// |
+B,- B,3/4 z// E- E3/4 z// D- D3/4 z// |
+C- C3/4 z// ^C- C3/4 z// D- D3/4 z// |
+G,- G,3/4 z7/4 +mf+ G// z// ^F3/2 E// z// |
+% Bar 40 (1:48)
+D- D3/4 z// C- C3/4 z// B,- B,3/4 z// |
+A,- A,3/4 z// A G F E |
+D- D3/4 z// B,- B,3/4 z// E- E3/4 z// |
+A,- A,3/4 z// F- F3/4 z// D- D3/4 z// |
+C- C3/4 z// F- F3/4 z// +f+ E- E3/4 z// |
+D- D3/4 z// ^D- D3/4 z// E- E3/4 z// |
+A,- A,3/4 z// A- A3/4 z// B- B3/4 z// |
+c- c3/4 z// A- A3/4 z// E- E3/4 z// |
+F- F3/4 z// D- D3/4 z// G- G3/4 z// |
+C- C3/4 z// E- E3/4 z// C- C3/4 z// |
+% Bar 50 (2:15)
+F- F3/4 z// +mf+ D- D3/4 z// +mp+ G- G3/4 z// |
+C- C3/4 z7/4 +p+ C// z// B,3/2 D// z// |
+G,- G,3/4 z// G- G3/4 z// E- E3/4 z// |
+B,- B,3/4 z// E- E3/4 z// E,- E,3/4 z// |
+A,- A,3/4 z// B,- B,3/4 z// C- C3/4 z// |
+D- D3/4 z7/4 D// z// D3/2 D// z// |
+D- D3/4 z7/4 D// z// D3/2 D// z// |
+G- G3/4 z// ^F- F3/4 z// E- E3/4 z// |
+B- B3/4 z// B,- B,3/4 z// E- E3/4 z// |
+C- C3/4 z// D- D3/4 z// D,- D,3/4 z// |
+% Bar 60 (2:43)
+G,6- |
+G,6 |
+z6 |
+z6 |
+z2 G- G3/4 z// E- E3/4 z// |
+B,- B,3/4 z// E- E3/4 z// E,- E,3/4 z// |
+A,- A,3/4 z// B,- B,3/4 z// C- C3/4 z// |
+D- D3/4 z// ^F- F3/4 z// D- D3/4 z// |
+G- G3/4 z// E- E3/4 z// C- C3/4 z// |
+B,- B,3/4 z// E- E3/4 z// D- D3/4 z// |
+% Bar 70 (3:11)
+%%Q: 60
+C13/12- C13/24- C13/96 z13/32
+	%%Q: 45
+	^C13/9- C13/18- C13/72 z13/24
+	%%Q: 40
+	D13/8- D13/16- D13/64 z39/64 G,13/2- |
+G,39/16 z13/16 z39/4 |]

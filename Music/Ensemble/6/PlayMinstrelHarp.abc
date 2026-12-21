@@ -1,0 +1,82 @@
+X: 21
+T: PlayMinstrelPlay [Harp] (3:56)
+%%part-name Harp
+M: 4/4
+Q: 70
+K: C maj
+
++p+ [CGc^dg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [Fcf^g] [Fcfg] |
+[Fcf^g] [CGc^d=g] [CGcdg] [CGcdg] [Fcf^g] [F/c/f/g/] [F/c/f/g/] [Fcfg] [G,DGB=d=g] |
+[G,/D/G/B/d/g/] [G,/D/G/B/d/g/] [G,DGBdg] [G,DGBdg] [G,/D/G/B/d/g/] [G,/D/G/B/d/g/] [G,DGBdg] [CGc^dg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] |
+[CGc^dg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [Fcf^g] [Fcfg] |
+[Fcf^g] [CGc^d=g] [CGcdg] [CGcdg] [Fcf^g] [F/c/f/g/] [F/c/f/g/] [Fcfg] [G,DGB=d=g] |
+[G,/D/G/B/d/g/] [G,/D/G/B/d/g/] [G,DGBdg] [G,DGBdg] [G,/D/G/B/d/g/] [G,/D/G/B/d/g/] [G,DGBdg] [CGc^dg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] |
+[CGc^dg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [C/G/c/d/g/] [C/G/c/d/g/] |
+[CGc^dg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] |
+[CGc^dg] [CGcdg] [CGcdg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] [CGcdg] [CGcdg] [CGcdg] |
+% Bar 10 (0:30)
+[CGc^dg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [G,DG^A=dg] [CGc^dg] [CGcdg] |
+[CGc^dg] [CGcdg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] [CGcdg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] [CGcdg] |
+[C/G/c/^d/g/] [C/G/c/d/g/] [CGcdg] [CGcdg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] [CGcdg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] |
+[CGc^dg] [CGcdg] [CGcdg] [C2G2c2d2g2] [G,DG^A=dg] [CGc^dg] [C/G/c/d/g/] [C/G/c/d/g/] |
+[CGc^dg] [^DG^Adg] [DGAdg] [DGAdg] [DGAdg] [DGAdg] [DGAdg] [^A,=DFA=d^a] |
+[^A,/D/F/^A/d/^a/] [A,/D/F/A/d/a/] [A,DFAda] [CGc^dg] [CGcdg] [CGcdg] [^DGAdg] [D/G/A/d/g/] [D/G/A/d/g/] [DGAdg] |
+[^DG^A^dg] =D C ^A, ^G, =G, [C2G2c2d2g2] |
+z [^DG^A^dg] [DGAdg] [DGAdg] [DGAdg] [DGAdg] [DGAdg] [^A,=DFA=d^a] |
+[^A,/D/F/^A/d/^a/] [A,/D/F/A/d/a/] [A,DFAda] [CGc^dg] [CGcdg] [CGcdg] [^DGAdg] [D/G/A/d/g/] [D/G/A/d/g/] [DGAdg] |
+[^DG^A^dg] =D C ^A, ^G, =G, [C2G2c2d2g2] |
+% Bar 20 (1:05)
+z [^DG^A^dg] [DGAdg] [D/G/A/d/g/] [D/G/A/d/g/] [DGAdg] =D C ^A, |
+^G, =G, [CGc^dg] G/ c/ =d/ ^d/ [CGcdg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] |
+[CGc^dg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] [CGcdg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] [CGcdg] [CGcdg] |
+[CGc^dg] [CGcdg] [CGcdg] [CGcdg] [Fcf^g] [Fcfg] [Fcfg] [CGcd=g] |
+[CGc^dg] [CGcdg] [Fcf^g] [F/c/f/g/] [F/c/f/g/] [Fcfg] [G,DGB=d=g] [G,/D/G/B/d/g/] [G,/D/G/B/d/g/] [G,DGBdg] |
+[G,DGBdg] [G,/D/G/B/d/g/] [G,/D/G/B/d/g/] [G,DGBdg] [CGc^dg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] [CGcdg] [CGcdg] |
+[CGc^dg] [CGcdg] [CGcdg] [CGcdg] [Fcf^g] [Fcfg] [Fcfg] [CGcd=g] |
+[CGc^dg] [CGcdg] [Fcf^g] [F/c/f/g/] [F/c/f/g/] [Fcfg] [G,DGB=d=g] [G,/D/G/B/d/g/] [G,/D/G/B/d/g/] [G,DGBdg] |
+[G,DGBdg] [G,/D/G/B/d/g/] [G,/D/G/B/d/g/] [G,DGBdg] [CGc^dg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] [CGcdg] [CGcdg] |
+[CGc^dg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] [CGcdg] |
+% Bar 30 (1:39)
+[CGc^dg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] |
+[CGc^dg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] [CGcdg] |
+[CGc^dg] [CGcdg] [CGcdg] [G,DG^A=dg] [CGc^dg] [CGcdg] [CGcdg] [CGcdg] |
+[C/G/c/^d/g/] [C/G/c/d/g/] [CGcdg] [CGcdg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] [CGcdg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] |
+[CGc^dg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] [CGcdg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] [CGcdg] [CGcdg] |
+[CGc^dg] [C2G2c2d2g2] [G,DG^A=dg] [CGc^dg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] [^DGAdg] |
+[^DG^A^dg] [DGAdg] [DGAdg] [DGAdg] [DGAdg] [^A,=DFA=d^a] [A,/D/F/A/d/a/] [A,/D/F/A/d/a/] [A,DFAda] |
+[CGc^dg] [CGcdg] [CGcdg] [^DG^Adg] [D/G/A/d/g/] [D/G/A/d/g/] [DGAdg] [DGAdg] =D |
+C ^A, ^G, =G, [C2G2c2^d2g2] z [^DG^Adg] |
+[^DG^A^dg] [DGAdg] [DGAdg] [DGAdg] [DGAdg] [^A,=DFA=d^a] [A,/D/F/A/d/a/] [A,/D/F/A/d/a/] [A,DFAda] |
+% Bar 40 (2:13)
+[CGc^dg] [CGcdg] [CGcdg] [^DG^Adg] [D/G/A/d/g/] [D/G/A/d/g/] [DGAdg] [DGAdg] =D |
+C ^A, ^G, =G, [C2G2c2^d2g2] z [^DG^Adg] |
+[^DG^A^dg] [D/G/A/d/g/] [D/G/A/d/g/] [DGAdg] =D C ^A, ^G, =G, |
+[CGc^dg] G/ c/ =d/ ^d/ [CGcdg] [C/G/c/d/g/] [C/G/c/d/g/] [CGcdg] [CGcdg] [C/G/c/d/g/] [C/G/c/d/g/] |
+[CGc^dg] [C2G2c2d2g2] z5 |
+z8 |
+z8 |
+z6 z2 |
+z8 |
+z8 |
+% Bar 50 (2:47)
+z6 z2 |
+z8 |
+z8 |
+z6 z2 |
+z8 |
+z8 |
+z6 z2 |
+z8 |
+z8 |
+z6 z2 |
+% Bar 60 (3:22)
+z8 |
+z8 |
+z6 z2 |
+z8 |
+z8 |
+z6 z2 |
+z8 |
+z8 |
+z6 z2 |
+z8 |]

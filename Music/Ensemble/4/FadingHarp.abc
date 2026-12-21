@@ -1,0 +1,31 @@
+X:4
+T:The Fading - Harp
+C:Composer:Alana Cook
+N:Remarks:
+Q:200
+M:6/8
+L:1/8
+K:C
+%Intro
+| z6 | z6 | z6 | z6 |
+%Verse
+| z6 | z6 | z6 | z6 | z6 | z6 | z6 | z6 |
+| z6 | z6 | z6 | z6 | z6 | z6 | z6 | z6 |
+| z6 | z6 | z6 | z6 | z6 | z6 | z6 | z6 |
+| z6 | z6 | z6 | z6 | z6 | z6 | A B ^c B ^c e | a6 |
+%Dm Break
+| d2 f2 a2 | _B2 d2 f2 | A2 c2 e2 | F2 A2 c2 | G2 B2 d2 | E2 G2 B2 | A4 A B | ^c d e f g a |
+| d2 f2 a2 | _B2 d2 f2 | A2 c2 e2 | F2 A2 c2 | _B3 c d f | e2 B2 ^G2 | E6 |
+| A c e4 | A d f4 | A c e4 | A d f4 |
+%Verse
+| A c e4 | A d f2 d2 | A c e4 | A c e c A2 | G B d4 | E G B2 G2 | F G A B c2 | G A B c d2 |
+| A c e4 | A d f2 d2 | A c e2 c2| A3 a e c | F2 A2 c2 | E2 G2 B2 | A2 c2 e2 | a6 |
+| A c [e2a2] c2 | A d [f2a2] d2 | A c [e2a2] c2 | A3 e c A | G B d4 | E G B2 G2 | [F2A2] [A2c2] [c2f2] | [G2B2] [B2d2] [d2g2] |
+| A c [e2a2] c2 | A d [f2a2] d2 | A c [e2a2] c2 | A c [e2a2] c2 | F G A B c2 | G A B c d2 | A B ^c B ^c e | [A6^c6a6] |
+%Dm Break
+| [d2f2] [f2a2] a2 | [_B2d2] [d2f2] [f2_b2] | [A2c2] [c2e2] [e2a2] | [F2A2] [A2c2] [c2f2] |
+| [G2B2] [B2d2] [d2g2] | [E2G2] [G2B2] [B2e2] | A4 A B | ^c d e f g a |
+| [d2f2] [f2a2] a2 | [_B2d2] [d2f2] [f2_b2] | [A2c2] [c2e2] [e2a2] | [F2A2] [A2c2] [c2f2] |
+| _B3 c d f | e2 B2 ^G2 | E6 |
+| A c e4 | A d f4 | A c e4 | A d f4 | A c e4 | (2Ad (2fd | (2Ad z4 | A3 ^c3 | e3 z3 |
+%End of file

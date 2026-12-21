@@ -1,0 +1,111 @@
+X: 7
+T: Boadicea (3:42) - Basic Bassoon
+%%part-name Basic Bassoon
+C: Enya
+Z: Raymiond of Gladden
+M: 4/4
+Q: 100
+K: C maj
+
++mp+ z8 |
+C,/ z3/4 C,/ z// +mf+ C/ z3/4 C// z9/2 |
+C,/ z3/4 C,/ z// +f+ C// z C// z9/2 |
++mf+ C,/ z3/4 +mp+ C,/ z// +mf+ C// z +mp+ C/ z17/4 |
++mf+ C,/ z3/4 +mp+ C,/ z// +mf+ C// z C// z9/2 |
+C,// z +mp+ C,/ z// +mf+ C// z C// z9/2 |
+G,// z G,/ z// +mp+ G// z +mf+ G// z9/2 |
+^G,// z G,// z/ ^G// z G// z9/2 |
+^D,/ z3/4 D,/ z// +f+ ^D// z +mf+ D// z/ G,/ z3/4 +mp+ G,/ z// +mf+ G// z5/4 G// z// |
+% Bar 10 (0:21)
++mp+ C,/ z3/4 C,/ z// +mf+ C/ z3/4 C/ z17/4 |
+G,// z G,/ z// G// z G/ z17/4 |
+^G,/ z3/4 +mp+ G,// z// +mf+ ^G// z z// G// z9/2 |
+^D,/ z3/4 +mp+ D,/ z// +f+ ^D// z +mf+ D// z/ G,/ z3/4 G,/ z// G// z G// z/ |
++mp+ C,// z +mf+ C,/ z// +f+ C// z +mf+ C// z9/2 |
++mp+ ^D,/ z3/4 +mf+ D,/ z// +f+ ^D// z D// z/ +mf+ G,// z G,/ z// G// z G// z/ |
++mp+ C,/ z3/4 C,/ z// +f+ C// z +mf+ C// z9/2 |
+C,// z5/4 +mp+ C,/ +mf+ C// z C/ z17/4 |
+C,/ z3/4 +mp+ C,/ z// +mf+ C// z C// z9/2 |
+G,// z G,/ z// +mp+ G// z +mf+ G// z9/2 |
+% Bar 20 (0:45)
+^G,// z G,// z// ^G// z z// G// z9/2 |
+^D,/ z3/4 D,/ z// +f+ ^D// z +mf+ D// z/ G,/ z3/4 +mp+ G,/ z// +mf+ G// z5/4 G// z// |
++mp+ C,/ z3/4 C,/ z// +mf+ C/ z3/4 C/ z17/4 |
+G,// z G,/ z// G// z G/ z17/4 |
+^G,// z +mp+ G,// z// +mf+ ^G// z z// G// z9/2 |
+^D,/ z3/4 +mp+ D,/ z// +f+ ^D// z +mf+ D// z/ G,/ z3/4 G,/ z// G// z G// z/ |
++mp+ C,// z +mf+ C,/ z// +f+ C// z +mf+ C// z9/2 |
++mp+ ^D,/ z3/4 +mf+ D,/ z// +f+ ^D// z D// z/ +mf+ G,// z G,/ z// G// z G// z/ |
++mp+ C,/ z3/4 C,/ z// +f+ C// z +mf+ C// z9/2 |
+C,/ z3/4 +mp+ C,/ z// +mf+ C// z C// z9/2 |
+% Bar 30 (1:09)
+^G,3/4 z/ G,/ z// +f+ ^G/ z3/4 G/ z17/4 |
++mf+ ^D,/ z3/4 +mp+ D,/ z// +mf+ ^D// z +f+ D/ z17/4 |
+z// +mf+ G,/ z/ +mp+ G,/ z// +mf+ G/ z3/4 G/ z17/4 |
++mp+ C,/ z3/4 +mf+ C,/ z// +f+ C// z +mf+ C/ z17/4 |
+^G,/ z3/4 G,/ z// +f+ ^G// z +mf+ G/ z17/4 |
+^D,/ z3/4 +mp+ D,/ z// +f+ ^D/ z3/4 +mf+ D/ z17/4 |
+G,/ z3/4 G,/ z// G// z G// z9/2 |
++mp+ ^G,/ z3/4 G,/ z// +mf+ ^G// z G/ z17/4 |
+^D,/ z3/4 +mp+ D,/ z// +f+ ^D// z D/ z17/4 |
++mf+ G,/ z3/4 G,/ G/ z G// z9/2 |
+% Bar 40 (1:33)
+C,/ z3/4 +mp+ C,/ z// +mf+ C// z +f+ C/ z17/4 |
++mp+ ^G,/ z3/4 G,/ z// +mf+ ^G/ z3/4 G/ z17/4 |
++mp+ ^D,/ z3/4 D,/ z// +f+ ^D// z D// z9/2 |
++mf+ D,/ z3/4 +mp+ D,/ z// +mf+ D// z D/ z17/4 |
+C,/ z3/4 +mp+ C,/ z// +f+ C// z +mf+ C// z9/2 |
+C,/ z3/4 +mp+ C,/ z// +mf+ C/ z3/4 C// z9/2 |
++mp+ C,/ z3/4 C,/ z// +mf+ C// z C// z9/2 |
+z3/2 +mp+ C,// z// +mf+ C// z C/ z17/4 |
+C,// z +mp+ C,/ z// +mf+ C// z C// z9/2 |
+G,// z G,/ z// +mp+ G// z +mf+ G// z9/2 |
+% Bar 50 (1:57)
+^G,// z G,// z/ ^G// z G// z9/2 |
+^D,/ z3/4 D,/ z// +f+ ^D// z +mf+ D// z/ G,/ z3/4 +mp+ G,/ z// +mf+ G// z5/4 G// z// |
++mp+ C,/ z3/4 C,/ z// +mf+ C/ z3/4 C/ z17/4 |
+G,// z G,/ z// G// z G/ z17/4 |
+^G,/ z3/4 +mp+ G,// z// +mf+ ^G// z z// G// z9/2 |
+^D,/ z3/4 +mp+ D,/ z// +f+ ^D// z +mf+ D// z/ G,/ z3/4 G,/ z// G// z G// z/ |
++mp+ C,// z +mf+ C,/ z// +f+ C// z +mf+ C// z9/2 |
++mp+ ^D,/ z3/4 +mf+ D,/ z// +f+ ^D// z D// z/ +mf+ G,// z G,/ z// G// z G// z/ |
++mp+ C,/ z3/4 C,/ z// +f+ C// z +mf+ C// z9/2 |
+C,// z5/4 +mp+ C,/ +mf+ C// z C/ z17/4 |
+% Bar 60 (2:21)
+C,/ z3/4 +mp+ C,/ z// +mf+ C// z C// z9/2 |
+G,// z G,/ z// +mp+ G// z +mf+ G// z9/2 |
+^G,// z G,// z// ^G// z z// G// z9/2 |
+^D,/ z3/4 D,/ z// +f+ ^D// z +mf+ D// z/ G,/ z3/4 +mp+ G,/ z// +mf+ G// z5/4 G// z// |
++mp+ C,/ z3/4 C,/ z// +mf+ C/ z3/4 C/ z17/4 |
+G,// z G,/ z// G// z G/ z17/4 |
+^G,// z +mp+ G,// z// +mf+ ^G// z z// G// z9/2 |
+^D,/ z3/4 +mp+ D,/ z// +f+ ^D// z +mf+ D// z/ G,/ z3/4 G,/ z// G// z G// z/ |
++mp+ C,// z +mf+ C,/ z// +f+ C// z +mf+ C// z9/2 |
++mp+ ^D,/ z3/4 +mf+ D,/ z// +f+ ^D// z D// z/ +mf+ G,// z G,/ z// G// z G// z/ |
+% Bar 70 (2:45)
++mp+ C,/ z3/4 C,/ z// +f+ C// z +mf+ C// z9/2 |
+C,/ z3/4 C,/ z// +f+ C// z +mf+ C// z9/2 |
++mp+ ^D,/ z3/4 +mf+ D,/ z// +f+ ^D// z D// z/ +mf+ G,// z G,/ z// G// z G// z/ |
++mp+ C,/ z3/4 C,/ z// +f+ C// z +mf+ C// z9/2 |
+C,/ z3/4 C,/ z// +f+ C// z +mf+ C// z9/2 |
++mp+ ^D,/ z3/4 +mf+ D,/ z// +f+ ^D// z D// z/ +mf+ G,// z G,/ z// G// z G// z/ |
++mp+ C,/ z3/4 C,/ z// +f+ C// z +mf+ C// z9/2 |
+C,/ z3/4 +mp+ C,/ z// +mf+ C// z C// z9/2 |
+C,/ z3/4 +mp+ C,/ z// +mf+ C// z C// z9/2 |
+C,/ z3/4 +mp+ C,/ z// +mf+ C// z C// z9/2 |
+% Bar 80 (3:09)
+C,/ z3/4 +mp+ C,/ z// +mf+ C// z C// z9/2 |
+C,/ z3/4 +mp+ C,/ z// +mf+ C// z C// z9/2 |
+C,/ z3/4 +mp+ C,/ z// +mf+ C// z C// z9/2 |
+C,/ z3/4 +mp+ C,/ z// +mf+ C// z C// z9/2 |
++mp+ C,/ z3/4 C,/ z// C// z C// z9/2 |
+C,/ z3/4 C,/ z// C// z C// z9/2 |
+C,/ z3/4 +p+ C,/ z// +mp+ C// z C// z9/2 |
++p+ C,/ z3/4 C,/ z// C// z C// z9/2 |
+C,/ z3/4 C,/ z// C// z C// z9/2 |
+C,/ z3/4 +pp+ C,/ z// C// z C// z9/2 |
+% Bar 90 (3:33)
+C,/ z3/4 C,/ z// C// z C// z9/2 |
++ppp+ C,/ z3/4 C,/ z// C// z C// z9/2 |
+C,/ z3/4 C,/ z// C// z C// z9/2 |
+C,/ z3/4 +pppp+ C,/ z// C// z C// z9/2 |]

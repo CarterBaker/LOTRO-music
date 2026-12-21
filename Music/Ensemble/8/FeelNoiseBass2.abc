@@ -1,0 +1,193 @@
+X: 32
+T: ComeonFeelNoise_Multi8 [Theorbo 2] (4:48)
+%%part-name Theorbo 2
+C: Slade
+Z: Arranged by Fin
+M: 4/4
+Q: 140
+K: C maj
+
++fff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:15)
+z8 |
+G G G G G G G E |
+B B B B B B B B |
+E E E E E E +ff+ E E |
++fff+ E +ff+ E +fff+ ^F E F G +ff+ B +fff+ G |
++ff+ A +fff+ A2 E G2 G2 |
+d +ff+ d2 +fff+ d d +ff+ E +fff+ d2 |
+A +ff+ A2 +fff+ E G G2 E |
+d d d d E d B A |
+G G G +ff+ G G +fff+ G G A |
+% Bar 20 (0:32)
+B B +ff+ B +fff+ B B B B B |
+E +ff+ E +fff+ E E E E +ff+ E +fff+ E |
++ff+ E +fff+ E ^F E F G +ff+ B +fff+ G |
+A A2 E G G2 c |
+d d2 d d +ff+ d +fff+ d2 |
+A3 E G G2 c |
+d d d +ff+ d +fff+ d +ff+ d3 |
++fff+ E E E E E +ff+ E +fff+ E +ff+ E |
+d +fff+ d d d E +ff+ d +fff+ B A |
+G G z E ^F F z E |
+% Bar 30 (0:49)
++ff+ E +fff+ E ^F E +ff+ F +fff+ G B E |
+G G z E ^F F z E |
+E E ^F E F +ff+ G B z |
++fff+ A +ff+ A z +fff+ E G G z A |
+d d2 d E d2 E |
+A A z E G G z A |
+d d2 d E d +ff+ B +fff+ A |
+G G z E ^F F z +ff+ E |
++fff+ E E ^F +ff+ E +fff+ F G B E |
+G G z E ^F F z +ff+ E |
+% Bar 40 (1:06)
++fff+ E E ^F E F +ff+ G +fff+ B +ff+ A |
+c c2 +fff+ c B B2 B |
++ff+ A +fff+ A +ff+ A +fff+ A +ff+ G +fff+ G2 E |
+d d d d +ff+ d +fff+ d d d |
+d d d2 d2 d2 |
++ff+ G +fff+ G G +ff+ G +fff+ G G G E |
+B B B B B B +ff+ B +fff+ B |
++ff+ E +fff+ E E E E E E E |
+E E ^F E F G B G |
+A +ff+ A2 E G2 +fff+ G2 |
+% Bar 50 (1:23)
+d d2 d d +ff+ E +fff+ d2 |
+A A2 E G G2 +ff+ E |
++fff+ d +ff+ d +fff+ d d E +ff+ d +fff+ B A |
+G +ff+ G G +fff+ G G G G A |
+B +ff+ B +fff+ B B B B B B |
+E E E E E E E E |
+E E +ff+ ^F +fff+ E +ff+ F +fff+ G +ff+ B G |
++fff+ A A2 E G G2 c |
+d +ff+ d2 +fff+ d d d d2 |
+A3 E G G2 c |
+% Bar 60 (1:41)
+d d +ff+ d +fff+ d d d3 |
+E E E E +ff+ E E +fff+ E E |
+d +ff+ d +fff+ d d E d B A |
+G G z +ff+ E +fff+ ^F F z E |
+E +ff+ E +fff+ ^F E F G B E |
+G G z E ^F F z E |
++ff+ E +fff+ E ^F +ff+ E +fff+ F G B z |
+A A z E +ff+ G +fff+ G z A |
+d d2 d +ff+ E d2 +fff+ E |
+A A z E G G z A |
+% Bar 70 (1:58)
+d d2 +ff+ d +fff+ E +ff+ d +fff+ B +ff+ A |
++fff+ G G z E ^F F z E |
+E +ff+ E +fff+ ^F E F G B E |
+G G z E ^F F z E |
+E E ^F +ff+ E +fff+ F G B +ff+ A |
++fff+ c c2 +ff+ c +fff+ B B2 B |
+A A A A G G2 E |
+d d d +ff+ d +fff+ d +ff+ d +fff+ d d |
+d d d +ff+ d +fff+ d d d2 |
+G4 ^F3 E- |
+% Bar 80 (2:15)
+E8 |
+G4 ^F3 E- |
+E8 |
+c +ff+ c2 c +fff+ B +ff+ B2 +fff+ B |
++ff+ A +fff+ A2 A G G2 E |
+d d d d d d d2 |
+d d d2 d d2 E |
+G3 E ^F +ff+ F2 +fff+ E |
+E E +ff+ ^F +fff+ E F G B E |
+G +ff+ G2 +fff+ E ^F F2 +ff+ E |
+% Bar 90 (2:32)
++fff+ E +ff+ E +fff+ ^F E +ff+ F G +fff+ B2 |
+A A2 E +ff+ G +fff+ G2 A |
+d d +ff+ d +fff+ d E d3 |
+A A2 +ff+ E +fff+ G G2 A |
++ff+ d +fff+ d d d E d3 |
+G3 E ^F +ff+ F2 +fff+ E |
+E E ^F E +ff+ F +fff+ G B E |
+G G z E ^F F z E |
+E E ^F E F G B A |
+c c2 c B B2 B |
+% Bar 100 (2:49)
+A A2 A G G2 E |
++ff+ d d2 d +fff+ d +ff+ d3 |
++fff+ d d d d d d +ff+ d +fff+ d |
+G G G +ff+ G +fff+ G G G +ff+ E |
++fff+ B +ff+ B +fff+ B B B B B B |
++ff+ E +fff+ E E E E E E E |
+E E ^F E F G B G |
+A +ff+ A2 +fff+ E G2 G2 |
+d +ff+ d2 +fff+ d d E d2 |
+A A2 E G G2 E |
+% Bar 110 (3:06)
+d d d d E d B A |
+G G G +ff+ G +fff+ G G G A |
+B B B B B B B B |
+E E E E E E E E |
+E E ^F +ff+ E +fff+ F G B G |
+A A2 E G G2 c |
+d d2 d d d +ff+ d2 |
++fff+ A3 E G G2 c |
+d d +ff+ d +fff+ d d d3 |
+E E +ff+ E E +fff+ E +ff+ E +fff+ E E |
+% Bar 120 (3:23)
++ff+ d +fff+ d d d E d B A |
+z8 |
+z8 |
+z8 |
+z8 |
+c4 B3 +ff+ A- |
+A2 z2 z4 |
++fff+ c4 +ff+ B3 +fff+ A- |
+A2 z2 z4 |
+G4 ^F3 E- |
+% Bar 130 (3:41)
+E4 z4 |
+G4 +ff+ ^F3 +fff+ E- |
+E4 z4 |
+c c c c B B B B |
++ff+ A +fff+ A A +ff+ A +fff+ G G +ff+ G +fff+ E |
+d d d d d d d d |
+d d +ff+ d d +fff+ E d B +ff+ A |
+G +fff+ G2 E ^F F2 E |
+E E ^F E F G +ff+ B +fff+ E |
+G G2 E ^F F2 E |
+% Bar 140 (3:58)
+E E +ff+ ^F +fff+ E F G B E |
+A +ff+ A2 +fff+ E G G2 d |
+d +ff+ d +fff+ d d E d c2 |
+A +ff+ A2 E +fff+ G G2 d |
+d d d d E d +ff+ B +fff+ A |
++ff+ G +fff+ G2 E ^F +ff+ F2 +fff+ E |
+E E ^F +ff+ E +fff+ F G B2 |
+G G2 E ^F F2 E |
+E E ^F E F G B A |
+c c2 c B B2 B |
+% Bar 150 (4:15)
+A A2 A G G2 E |
+d d d d d d d d |
+d d3 +ff+ d d3 |
++fff+ G3 E ^F F z E |
+E E ^F E +ff+ F +fff+ G B E |
+G +ff+ G2 +fff+ E ^F +ff+ F z F |
++fff+ E E ^F +ff+ E +fff+ d +ff+ e d +fff+ B |
++ff+ A3 +fff+ E G G2 d |
+d +ff+ d +fff+ d d E d B2 |
+A A2 E G G2 d |
+% Bar 160 (4:32)
+d d2 d d d d2 |
++ff+ G +fff+ G z E ^F F2 +ff+ E |
+E E +fff+ ^F E F G A E |
+G G2 E ^F F2 F |
+E E +ff+ ^F E F G B +f+ A |
+c c c c B +mf+ B B B |
+A A +mp+ A A G G G +p+ E |
+d d3 d +pp+ d2 d |
+d +ppp+ d2 d E d +pppp+ B A |]

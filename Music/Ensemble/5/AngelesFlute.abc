@@ -1,0 +1,26 @@
+X: 1
+T: Angeles (flute)
+Z: Transcribed by makalaure using LotRO MIDI Player
+L: 1/4
+Q: 100
+K: C
+[^d4g4^a4] [^d4c'4^g4] [c'4^d4^g4] [=g2^d2^a2] [^g15/8^d2c'2] z/8
+[^a2=g2^d2] [c'2f2^g2] [f2^c2^g2] [=g15/8^d2^a2] z/8 [^g4c'4^d4]
+[^d2=g2^a2] [^g2c'2^d2] [^d2=g2^a2] [f2c'2^g2] [f2^c2^g2] [^d2=g2^a2]
+[^a2g2^d17/8] [^g2f2^c17/8] [c'2=g2^d2] [c'2^g2f2] [^a2f2^c2]
+[^a2^d2^c2=g17/8] [^d4^g4c'4] [^a2=g2^d2] [^g2^d2c'2] [=g2^a2^d2]
+[f2c'2^g2] [^g2f2^c2] [^d15/8=g2^a2] z/8 [^g2^d2c'2] [=g2^d2^a2]
+[^d4^g4c'4] [c'4=a4f4] [f4^a4=d33/8] [f4=a4c'4] [^a2f2d2]
+[^a2f2=c2=g2] [c'2f2=a2] [d15/8f2^a2] z/8 [e2^a2c2g2] [=a2f2d2]
+[f8c'8a8] [^a2f2d17/8] [g2f2c2^a2] [c'4=a4f4] [^a2d2f2] [e2^a2g2c2]
+[=a2f2d17/8] [a2c'2f2] [g4c4e4] [c'31/8^g33/8^d4] z/8 [=g2^d2^a2]
+[c'2^d2^g2] [^d2=g2^a2] [^g2c'2f2] [^c2^g2f2] [^d2^a2=g2] [^g4^d4c'4]
+[^d2=g2^a2] [c'2^d2^g17/8] [^d2=g2^a2] [c'2f2^g2] [^c2^g2f2]
+[^d2^a2=g2] [c'4^g4^d4] [^d15/8^a2=g2] z/8 [^g8c'8^d65/8] [^g2^c2f2]
+[^g4^d4c'4] [c'2f2^g2] [^a2f2^c17/8] [c'2=g15/8^d2] z/8 [^g2^c2f2]
+[^a4=g4^d4] [^g2^d2c'2] [^g2f2^c2] [^d4c'4^g4] [c'2=g2^d2] [f2^c2^g2]
+[^d2=g2^a2] [^d6c'49/8^g6] [b4^g4e4] [^c4A4e4] [b2^g2e2] [e2^c2A2]
+[e2^g2b2] [^f2=a2^c2] [a2=d2^f17/8] [b2^g2e2] [A31/8^c4e4] z/8
+[^g2b2e2] [e15/8A2^c2] z/8 [e2b2^g2] [^f2^c2a2] [a2d2^f2] [e2^g2b2]
+[e4^c4A4] [^g2e2b2] [^c2e2A2] [^g5e5b5] [A39/8e5^c5] z/8 [e5^g5b5]
+[e5^c5A5]

@@ -1,0 +1,189 @@
+X: 21
+T: In the Summertime - [harp 1] (3:35)
+%%part-name harp 1
+C: Ray Dorset (Mungo Jerry)
+Z: Keli
+M: 4/4
+Q: 165
+K: C maj
+
++mp+ z6 ^a/ z/ +p+ c'/ z/ |
++mp+ [^D,/-^d/] D,/- [D,/-^a/] D,/ +ppp+ g/ z/ +p+ d/ z/ +mp+ [^A,/-d/] A,/- [A,/-d/] A,/ +p+ a +pp+ c'/ z/ |
++mp+ [^D,-c'] [D,/-^a/] D,/ +p+ ^f/ z/ +pp+ g +mp+ [^A,/-^d/] A,/- [A,/d/] z/ [C,-a] [C,/c'/] z/ |
+[^D,-^d] [D,g] +pp+ ^a +p+ d/ z/ +mp+ [^A,-d] [A,/-g/] A,/ +p+ a +pp+ c'/ z/ |
++mp+ [^D,-c'] [D,/-^a/] D,/ +p+ ^f/ z/ +pp+ g +mp+ [^A,/-^d/] A,/- [A,/d/] z/ [C,/-c/] C,/ +pp+ d/ z/ |
++mp+ [^G,-f] [G,/-^d/] G,/ f +pp+ d +mp+ [^D,/-c/] D,/- [D,f] +p+ d/ z/ +ppp+ ^G/ z/ |
++mp+ [^G,-f] [G,/^d/-] d/ +p+ [=G,-c] [G,/f/-] f/ +mp+ [F,/-d/] F,/- +p+ [F,/d/] z/ +mp+ [F,^a] +p+ c'/ z/ |
++mp+ [^D,-^d] D, d/ z3/2 [^A,-d] A, +p+ ^a c'/ z/ |
++mp+ [^D,-c'-] [D,/-^a/-c'/] [D,/a/] +p+ ^f/ z/ +pp+ g +mp+ [^A,^d] +ppp+ ^A/ z/ +p+ [C,/-^D/] C, z/ |
+% Bar 10 (0:13)
++mf+ [^A,/-^a/] A,/- +mp+ [A,/-f/] A,/ +pp+ d +p+ a/ z/ +mp+ [F,/-f/] F,/- [F,d] a/ z/ +pp+ f/ z/ |
++mp+ [^G,/-^g/] G,/- +p+ [G,^d] c +pp+ g/ z/ +mp+ [^D,-d] [D,c] +p+ g/ z3/2 |
++mp+ [^D,-^d] [D,/-g/] D,/ +pp+ ^a/ z/ +mp+ d/ z/ [^A,/-d/] A,/- [A,/-g/] A,/ +p+ a/ z/ c'/ z/ |
++mp+ [^D,-c'] [D,/-^a/] D,/ +p+ ^f/ z/ g [^A,/-^d/] A,/- [A,/a/] z/ +ff+ [C,-^A-a-] [C,/A/c/-a/c'/-] [c/c'/] |
++f+ [^D,/-^d/] D,/- [D,/-d/^a/] D,/ +ppp+ g/ z/ +f+ d +mp+ [^A,-d] [A,d] +ff+ [cc'] +f+ [^A/a/] z/ |
++ff+ [^D,-cc'] +f+ [D,/-^A/^a/] D,/ [G/-^f/g/-] [G/g/] +ff+ [A-ga-] [^A,/-A/-^d/a/-] [A,/-A/-a/-] [A,/A/d/a/] z/ [C,-Aa] +mf+ [C,/c/-c'/-] [c/c'/] |
++f+ [^D,-^d] [D,dg] +pp+ ^a +f+ d +mp+ [^A,-d-] [A,/-d/g/] A,/ +mf+ [cc'] [^Aa] |
++f+ [^D,-cc'] +mf+ [D,^A^a] [^F^f] +f+ [^D-^dg] [^A,-D-d] [A,/D/d/] z/ +ff+ [C,/-=F/-c/=f/-] [C,/F/f/] +f+ [^F/-d/^f/-] [F/f/] |
++ff+ [^G,-Ff] +mf+ [G,^D^d] +mp+ f +f+ [D-d-] [^D,/-D/-c/d/-] [D,/-D/-d/-] [D,/-D/d/f/-] [D,/f/] +ff+ [F/-d/f/-] [F/f/] +mf+ [^F/-^G/^f/-] [F/f/] |
++f+ [^G,-Ff] +mf+ [G,/^D/-^d/-] [D/d/] [=G,-Cc] +f+ [G,/^F/-f/-^f/-] [F/=f/^f/] [F,/-=F/-d/=f/-] [F,/-F/f/] +mf+ [F,/D/-d/-] [D/d/] [F,Cc^a] +f+ [F/-f/-c'/]
+	[F/f/] |
+% Bar 20 (0:27)
+[^D,2^D2-^d2] [D2-d2] [^A,/-D/d/-] [A,/-d/] A, +p+ c' ^a/ z/ |
++mp+ [^D,-c'-] [D,/-^a/-c'/] [D,/a/] +p+ ^f/ z/ +pp+ g +mp+ [^A,^d] +ppp+ ^A/ z/ +ff+ [C,/-^D/F/-=f/-] [C,/-F/f/] +mf+ [C,/G/-g/-] [G/g/] |
++ff+ [^A,-^A^a] +mp+ [A,/-f/] A,/ +ff+ [A/d/-a/] d/ +mf+ [A/a/] z/ +ff+ [F,/-A/-f/a/-] [F,/-A/-a/-] [F,A-da] [Aa] +pp+ f/ z/ |
++ff+ [^G,/-^F/^f/^g/] G,/- +mf+ [G,/-F/^d/-f/] [G,/d/] +f+ [F/c/-f/] c/ +ff+ [=F/-=f/-g/] [F/-f/-] [^D,-Fdf] +mf+ [D,/-^D/c/-d/] [D,/c/] +f+ [C/-c/-g/] [C/c/]
+	+mf+ [Ff] |
++f+ [^D,-^D-^d-] [D,/-D/-d/-g/] [D,/D/-d/-] [D/-d/-^a/] [D/-d/] [D-d] [^A,-D-d-] [A,/-D/-d/-g/] [A,/D/-d/-] [D/d/c'/] z/ +p+ a/ z/ |
++mp+ [^D,-c'] [D,/-^a/] D,/ +p+ ^f/ z/ g [^A,/-^d/] A,/- [A,/a/] z/ +ff+ [C,-^A-a-] [C,/A/c/-a/c'/-] [c/c'/] |
++f+ [^D,-^d] [D,/-d/-^a/] [D,/d/] +ppp+ g/ z/ +ff+ d +mp+ [^A,-d] [A,/-d/] A,/ +f+ [cc'] +mf+ [^Aa] |
+[^D,-cc'] [D,^A^a] [G/-^f/g/-] [G/g/] +f+ [A-ga-] [^A,/-A/-^d/a/-] [A,/-A/-a/-] [A,/A/d/a/] z/ [C,-A-a-] [C,/A/c/-a/c'/-] [c/c'/] |
++mf+ [^D,-^d] +f+ [D,dg] +pp+ ^a +ff+ d +mp+ [^A,-d] +f+ [A,/-d/g/] A,/ [cc'] +pp+ a/ z/ |
++f+ [^D,-cc'] +mf+ [D,^A^a] [^F^f] [^D-^dg] [^A,-D-d] [A,/D/d/] z/ +ff+ [C,/-=F/-c/=f/-] [C,/F/f/] +f+ [^F/d/^f/] z/ |
+% Bar 30 (0:42)
++ff+ [^G,-F-f-] [G,/-F/-^d/f/-] [G,/F/f/] +f+ [^D/d/f/-] f/ +ff+ [D-d-] [^D,/-D/-c/d/-] [D,/-D/-d/-] [D,/-D/d/f/-] [D,/f/] [F/-d/f/-] [F/f/] +mf+ [^F/-^G/^f/-]
+	[F/f/] |
++f+ [^G,-Ff] +mf+ [G,/^D/-^d/-] [D/d/] +f+ [=G,/-C/c/-] [G,/-c/] +mf+ [G,/^F/-f/-^f/-] [F/-=f/^f/-] +f+ [F,/-=F/-^F/d/=f/-^f/] [F,/-=F/=f/] +mf+ [F,/D/-d/-]
+	[D/d/] +f+ [F,Cc^a] +ff+ [F/-f/-c'/] [F/f/] |
++f+ [^D,2^D2-^d2] [D2-d2] [^A,/-D/d/-] [A,/-d/] A, +p+ c' ^a/ z/ |
++mp+ [^D,-c'-] [D,/-^a/-c'/] [D,/a/] +p+ ^f/ z/ +pp+ g +mp+ [^A,^d] +ppp+ ^A/ z/ +ff+ [C,/-^D/F/-=f/-] [C,/-F/f/] +mf+ [C,/G/-g/-] [G/g/] |
++ff+ [^A,/-^A/^a/] A,/- +f+ [A,/-A/-f/a/-] [A,/A/-a/-] [A/d/-a/] d/ +ff+ [A-a-] [F,/-A/-f/a/-] [F,/-A/-a/-] [F,Ada] +f+ [F/-f/-a/] [F/f/] [^F/-f/^f/-] [F/f/] |
++ff+ [^G,/-F/-f/-^g/] [G,/-F/f/] +mf+ [G,^D^d] [Cc] [^F/-^f/-g/] [F/-f/-] +f+ [^D,/-=F/-^F/d/-=f/-^f/] [D,/-=F/d/=f/] +mp+ [D,Dcd] +mf+ [C/-c/-g/] [C/c/] +f+
+	[Ff] |
++mf+ [^D,-^D-^d-] [D,/-D/-d/-g/] [D,/D/-d/-] [D/-d/-^a/] [D/-d/] [D-d] [^A,-Dd] +mp+ [A,/-g/] A,/ +p+ c'/ z/ a/ z/ |
++mp+ [^D,-c'] [D,/-^a/] D,/ +p+ ^f/ z/ g [^A,/-^d/] A,/- [A,/a/] z/ +ff+ [C,-^Aa] +f+ [C,/c/c'/] z/ |
++ff+ [^D,-^d-] [D,/-d/-^a/] [D,/d/-] [d/g/] z/ +f+ d +mp+ [^A,-d] +ff+ [A,/-c/-d/c'/-] [A,/c/c'/] [^Aac'] +mf+ [B/-a/b/-] [B/b/] |
++ff+ [^D,-cc'] +f+ [D,^A^a] [G/^f/g/] z/ +ff+ [^G/g/-^g/] =g/ [^A,/-A/-^d/a/-] [A,/-A/-a/-] [A,/A/d/a/] z/ [C,-Aa] +f+ [C,/c/-c'/-] [c/c'/] |
+% Bar 40 (0:56)
+[^D,-^d-] [D,dg] [=d/^a/-] a/ ^d +mp+ [^A,-d] +ff+ [A,/-d/g/] A,/ +f+ [cc'] +mf+ [^Aa] |
+[^D,-cc'] +f+ [D,^A^a] +mf+ [G/-^f/g/-] [G/g/] +f+ [A-ga-] [^A,/-A/-^d/a/-] [A,/-A/-a/-] [A,/A/-d/a/-] [A/a/] +ff+ [C,/-F/-c/=f/-] [C,/F/-f/-] [F/^F/-d/f/^f/-]
+	[F/f/] |
+[^G,-Ff] +f+ [G,^D-^d-] [D/d/f/-] f/ +ff+ [D-d-] [^D,/-D/-c/d/-] [D,/-D/-d/-] [D,/-D/d/f/-] [D,/f/] [F/-d/f/-] [F/f/] +mf+ [^F/-^G/^f/-] [F/f/] |
++f+ [^G,-Ff] +mf+ [G,/^D/-^d/-] [D/d/] +f+ [=G,-C-c-] [G,/C/^F/-c/f/-^f/-] [F/=f/^f/] +ff+ [F,/-=F/-d/=f/-] [F,/-F/f/] +mf+ [F,/D/-d/-] [D/d/] [F,Cc^a] +f+
+	[F/-f/-c'/] [F/f/] |
+[^D,2^D2-^d2] [D2-d2] [^A,/-D/d/-] [A,/-d/] A, +p+ c' ^a/ z/ |
++mp+ [^D,-c'-] [D,/-^a/-c'/] [D,/a/] +p+ ^f/ z/ +pp+ g +mp+ [^A,^d] +ff+ [^D/-^A/d/-] [D/d/] [C,/-D/F/-=f/-] [C,/-F/f/] [C,/G/-g/-] [G/g/] |
+[^A,-^A-^a-] [A,/-A/-f/a/-] [A,/A/-a/-] [A/d/-a/] d/ +f+ [A-a-] [F,/-A/f/a/] F,/- +mp+ [F,d] +ff+ [F/-f/-a/] [F/f/] +mf+ [^F/-f/^f/-] [F/-f/-] |
++ff+ [^G,/-F/-^F/f/-^f/^g/] [G,/-=F/=f/] +mf+ [G,^D^d] +f+ [Cc] +mf+ [^F/-^f/-g/] [F/-f/-] +ff+ [^D,/-=F/-^F/d/-=f/-^f/] [D,/-=F/d/=f/] +mf+ [D,Dcd] +ff+
+	[C/-c/-g/] [C/c/] +f+ [Ff] |
++mf+ [^D,-^D-^d-] [D,/-D/-d/-g/] [D,/D/-d/-] [D/-d/-^a/] [D/-d/] [D-d] [^A,/-D/d/] A,/- +mp+ [A,/-g/] A,/ +p+ c'/ z/ a/ z/ |
++mp+ [^D,-c'] [D,/-^a/] D,/ +p+ ^f/ z/ g [^A,/-^d/] A,/- [A,/a/] z/ +ff+ [C,-^Aa] +f+ [C,/c/-c'/-] [c/c'/] |
+% Bar 50 (1:11)
++ff+ [^D,-^d-] [D,/-d/^a/] D,/ +mf+ [d/g/] z/ +f+ d +mp+ [^A,-d] [A,d] +ff+ [cc'] +f+ [^A/a/] z/ |
++ff+ [^D,-cc'] +f+ [D,^A^a] +p+ ^f/ z/ +ff+ [A-ga-] [^A,/-A/-^d/a/-] [A,/-A/-a/-] [A,/A/d/a/] z/ [C,-Aa] +f+ [C,/c/-c'/-] [c/c'/] |
+[^D,-^d] [D,dg] +pp+ ^a +f+ d +mp+ [^A,-d-] [A,/-d/g/] A,/ +ff+ [cc'] +f+ [^A/a/] z/ |
++ff+ [^D,-cc'] +f+ [D,^A^a] +p+ ^f/ z/ +ff+ [A-ga-] [^A,/-A/-^d/a/-] [A,/-A/-a/-] [A,/A/-d/a/-] [A/-a/-] [C,/-A/-c/a/-] [C,/A/a/] +pp+ d/ z/ |
++ff+ [^G,-^F-f^f-] [G,/-F/-^d/f/-] [G,/F/-f/-] [F=f^f] [=Fd=f] +mp+ [^D,/-c/] D,/- +ff+ [D,^D-df] [D-d-] [D/-^G/d/-] [D/d/] |
+[^G,-Ff] +mf+ [G,/^D/-^d/-] [D/d/] +f+ [=G,/-C/c/-] [G,/-c/] +ff+ [G,/F/-f/-] [F/f/] +f+ [F,-Dd] [F,/C/c/d/] z/ +ff+ [F,Ff^a] +p+ c'/ z/ |
++f+ [^D,-G-^dg-] [D,G-g-] [G/-d/g/-] [G3/2-g3/2-] [^A,-G-dg-] [A,G-g-] [G-g-c'] [G/-g/-^a/] [G/-g/-] |
+[^D,-G-g-c'-] [D,/-G/g/^a/-c'/] [D,/a/] +p+ ^f/ z/ +pp+ g +mp+ [^A,^d] +ppp+ ^A/ z/ +ff+ [C,/-^D/F/-=f/-] [C,/-F/f/] +mf+ [C,/G/-g/-] [G/g/] |
++ff+ [^A,/-^A/^a/] A,/- +f+ [A,/-A/-f/a/-] [A,/A/-a/-] [A/d/-a/] d/ +ff+ [A-a-] [F,/-A/-f/a/-] [F,/-A/-a/-] [F,A-da] [Aa] +pp+ f/ z/ |
++ff+ [^G,/-^F/-^f/-^g/] [G,/-F/f/] +f+ [G,/-F/^d/-f/] [G,/d/] +p+ c +f+ [F/-f/-g/] [F/-f/-] [^D,-Fdf] [D,/-^D/c/-d/] [D,/c/] +ff+ [F/-f/-g/] [F/f/] +f+ [G-=g-] |
+% Bar 60 (1:25)
+[^D,-G-^dg] [D,G-g-] [G/-g/-^a/] [G/-g/-] [G/-d/g/-] [G/-g/-] [^A,/-G/-d/g/-] [A,/-G/-g/] [A,G-g-] [G/-g/-c'/] [G/-g/-] [G/-g/-a/] [G/g/] |
++mp+ [^D,-c'] [D,/-^a/] D,/ +ff+ [^F,/-^F/-^f/] [F,/F/] [=F,=Fg] +p+ [^A,/-^d/] A,/- +ff+ [D,/-A,/^D/-a/] [D,/D/] +p+ [C,/-a/] C,/- [C,/c'/] z/ |
++mp+ [^D,/-^d/] D,3/2 +ppp+ g/ z/ +pp+ d/ z/ +mp+ [^A,/-d/] A,/- [A,/-d/] A,/ +pp+ c' ^a/ z/ |
++mp+ [^D,-c'] [D,/-^a/] D,/ +pp+ ^f/ z/ +ppp+ g +mp+ [^A,/-^d/] A,/- [A,/d/] z/ [C,-a] [C,/c'/] z/ |
+[^D,-^d] D, +ppp+ ^a +pp+ d/ z/ +mp+ [^A,-d] A, +p+ c' +pp+ a/ z/ |
++mp+ [^D,-c'] [D,/-^a/] D,/ +pp+ ^f/ z/ +ppp+ g +mp+ [^A,/-^d/] A,/- [A,/d/] z/ [C,/-c/] C,/ +pp+ d/ z/ |
++mp+ [^G,-f] [G,/-^d/] G,/ +p+ f +ppp+ d +mp+ [^D,/-c/] D,/- [D,f] +pp+ d/ z3/2 |
++mp+ [^G,-f] [G,/^d/-] d/ +p+ [=G,-c] [G,/f/-] f/ [F,/-d/] F,/- [F,/d/] z/ [F,^a] c'/ z/ |
++mp+ [^D,-^d] D, +p+ d/ z3/2 +mp+ [^A,-d] A, +p+ c' +pp+ ^a/ z/ |
++mp+ [^D,-c'-] [D,/-^a/-c'/] [D,/a/] +pp+ ^f/ z/ +ppp+ g +mp+ [^A,^d] z +p+ C,3/2 z/ |
+% Bar 70 (1:40)
++mp+ [^A,/-^a/] A,/- [A,/-f/] A,/ +pp+ d a/ z/ +mp+ [F,/-f/] F,/- [F,d] +p+ a/ z/ +ppp+ f/ z/ |
++p+ [^G,/-^g/] G,/- [G,^d] +pp+ c g/ z/ +mp+ [^D,-d] [D,c] +pp+ g/ z3/2 |
++mp+ [^D,-^d] [D,/-g/] D,/ +ppp+ ^a/ z/ +p+ d/ z/ +mp+ [^A,/-d/] A,/- [A,/-g/] A,/ +pp+ c'/ z/ +p+ a/ z/ |
++mp+ [^D,-c'] [D,/-^a/] D,/ +p+ ^f/ z/ +pp+ g +p+ [^A,/-^d/] A,/- [A,/a/] z/ +ff+ [C,-^A-a-] [C,/A/c/-a/c'/-] [c/c'/] |
++f+ [^D,/-^d/] D,/- [D,/-d/-^a/] [D,/d/] +ppp+ g/ z/ +f+ d +mp+ [^A,-d] [A,/-d/] A,/ +ff+ [cc'] [^A/a/] z/ |
+[^D,-cc'] +f+ [D,^A^a] +p+ ^f/ z/ +ff+ [A-ga-] [^A,/-A/-^d/a/-] [A,/-A/-a/-] [A,/A/d/a/] z/ [C,/-A/a/-] [C,/-a/] +mf+ [C,/c/c'/] z/ |
++f+ [^D,-^d] [D,/-=d/g/-] [D,/g/] +mf+ [^d/^a/-] a/ +ff+ [=d/^d/] z/ +mf+ [^A,-d] +f+ [A,/-^A/g/a/] A,/ [cc'] [A/a/] z/ |
++ff+ [^D,-cc'] +mf+ [D,/-^A/^a/] D,/ +ff+ [c/-^f/c'/-] [c/c'/] +f+ [A/g/-a/] g/ [^A,/-G/-^d/g/-] [A,/-G/-g/-] [A,/G/-d/g/-] [G/g/] +ff+ [C,/-F/-c/=f/-]
+	[C,/F/f/] +f+ [^Dd] |
++ff+ [^G,-Ff] +f+ [G,^D^d] +mp+ f +f+ [D-d-] [^D,/-D/-c/d/-] [D,/-D/-d/-] [D,/-D/d/f/-] [D,/f/] +ff+ [F/-d/f/-] [F/f/] +mf+ [^F/-^G/^f/-] [F/f/] |
++ff+ [^G,-Ff] +mp+ [G,/^D/-^d/-] [D/d/] +f+ [=G,/-C/c/-] [G,/-c/] [G,/^F/-f/-^f/-] [F/=f/^f/] +ff+ [F,/-=F/-d/=f/-] [F,/-F/f/] +mf+ [F,/D/-d/-] [D/d/] +f+
+	[F,Ff^a] +mf+ [G/g/c'/] z/ |
+% Bar 80 (1:54)
++f+ [^D,2^D2-^d2] [D2-d2] [^A,3/2-D3/2d3/2] A,/ +p+ c' ^a/ z/ |
++mp+ [^D,-c'-] [D,/-^a/-c'/] [D,/a/] +p+ ^f/ z/ +pp+ g +mp+ [^A,^d] +ppp+ ^A/ z/ +ff+ [C,/-^D/F/-=f/-] [C,/-F/-f/-] [C,/F/G/-f/g/-] [G/g/] |
+[^A,-^A^a] +mp+ [A,/-f/] A,/ +f+ [A/d/-a/] d/ [A/a/] z/ +ff+ [F,/-A/-f/a/-] [F,/-A/-a/-] [F,/-A/d/-a/] [F,/d/] [F/-f/-a/] [F/f/] +mf+ [^F/-f/^f/-] [F/f/] |
++ff+ [^G,/-F/-f/-^g/] [G,/-F/-f/-] [G,F^df] +mf+ [Cc] +f+ [^F/-^f/-g/] [F/f/] [^D,-=Fd=f] +mf+ [D,^Dcd] +ff+ [F/-f/-g/] [F/f/] +f+ [G=g] |
+[^D,-^D-^d] [D,D-d-] [D/-d/-g/] [D/-d/-] [D/-d/-c'/] [D/-d/] [^A,-D-d-] [A,/-D/d/^a/] A,/ +p+ c' +pp+ d/ z/ |
++mp+ [^D,-^dg] [D,/-d/] D,/ +p+ ^A,- [A,/d/] z/ +mp+ [D,/-d/g/] D, z5/2 |
+z8 |
+z8 |
+z6 ^a/ z/ +p+ c'/ z/ |
++mp+ [^D,/-^d/] D,/- [D,/-^a/] D,/ +ppp+ g/ z/ +p+ d/ z/ +mp+ [^A,/-d/] A,/- [A,/-d/] A,/ +p+ a +pp+ c'/ z/ |
+% Bar 90 (2:09)
++mp+ [^D,-c'] [D,/-^a/] D,/ +p+ ^f/ z/ +pp+ g +mp+ [^A,/-^d/] A,/- [A,/d/] z/ [C,-a] [C,/c'/] z/ |
+[^D,-^d] [D,g] +pp+ ^a +p+ d/ z/ +mp+ [^A,-d] [A,/-g/] A,/ +p+ a +pp+ c'/ z/ |
++mp+ [^D,-c'] [D,/-^a/] D,/ +p+ ^f/ z/ +pp+ g +mp+ [^A,/-^d/] A,/- [A,/d/] z/ [C,/-c/] C,/ +pp+ d/ z/ |
++mp+ [^G,-f] [G,/-^d/] G,/ f +pp+ d +mp+ [^D,/-c/] D,/- [D,f] +p+ d/ z/ +ppp+ ^G/ z/ |
++mp+ [^G,-f] [G,/^d/-] d/ +p+ [=G,-c] [G,/f/-] f/ +mp+ [F,/-d/] F,/- +p+ [F,/d/] z/ +mp+ [F,^a] +p+ c'/ z/ |
++mp+ [^D,-^d] D, d/ z3/2 [^A,-d] A, +p+ ^a c'/ z/ |
++mp+ [^D,-c'-] [D,/-^a/-c'/] [D,/a/] +p+ ^f/ z/ +pp+ g +mp+ [^A,^d] +ppp+ ^A/ z/ +p+ [C,/-^D/] C, z/ |
++mf+ [^A,/-^a/] A,/- +mp+ [A,/-f/] A,/ +pp+ d +p+ a/ z/ +mp+ [F,/-f/] F,/- [F,d] a/ z/ +pp+ f/ z/ |
++mp+ [^G,/-^g/] G,/- +p+ [G,^d] c +pp+ g/ z/ +mp+ [^D,-d] [D,c] +p+ g/ z3/2 |
++mp+ [^D,-^d] [D,/-g/] D,/ +pp+ ^a/ z/ +mp+ d/ z/ [^A,/-d/] A,/- [A,/-g/] A,/ +p+ a/ z/ c'/ z/ |
+% Bar 100 (2:23)
++mp+ [^D,-c'] [D,/-^a/] D,/ +p+ ^f/ z/ g [^A,/-^d/] A,/- [A,/a/] z/ +ff+ [C,-^A-a-] [C,/A/c/-a/c'/-] [c/c'/] |
++f+ [^D,/-^d/] D,/- [D,/-d/^a/] D,/ +ppp+ g/ z/ +f+ d +mp+ [^A,-d] [A,d] +ff+ [cc'] +f+ [^A/a/] z/ |
++ff+ [^D,-cc'] +f+ [D,/-^A/^a/] D,/ [G/-^f/g/-] [G/g/] +ff+ [A-ga-] [^A,/-A/-^d/a/-] [A,/-A/-a/-] [A,/A/d/a/] z/ [C,-Aa] +mf+ [C,/c/-c'/-] [c/c'/] |
++f+ [^D,-^d] [D,dg] +pp+ ^a +f+ d +mp+ [^A,-d-] [A,/-d/g/] A,/ +mf+ [cc'] [^Aa] |
++f+ [^D,-cc'] +mf+ [D,^A^a] [^F^f] +f+ [^D-^dg] [^A,-D-d] [A,/D/d/] z/ +ff+ [C,/-=F/-c/=f/-] [C,/F/f/] +f+ [^F/-d/^f/-] [F/f/] |
++ff+ [^G,-Ff] +mf+ [G,^D^d] +mp+ f +f+ [D-d-] [^D,/-D/-c/d/-] [D,/-D/-d/-] [D,/-D/d/f/-] [D,/f/] +ff+ [F/-d/f/-] [F/f/] +mf+ [^F/-^G/^f/-] [F/f/] |
++f+ [^G,-Ff] +mf+ [G,/^D/-^d/-] [D/d/] [=G,-Cc] +f+ [G,/^F/-f/-^f/-] [F/=f/^f/] [F,/-=F/-d/=f/-] [F,/-F/f/] +mf+ [F,/D/-d/-] [D/d/] [F,Cc^a] +f+ [F/-f/-c'/]
+	[F/f/] |
+[^D,2^D2-^d2] [D2-d2] [^A,/-D/d/-] [A,/-d/] A, +p+ c' ^a/ z/ |
++mp+ [^D,-c'-] [D,/-^a/-c'/] [D,/a/] +p+ ^f/ z/ +pp+ g +mp+ [^A,^d] +ppp+ ^A/ z/ +ff+ [C,/-^D/F/-=f/-] [C,/-F/f/] +mf+ [C,/G/-g/-] [G/g/] |
++ff+ [^A,-^A^a] +mp+ [A,/-f/] A,/ +ff+ [A/d/-a/] d/ +mf+ [A/a/] z/ +ff+ [F,/-A/-f/a/-] [F,/-A/-a/-] [F,A-da] [Aa] +pp+ f/ z/ |
+% Bar 110 (2:38)
++ff+ [^G,/-^F/^f/^g/] G,/- +mf+ [G,/-F/^d/-f/] [G,/d/] +f+ [F/c/-f/] c/ +ff+ [=F/-=f/-g/] [F/-f/-] [^D,-Fdf] +mf+ [D,/-^D/c/-d/] [D,/c/] +f+ [C/-c/-g/] [C/c/]
+	+mf+ [Ff] |
++f+ [^D,-^D-^d-] [D,/-D/-d/-g/] [D,/D/-d/-] [D/-d/-^a/] [D/-d/] [D-d] [^A,-D-d-] [A,/-D/-d/-g/] [A,/D/-d/-] [D/d/c'/] z/ +p+ a/ z/ |
++mp+ [^D,-c'] [D,/-^a/] D,/ +p+ ^f/ z/ g [^A,/-^d/] A,/- [A,/a/] z/ +ff+ [C,-^A-a-] [C,/A/c/-a/c'/-] [c/c'/] |
++f+ [^D,-^d] [D,/-d/-^a/] [D,/d/] +ppp+ g/ z/ +ff+ d +mp+ [^A,-d] [A,/-d/] A,/ +f+ [cc'] +mf+ [^Aa] |
+[^D,-cc'] [D,^A^a] [G/-^f/g/-] [G/g/] +f+ [A-ga-] [^A,/-A/-^d/a/-] [A,/-A/-a/-] [A,/A/d/a/] z/ [C,-A-a-] [C,/A/c/-a/c'/-] [c/c'/] |
++mf+ [^D,-^d] +f+ [D,dg] +pp+ ^a +ff+ d +mp+ [^A,-d] +f+ [A,/-d/g/] A,/ [cc'] +pp+ a/ z/ |
++f+ [^D,-cc'] +mf+ [D,^A^a] [^F^f] [^D-^dg] [^A,-D-d] [A,/D/d/] z/ +ff+ [C,/-=F/-c/=f/-] [C,/F/f/] +f+ [^F/d/^f/] z/ |
++ff+ [^G,-F-f-] [G,/-F/-^d/f/-] [G,/F/f/] +f+ [^D/d/f/-] f/ +ff+ [D-d-] [^D,/-D/-c/d/-] [D,/-D/-d/-] [D,/-D/d/f/-] [D,/f/] [F/-d/f/-] [F/f/] +mf+ [^F/-^G/^f/-]
+	[F/f/] |
++f+ [^G,-Ff] +mf+ [G,/^D/-^d/-] [D/d/] +f+ [=G,/-C/c/-] [G,/-c/] +mf+ [G,/^F/-f/-^f/-] [F/-=f/^f/-] +f+ [F,/-=F/-^F/d/=f/-^f/] [F,/-=F/=f/] +mf+ [F,/D/-d/-]
+	[D/d/] +f+ [F,Cc^a] +ff+ [F/-f/-c'/] [F/f/] |
++f+ [^D,2^D2-^d2] [D2-d2] [^A,/-D/d/-] [A,/-d/] A, +p+ c' ^a/ z/ |
+% Bar 120 (2:53)
++mp+ [^D,-c'-] [D,/-^a/-c'/] [D,/a/] +p+ ^f/ z/ +pp+ g +mp+ [^A,^d] +ppp+ ^A/ z/ +ff+ [C,/-^D/F/-=f/-] [C,/-F/f/] +mf+ [C,/G/-g/-] [G/g/] |
++ff+ [^A,/-^A/^a/] A,/- +f+ [A,/-A/-f/a/-] [A,/A/-a/-] [A/d/-a/] d/ +ff+ [A-a-] [F,/-A/-f/a/-] [F,/-A/-a/-] [F,Ada] +f+ [F/-f/-a/] [F/f/] [^F/-f/^f/-] [F/f/] |
++ff+ [^G,/-F/-f/-^g/] [G,/-F/f/] +mf+ [G,^D^d] [Cc] [^F/-^f/-g/] [F/-f/-] +f+ [^D,/-=F/-^F/d/-=f/-^f/] [D,/-=F/d/=f/] +mp+ [D,Dcd] +mf+ [C/-c/-g/] [C/c/] +f+
+	[Ff] |
++mf+ [^D,-^D-^d-] [D,/-D/-d/-g/] [D,/D/-d/-] [D/-d/-^a/] [D/-d/] [D-d] [^A,-Dd] +mp+ [A,/-g/] A,/ +p+ c'/ z/ a/ z/ |
++mp+ [^D,-c'] [D,/-^a/] D,/ +p+ ^f/ z/ g [^A,/-^d/] A,/- [A,/a/] z/ +ff+ [C,-^Aa] +f+ [C,/c/c'/] z/ |
++ff+ [^D,-^d-] [D,/-d/-^a/] [D,/d/-] [d/g/] z/ +f+ d +mp+ [^A,-d] +ff+ [A,/-c/-d/c'/-] [A,/c/c'/] [^Aac'] +mf+ [B/-a/b/-] [B/b/] |
++ff+ [^D,-cc'] +f+ [D,^A^a] [G/^f/g/] z/ +ff+ [^G/g/-^g/] =g/ [^A,/-A/-^d/a/-] [A,/-A/-a/-] [A,/A/d/a/] z/ [C,-Aa] +f+ [C,/c/-c'/-] [c/c'/] |
+[^D,-^d-] [D,dg] [=d/^a/-] a/ ^d +mp+ [^A,-d] +ff+ [A,/-d/g/] A,/ +f+ [cc'] +mf+ [^Aa] |
+[^D,-cc'] +f+ [D,^A^a] +mf+ [G/-^f/g/-] [G/g/] +f+ [A-ga-] [^A,/-A/-^d/a/-] [A,/-A/-a/-] [A,/A/-d/a/-] [A/a/] +ff+ [C,/-F/-c/=f/-] [C,/F/-f/-] [F/^F/-d/f/^f/-]
+	[F/f/] |
+[^G,-Ff] +f+ [G,^D-^d-] [D/d/f/-] f/ +ff+ [D-d-] [^D,/-D/-c/d/-] [D,/-D/-d/-] [D,/-D/d/f/-] [D,/f/] [F/-d/f/-] [F/f/] +mf+ [^F/-^G/^f/-] [F/f/] |
+% Bar 130 (3:07)
++f+ [^G,-Ff] +mf+ [G,/^D/-^d/-] [D/d/] +f+ [=G,-C-c-] [G,/C/^F/-c/f/-^f/-] [F/=f/^f/] +ff+ [F,/-=F/-d/=f/-] [F,/-F/f/] +mf+ [F,/D/-d/-] [D/d/] [F,Cc^a] +f+
+	[F/-f/-c'/] [F/f/] |
+[^D,2^D2-^d2] [D2-d2] [^A,/-D/d/-] [A,/-d/] A, +p+ c' ^a/ z/ |
++mp+ [^D,-c'-] [D,/-^a/-c'/] [D,/a/] +p+ ^f/ z/ +pp+ g +mp+ [^A,^d] +ff+ [^D/-^A/d/-] [D/d/] [C,/-D/F/-=f/-] [C,/-F/f/] [C,/G/-g/-] [G/g/] |
+[^A,-^A-^a-] [A,/-A/-f/a/-] [A,/A/-a/-] [A/d/-a/] d/ +f+ [A-a-] [F,/-A/f/a/] F,/- +mp+ [F,d] +ff+ [F/-f/-a/] [F/f/] +mf+ [^F/-f/^f/-] [F/-f/-] |
++ff+ [^G,/-F/-^F/f/-^f/^g/] [G,/-=F/=f/] +mf+ [G,^D^d] +f+ [Cc] +mf+ [^F/-^f/-g/] [F/-f/-] +ff+ [^D,/-=F/-^F/d/-=f/-^f/] [D,/-=F/d/=f/] +mf+ [D,Dcd] +ff+
+	[C/-c/-g/] [C/c/] +f+ [Ff] |
++mf+ [^D,-^D-^d-] [D,/-D/-d/-g/] [D,/D/-d/-] [D/-d/-^a/] [D/-d/] [D-d] [^A,/-D/d/] A,/- +mp+ [A,/-g/] A,/ +p+ c'/ z/ a/ z/ |
++mp+ [^D,-c'] [D,/-^a/] D,/ +p+ ^f/ z/ g [^A,/-^d/] A,/- [A,/a/] z/ +ff+ [C,-^Aa] +f+ [C,/c/-c'/-] [c/c'/] |
++ff+ [^D,-^d-] [D,/-d/^a/] D,/ +mf+ [d/g/] z/ +f+ d +mp+ [^A,-d] [A,d] +ff+ [cc'] +f+ [^A/a/] z/ |
++ff+ [^D,-cc'] +f+ [D,^A^a] +p+ ^f/ z/ +ff+ [A-ga-] [^A,/-A/-^d/a/-] [A,/-A/-a/-] [A,/A/d/a/] z/ [C,-Aa] +f+ [C,/c/-c'/-] [c/c'/] |
+[^D,-^d] [D,dg] +pp+ ^a +f+ d +mp+ [^A,-d-] [A,/-d/g/] A,/ +ff+ [cc'] +f+ [^A/a/] z/ |
+% Bar 140 (3:22)
++ff+ [^D,-cc'] +f+ [D,^A^a] +p+ ^f/ z/ +ff+ [A-ga-] [^A,/-A/-^d/a/-] [A,/-A/-a/-] [A,/A/-d/a/-] [A/-a/-] [C,/-A/-c/a/-] [C,/A/a/] +pp+ d/ z/ |
++ff+ [^G,-^F-f^f-] [G,/-F/-^d/f/-] [G,/F/-f/-] [F=f^f] [=Fd=f] +mp+ [^D,/-c/] D,/- +ff+ [D,^D-df] [D-d-] [D/-^G/d/-] [D/d/] |
+[^G,-Ff] +mf+ [G,/^D/-^d/-] [D/d/] +f+ [=G,/-C/c/-] [G,/-c/] +ff+ [G,/F/-f/-] [F/f/] +f+ [F,-Dd] [F,/C/c/d/] z/ +ff+ [F,Ff^a] +p+ c'/ z/ |
++f+ [^D,-G-^dg-] [D,G-g-] [G/-d/g/-] [G3/2-g3/2-] [^A,-G-dg-] [A,G-g-] [G-g-c'] [G/-g/-^a/] [G/-g/-] |
+[^D,-G-g-c'-] [D,/-G/g/^a/-c'/] [D,/a/] +p+ ^f/ z/ +pp+ g +mp+ [^A,^d] +ppp+ ^A/ z/ +ff+ [C,/-^D/F/-=f/-] [C,/-F/f/] +mf+ [C,/G/-g/-] [G/g/] |
++ff+ [^A,/-^A/^a/] A,/- +f+ [A,/-A/-f/a/-] [A,/A/-a/-] [A/d/-a/] d/ +ff+ [A-a-] [F,/-A/-f/a/-] [F,/-A/-a/-] [F,A-da] [Aa] +pp+ f/ z/ |
++ff+ [^G,/-^F/-^f/-^g/] [G,/-F/f/] +f+ [G,/-F/^d/-f/] [G,/d/] +p+ c +f+ [=F/-=f/-g/] [F/-f/-] [^D,-Fdf] [D,/-^D/c/-d/] [D,/c/] +ff+ [C/-c/-g/] [C/c/] +f+ [D-d] |
+[^D,-^D-^d] [D,D-d-] [D/-d/-g/] [D/-d/-] [D/-d/-c'/] [D/-d/] [^A,-D-d-] [A,/-D/-d/-^a/] [A,/D/-d/-] [D-d-^fc'] [D/-d/-g/] [D/d/] |
++mp+ [^D,-G^d] [D,/-c/] D,/ [^A,/-^A/] A, z/ [D,/-^D/d/] [z7/2D,] |]

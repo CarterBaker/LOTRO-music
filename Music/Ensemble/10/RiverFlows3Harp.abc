@@ -1,0 +1,89 @@
+X: 2
+T: River Flows in You (duet v2) (2:41) - Basic Harp
+%%part-name Basic Harp
+C: Yiruma
+Z: Raymiond of Gladden
+M: 4/4
+Q: 70
+K: C maj
+
++mf+ D A d2 ^A, F c2 |
+z8 |
+D A d2 ^A, F c2 |
+z8 |
+D A d2 ^A, F c A, |
+F, C A2 C G c2 |
+D A d2 ^A, F c2 |
+F, C A2 C G e2 |
+D A d2 +mp+ ^A, F c A, |
+% Bar 10 (0:30)
++mf+ F,- +mp+ [F,//C//-] C3/4 A F, C G +mf+ c2 |
+D A d2 ^A, F c2 |
+F, C A2 C G c2 |
+D- +mp+ [D//A//-] A3/4 d D ^A, F c A, |
++mf+ F,- +mp+ [F,//C//-] C3/4 A F, C G c C |
++mf+ D- +mp+ [D//A//-] A3/4 d D ^A, F c A, |
++mf+ F,- +mp+ [F,//C//-] C3/4 A F, C G c C |
++mf+ D,- +mp+ [D,//A,//-] A,3/4 D D, ^A, F +mf+ c2 |
+F,- +mp+ [F,//C//-] C3/4 A F, C, G, C C, |
++mf+ D,- +mp+ [D,//A,//-] A,3/4 D D, ^A, F c A, |
+% Bar 20 (1:05)
++mf+ F,- +mp+ [F,//C//-] C3/4 A F, C, G, +mf+ E2 |
+z8 |
+D A d2 +mp+ ^A, F c A, |
++mf+ F,- +mp+ [F,//C//-] C3/4 A F, C G +mf+ c2 |
+D A d2 ^A, F c2 |
+F, C A F, C G- G2 |
+D- +mp+ [D//A//-] A3/4 d D ^A, F c A, |
++mf+ F,- +mp+ [F,//C//-] C3/4 A F, C G c C |
++mf+ D- +mp+ [D//A//-] A3/4 +mf+ d2 +mp+ ^A, F c A, |
++mf+ F,- +mp+ [F,//C//-] C3/4 A F, C, G, E C, |
+% Bar 30 (1:39)
++mf+ D,- +mp+ [D,//A,//-] A,3/4 D D, ^A, F c A, |
++mf+ F,- +mp+ [F,//C//-] C3/4 A F, C, G, E C, |
++mf+ D,- +mp+ [D,//A,//-] A,3/4 D D, ^A, F c A, |
++mf+ F,- +mp+ [F,//C//-] C3/4 A F, C, G, E C, |
++mf+ D,- +mp+ [D,//A,//-] A,3/4 D D, ^A, F c A, |
++mf+ F,- +mp+ [F,//C//-] C3/4 A F, C, G, E C, |
++mf+ D,- +mp+ [D,//A,//-] A,3/4 D D, ^A, F c A, |
++mf+ F,- +mp+ [F,//C//-] C3/4 A F, C, G, +mf+ E2 |
+D4 ^A, F c A, |
+F c f2 +f+ [c4e4] |
+% Bar 40 (2:13)
++mf+ D A,- A,2 ^A, F c z |
+F, C A2 C G c2 |
+D A d2 ^A, F c F |
+F, C A2 C G e2 |
+D, A, D2 ^A, F c2 |
+F,3/4-
+	%%Q: 67
+	F,35/134 C35/67-
+	%%Q: 64
+	C35/64 A35/64-
+	%%Q: 62
+	A35/62- A105/248-
+	%%Q: 59
+	A175/236 C,35/118-
+	%%Q: 57
+	C,35/38 G,35/228-
+	%%Q: 54
+	G,35/36-
+	%%Q: 25
+	G,7/40 z7/40 E28/5 |
+%%Q: 70
+D,/-
+	%%Q: 67
+	D,35/67
+	%%Q: 64
+	A,35/64-
+	%%Q: 62
+	A,35/62 D35/124-
+	%%Q: 59
+	D35/59-
+	%%Q: 57
+	D175/228-
+	%%Q: 54
+	D35/54-
+	%%Q: 25
+	D203/40 z7/8 F28/5- |
+F42/5 |]

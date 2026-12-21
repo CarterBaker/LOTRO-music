@@ -1,0 +1,188 @@
+X: 2
+T: Marble Machine (3:44) - Misty Mountain Harp
+%%part-name Misty Mountain Harp
+%%made-for Misty Mountain Harp
+C: Wintergatan (MIDI by Klaus Lightsbane)
+Z: Raymiond of Gladden
+M: 4/4
+Q: 147
+K: C maj
+L: 1/8
+
++f+ e2 [B,E] B3 [B,E] A |
+G A [B,E] B2 G [B,EA] d- |
+d2 [A,D] B3 [A,D] A |
+G A [A,D] ^F2 G [A,DA] d- |
+d2 +ff+ [D^F] +f+ B3 +ff+ [DF] +f+ d |
+c B +ff+ [D^F] +f+ A2 G +ff+ [DFA] +f+ E- |
+E C E B B, C D d |
+c B [D^F] A z G A e- |
+e2 [B,E] B3 [B,E] A |
+% Bar 10 (0:14)
+G A [B,E] B2 G [B,EA] d- |
+d2 [A,D] B3 [A,D] d |
+c B [A,D^F] A2 G [A,DA] d- |
+d2 +ff+ [D^F] +f+ B3 +ff+ [DG] +f+ e- |
+e B [D^F] A2 G F E- |
+E B, C ^F C E G D |
+^F A B, B D G A e- |
+e2 [B,E] B3 [B,E] A |
+G A [B,E] B2 G [B,EA] d- |
+d2 [A,D] B3 [A,D] A |
+% Bar 20 (0:31)
+G A [A,D] ^F2 G [A,DA] d- |
+d2 +ff+ [D^F] +f+ B3 +ff+ [DF] +f+ d |
+c B +ff+ [D^F] +f+ A2 G [DFA] E- |
+E C E B B, C D d |
+c B [D^F] A z G A e- |
+e2 [B,E] B3 [B,E] A |
+G A [B,E] B2 G [B,EA] d- |
+d2 [A,D] B3 [A,D] d |
+c B [A,D^F] A2 G [A,DA] d- |
+d2 [D^F] B3 [DG] e- |
+% Bar 30 (0:47)
+e B [D^F] A2 G F E- |
+E B, C ^F C E G D |
+^F A B, B D G A e- |
+e2 [B,E] B3 [B,E] A |
+G A [B,E] B2 G [B,EA] d- |
+d2 [A,D] B3 [A,D] A |
+G A [A,D] ^F2 G [A,DA] d- |
+d2 +ff+ [D^F] +f+ B3 +ff+ [DF] +f+ d |
+c B +ff+ [D^F] +f+ A2 G +ff+ [DFA] +f+ E- |
+E C E B B, C D d |
+% Bar 40 (1:03)
+c B [D^F] A z G A e- |
+e2 [B,E] B3 [B,E] A |
+G A [B,E] B2 G [B,EA] d- |
+d2 [A,D] B3 [A,D] d |
+c B [A,D^F] A2 G [A,DA] d- |
+d2 +ff+ [D^F] +f+ B3 +ff+ [DG] +f+ e- |
+e B [D^F] A2 G F E- |
+%%Q: 72
+E49/3 |
+G49/96- [G1519/96e1519/96] |
+G49/96- [G1519/96d1519/96] |
+% Bar 50 (1:25)
+^F49/96- [F1519/96d1519/96] |
+E49/96- [E49/96-A49/96-] [E539/48A539/48c539/48] z49/48 B49/16 |
+E49/96- [E245/96e245/96] B147/16 z49/12 |
+D49/96- [D343/96d343/96] B49/12 z49/6 |
+B,49/96- [B,343/96d343/96] B49/12 z49/6 |
+A49/24 B49/24
+	%%Q: 89
+	B,441/178 C147/178 E441/178 B147/178
+	%%Q: 12
+	e343/16-
+	%%Q: 89
+	e147/356 |
+%%Q: 72
+z49/6
+	%%Q: 76
+	z147/19 |
+%%Q: 83
+z588/83
+	%%Q: 89
+	z588/89 |
+%%Q: 97
+z588/97
+	%%Q: 100
+	z147/25 |
+%%Q: 103
+z588/103
+	%%Q: 107
+	z588/107 |
+% Bar 60 (1:59)
+%%Q: 112
+z21/4
+	%%Q: 113
+	z588/113 |
+%%Q: 120
+z49/10
+	%%Q: 126
+	z14/3 |
+%%Q: 132
+z49/11
+	%%Q: 137
+	z588/137 |
+%%Q: 142
+z294/71
+	%%Q: 145
+	z588/145 |
+%%Q: 147
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:16)
+z8 |
+z8 |
+e2 [B,E] B3 [B,E] A |
+G A [B,E] B2 G [B,EA] d- |
+d2 [A,D] B3 [A,D] A |
+G A [A,D] ^F2 G [A,DA] d- |
+d2 +ff+ [D^F] +f+ B3 +ff+ [DF] +f+ d |
+c B +ff+ [D^F] +f+ A2 G [DFA] E- |
+E C E B B, C D d |
+c B [D^F] A z G A e- |
+% Bar 80 (2:32)
+e2 [B,E] B3 [B,E] A |
+G A [B,E] B2 G [B,EA] d- |
+d2 [A,D] B3 [A,D] d |
+c B [A,D^F] A2 G [A,DA] d- |
+d2 [D^F] B3 [DG] e- |
+e B [D^F] A2 G F E- |
+%%Q: 142
+E588/71- |
+E588/71 |
+%%Q: 147
+e2 [B,E] B3 [B,E] A |
+G A [B,E] B2 G [B,EA] d- |
+% Bar 90 (2:49)
+d2 [A,D] B3 [A,D] A |
+G A [A,D] ^F2 G [A,DA] d- |
+d2 +ff+ [D^F] +f+ B3 +ff+ [DF] +f+ d |
+c B +ff+ [D^F] +f+ A2 G [DFA] E- |
+E C E B B, C D d |
+c B [D^F] A z G A e- |
+e2 [B,E] B3 [B,E] A |
+G A [B,E] B2 G [B,EA] d- |
+d2 [A,D] B3 [A,D] d |
+c B [A,D^F] A2 G [A,DA] d- |
+% Bar 100 (3:05)
+d2 [D^F] B3 [EG] e- |
+e B [D^F] A2 G F E- |
+E B, C ^F C E G D |
+^F A B, B D G A e |
+e2 [B,E] B3 [B,E] A |
+G A [B,E] B2 G [B,EA] d- |
+d2 [A,D] B3 [A,D] A |
+G A [A,D] ^F2 G [A,DA] d- |
+d2 +ff+ [C^F] +f+ B3 +ff+ [CF] +f+ d |
+c B +ff+ [C^F] +f+ A2 G [CFA] E- |
+% Bar 110 (3:21)
+E C E B B, C D d |
+c B [D^F] A z G A e- |
+e2 [B,E] B3 [B,E] A |
+%%Q: 139
+G147/139 A147/139 [B,147/139E147/139] B294/139 G147/139 [B,147/139E147/139A147/139] d147/139- |
+%%Q: 127
+d294/127 [A,147/127D147/127] B441/127 [A,147/127D147/127] d147/127 |
+%%Q: 115
+c147/115 B147/115 [A,147/115D147/115^F147/115] A294/115 G147/115 [A,147/115D147/115A147/115] d147/115- |
+%%Q: 104
+d147/52 [D147/104^F147/104] B441/104 [D147/104G147/104] e147/104- |
+%%Q: 100
+e147/100 B147/100 [D147/100^F147/100] A147/50 G147/100 F147/100 E147/100- |
+%%Q: 83
+E147/83 B,147/83 C147/83 ^F147/83 C147/83 E147/83 G147/83 D147/83 |
+%%Q: 70
+^F21/10 A21/10 B,21/10
+	%%Q: 60
+	B49/20 D49/20 G49/20
+	%%Q: 50
+	A147/50 e147/50- |
+% Bar 120 (3:44)
+e8673/400 |]

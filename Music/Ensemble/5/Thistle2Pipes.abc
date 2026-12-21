@@ -1,0 +1,69 @@
+%abc-2.1
+%%song-title       A Gift Of A Thistle
+%%song-composer    Braveheart
+%%song-duration    1:50
+%%song-transcriber Trystan Laryssa
+%%abc-creator Maestro v3.1.5
+%%export-timestamp 2024-04-11 11:36:08
+%%swing-rhythm false
+%%mix-timings true
+%%abc-version 2.1
+
+X: 7
+T: A Gift Of A Thistle (2:05) - Basic Bagpipe
+%%part-name Basic Bagpipe
+%%made-for Basic Bagpipe
+C: Braveheart
+Z: Trystan Laryssa
+M: 4/4
+Q: 80
+K: C maj
+L: 1/8
+
+%%Q: 100
++ffff+ z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+% Bar 10 (0:21)
+z32/5 |
+z32/5 |
+z32/5 |
+%%Q: 80
+z8 |
+z8 |
+z6 E G |
+[F,6-A6] [F,2c2] |
+[G,3-B3] [G,/-c/] [G,/-B/] [G,2-A2] [G,2G2] |
+[A,//-F//] [A,15/4-G15/4] [A,4-A4-] |
+[A,6-E6A6] [A,//-D//] [A,3/4-E3/4] [A,G] |
+% Bar 20 (0:49)
+[F,6-A6] [F,2c2] |
+[G,3-B3] [G,/-c/] [G,/-B/] [G,2-A2] [G,2G2-] |
+[A,/G/] G13/2- G/3 ^G/6- G/- |
+^G3/2 A9/2- [E/-A/-] [E/3A/3-] A/6- [=G/-A/-] [G/3A/3-] A/6 |
+A4 G2 E2 |
+D4 C2 D2 |
+F E3 D2 C2 |
+A,8- |
+A,3- A,/6 z/3 z9/2 |
+z8 |
+% Bar 30 (1:19)
+z8 |
+z8 |
+z4 C4- |
+C7/2- C/3 z/6 B,4- |
+B,7/2- B,/3 z/6 A,4- |
+A,7- A,/6 z/3 z/ |
+E,2 G,2 A,4 |
+G,2 E,2 D,4 |
+C,2 D,2 F, E,3 |
+D,2 C,2 A,4- |
+% Bar 40 (1:49)
+A,2- A,/3 z/6 z11/2 |]
+

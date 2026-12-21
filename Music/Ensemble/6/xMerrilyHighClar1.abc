@@ -1,0 +1,112 @@
+X: 71
+T: MerrilyonHigh_Multi6 [Clarinet 1] (1:58)
+%%part-name Clarinet 1
+C: Christmas Traditional
+Z: Arranged by Finarphin
+M: 4/4
+Q: 180
+K: C maj
+
++p+ [c2c'2] z2 +pp+ [F2f2] z2 |
+[G3/2-g3/2] G/ z2 [C2c2] z2 |
+[c2-c'2-] [c/c'/] z3/2 [F2-f2-] [F/f/] z3/2 |
+[G2g2] z2 [C3/2c3/2] z5/2 |
++p+ [c/-c'/] c/ z +pp+ [F/-f/] F/ z +p+ [Gg] z [C/-c/] C/ z |
+[cc'] z [Ff] z +pp+ [Gg] z [C/c/] z3/2 |
+[cc'] z +p+ [Ff] z [G/-g/] G/ z [C/-c/] C/ z |
+[cc'] z [Ff] z [G/g/] z3/2 [C/-c/] C/ z |
+[cc'] z [Ff] z [Gg] z [C/c/] z3/2 |
+% Bar 10 (0:11)
+[F/-f/] F/ z [G/g/] z3/2 [F/A/f/a/] z/ [c/g/c'/] z/ [Af] z |
++mp+ [cc'] z +p+ [Ff] z [Gg] z [C/-c/] C/ z |
+[cc'] z [Ff] z [G/-g/] G/ z +pp+ [Cc] z |
++p+ [cc'] z +pp+ [Ff] z +p+ [G/g/] z3/2 [C/c/] z3/2 |
+[Ff] z [G/g/] z3/2 [F/A/f/a/] z/ +pp+ [G/c/g/c'/] z/ +p+ [Acf] z |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:25)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[F,/F/] z3/2 +mp+ [F2f2] [E2e2] [D2d2] |
+[C2c2] [^A,2^A2] [=A,2=A2] +p+ [F,/F/] z3/2 |
+[F,3/2F3/2-] F/ [^A,/^A/] z3/2 +mp+ [A,3/2A3/2-] A/ [G,3/2G3/2] z/ |
+% Bar 30 (0:38)
+[A,/A/] z3/2 +p+ [A,/A/] z/ [G,/G/] z/ [F,-F] F,/ z5/2 |
+[F,/-F/] F,/ z [F/f/] z3/2 +mp+ [E/e/] z3/2 +p+ [D/d/] z3/2 |
+[C/c/] z3/2 [^A,/^A/] z3/2 [=A,/=A/] z3/2 [F,/F/] z3/2 |
+F2 [^A,/^A/] z3/2 +mp+ [A,3/2A3/2-] A/ [G,3/2G3/2] z/ |
+[A,/A/] z3/2 +p+ [A,/A/] z/ [G,/G/] z/ [F,-F] F,/ z5/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (0:51)
+z6 +mp+ [Ff] z |
+[Ff] z +p+ [D/d/-] d/ z [D/d/] z3/2 +mp+ [C/c/] z3/2 |
+[C/c/] z/ +p+ ^A/ z/ =A/ z/ G/ z/ +mp+ [F,/C/F/A/] z7/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+d3/2 z/ +p+ D/ z3/2 D/ z3/2 +mp+ d/ z3/2 |
++mf+ d/ z3/2 +p+ D/ z3/2 +mp+ D/ z3/2 d/ z3/2 |
+d/ z15/2 |
+% Bar 50 (1:05)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[^D^d] z [^G/-^g/] G/ z [F/f/] z3/2 [^A/^a/] z3/2 |
+[G/g/] z3/2 +p+ [^D/^d/] z/ +mp+ [^A/^a/] z/ [^G/^g/] z3/2 [D/d/] z3/2 |
++p+ [^G/^g/] z/ [=G/=g/] z/ [F/f/] z/ +mp+ [^D/^d/] z/ [C/c/] z3/2 [D/d/] z3/2 |
+% Bar 70 (1:31)
+[^G/^g/] z7/2 [G/g/] z7/2 |
+[^D/^d/] z3/2 [^G/^g/] z3/2 +p+ [F/f/] z3/2 +mp+ [^A/^a/] z3/2 |
+[G/g/] z3/2 [^D/^d/] z/ +p+ [^A/^a/] z/ +mp+ [^G/^g/] z3/2 [D/d/] z3/2 |
++p+ [^G/^g/] z/ [=G/=g/] z/ [F/f/] z/ +mp+ [^D/^d/] z/ +p+ [C/c/] z3/2 [D/d/] z3/2 |
++mp+ [^G/^g/] z7/2 +p+ [G/g/] z7/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (1:45)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+%%Q: 118
+z45/118
+	%%Q: 115
+	z9/23
+	%%Q: 117
+	z5/13 +mf+ ^d10/13 z10/13 ^c5/13 z15/13 =c10/13 z10/13 +mp+ [^A5/13^a5/13-] a5/13 z10/13 [^G5/13^g5/13] z15/13 [=G10/13=g10/13] z10/13 +p+ [F5/13f5/13-] f5/13
+	z15/13 |
++mf+ [^D5/13^d5/13] z10/13 [D5/13d5/13] z15/13 +mp+ ^C5/13 +mf+ ^c5/13 z10/13 +mp+ [=C10/13=c10/13] z10/13 +mf+ [^A,5/13-^A5/13] A,5/13 z10/13 [^G,5/13-^G5/13]
+	G,5/13 z10/13 [A,5/13-=G5/13-] +p+ [A,5/13G5/13A5/13] z10/13 +mp+ ^c5/13 z20/13 |
++f+ [^D5/13c5/13] z155/13 |
+z160/13 |]

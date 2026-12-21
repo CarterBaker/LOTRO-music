@@ -1,0 +1,236 @@
+X: 11
+T: Nightmare Before Christmas (2:40) - Lute of Ages
+%%part-name Lute of Ages
+C: Danny Elfman
+Z: Forte Maestro
+M: 2/4
+Q: 81
+K: C maj
+
+%%Q: 40
++mp+ [d243/160f243/160] z81/160 [f243/160^a243/160] z81/16 [d243/160f243/160] z81/160 [f243/160a243/160] z81/20 |
+z81/80 d243/160 z81/80 [d81/80f81/80] z81/80 g243/160 z81/160 [d243/160a243/160] z81/160 ^a243/160 z81/80 [^c243/160=a243/160] z81/32 |
+z81/40
+	%%Q: 81
+	z7 |
+z [^Adf] [Adf] [Adf] [Adf] [Adf] [Adf] [Adf] |
+[^Adf] [Adf] [Adf] [Adf] [Adf] [Adf] [Adf] [Adf] |
+[^Adf] [Adf] [Adf] [Adf] [Adf] [Adf] [Adf] [Adf] |
+[^Adf] [Adf] [Adf] [Adf] [Adf] [=A^ce] [Ace] [Ace] |
+[A^ce] [Ace] [Ace] [Ace] [Ace] [Ace] [Ace] [Ace] |
+[A^ce] [^Adf] [Adf] [Adf] [Adf] [Adf] [Adf] [Adf] |
+% Bar 10 (0:16)
+[^Adf] [Adf] [Adf] [Adf] [Adf] [dfa] [dfa] [dfa] |
+[dfa] [dfa] [dfa] [dfa] [dfa] [dfa] [dfa] [^cga] |
+[^cga] [df] z2 z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:31)
+z8 |
+z8 |
+z4 z [ceg] [ceg] [ceg] |
+[ceg] [ceg] [ceg] [ceg] [ceg] [ceg] [ceg] [ceg] |
+[ceg] [B^d^f] [Bdf] [Bdf] [Bdf] [Bdf] [Bdf] [Bdf] |
+[B^d^f] [Bdf] [Bdf] [Bdf] [Bdf] [ceg] [ceg] [ceg] |
+[ceg] [ceg] [ceg] [ceg] [ceg] [ceg] [ceg] [ceg] |
+[ceg] z7 |
+z8 |
+z [ceg] [ceg] [ceg] [ceg] [ceg] [ceg] [ceg] |
+% Bar 30 (0:46)
+[ceg] [ceg] [ceg] [ceg] [ceg] [ceg] [ceg] [ceg] |
+[ceg] [ceg] [ceg] [ceg] [ceg] [ceg] [ceg] [ceg] |
+[ceg] [ceg] [ceg] [ceg] [ceg] [B^d^f] [Bdf] [Bdf] |
+[B^d^f] [Bdf] [Bdf] [Bdf] [Bdf] [Bdf] [Bdf] [Bdf] |
+[B^d^f] [ceg] [ceg] [ceg] [ceg] [ceg] [ceg] [ceg] |
+[ceg] [ceg] [ceg] [ceg] [ceg] z3 |
+z8 |
+z8 |
+z8 |
+z4 z [egc'] [egc'] [egc'] |
+% Bar 40 (1:01)
+[egc'] [egc'] [egc'] [egc'] [egc'] [egc'] [egc'] [egc'] |
+[egc'] [egc'] [egc'] [egc'] z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 z
+	%%Q: 80
+	z81/160
+	%%Q: 79
+	z81/158
+	%%Q: 77
+	z81/154
+	%%Q: 75
+	z27/50
+	%%Q: 73
+	z81/146
+	%%Q: 72
+	z9/16 |
+%%Q: 70
+z81/140
+	%%Q: 68
+	z81/136
+	%%Q: 67
+	z81/134
+	%%Q: 65
+	z81/130
+	%%Q: 63
+	z9/14
+	%%Q: 61
+	z81/122
+	%%Q: 32
+	z243/128
+	%%Q: 58
+	z81/232
+	%%Q: 57
+	z27/38
+	%%Q: 56
+	z81/224
+	%%Q: 55
+	z81/220
+	%%Q: 54
+	z3/8
+	%%Q: 30
+	z297/40 |
+z54/5 z27/20
+	%%Q: 81
+	z3/2 [^c/f/^g/] z/ [c/f/g/] z/ |
+% Bar 50 (1:18)
+[^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+[^c/f/^g/] z/ [c/f/g/] z/ [=c/e/=g/] z/ [c/e/g/] z/ [c/e/g/] z/ [c/e/g/] z/ [c/e/g/] z/ [c/e/g/] z/ |
+[c/e/g/] z/ [c/e/g/] z/ [c/e/g/] z/ [c/e/g/] z/ [c/e/g/] z/ [c/e/g/] z/ [^c/f/^g/] z/ [c/f/g/] z/ |
+[^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+[^c/f/^g/] z/ [c/f/g/] z/ [=c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+[c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 |
+z2 [^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+[^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+[^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+[^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [=c/e/=g/] z/ [c/e/g/] z/ |
+% Bar 60 (1:33)
+[c/e/g/] z/ [c/e/g/] z/ [c/e/g/] z/ [c/e/g/] z/ [c/e/g/] z/ [c/e/g/] z/ [c/e/g/] z/ [c/e/g/] z/ |
+[c/e/g/] z/ [c/e/g/] z/ [^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+[^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z5/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (1:48)
+z6 [f/^g/] z3/2 |
+z [^c/f/] z/ [f/^g/] z5/2 [c/f/] z/ [f/g/] z/ ^a/ z/ |
+[f/c'/] z/ ^c/ z/ [e/c'/] z5/2 [e/c'/] z/ [e/g/] z3/2 |
+z [e/c'/] z/ [e/g/] z/ [f/^g/] z/ [=g/^a/] z/ c'/ z/ [f/^g/] z3/2 |
+z [^c/f/] z/ [f/^g/] z5/2 [c/f/] z/ [f/g/] z/ ^a/ z/ |
+[f/c'/] z/ ^c/ z/ c'/ z/ ^g/ z/ c'/ z/ g/ z/ c'/ z/ g/ z/ |
+c'/ z/ ^g/ z/ c'/ z/ g/ z/ c'/ z/ g/ z/ c'/ z/ g/ z/ |
+c'/ z/ ^g/ z/ c'/ z/ g/
+	%%Q: 74
+	z81/148
+	%%Q: 72
+	c'9/16
+	%%Q: 70
+	z81/140
+	%%Q: 69
+	g27/46
+	%%Q: 67
+	z81/134
+	%%Q: 65
+	[g81/130-c'81/130-]
+	%%Q: 64
+	[g81/128c'81/128]
+	%%Q: 62
+	f81/124-
+	%%Q: 60
+	f27/40- |
+%%Q: 58
+f81/232 z81/116
+	%%Q: 57
+	^g27/76-
+	%%Q: 56
+	g81/224-
+	%%Q: 55
+	g81/220-
+	%%Q: 81
+	g/
+	%%Q: 79
+	g81/158-
+	%%Q: 50
+	g81/100 z81/200
+	%%Q: 49
+	f81/196-
+	%%Q: 48
+	f27/64-
+	%%Q: 47
+	f81/188-
+	%%Q: 46
+	f81/92
+	%%Q: 45
+	z9/20
+	%%Q: 44
+	z81/176
+	%%Q: 43
+	c81/172-
+	%%Q: 42
+	c27/28-
+	%%Q: 41
+	c81/164-
+	%%Q: 40
+	c81/160-
+	%%Q: 39
+	c27/52-
+	%%Q: 38
+	c81/76-
+	%%Q: 37
+	c81/148-
+	%%Q: 36
+	c9/16
+	%%Q: 35
+	z81/140
+	%%Q: 34
+	z81/136 |
+z81/136
+	%%Q: 33
+	z27/44
+	%%Q: 81
+	z15/2 |
+% Bar 80 (2:04)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2
+	%%Q: 33
+	z54/11 z54/11 z27/22
+	%%Q: 20
+	z81/40 z81/20 |
+z243/40
+	%%Q: 81
+	z13/2 |
+% Bar 90 (2:22)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 100 (2:36)
+z8 |
+z8 |
+z8 |]

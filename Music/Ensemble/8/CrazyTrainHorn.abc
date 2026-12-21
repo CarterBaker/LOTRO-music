@@ -1,0 +1,206 @@
+X: 61
+T: CrazyTrain_Multi8 [Horn] (5:02)
+%%part-name Horn
+C: Ozzy Osbourne
+Z: Arranged by Finarphin
+M: 4/8
+Q: 66
+K: C maj
+
+%%Q: 67
++mp+ ^F,33/67 F,33/67 z66/67 z132/67 |
+A,33/67 A,33/67 z66/67 E,33/67 E,33/67 z66/67 |
+^F,33/67 F,33/67 z66/67 z132/67 |
+D,33/67 D,33/67 z66/67 ^C,33/67 C,33/67 z66/67 |
+^F,33/67 F,33/67 z66/67 z132/67 |
+A,33/67 A,33/67 z66/67 E,33/67 E,33/67 z33/134
+	%%Q: 66
+	z3/4 |
+^F,/ F,/ z z2 |
+D,/ D,/ z ^C,/ C,/ z |
+^F,/ F,/ z z2 |
+% Bar 10 (0:16)
+A,/ A,/ z E,/ E,/ z |
+^F,/ F,/ z z2 |
+D,/ D,/ z ^C,/ C,/ z |
+^F,/ F,/ z z2 |
+A,/ A,/ z E,/ E,/ z |
+^F,/ F,/ z z2 |
+D,/ D,/ z E,/ E,/ z |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+% Bar 20 (0:34)
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+% Bar 30 (0:52)
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+^F, F, E, E, |
+D,2 z2 |
+^F, F, E, E, |
+% Bar 40 (1:10)
+D,2 z2 |
+A, A, A, A, |
+E, E, E, E, |
+^F, F, F, F, |
+^F, F, F, F, |
+A, A, A, A, |
+E, E, E, E, |
+^F, F, z/ F,/ E,/ D,/ |
+D,/ D,/ D,/ E,/ E,/ E,/ E,/ E,/ |
+^F, F, z/ F,/ E,/ D,/ |
+% Bar 50 (1:28)
+D,/ D,/ D,/ E,/ E,/ E,/ E,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+% Bar 60 (1:47)
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+% Bar 70 (2:05)
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+^F, F, E, E, |
+D,2 z2 |
+^F, F, E, E, |
+D,2 z2 |
+A, A, A, A, |
+E, E, E, E, |
+^F, F, F, F, |
+^F, F, F, F, |
+A, A, A, A, |
+% Bar 80 (2:23)
+E, E, E, E, |
+^F, F, z/ F,/ E,/ D,/ |
+D,/ D,/ D,/ E,/ E,/ E,/ E,/ E,/ |
+^F, F, z/ F,/ E,/ D,/ |
+D,/ D,/ D,/ E,/ E,/ E,/ E,/ E,/ |
+^F,/ F,/ z z2 |
+A,/ A,/ z E,/ E,/ z |
+^F,/ F,/ z z2 |
+D,/ D,/ z E,/ E,/ z |
+^F,/ F,/ z z2 |
+% Bar 90 (2:41)
+A,/ A,/ z E,/ E,/ z |
+^F,/ F,/ z z2 |
+D,2 E,2 |
+%%Q: 132
+^F,/ F,/ F,/ F,/ |
+^F,/ F,/ E,/ E,/ |
+D,/ D,/ D,/ D,/ |
+D,/ D,/ ^C,/ C,/ |
+B,/ B,/ B,/ B,/ |
+B,/ B,/ B,/ B,/ |
+%%Q: 66
+^F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ |
+% Bar 100 (2:54)
+^F,/ F,/ F,/ F,/ F,/ F,/ E,/ E,/ |
+D,/ D,/ D,/ D,/ D,/ D,/ ^C,/ C,/ |
+B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ |
+^F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ |
+%%Q: 132
+^F,/ F,/ F,/ F,/ |
+^F,/ F,/ E,/ E,/ |
+D,/ D,/ D,/ D,/ |
+D,/ D,/ ^C,/ C,/ |
+B,/ B,/ B,/ B,/ |
+B,/ B,/ B,/ B,/ |
+% Bar 110 (3:07)
+%%Q: 66
+^F,/ F,/ F,/ F,/ F,/ F,/ F,/ F,/ |
+^F,/ F,/ F,/ F,/ F,/ F,/ E,/ E,/ |
+D,/ D,/ D,/ D,/ D,/ D,/ ^C,/ C,/ |
+B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ |
+^C,/ C,/ C,/ C,/ C,/ C,/ C,/ C,/ |
+^F,/ F,/ z z2 |
+A,/ A,/ z E,/ E,/ z |
+^F,/ F,/ z z2 |
+D,/ D,/ z ^C,/ C,/ z |
+^F,/ F,/ z z2 |
+% Bar 120 (3:25)
+A,/ A,/ z E,/ E,/ z |
+^F,/ F,/ z z2 |
+D,2 E,2 |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+% Bar 130 (3:43)
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+% Bar 140 (4:01)
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+A,/ A,/ A,/ ^G,/ A,/ ^F,/ A,/ E,/ |
+^F, F, E, E, |
+D,2 z2 |
+^F, F, E, E, |
+D,2 z2 |
+A, A, A, A, |
+E, E, E, E, |
+^F, F, F, F, |
+% Bar 150 (4:19)
+^F, F, F, F, |
+A, A, A, A, |
+E, E, E, E, |
+^F, F, z/ F,/ E,/ D,/ |
+D,/ D,/ D,/ E,/ E,/ E,/ E,/ E,/ |
+^F, F, z/ F,/ E,/ D,/ |
+D,/ D,/ D,/ E,/ E,/ E,/ E,/ E,/ |
+^F,/ F,/ z z2 |
+A,/ A,/ z E,/ E,/ z |
+^F,/ F,/ z z2 |
+% Bar 160 (4:38)
+D,/ D,/ z E,/ E,/ z |
+^F,/ F,/ z z2 |
+A,/ A,/ z E,/ E,/ z |
+^F,/ F,/ z z2 |
+D,/ D,/ z E,/ E,/ z |
+^F,/ F,/ z z2 |
+A,/ A,/ z E,/ E,/ z |
+^F,/ F,/ z z2 |
+D,/ D,/ z E,/ E,/ z |
+^F,/ F,/ z z2 |
+% Bar 170 (4:56)
+A,/ A,/ z E,/ E,/ z |
+^F,/ F,/ z z2 |
+D,/ D,/ z E,/ E,/ z |
+z4 |]

@@ -1,0 +1,127 @@
+X: 51
+T: Waltz for Stark and Fern (1:49) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+C: Evan Call (Frieren OST) (MIDI by Aragi Shota)
+Z: Raymiond of Sting
+M: 3/4
+Q: 173
+K: C maj
+L: 1/8
+
++mp+ [Gg] z5 |
+[Dd] z5 |
+[Gdg] z5 |
+[Dd] z5 |
+[Gdg] z5 |
+[Dd] z5 |
+[Gdg] z5 |
+[Dd] z5 |
+[cc'] z5 |
+% Bar 10 (0:09)
+[Gg] z5 |
+[Cc] z5 |
+[Gg] z5 |
+[Ff] z5 |
+[cc'] z5 |
+[Ff] z5 |
+[Cc] z5 |
+[^A,^A] z5 |
+[F,F] z5 |
+[A,A] z5 |
+% Bar 20 (0:19)
+[Dd] z5 |
+[Gdg] z5 |
+[Dd] z5 |
+[Gdg] z5 |
+[Dd] z5 |
+[Cc] z5 |
+[G,G] z5 |
+[C,C] z5 |
+[G,G] z5 |
+[F,F] z5 |
+% Bar 30 (0:30)
+[Cc] z5 |
+[F,F] z5 |
+[Cc] z3 [Dd] z |
+[^A,^A] z5 |
+[F,F] z3 [F,F] z |
+[^A,^A] z3 [F,Ff] z |
+[^A,^Af] z5 |
+[^D,^D] z5 |
+[^D,^D] z5 |
+[F,F] z5 |
+% Bar 40 (0:40)
+[F,F] z3 [F,F] z |
+[^A,^A] z3 A z |
+[^A,^A] z3 A z |
+[G,G] z5 |
+[D,D] z3 D z |
+[^D,^D] z5 |
+[^A,^A] z3 A z |
+[F,F] z5 |
+[Cc] z5 |
+[^A,2^A2^a2] z4 |
+% Bar 50 (0:50)
+[F,2F2f2] z4 |
+[C,2^A,2^A2] z4 |
+z2 [F,/F/] [^F,/^F/] [G,/G/] [^G,/^G/] [A,A] z |
++mf+ [^A,^A] z5 |
+[F,F] z5 |
+[^A,^A] z5 |
+[F,F] z5 |
+[^D,^D] z5 |
+[^A,^A] z5 |
+[^D,^D] z5 |
+% Bar 60 (1:01)
+[^A,^A] z5 |
+[^F,^F] z5 |
+[^D,^D] z5 |
+[^F,^F] z5 |
+[^D,^D] z5 |
+[C,C] z5 |
+[^G,^G] z5 |
+[C,C] z e d e2 |
+[F,F] z5 |
+[^A,^A] z5 |
+% Bar 70 (1:11)
+[F,F] z5 |
+[^A,^A] z5 |
+[F,F] z5 |
+[^D,^D] z5 |
+[^A,^A] z5 |
+[^D,^D] z5 |
+[^A,^A] z5 |
+[^G,^G] z5 |
+[F,F] z5 |
+[^G,^G] z5 |
+% Bar 80 (1:22)
+[^D,^D] z3 [F,F] z |
+[^C,^C] z5 |
+[^G,^G] z3 [G,G] z |
+[^C,^C] z5 |
+z4 [F,F] z |
+[F,F] z5 |
+[C,C] z5 |
+[^A,^A] z3 [A,A] z |
+[F,F] z5 |
+[C,C] z5 |
+% Bar 90 (1:32)
+[C,C] z5 |
+[^A,^A] z3 [Ff] z |
+[^A,^A] z5 |
+[^F,^F] z5 |
+[^C,^C] z5 |
+[^G,^G] z5 |
+[^D,^D] z5 |
+[^C,^C] z5 |
+[C,C] z5 |
+[^C,^C] z5 |
+% Bar 100 (1:43)
+z4
+	%%Q: 135
+	z346/135 |
+[F,173/135F173/135] z173/27 |
+[^G,173/135^G173/135] z173/27 |
+[^C,173/135^C173/135] z173/135 [C,173/135C173/135] z173/135 [^G,173/135^G173/135] z173/135 |
+[^C,173/135^C173/135] z173/27 |]

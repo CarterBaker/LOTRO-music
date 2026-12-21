@@ -1,0 +1,169 @@
+%abc-2.1
+%%song-title       Dance Techno dloveisallaround
+%%song-duration    4:08
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 7
+T: Love is All Around (4:11) - Basic Bassoon
+%%part-name Basic Bassoon
+Z: Kaoss of Gladden
+M: 4/4
+Q: 135
+K: C maj
+
++mf+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+A,8- |
+A,8- |
+A,8 |
+A,8- |
+% Bar 10 (0:15)
++mp+ [A,8E8A8-c8] |
++mf+ [F,8C8F8A8] |
+[G,8D8G8B8] |
+[A,8E8A8c8] |
++mp+ [A,8E8A8c8] |
+[F,8C8F8A8] |
+[G,8D8G8B8] |
+[A,8E8A8c8] |
++mf+ [A,4E4A4-c4] [F,4C4F4A4] |
+[G,4D4G4B4] [A,4E4A4c4] |
+% Bar 20 (0:33)
+[A,4E4A4-c4] [F,4C4F4A4] |
++mp+ [G,4D4G4B4] [A,4E4A4c4] |
+[A,8E8A8c8] |
++mf+ [F,8C8F8A8] |
+[G,8D8G8B8] |
+[A,8E8A8c8] |
++mp+ [E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+% Bar 30 (0:51)
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4A4c4] |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:09)
+z8 |
+z8 |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+% Bar 50 (1:27)
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4A4c4] |
+z8 |
+z8 |
+% Bar 60 (1:44)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+% Bar 70 (2:02)
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4A4c4] |
++mf+ A,8 |
+F,8 |
+% Bar 80 (2:20)
+G,8 |
+A,8 |
+A,8 |
+F,8 |
+G,8 |
+A,8 |
+[A,8A8c8e8] |
+[F,8A8c8f8] |
+[G,8B8d8g8] |
+[A,8A8c8e8] |
+% Bar 90 (2:38)
+[A,8A8c8e8] |
+[F,8A8c8f8] |
+[G,8B8d8g8] |
+[A,8A8c8e8] |
+[A,8A8c8e8] |
+[F,8A8c8f8] |
+[G,8B8d8g8] |
+[A,8A8c8e8] |
+[A,8A8c8e8] |
+[F,8A8c8f8] |
+% Bar 100 (2:55)
+[G,8B8d8g8] |
+[A,8A8c8e8] |
+[A,8A8c8e8] |
+[F,8A8c8f8] |
+[G,8B8d8g8] |
+[A,8A8c8e8] |
+[A,8A8c8e8] |
+[F,8A8c8f8] |
+[G,8B8d8g8] |
+[A,8A8c8e8] |
+% Bar 110 (3:13)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++mp+ [E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+% Bar 120 (3:31)
+[E4A4-c4-] [F4A4c4] |
++p+ [G4B4d4] +mp+ [A4-c4-e4-] |
+[A4-c4e4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4-] [F4A4c4] |
++p+ [G4B4d4] +mp+ [A4-c4-e4-] |
+[A4-c4e4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+% Bar 130 (3:49)
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+[E4A4-c4] [C4F4A4] |
++p+ [D4G4B4] +mp+ [E4-A4-c4-] |
+% Bar 140 (4:07)
+[E4A4-c4] [C4F4A4] |]
+

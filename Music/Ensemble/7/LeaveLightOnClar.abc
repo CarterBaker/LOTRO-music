@@ -1,0 +1,127 @@
+X: 5
+T: Leave a Light On (3:22) - Basic Clarinet
+%%part-name Basic Clarinet
+%%made-for Basic Clarinet
+Z: K&R
+M: 4/4
+Q: 110
+K: C maj
+L: 1/8
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:19)
+z8 |
+z8 |
+z8 |
+d2 d2 d ^c B2 |
+^c2 B2 c2 z2 |
+B2 B2 B A ^F F |
+A2 G2 E2 z A |
+B2 ^c ^F2 d2 c |
+z2 A A2 ^F A B- |
+B4 z4 |
+% Bar 20 (0:41)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2 B B B2 A2 |
+z2 A A A2 G ^F |
+% Bar 30 (1:03)
+z2 A2 A2 ^F B- |
+B2 A G3 ^F D |
+z8 |
+z8 |
+z8 |
+e d ^c2 z4 |
+^f e d5 f |
+e d ^c2 z4 |
+z8 |
+z8 |
+% Bar 40 (1:25)
+z8 |
+z8 |
+D E2 ^F2 d2 ^c |
+z2 A A2 ^F A B- |
+B4 z4 |
+z8 |
+z B B2 B2 A2 |
+z2 A2 A2 G ^F |
+z2 A A A2 ^F A |
+B2 A G3 z2 |
+% Bar 50 (1:46)
+z2 B2 B2 A2 |
+E3 ^F3 E E |
+^F4 z4 |
+z8 |
+z2 B B B2 A2 |
+z2 A A A2 G ^F |
+z2 A2 A2 ^F B- |
+B2 A G3 ^F D |
+z2 B2 B2 A2 |
+E3 ^F3 G G |
+% Bar 60 (2:08)
+^F8- |
+^F4 E2 F2 |
+[D2-G2B2-] [D3-B3-] [D-GB-] [D-^FB-] [DEB] |
++mf+ [E5^c5-] +ff+ [E-c-] [E-Gc-] [E^Fc] |
++mf+ [^F5d5-] +ff+ [F-d-] [EF-d-] [DFd] |
++mf+ [^F4-A4-] +ff+ [E2F2A2-] [F2A2] |
+[D2-G2B2-] [D3-B3-] [D-GB-] [D-^FB-] [DEB] |
++mf+ [E5^c5-] +ff+ [E-c-] [E-Gc-] [E^Fc] |
++mf+ [^F5d5-] +ff+ [F-d-] [EFd-] [F-d-] |
+[^F8d8] |
+% Bar 70 (2:30)
++mf+ [D-G-] +fff+ [D-G-B] [D2-G2-B2] [D2-G2-B2] [D2G2A2] |
++mf+ [E2-A2] +fff+ [E2-A2] [E2-A2-] [E-GA-] [E^FA] |
++mf+ [^F2-B2-] +fff+ [F-AB-] [F-AB-] [F2A2B2-] [F-B-] [FAB] |
+[D2-^F2-B2] [D-F-A] [D3-F3-G3] [D2F2] |
++mf+ [D2-G2-] +fff+ [D2-G2-B2] [D2-G2-B2] [D2G2A2] |
+[E3-A3-] [E3^F3A3-] [EA-] [EA] |
+[^F8B8] |
++mf+ [^F8B8] |
+[D2-G2-] +fff+ [D-G-B] [D-G-B] [D2-G2-B2] [D2G2A2] |
++mf+ [E2-A2] +fff+ [E-A] [E-A] [E2-A2-] [E-GA-] [E^FA] |
+% Bar 80 (2:52)
++mf+ [^F2-B2-] +fff+ [F2-A2B2-] [F2A2B2-] [F-B] [FB-] |
++mf+ [A2B2d2-] +fff+ [A-d-] [G3A3-d3-] [^FA-d-] [DAd] |
++mf+ [D2-G2-] +fff+ [D2-G2-B2] [D2-G2-B2] [D2G2A2] |
+[E3-A3-] [E3-^F3A3-] [E2G2A2] |
+d ^c B2 z4 |
+^c B A2 z4 |
+d ^c B5 d |
+^c B A2 z4 |
+z8 |
+z
+	%%Q: 107
+	z110/107
+	%%Q: 103
+	z110/103
+	%%Q: 100
+	z11/10
+	%%Q: 96
+	z55/48
+	%%Q: 93
+	z110/93
+	%%Q: 89
+	z110/89
+	%%Q: 86
+	z55/43 |
+% Bar 90 (3:14)
+%%Q: 30
+z44/3 z253/18
+	%%Q: 60
+	z11/36 |
+z44/3 |]

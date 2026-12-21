@@ -1,0 +1,225 @@
+X: 7
+T: Grandma (Destruction) (5:16) - Basic Bassoon
+%%part-name Basic Bassoon
+%%made-for Basic Bassoon
+C: NieR Automata (MIDI by kesmo)
+Z: Raymiond of Gladden
+M: 4/4
+Q: 148
+K: C maj
+L: 1/8
+
++ff+ E E ^F G E F G E |
+^F G A G F G F A |
+E E ^F G E F G B |
+c B A e ^d c B A |
+E E ^F G E F G E |
+^F G A G F G F A |
+E E ^F G E F G B |
+c B e ^d z4 |
++fff+ E E z2 E E z2 |
+% Bar 10 (0:14)
+^F F z2 F F z2 |
+G G z2 G G z2 |
+A A z2 A A z2 |
+B B z2 B B z2 |
+c c z2 c c z2 |
+d d z2 d d z2 |
+^d d z2 B4 |
+E E E E E E E E |
+^F E E F E E F E |
+G G G G G G G G |
+% Bar 20 (0:30)
+^G G G G G G G G |
+A A A A A A A A |
+B B B B B B B B |
+c c c c c c c c |
+B B B B B B B B |
+E E E E E E E E |
+^F E E F E E F E |
+G G G G G G G G |
+^G G G G G G G G |
+A A A A A A A A |
+% Bar 30 (0:47)
+B B B B B B B B |
+c c c c c c c c |
+B2 z B3/2 z3/2 B2 |
+E E E E E E E E |
+^F F F F F F F F |
+G G G G G G G G |
+^G G G G G G G G |
+A A A A A A A A |
+B B B B B B B B |
+c c c c c c c c |
+% Bar 40 (1:03)
+B B B B B B B B |
+E E E E E E E E |
+^F F F F F F F F |
+G G G G G G G G |
+^G G G G G G G G |
+A A A A A A A A |
+B B B B B B B B |
+c c c c c c c c |
+B B B B z/ B3/2 B2 |
+z z/3 B4/3 ^A/3- A =A- A/3 G4/3 ^F/3- F |
+% Bar 50 (1:19)
++ff+ E, B, E ^F G F E B, |
+^F, D ^F G A F D A, |
+G, D G A B G D B, |
+A, ^F A B ^d A F C |
+B, ^F B c ^d B F ^D |
+C G c d e c G C |
++fff+ D A d ^f a f d A |
++ff+ ^D A ^d e d B ^F B, |
+E, B, E ^F G F E B, |
+^F, D ^F G A F D A, |
+% Bar 60 (1:35)
+G, D G A B G D B, |
+A, ^F A B ^d A F C |
+B, ^F B c ^d B F ^D |
+C G c d e c G C |
+D A d ^f a f d A |
+^D A ^d e d B ^F B, |
+E, G, B, E ^F G B e |
+^F, A, D ^F G A d ^f |
+G, B, D G A B d g |
+A, ^D ^F A B c ^d a |
+% Bar 70 (1:51)
+B, D, ^F, B, ^D ^F B ^d |
+C, G, C E G c d e |
+D A d ^f a f d A |
+^D A ^d e d B ^F B, |
+E, B, E ^F G F E B, |
+^F, D ^F G A F D A, |
+G, D G A B G D B, |
+A, ^F A B ^d A F C |
+B, ^F B c ^d B F ^D |
+C G c d e c G C |
+% Bar 80 (2:08)
+D A d ^f a f d A |
+^D A ^d e d B ^F B, |
++fff+ E E z2 E E z2 |
+^F F z2 F F z2 |
+G G z2 G G z2 |
+A A z2 A A z2 |
+B B z2 B B z2 |
+c c z2 c c z2 |
+d d z2 d d z2 |
+^d d z2 d d z2 |
+% Bar 90 (2:24)
+E E z2 E E z2 |
+^F F z2 F F z2 |
+G G z2 G G z2 |
+A A z2 A A z2 |
+B B z2 B B z2 |
+c c z2 c c z2 |
+d d z2 d d z2 |
+^d d z2 d d z2 |
++ff+ E E ^F G E F G E |
+^F G A G F G F A |
+% Bar 100 (2:40)
+E E ^F G E F G B |
+c B A e ^d c B A |
+E E ^F G E F G E |
+^F G A G F G F A |
+E E ^F G E F G B |
+c B e ^d z4 |
++fff+ E E z2 E E z2 |
+^F F z2 F F z2 |
+G G z2 G G z2 |
+A A z2 A A z2 |
+% Bar 110 (2:56)
+B B z2 B B z2 |
+c c z2 c c z2 |
+d d z2 d d z2 |
+^d d z2 B4 |
+E2 z E3/2 z3/2 E2 |
+^F2 z F3/2 z3/2 F2 |
+G2 z G3/2 z3/2 G2 |
+^G2 z G3/2 z3/2 G2 |
+A2 z A3/2 z3/2 A2 |
+B2 z B3/2 z3/2 B2 |
+% Bar 120 (3:12)
+c2 z c3/2 z3/2 c2 |
+B2 z B3/2 z3/2 B2 |
+E2 z E3/2 z3/2 E2 |
+^F2 z F3/2 z3/2 F2 |
+G2 z G3/2 z3/2 G2 |
+^G2 z G3/2 z3/2 G2 |
+A2 z A3/2 z3/2 A2 |
+B2 z B3/2 z3/2 B2 |
+c2 z c3/2 z3/2 c2 |
+B2 z B3/2 z3/2 B2 |
+% Bar 130 (3:29)
+E2 z E3/2 z3/2 E2 |
+^F2 z F3/2 z3/2 F2 |
+G2 z G3/2 z3/2 G2 |
+^G2 z G3/2 z3/2 G2 |
+A2 z A3/2 z3/2 A2 |
+B2 z B3/2 z3/2 B2 |
+c2 z c3/2 z3/2 c2 |
+B2 z B3/2 z3/2 B2 |
+E2 z E3/2 z3/2 E2 |
+^F2 z F3/2 z3/2 F2 |
+% Bar 140 (3:45)
+G2 z G3/2 z3/2 G2 |
+^G2 z G3/2 z3/2 G2 |
+A2 z A3/2 z3/2 A2 |
+B2 z B3/2 z3/2 B2 |
+c2 z c3/2 z3/2 c2 |
+B B B B B B B2 |
+E E E E E E E E |
+^F F F F F F F F |
+G G G G G G G G |
+^G G G G G G G G |
+% Bar 150 (4:01)
+A A A A A A A A |
+B B B B B B B B |
+c c c c c c c c |
+B B B B z/ B3/2 B2 |
+z z/3 B4/3 ^A/3- A =A- A/3 G4/3 ^F/3- F |
++ff+ E, B, E ^F G F E B, |
+^F, D ^F G A F D A, |
+G, D G A B G D B, |
+A, ^F A B ^d A F C |
+B, ^F B c ^d B F ^D |
+% Bar 160 (4:17)
+C G c d e c G C |
++fff+ D A d ^f a f d A |
++ff+ ^D A ^d e d B ^F B, |
+E, B, E ^F G F E B, |
+^F, D ^F G A F D A, |
+G, D G A B G D B, |
+A, ^F A B ^d A F C |
+B, ^F B c ^d B F ^D |
+C G c d e c G C |
+D A d ^f a f d A |
+% Bar 170 (4:34)
++fff+ ^D2 z2 B,2 B,2 |
+E E z2 E E z2 |
+^F F z2 F F z2 |
+G G z2 G G z2 |
+A A z2 A A z2 |
+B B z2 B B z2 |
+c c z2 c c z2 |
+d d z2 d d z2 |
+^d d z2 d d z2 |
+E E z2 E E z2 |
+% Bar 180 (4:50)
+^F F z2 F F z2 |
+G G z2 G G z2 |
+A A z2 A A z2 |
+B B z2 B B z2 |
+c c z2 c c z2 |
+d d z2 d d z2 |
+^d d z2 d d z2 |
++ff+ E E ^F G E F G E |
+^F G A G F G F A |
+E E ^F G E F G B |
+% Bar 190 (5:06)
+c B A e ^d c B A |
+E E ^F G E F G E |
+^F G A G F G F A |
+E E ^F G E F G B |
+c B e ^d z4 |
++fff+ E,8 |]

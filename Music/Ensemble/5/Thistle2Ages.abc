@@ -1,0 +1,64 @@
+%abc-2.1
+%%song-title       A Gift Of A Thistle
+%%song-composer    Braveheart
+%%song-duration    1:39
+%%song-transcriber Trystan Laryssa
+%%abc-creator Maestro v3.1.5
+%%export-timestamp 2024-04-11 02:20:37
+%%swing-rhythm false
+%%mix-timings true
+%%abc-version 2.1
+
+X: 1
+T: A Gift Of A Thistle (2:05) - Lute of Ages
+%%part-name Lute of Ages
+%%made-for Lute of Ages
+C: Braveheart
+Z: Trystan Laryssa
+M: 4/4
+Q: 80
+K: C maj
+L: 1/8
+
+%%Q: 100
++mf+ z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+% Bar 10 (0:21)
+z32/5 |
+z32/5 |
+z32/5 |
+%%Q: 80
+A,- [A,-E] [A,-A] [A,-E] [A,-B] [A,-E] [A,-c] [A,E] |
+A,- [A,-E] [A,-A] [A,-E] [A,-B] [A,-E] [A,-c] [A,E] |
+A,- [A,-E] [A,-A] [A,-E] [A,-B] [A,-E] [A,-c] [A,E] |
+F,- [F,-C] [F,-F] [F,-C] [F,-G] [F,-C] [F,/-A/-] [F,/3-A/3] F,/6- [F,C] |
+G,- [G,-D] [G,-G] [G,-D] [G,-A] [G,-D] [G,-B] [G,D] |
+A,- [A,-E] [A,-A] [A,-E] [A,-B] [A,-E] [A,-c] [A,E] |
+A,- [A,-E] [A,-A] [A,-E] [A,-B] [A,-E] [A,-c] [A,E] |
+% Bar 20 (0:49)
+F,- [F,-C] [F,-F] [F,-C] [F,-G] [F,-C] [F,/-A/-] [F,/3-A/3] F,/6- [F,C] |
+G,- [G,-D] [G,-G] [G,-D] [G,-A] [G,-D] [G,-B] [G,D] |
+A,- [A,-E] [A,-A] [A,-E] [A,-B] [A,-E] [A,-c] [A,E] |
+A,- [A,/-E/-] [A,/3-E/3] A,/6- [A,/-A/-] [A,/3-A/3] A,/6- [A,/-E/-] [A,/3-E/3] A,/6- [A,/-B/-] [A,/3B/3] z/6 z E// F// G// A// B// c// d// e// |
+f6- f/3 z/6 z3/2 |
+d//- [d25/4-g25/4-] [d/3g/3] z/6 z |
+e//- [e13/4-c'13/4-] [e/6c'/6] z/3 c//- [c13/4-a13/4-] [c/6a/6] z/3 |
+A//- [A25/4-f25/4-] [A/3f/3] z/6 z |
+z2 E// F// G// A// B// c// d// e// f/- f/3 z/6 A/- A/3 z/6 c/- c/3 z/6 F/- F/3 z/6 |
+A/- A/3 z/6 F/- F/3 z/6 c/- c/3 z/6 A/- A/3 z/6 g/- g/3 z/6 B/- B/3 z/6 d/- d/3 z/6 G/- G/3 z/6 |
+% Bar 30 (1:19)
+B/- B/3 z/6 G/- G/3 z/6 d/- d/3 z/6 B/- B/3 z/6 A/- A/3 z/6 e/- e/3 z/6 a/- a/3 z/6 e/- e/3 z/6 |
+b/- b/3 z/6 e/- e/3 z/6 c'/- c'/3 z/6 e/- e/3 z/6 A/- A/3 z/6 e/- e/3 z/6 a/- a/3 z/6 e/- e/3 z/6 |
+b/- b/3 z/6 z E// F// G// A// B// c// d// e// f/- f/3 z/6 A/- A/3 z/6 c/- c/3 z/6 F/- F/3 z/6 |
+A/- A/3 z/6 F/- F/3 z/6 c/- c/3 z/6 A/- A/3 z/6 g/- g/3 z/6 B/- B/3 z/6 d/- d/3 z/6 G/- G/3 z/6 |
+B/- B/3 z/6 G/- G/3 z/6 d/- d/3 z/6 B/- B/3 z/6 A/- A/3 z/6 e/- e/3 z/6 a/- a/3 z/6 e/- e/3 z/6 |
+b/- b/3 z/6 e/- e/3 z/6 c'/- c'/3 z/6 e/- e/3 z/6 A/- A/3 z/6 e/- e/3 z/6 a/- a/3 z/6 e/- e/3 z/6 |
+b/- b/3 z/6 e/- e/3 z/6 c'3/2- c'/6 z/3 z4 |]
+

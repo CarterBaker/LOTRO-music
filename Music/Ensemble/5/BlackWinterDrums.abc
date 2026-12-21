@@ -1,0 +1,195 @@
+X: 8
+T: Black Winter Day (3:43) - Drums
+%%part-name Drums
+%%made-for Basic Drum
+C: Amorphis
+Z: Helefrey of Gladden
+M: 3/4
+Q: 140
+K: C maj
+L: 1/8
+
++ffff+ [^C2^G2^d2] [B,d] [B,d] [B,d] [B,d] |
+[^C2^G2^d2] [B,d] [B,d] [B,d] [B,d] |
+[^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] [CD] [C/D/] C/ |
+[^C/D/-E/-] [D/E/] [CD] D [CD] [CD] +ff+ D |
++ffff+ [^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ [CD] +ff+ D +ffff+ [DE] +ff+ D |
+% Bar 10 (0:11)
++ffff+ [^CD] +ff+ D +ffff+ [CD] +ff+ D +ffff+ [DE] +ff+ D |
++ffff+ [^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] [CD] [C/D/] C/ |
+[^C/D/-E/-] [D/E/] [CD] D [CD] [CD] +ff+ D |
++ffff+ [^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ [CD] +ff+ D +ffff+ [DE] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ [CD] +ff+ D +ffff+ [DE] +ff+ D |
++ffff+ [^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
+% Bar 20 (0:24)
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^C2^G2] [C2G2] [C2G2] |
+[^C^d] d B, B, a a |
+[^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
+% Bar 30 (0:37)
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^C2^G2] [C2G2] [C2G2] |
+[^C^d] d B, B, a a |
+[^C^G] +ff+ D +ffff+ D [CD] D [CD] |
+[DE] +ff+ D +ffff+ D [^CD] D [C/D/] C/ |
+[^C/E/-^d/-] [E/d/] +ff+ D +ffff+ D [CD] D [CD] |
+[DE] +ff+ D +ffff+ D [^CD] D [CD] |
+[^C^G] +ff+ D +ffff+ D [CD] D [CD] |
+% Bar 40 (0:50)
+[DE] +ff+ D +ffff+ G, G, ^d d |
+[^C^G] +ff+ D +ffff+ D [CD] D [CD] |
+[DE] D [^CD] [DE] [CD] [CD] |
+[^C^G] +ff+ D +ffff+ D [CD] D [CD] |
+[DE] +ff+ D +ffff+ D [^CD] D [C/D/] C/ |
+[^C/E/-^d/-] [E/d/] +ff+ D +ffff+ D [CD] D [CD] |
+[DE] +ff+ D +ffff+ D [^CD] D [CD] |
+[^C^G] +ff+ D +ffff+ D [CD] D [CD] |
+[DE] +ff+ D +ffff+ G, G, ^d d |
+[^C^G] +ff+ D +ffff+ D [CD] D [CD] |
+% Bar 50 (1:02)
+[DE] +ff+ D +ffff+ [G,^d] [G,d] [B,d] [B,d] |
+[^C^G] +ff+ D +ffff+ D [CD] D [CD] |
+[E^d] +ff+ D +ffff+ [^CD] +ff+ D +ffff+ [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] D [C/D/] C/ |
+[E^G] +ff+ D +ffff+ D [^CD] D [CD] |
+[^C^d] +ff+ D +ffff+ D [CD] D [CD] |
+[DE] +ff+ D +ffff+ D [^CD] D [CD] |
+[^C^G] +ff+ D +ffff+ D [CD] D [CD] |
+[DE] [B,a] [G,^d] [G,d] [da] d |
+[^C^G] +ff+ D +ffff+ D [CD] D [CD] |
+% Bar 60 (1:15)
+[DE] +ff+ D +ffff+ D [^CD] D [CD] |
+[E^d] +ff+ D +ffff+ D [^CD] D [CD] |
+[DE] +ff+ D +ffff+ D [^CD] D [CD] |
+[^C^G] +ff+ D +ffff+ D [CD] D [CD] |
+[DE] +ff+ D +ffff+ [G,^d] [G,d] [B,d] [B,d] |
+[^C^G] +ff+ D +ffff+ D [CD] D [CD] |
+[DE] +ff+ D +ffff+ [^CD] [DE] [CD] [CD] |
+[^C4^G4] [B,Ca] [B,Ca] |
+[^C2^G2] [C4^d4] |
+[^C4^G4] [B,C] [B,Ca] |
+% Bar 70 (1:28)
+[^C2^G2] [C4^d4] |
+[^C4^G4] [B,Ca] [B,Ca] |
+[^C2^G2] [C4^d4] |
+[^C4^G4] [B,C] [B,Ca] |
+[^C2^G2] [C4^d4] |
+[^C4^G4] [B,Ca] [B,Ca] |
+[^C2^G2] [C4^d4] |
+[^C4^G4] [B,C] [B,Ca] |
+[^C2^G2] [C4^d4] |
+[^C4^G4] [B,Ca] [B,Ca] |
+% Bar 80 (1:41)
+[^C2^G2] [C4^d4] |
+[^C4^G4] [B,C] [B,Ca] |
+[^C2^G2] [C4^d4] |
+[^C^G] +ff+ D +ffff+ D [CD] D [CD] |
+[DE] +ff+ D +ffff+ D [^CD] D [CD] |
+[E^G] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [DE] [DE] D [DE] D [^CD] |
+[E^G] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] D [CD] |
+[^C^d] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
+% Bar 90 (1:54)
++ffff+ [DE] [^C2^d2] [C2^G2] C |
+[^C^G] +ff+ D +ffff+ D [CD] D [CD] |
+[E^G] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^C^G] +ff+ D +ffff+ D [CD] D [CD] |
+[DE] [^CD] D [CD] D [C/D/] C/ |
+[E^d] +ff+ D +ffff+ D [^CD] D [CD] |
+[DE] +ff+ D +ffff+ [B,^d] [B,d] [B,a] [B,a] |
+[^C^G] +ff+ D +ffff+ D [CD] D [CD] |
+[E^d] +ff+ D +ffff+ D [^CD] D [C/D/] C/ |
+[^CE^G] +ff+ D +ffff+ D [CD] D [CD] |
+% Bar 100 (2:07)
+[DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] [C/D/] C/ |
+[^C/E/-^G/-] [E/G/] +ff+ D +ffff+ D [CD] D [CD] |
+[E^G] +ff+ D +ffff+ D [^CD] D [CD] |
+[^C^G] +ff+ D +ffff+ D [CD] D [CD] |
+[DE] +ff+ D +ffff+ [B,^d] [B,d] [B,a] d |
+[^CE^G] +ff+ D +ffff+ D [CD] D [CD] |
+[DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
+% Bar 110 (2:20)
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] [C/D/] C/ |
+[^C/E/-^G/-] [E/G/] +ff+ D +ffff+ D [CD] D [CD] |
+[E^G] +ff+ D +ffff+ D [^CD] D [CD] |
+[^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ [B,^d] [da] [B,a] [B,^C] |
+[^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] [CD] [C/D/] C/ |
+[^C/D/-E/-] [D/E/] [CD] D [CD] [CD] +ff+ D |
++ffff+ [^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
+% Bar 120 (2:32)
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ [CD] +ff+ D +ffff+ [DE] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ [CD] +ff+ D +ffff+ [DE] +ff+ D |
++ffff+ [^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] [CD] [C/D/] C/ |
+[^C/D/-E/-] [D/E/] [CD] D [CD] [CD] +ff+ D |
++ffff+ [^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ [CD] +ff+ D +ffff+ [DE] +ff+ D |
+% Bar 130 (2:45)
++ffff+ [^CD] +ff+ D +ffff+ [CD] +ff+ D +ffff+ [DE] +ff+ D |
++ffff+ [^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^C2^G2] [C2G2] [C2G2] |
+[^C^d] d B, B, a a |
+[^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
+% Bar 140 (2:58)
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^C2^G2] [C2G2] [C2G2] |
+[^CD] a [CD] a [CD] a |
+[^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
+% Bar 150 (3:11)
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^C2^G2] [C2G2] [C2G2] |
+[^C^d] d B, B, a a |
+[^C^G] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
++ffff+ [^CD] +ff+ D +ffff+ D [CD] [CD] +ff+ D |
+% Bar 160 (3:24)
++ffff+ [DE] +ff+ D +ffff+ D [^CD] [CD] +ff+ D |
+%%Q: 75
++ffff+ [^C56/15^G56/15] [C56/15^d56/15] [C56/15G56/15] |
+[^C56/15^d56/15] B,28/15 B,28/15 a28/15 B,28/15 |
+%%Q: 55
+[^C56/11^G56/11^d56/11] [B,28/11d28/11] B,28/11 [B,28/11a28/11] B,28/11 |
+[^C56/11^G56/11^d56/11] [B,28/11d28/11] B,28/11 [B,28/11a28/11-] [B,28/11a28/11-] |
+[^C168/11^G168/11^d168/11-a168/11] |
+^d56/11 ^F7/22 F7/22 F7/11 F14/11 F14/11 F70/11 |]

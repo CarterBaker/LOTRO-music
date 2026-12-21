@@ -1,0 +1,198 @@
+%abc-2.1
+%%song-title       Harmonic Voltage
+%%song-composer    Animusic
+%%song-duration    5:54
+%%song-transcriber Trystan Laryssa
+%%abc-creator Maestro v3.1.0
+%%export-timestamp 2024-02-01 06:21:44
+%%swing-rhythm false
+%%mix-timings true
+%%abc-version 2.1
+
+X: 8
+T: Harmonic Voltage
+%%part-name Basic Drum
+%%made-for Basic Drum
+C: Animusic
+Z: Trystan Laryssa
+M: 4/4
+Q: 109
+K: C maj
+L: 1/8
+
+%%Q: 79
++pp+ z872/79 |
+z872/79 |
+z872/79 |
+z872/79 |
+z872/79 |
+z872/79 |
+z872/79 |
+z872/79 |
+z872/79 |
+% Bar 10 (0:27)
+%%Q: 109
+[^C3A3] C/ C/ [B,B-] [B2a2-] [Ca] |
+^C3 C/ C/ [B,B-] [B,3B3] |
+^C3 C/ C/ [B,B-] [B2a2-] [Ca] |
+^C3 C/ C/ [B,B-] [B,3B3] |
+^C3 C/ C/ [B,B-] [B2a2-] [Ca] |
+^C3 C/ C/ [B,B-] [B,3B3] |
+^C3 C/ C/ [B,B-] [B2a2-] [Ca] |
+^C3 C/ C/ [B,B-] [B,3B3] |
+^C3 C/ C/ [B,B-] [B2a2-] [Ca] |
+^C3 C/ C/ [B,B-] [B,3B3] |
+% Bar 20 (0:49)
+^C3 C/ C/ [B,B-] [B2a2-] [Ca] |
+^C3 C/ C/ [B,B-] [B,3B3] |
+^C3 C/ C/ [B,B-] [B2a2-] [Ca] |
+^C3 C/ C/ [B,B-] [B,3B3] |
+^C3 C/ C/ [B,B-] [B2a2-] [Ca] |
+^C3 C/ C/ [B,B-] [B,3B3] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+% Bar 30 (1:11)
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+% Bar 40 (1:33)
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C3 C/ C/ [B,B-] [B-a] [^D-B] [CD] |
+^C3 C/ C/ [B,B-] [B,B-] [C2B2a2] |
+^C3 C/ C/ [B,B-] [B-a] [^DB] [CD] |
+^C3 C/ C/ [B,B-] [B,B-] [C2B2a2] |
+^C3 C/ C/ [B,B-] [B-a] [^D-B] [CD] |
+^C3 C/ C/ [B,B-] [B,B-] [C2B2a2] |
+^C3 C/ C/ [B,B-] [B-a] [^DB] [CD] |
+^C3 C/ C/ [B,B-] [B,B-] [C2B2a2] |
+% Bar 50 (1:55)
+^C3 C/ C/ [B,B-] [B-a] [^D-B] [CD] |
+^C3 C/ C/ [B,B-] [B,B-] [C2B2a2] |
+^C3 C/ C/ [B,B-] [B-a] [^DB] [CD] |
+^C3 C/ C/ [B,B-] [B,B-] [C2B2a2] |
+^C3 C/ C/ [B,B-] [B-a] [^D-B] [CD] |
+^C3 C/ C/ [B,B-] [B,B-] [C2B2a2] |
+^C3 C/ C/ [B,B-] [B-a] [^DB] [CD] |
+^C3 C/ C/ [B,B-] [B,B-] [C/B/-a/] [B/-a/] [CB] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+% Bar 60 (2:17)
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+% Bar 70 (2:39)
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [B/-a/] [B/a/] [B,/C/-] [C/-a/] [Ca-] [B2a2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+% Bar 80 (3:01)
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2A2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+% Bar 90 (3:23)
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2A2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+% Bar 100 (3:45)
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C2-G2] [C2-G2] [G,2C2-G2] [C2G2] |
+[^C3A3] C/ C/ [B,B-] [B-a] [^D-B] [CD] |
+^C3 C/ C/ [B,B-] [B,B-] [C2B2a2] |
+^C3 C/ C/ [B,B-] [B-a] [^D-B] [CD] |
+^C3 C/ C/ [B,B-] [B,B-] [C2B2a2] |
+% Bar 110 (4:07)
+^C3 C/ C/ [B,B-] [B-a] [^D-B] [CD] |
+^C3 C/ C/ [B,B-] [B,B-] [C2B2a2] |
+^C3 C/ C/ [B,B-] [B-a] [^D-B] [CD] |
+^C3 C/ C/ [B,B-] [B,B-] [C/B/-a/] [B/-a/] [CB] |
+^C3 C/ C/ [B,B-] [B-a] [^D-B] [CD] |
+^C3 C/ C/ [B,B-] [B,B-] [C2B2a2] |
+^C3 C/ C/ [B,B-] [B-a] [^D-B] [CD] |
+^C3 C/ C/ [B,B-] [B,B-] [C2B2a2] |
+^C3 C/ C/ [B,B-] [B-a] [^D-B] [CD] |
+^C3 C/ C/ [B,B-] [B,B-] [C2B2a2] |
+% Bar 120 (4:29)
+^C3 C/ C/ [B,B-] [B-a] [^D-B] [CD] |
+^C3 C/ C/ [B,B-] [B,B-] B/- [G,/B/-] [^D/B/-] [D/B/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+% Bar 130 (4:51)
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [^D/B/-] [D/B/-] [D/B/-] [D/B/] |
+[^C2A2-] [AB-] [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+% Bar 140 (5:13)
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+% Bar 150 (5:35)
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [B/-^d/] [B/-d/] [B/-d/] [B/d/] |
+^C2 B- [B/-a/] [B/a/] [C-^d] [B,C] [C/B/-] [C/B/-] [^DB] |
+^C2 B- [C/B/-] [C/B/] [B,C-] [Ca] [^D/B/-] [D/B/-] [D/B/-] [D/B/] |
+[^C8A8] |]
+

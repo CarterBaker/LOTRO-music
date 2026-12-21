@@ -1,0 +1,124 @@
+%abc-2.1
+%%song-title       Wishing I was there
+%%song-duration    4:17
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: Wishing I was there (4:17) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Kaoss & Ruin
+M: 4/4
+Q: 92
+K: C maj
+
++ffff+ z8 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+^D,3/2 D,3/2 D,3/2 D,/ G,/ ^A,/ F2 |
+^A,3/2 A,3/2 A,3/2 A,/ F,/ A,/ F2 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+^D,3/2 D,3/2 D,3/2 D,/ G,/ ^A,/ F2 |
+^A,3/2 A,3/2 A,3/2 A,/ F,/ A,/ F2 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F3/2 z/ |
+% Bar 10 (0:23)
+F, z A, z/ C/ z/ C// z// F/ z/ F- F3/4 z// |
+^D, z G, z/ ^A,/ z/ A,// z// F/ z/ F- F3/4 z// |
+^A, z F, z/ A,/ z/ A,// z// F/ z/ F- F3/4 z// |
+F, z A, z/ C/ z/ C// z// F/ z/ F- F3/4 z// |
+F, z A, z/ C/ z/ C// z// F/ z/ F- F3/4 z// |
+^D, z G, z/ ^A,/ z/ A,// z// F/ z/ F- F3/4 z// |
+^A, z F, z/ A,/ z/ A,// z// F/ z/ F- F3/4 z// |
+F, z A, z/ C/ z/ C// z// F/ z/ F- F3/4 z// |
+^A,3/2 z/ A,/ z/ A,- A,// z3/4 A,/ z/ A,3/4 z// C/ z/ |
+D3/2 z/ D/ z/ D- D// z3/4 D/ z/ D- D3/4 z// |
+% Bar 20 (0:49)
+F,3/2 z/ F,/ z/ F,- F,// z3/4 F,/ z/ F,- F,3/4 z// |
+F,3/2 z/ F,/ z/ F,- F,// z3/4 F,/ z/ F,- F,3/4 z// |
+^A,3/2 z/ A,/ z/ A,- A,// z3/4 A,/ z/ A,3/4 z// C/ z/ |
+D3/2 z/ D/ z/ D- D// z3/4 D/ z/ D- D3/4 z// |
+^D3/2 z/ D/ z/ D- D// z3/4 D/ z/ D- D3/4 z// |
+^A z ^A,3/4 z21/4 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+^D,3/2 D,3/2 D,3/2 D,/ G,/ ^A,/ F2 |
+^A,3/2 A,3/2 A,3/2 A,/ F,/ A,/ F2 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+% Bar 30 (1:15)
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+^D,3/2 D,3/2 D,3/2 D,/ G,/ ^A,/ F2 |
+^A,3/2 A,3/2 A,3/2 A,/ F,/ A,/ F2 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F F,/ F,/ |
+z8 |
+F, z A, z/ C/ z/ C// z// F/ z/ F- F3/4 z// |
+^D, z G, z/ ^A,/ z/ A,// z// F/ z/ F- F3/4 z// |
+^A, z F, z/ A,/ z/ A,// z// F/ z/ F- F3/4 z// |
+F, z A, z/ C/ z/ C// z// F/ z/ F- F3/4 z// |
+F, z A, z/ C/ z/ C// z// F/ z/ F- F3/4 z// |
+% Bar 40 (1:41)
+^D, z G, z/ ^A,/ z/ A,// z// F/ z/ F- F3/4 z// |
+^A, z F, z/ A,/ z/ A,// z// F/ z/ F- F3/4 z// |
+F, z A, z/ C/ z/ C// z// F/ z/ F- F3/4 z// |
+^A,3/2 z/ A,/ z/ A,- A,// z3/4 A,/ z/ A,3/4 z// C/ z/ |
+D3/2 z/ D/ z/ D- D// z3/4 D/ z/ D- D3/4 z// |
+F,3/2 z/ F,/ z/ F,- F,// z3/4 F,/ z/ F,- F,3/4 z// |
+F,3/2 z/ F,/ z/ F,- F,// z3/4 F,/ z/ F,- F,3/4 z// |
+^A,3/2 z/ A,/ z/ A,- A,// z3/4 A,/ z/ A,3/4 z// C/ z/ |
+D3/2 z/ D/ z/ D- D// z3/4 D/ z/ D- D3/4 z// |
+^D3/2 z/ D/ z/ D- D// z3/4 D/ z/ D- D3/4 z// |
+% Bar 50 (2:07)
+^A z ^A,3/4 z21/4 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+^D,3/2 D,3/2 D,3/2 D,/ G,/ ^A,/ F2 |
+^A,3/2 A,3/2 A,3/2 A,/ F,/ A,/ F2 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+^D,3/2 D,3/2 D,3/2 D,/ G,/ ^A,/ F2 |
+^A,3/2 A,3/2 A,3/2 A,/ F,/ A,/ F2 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+% Bar 60 (2:33)
+^D,3/2 D,3/2 D,3/2 D,/ G,/ ^A,/ F2 |
+^A,3/2 A,3/2 A,3/2 A,/ F,/ A,/ F2 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+^D,3/2 D,3/2 D,3/2 D,/ G,/ ^A,/ F2 |
+^A,3/2 A,3/2 A,3/2 A,/ F,/ A,/ F2 |
+F,3/2 F,17/4 z9/4 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (3:00)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+^D,3/2 D,3/2 D,3/2 D,/ G,/ ^A,/ F2 |
+^A,3/2 A,3/2 A,3/2 A,/ F,/ A,/ F2 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+% Bar 80 (3:26)
+^D,3/2 D,3/2 D,3/2 D,/ G,/ ^A,/ F2 |
+^A,3/2 A,3/2 A,3/2 A,/ F,/ A,/ F2 |
+F,3/2 F,3/2 F,3/2 ^C,3/2 =C, ^A, |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+^D,3/2 D,3/2 D,3/2 D,/ G,/ ^A,/ F2 |
+^A,3/2 A,3/2 A,3/2 A,/ F,/ A,/ F2 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+F,3/2 F,3/2 F,3/2 F,/ A,/ C/ F2 |
+^D,3/2 D,3/2 D,3/2 D,/ G,/ ^A,/ F2 |
+^A,3/2 A,3/2 A,3/2 A,/ F,/ A,/ F2 |
+% Bar 90 (3:52)
+F,3/2 F,3/2 F,- F, F,- F,3/4 G,// C3/4 z// |
+F,- F,// z// F,5/4 z// F,- F,3/4 z// F,/ z/ F,- F,3/4 z// |
+F,- F,// z// F,5/4 z// F,- F,3/4 z// F,/ z/ F,- F,3/4 z// |
+F,- F,// z// F,5/4 z// F,- F,3/4 z// F,/ z/ F,- F,3/4 z// |
+F,- F,// z// F,5/4 z// F,- F,3/4 z// F,/ z/ F,- F,3/4 z// |
+F,- F,// z// F,5/4 z// F,- F,3/4 z// F,/ z/ F,- F,3/4 z// |
+F,- F,// z// F,5/4 z// F,- F,3/4 z// F,/ z/ F,- F,3/4 z// |
+F,- F,// z// F,5/4 z// F,- F,3/4 z// F,/ z/ F,- F,3/4 z// |
+F,- F,// z// F,5/4 z// F,- F,3/4 z// F,/ z/ +fff+ F,- F,3/4 z// |
++ff+ F,- F,// z// F,5/4 z21/4 |]
+

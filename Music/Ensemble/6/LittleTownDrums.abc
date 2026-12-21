@@ -1,0 +1,219 @@
+%abc-2.1
+%%song-title       Little Town In The Old County Down
+%%song-duration    4:48
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 8
+T: ...In The Old... (4:50) - Basic Drum
+%%part-name Basic Drum
+Z: Kaoss of Gladden
+M: 3/4
+Q: 115
+K: C maj
+
++mf+ ^D2 +mp+ D2 D2 |
++mf+ ^D2 +mp+ D2 D2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ [^C,/^C/^D/] z3/2 +mf+ C,/ z3/2 +f+ C,/ z3/4 +mf+ [C/D/] z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
+% Bar 10 (0:14)
++mf+ [^C,/^D/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++f+ [^C,/^C/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ [^C,/^C/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ [C,/^C/] z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+% Bar 20 (0:29)
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+[^C,/^D/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+% Bar 30 (0:45)
++f+ [^C,/^C/^D/] z3/2 +mf+ C,/ z3/2 +f+ C,/ z3/4 +mf+ [C/D/] z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+% Bar 40 (1:01)
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ [^C,/^C/^D/] z3/2 +mf+ C,/ z3/2 +f+ C,/ z3/4 +mf+ D/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+[^C,/^D/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+% Bar 50 (1:16)
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ [^C,/^C/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ [C,/^C/] z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+% Bar 60 (1:32)
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ [^C,/^C/^D/] z3/2 +mf+ C,/ z3/2 +f+ C,/ z3/4 +mf+ [C/D/] z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ [^C,/^C/^D/] z3/2 +mf+ C,/ z3/2 +f+ C,/ z3/4 +mf+ [C/D/] z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+% Bar 70 (1:47)
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++mf+ [^C,/^D/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++f+ [^C,/^C/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ [^C,/^C/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ [C,/^C/] z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+% Bar 80 (2:03)
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+[^C,/^D/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
+% Bar 90 (2:19)
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ [^C,/^C/^D/] z3/2 +mf+ C,/ z3/2 +f+ C,/ z3/4 +mf+ [C/D/] z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+% Bar 100 (2:34)
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ [^C,/^C/^D/] z3/2 +mf+ C,/ z3/2 +f+ C,/ z3/4 +mf+ D/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+% Bar 110 (2:50)
+[^C,/^D/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ [^C,/^C/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ [C,/^C/] z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+% Bar 120 (3:06)
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ [^C,/^C/^D/] z3/2 +mf+ C,/ z3/2 +f+ C,/ z3/4 +mf+ [C/D/] z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
+% Bar 130 (3:21)
++mf+ [^C,/^D/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++f+ [^C,/^C/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ [^C,/^C/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ [C,/^C/] z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+% Bar 140 (3:37)
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+[^C,/^D/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+% Bar 150 (3:53)
++f+ [^C,/^C/^D/] z3/2 +mf+ C,/ z3/2 +f+ C,/ z3/4 +mf+ [C/D/] z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+% Bar 160 (4:08)
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ C,/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ [^C,/^C/^D/] z3/2 +mf+ C,/ z3/2 +f+ C,/ z3/4 +mf+ D/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+[^C,/^D/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+% Bar 170 (4:24)
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ [^C,/^C/] z3/2 +mp+ C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ [C,/^C/] z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/4 +p+ ^C/ z// |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
+% Bar 180 (4:40)
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ ^C/ z3/2 +mp+ ^C,/ z3/2 +mf+ C,/ z3/2 |
++mp+ ^D/ z3/2 ^C,/ z3/2 +mf+ C,/ z3/2 |
++f+ [^C/c/-] c11/2 |
+z6 |]
+

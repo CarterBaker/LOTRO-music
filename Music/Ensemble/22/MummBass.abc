@@ -1,0 +1,42 @@
+X:1
+T: Mummer's Dance (theor)
+C: 
+N:Loreena McKennitt     
+Q:1/4=130    
+M:4/4    
+L:1/8     
+K:C
+z4 | z8 |
+z8 | D,3 D, z2 C D | D,3 D, G,4 | D3 D z2 C D | D,3 D F,F,G,A, | D,3 D, z2 C D |
+	%bar8 
+D,3 D, z2 A, C, | D,3 D z2 C D | D3 D z4 | D,3 D, z2 C D | D,3 D, G,4 | D3 D z2 C D |
+	%bar14 
+D,3 D F,F,G,A, | D,3 D, z2 C D | D,3 D, z2 A, C, | D,3 D z2 C D | D,3 D, z4 | D,3 D, z2 C D |
+	%bar20
+D,3 D, G,4 | D3 D z2 C D | D,3 D F,F,G,A, | D,3 D, z2 C D | D,3 D, z2 A, C, | D,2 z6 |
+	%bar26
+z8 | D,4 D,4 | D,3 D,2 D,2 A, | G,2 G,6 | D,4 D,4 | D,2 D,3 D, D,2 |
+	%bar32 
+D,4 D,4 | G,4 G,2 G, A, | D, D,2 D,4 D,- | D,3 D, z4| D,3 D,2 z3 | D,3 D,2 z G, A, | 
+	%bar38
+D, D,2 D,2 z3 | D,3 D, z2 C D | D,3 D, G4 | D,3 D, z2 C D | D,3 D, z2 G2 | D,3 D, z2 C D | 
+	%bar44
+D,3 D, z2 A, C | D,3 D, z2 C D | D,3 D, z4 | D,3 D, z2 C D | D,3 D, G,4 | D3 D z2 C D | 
+	%bar50
+D,3 D F,F,G,A, | D,3 D, z2 C D | D,3 D, z2 A, C, | D,2 z6 | z8 | D,4 D,2 D,2 | 
+	%56
+D,3 D,2 D,2 A, | G,2 G,6 | D,4 D,4 | D,2 D,3 D, D,2 | D,4 D,4 | G,4 G,2 G, A, | 
+	%62
+D, D,2 D,4 D,- | D,3 D, z4 | D,3 D,2 z3 | D,3 D,2 z G, A, |  D, D,2 D,2 z3 | D,3 D, z4 |
+	%68
+D,3 D,2 z3 | D,3 D,2 z G A | D, D,2 D,2 z3 | D,3 D, z2 C D | D,3 D, G,4 | D3 D z2 C D |
+	%74 
+D,3 D F,F,G,A, | D,3 D, z2 C D | D,3 D, z2 F, A, | D,3 D, z2 C D | D,3 D, z4 | z8 |
+	%80
+z8 | z8 |z8 |z8 |z8 |z8 |
+	%86
+z8 | z8 |z8 |z8 |z8 |z8 |
+	%92
+z8 |z8 |z8 | D,4 D,4 | D,4 D,4 | G2 G6 |
+D,4 D,4 | D,4 D,4 | D,4 D,4 | G4 G2 G A | D, D,2 D,4 D,- | D,3 D, z4 |
+D,3 D,2 z3 | D,3 D,2 z G A | D, D,2 D,2 z3 | D,3 D, z4 | D,3 D, z4 | z8 | z8 |]

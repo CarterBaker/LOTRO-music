@@ -1,0 +1,124 @@
+X: 5
+T: Depeche Mode - Enjoy the Silence (3:30) - Basic Clarinet
+%%part-name Basic Clarinet
+Z: Turinthi of Gladden
+M: 4/4
+Q: 120
+K: C maj
+
++p+ [^C-^c-] [C3/4c3/4] z25/4 |
+[B,3/2B3/2] z13/2 |
+[^C-^c-] [C/c/-] c// z// E c- c E ^d2- |
+[B,-B-^d-] [B,3/4B3/4d3/4-] d// E3/4 z// ^c- c E B2- |
+[^C-B-^c-] [C3/4B3/4-c3/4] B// E c- c E ^d2- |
+[B,-B-^d-] [B,3/4B3/4d3/4-] d// E ^c- c E B2- |
+[^C-B-^c-] [C3/4B3/4-c3/4] B// C A- A B, ^G2- |
+[B,2^G2B2] E ^c- c ^D B2- |
+[^C-B-^c-] [C3/4B3/4-c3/4-] [B//c//] C A- A B, ^G2- |
+% Bar 10 (0:18)
+[B,-^G-B-] [B,3/4G3/4-B3/4] G// E ^c- c ^D B2 |
+[^C-^c-] [C3/4c3/4] z25/4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:38)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:58)
+[^C-^c-] [C/-c/] C// z// E c- c E ^d2- |
+[B,3/2B3/2^d3/2-] d/ E3/4 z// ^c- c E B2- |
+[^C3/2B3/2-^c3/2] B/ E c- c E ^d2- |
+[B,-B-^d-] [B,/-B/d/-] [B,//d//-] d// E ^c- c E B3/2- [B/-c/-] |
+[^C-B-^c-] [C//-B//-c//] [C/B/-] B// C A- A B, ^G2- |
+[B,-^G-B-] [B,/G/-B/-] [G//-B//] G// E ^c- c ^D B2- |
+[^C-B-^c-] [C//B//-c//-] [B//-c//] B/ C A- A B, ^G2- |
+[B,3/2^G3/2-B3/2] G/ E ^c- c ^D B2 |
+z8 |
+z8 |
+% Bar 40 (1:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:38)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2 E ^c- c E ^d2- |
+^d2 E e- e- [E//-e//] E3/4 B2- |
+B- B3/4 z// E B- B E ^G2- |
+^G2 E B- B E G2- |
+^G2 E ^c- c E ^d2- |
+% Bar 60 (1:58)
+^d2 E e- e- [E//-e//] E3/4 B2- |
+B- B3/4 z// E B- B E ^G2- |
+^G2 E B- B E G2 |
+[^C2^c2] E c- c E ^d2- |
+[B,2B2-^d2] [E//-B//] E3/4 ^c- c E B2- |
+[^C2B2^c2] E c- c E [^A//^d//-] d7/4- |
+[B,-B-^d-] [B,3/4B3/4d3/4-] d// E [^G//^c//-] c3/4- c E B2- |
+[^C3/4-B3/4^c3/4-] [C//-c//-] [C3/4c3/4] z// C3/4 z// A- A B, ^G2- |
+[B,2^G2B2] E ^c- c ^D B2- |
+[^C-B-^c-] [C3/4B3/4-c3/4-] [B//-c//] [C//-B//] C3/4 A- A B,- [B,//^G//-] G7/4- |
+% Bar 70 (2:18)
+[B,-^G-B-] [B,3/4G3/4-B3/4-] [G//B//] E ^c- c ^D B2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (2:38)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2 E ^c- c E [^F2-^d2-] |
+% Bar 90 (2:58)
+[^C//-^F//^d//-] [C7/4-d7/4-] [C//-E//-d//] [C3/4-E3/4] [C-e-] [C-e-] [C//-e//] C3/4 [E//B//-] B7/4- |
+B2 E B- B E ^G2 |
+z2 E B- B E- [E//^G//-] G7/4- |
+^G2- [EG] ^c- c E [^F2-^d2-] |
+[^C//-^F//^d//-] [C7/4-d7/4-] [C//-E//-d//] [C3/4-E3/4] [C-e-] [C-e-] [C//-e//] C3/4 [E//B//-] B7/4- |
+B2 E B- B- [E//-B//] E3/4 ^G2 |
+z2 E B- B E- [E//^G//-] G7/4- |
+^G// z7/4 E ^c- c E ^d2- |
+^d2 E ^c- c E3/4 z// B2- |
+B2 E ^c- c- [E//-c//] E3/4 ^d2- |
+% Bar 100 (3:18)
+^d- d3/4 z// E ^c- c E3/4 z// B2- |
+B2- [^C//-B//] C3/4 A- A B,- [B,//^G//-] G7/4- |
+^G2 E ^c- c- [^D//-c//] D3/4 B2- |
+B2- [^C//-B//] C3/4 A- A- [B,//-A//] B,3/4- [B,//^G//-] G7/4- |
+^G2 E ^c- c- [^D//-c//] D3/4 B2- |
+[^C,//-^C//-^G//-B//] [C,31/4-C31/4G31/4] |
+^C,// z31/4 |]

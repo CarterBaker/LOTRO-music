@@ -1,0 +1,127 @@
+X: 171
+T: Waltz for Stark and Fern (1:49) - Sprightly Fiddle
+%%part-name Sprightly Fiddle
+%%made-for Sprightly Fiddle
+C: Evan Call (Frieren OST) (MIDI by Aragi Shota)
+Z: Raymiond of Sting
+M: 3/4
+Q: 173
+K: C maj
+L: 1/8
+
++pp+ z2 d z d z |
+z2 d z3 |
+z2 d z d z |
+z2 d z3 |
+z2 d z d z |
+z2 d z3 |
+z2 d z d z |
+z2 d z3 |
+z2 c z c z |
+% Bar 10 (0:09)
+z2 c z3 |
+z2 c z c z |
+z2 c z3 |
+z2 c z c z |
+z2 c z3 |
+z2 ^d z d z |
+f z ^d z3 |
+z2 d z d z |
+z2 d z3 |
+A z e z e z |
+% Bar 20 (0:19)
+^f z5 |
+z2 d z d z |
+z2 d z3 |
+z2 d z d z |
+z2 d z3 |
+z2 ^d z d z |
+z2 ^d z3 |
+z2 ^d z d z |
+z2 ^d z3 |
+z2 ^d z d z |
+% Bar 30 (0:30)
+z2 ^d z3 |
+z2 ^d z d z |
+z2 ^d z3 |
+z2 d z d z |
+z2 d z3 |
+z2 d z3 |
+z6 |
+z2 ^d z d z |
+z2 ^d z d z |
+z2 c z c z |
+% Bar 40 (0:40)
+z2 c z c z |
+z2 d z d z |
+z2 d z d z |
+z2 d z d z |
+z2 d z d z |
+z2 ^d z d z |
+z2 ^d z d z |
+z2 c z c z |
+z2 c z3 |
+z2 d z d z |
+% Bar 50 (0:50)
+z2 c z c z |
+z2 [df] z [df] z |
+d z ^c z3 |
+z2 +p+ ^c z f z |
+z2 f z f z |
+z2 f z f z |
+z2 ^A z f z |
+z2 ^d z d z |
+z2 ^d z d z |
+z2 ^d z d z |
+% Bar 60 (1:01)
+z2 ^d z ^A z |
+z2 ^d z d z |
+z2 ^d z d z |
+z2 ^d z d z |
+z2 ^d z d z |
+z2 ^c z c z |
+z2 ^c z ^d z |
+z2 E D E2 |
+F z5 |
+z2 F z F z |
+% Bar 70 (1:11)
+z2 F z F z |
+z2 F z F z |
+z2 F z F z |
+z2 ^D z D z |
+z2 ^D z D z |
+z2 ^D z D z |
+z2 ^D z3 |
+z2 ^G z G z |
+z2 ^D z D z |
+z2 ^G z G z |
+% Bar 80 (1:22)
+z2 ^D z F z |
+z2 ^c z c z |
+z2 ^c z c z |
+z2 ^c z c z |
+^c z5 |
+z2 c z c z |
+z2 c z c z |
+z2 ^c z c z |
+z2 ^c z c z |
+z2 c z c z |
+% Bar 90 (1:32)
+z2 c z c z |
+z2 ^c z c z |
+z2 ^c z c z |
+z2 ^c z c z |
+z2 ^c z c z |
+z2 c z c z |
+z2 ^c z =c z |
+z2 ^c z c z |
+z2 c z c z |
+z2 F z F z |
+% Bar 100 (1:43)
+F z3
+	%%Q: 135
+	z346/135 |
+F173/135 z173/27 |
+^G173/135 z173/27 |
+^C173/135 z173/135 C173/135 z173/135 ^G173/135 z173/135 |
+^C173/135 z173/27 |]

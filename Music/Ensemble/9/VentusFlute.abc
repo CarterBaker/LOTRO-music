@@ -1,0 +1,21 @@
+X: 1
+T: Afer Ventus-flute (Enya) (2:34)
+Z: Transcribed by LotRO MIDI Player: http://lotro.acasylum.com/midi
+%  Original file: ventus.mid
+%  Transpose: -2
+L: 1/4
+Q: 120
+K: C
+
++p+ z16 z16 z16 z16 z4 [^d2g2^a2] [^d2^g2c'2] [^c2f2^g2] [^d2=g2^a2]
+[^d2g2^a2] [^g2c'2^d2] [^c2^g2f2] [^a2^d2=g2] [^d2g2^a2] [^g2^d2c'2]
+[^g2^c2f2] [^d2^a2=g2] [^a2g2^d2] [^g2^d2c'2] [^g2^c2f2] [^d2=g2^a2]
+[^d2^a2g2] [^g2^d2c'2] [^g2^c2f2] [^d2=g2^a2] [^d2g2^a2] z16 z16 z2
+[^d2g2^a2] [^d2^g2c'2] [^c2f2^g2] [^d2=g2^a2] [^d2g2^a2] [^g2c'2^d2]
+[^c2^g2f2] [^a2^d2=g2] [^d2g2^a2] [^g2^d2c'2] [^g2^c2f2] [^d2^a2=g2]
+[^a2g2^d2] [^g2^d2c'2] [^g2^c2f2] [^d2=g2^a2] [^d2^a2g2] [^g2^d2c'2]
+[^g2^c2f2] [^d2=g2^a2] [^d2g2^a2] z16 z16 z16 z16 z16 z2 [^d2g2^a2]
+[^d2^g2c'2] [^c2f2^g2] [^d2=g2^a2] [^d2g2^a2] [^g2c'2^d2] [^c2^g2f2]
+[^a2^d2=g2] [^d2g2^a2] [^g2^d2c'2] [^g2^c2f2] [^d2^a2=g2] [^a2g2^d2]
+[^g2^d2c'2] [^g2^c2f2] [^d2=g2^a2] [^d2^a2g2] [^g2^d2c'2] [^g2^c2f2]
+[^d2=g2^a2] 

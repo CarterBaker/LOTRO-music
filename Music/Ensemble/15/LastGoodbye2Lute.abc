@@ -1,0 +1,110 @@
+X: 1
+T: The Last Goodbye (4:02) - Lute
+%%part-name Lute
+C: Billy Boyd
+Z: Rossdryt
+M: 4/4
+Q: 90
+K: C maj
+
++f+ z8 |
+[C8-e8-] |
+[C6-e6-] [C//-e//-b//] [C/-e/-c'/] [C//-d//e//-] [Cec'-] |
+c'8- |
+c'4 z c' c'3/2 d/ |
+[G,3-C3-e3] [G,-C-d-] [G,2-C2-d2] [G,-C-d] [G,-C-c'] |
+[G,6-C6-e6] [G,-C-c'] [G,Cd] |
+[G,2-C2-e2] [G,2-C2-g2] [G,//-C//-e//] [G,11/4-C11/4-d11/4] [G,-C-c'] |
+[G,6-C6-c'6] [G,-C-c'] [G,Cd] |
+% Bar 10 (0:24)
+[A,-e-] [A,-Ee] [A,-Ag-] [A,Eg] [C,/-F,/-e/] [C,/-F,/d/-] [C,-Cd-] [C,-Fd] [C,/-C/-c'/] [C,/C/d/] |
+[A,-e-] [A,-Ee] [A,-Ag-] [A,Eg] [C,/-F,/-a/] [C,/-F,/g/-] [C,-Cg-] [C,-Fg] [C,/-C/-c'/] [C,/C/c'/] |
+[G,-Cc'-] [G,-Gc'-] [G,-cc'] [G,Gc'] [C-F^d] [C-c=d-] [C-df] [CFc'] |
+[C8G8c8g8c'8] |
+[A,EA] [A,EA] [A,EA] [A,-E-A-] [A,EAe-a-] [A,EAea] [A,EAe-a-] [A,EAea] |
+[A,CFg-c'-] [A,CFgc'] [A,CFa] [A,-C-F-f-c'-] [A,CFf-c'-] [A,CFf-c'-] [A,CFfc'] [A,CF] |
+[CGc] [CGc] [CGc] [C-G-c-] [CGcc'-] [C/-G/-c/-c'/] [C/G/c/c'/-] [CGcc'] [CGce] |
+[B,DGd-g-] [B,DGd-g-] [B,DGd-g-] [B,-D-G-d-g-] [B,DGd-g-] [B,DGd-g-] [B,DGd-g-] [B,DGdg] |
+[A,EA] [A,EA] [A,EA] [A,-E-A-ea] [A,EAe-a-] [A,EAea] [A,EAea] [A,EAeg] |
+[A,CFfa] [A,CFa-c'-] [A,CFa-c'-] [A,-C-F-a-c'-] [A,CFa-c'-] [A,CFa-c'-] [A,CFac'] [A,CFda] |
+% Bar 20 (0:50)
+[C3/4-G3/4-c3/4-e3/4] [C//G//c//d//-] [C//-G//-c//-d//] [C3/4G3/4c3/4c'3/4-] [CGcc'-] [C-G-c-c'-] [CGcc'-] [CGcc'] [CGce-] [C/-G/-c/-e/] [C/G/c/f/] |
+[B,/-D/-G/-e/] [B,/D/G/d/-] [B,DGd-] [B,DGd-] [B,-D-G-d-] [B,DGd-] [B,DGd] [B,DGc'] [B,DGd] |
+[A,e-a-c'-] [Ee-a-c'-] [Ae-a-c'-] [A,-E-A-e-a-c'-] [A,EAeac'] [Ed] [Ae] [Eg] |
+[F,f-a-c'-] [Cf-a-c'-] [Ff-a-c'-] [A,-C-F-f-a-c'-] [A,CFfac'] [Cg] [Fa] [Cc'] |
+[D,d-f-a-] [A,d-f-a-] [Dd-f-a-] [D,-A,-D-d-f-a-] [D,A,Ddfa] [A,e] [Dd] [A,c'] |
+[F,f-a-c'-] [Cf-a-c'-] [Ff-a-c'-] [A,-C-F-f-a-c'-] [A,CFfac'] [Cc'] [Fc'] [Cb] |
+[Ce-g-c'-] [Ge-g-c'-] [ce-g-c'-] [C-G-c-e-g-c'-] [CGcegc'] [Ge] [ce] [Gf-a-c'-] |
+[A,f-a-c'-] [Cf-a-c'-] [Ff-a-c'-] [A,-C-F-fac'] [A,CF] [Gg] [Ee] [Dd-g-b-] |
+[B,d-g-b-] [Dd-g-b-] [Gd-g-b-] [B,-D-G-d-g-b-] [B,DGd-g-b-] [Dd-g-b-] [Gd-g-b-] [Dd-g-b-] |
+[B,DGd-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,-D-G-d-g-b-] [B,DGd-g-b-] [B,DGdgb] [B,DGc'] [B,DGd] |
+% Bar 30 (1:17)
+[A,EAe-a-c'-] [A,EAe-a-c'-] [A,EAe-a-c'-] [A,-E-A-e-a-c'-] [A,EAeac'] [A,EAd] [A,EAe] [A,EAg] |
+[A,CFf-a-c'-] [A,CFf-a-c'-] [A,CFf-a-c'-] [A,-C-F-f-a-c'-] [A,CFf-a-c'-] [A,CFfac'] [A,CFa] [A,CFc'] |
+[D,A,Dd-f-a-] [D,A,Dd-f-a-] [D,A,Dd-f-a-] [D,-A,-D-d-f-a-] [D,A,Ddfa] [D,A,De] [D,A,Dd] [D,A,Dc'] |
+[A,CFf-a-c'-] [A,CFf-a-c'-] [A,CFf-a-c'-] [A,-C-F-f-a-c'-] [A,CFfac'] [A,CFc'] [A,CFc'] [A,CFb] |
+[CGce-g-c'-] [CGce-g-c'-] [CGce-g-c'-] [C-G-c-e-g-c'-] [CGce-g-c'-] [CGcegc'] [CGce] [CGcf-a-c'-] |
+[A,CFf-a-c'-] [A,CFf-a-c'-] [A,CFf-a-c'-] [A,-C-F-fac'] [A,CF] [A,CFd] [A,CFc'] [A,CFd-g-b-] |
+[B,DGd-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,-D-G-d-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] |
+[B,DGd-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,-D-G-d-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,DGdgb] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-c'] [A,CFc'-] [A,CFc'] [A,CFc'] [A,CFc'] |
+[A,CFe-] [A,CFe] [A,CFd-] [A,-C-F-d] [A,CFd-] [A,CFd] [A,CFc'] [A,CFa-] |
+% Bar 40 (1:44)
+[A,EAa-] [A,EAa-] [A,EAa-] [A,-E-A-a] [A,EAe-] [A,EAe] [A,EAf] [A,EAe] |
+[B,DGe] [B,DGd-] [B,DGd-] [B,-D-G-d-] [B,DGd-] [B,DGd-] [B,DGd-] [B,DGd] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-a] [A,CFa] [A,CFc'] [A,CFa] [A,CFe-] |
+[A,EAe-] [A,EAe-] [A,EAe] [A,-E-A-a] [A,EAa] [A,EAc'] [A,EAa] [A,EAe-] |
+[CGce-] [CGce-] [CGce] [C-G-c-e] [CGce] [CGcf-] [CGcf] [CGce] |
+[B,DGe] [B,DGd-] [B,DGd-] [B,-D-G-d-] [B,DGd-] [B,DGd-] [B,DGd-] [B,DGd-] |
+[B,6-D6-G6-d6] [B,-D-G-c'] [B,DGd] |
+[A,EAe] [A,EAc'-] [A,EAc'-] [A,EAc'] [F,CFe] [F,CFd-] [F,CFd] [F,CFc'] |
+[G,CGc'-] [G,CGc'-] [G,CGc'-] [G,-C-G-c'-] [G,CGc'-] [G,CGc'-] [G,CGc'] [G,/-C/-G/-c'/] [G,/C/G/d/] |
+[A,EAe] [A,EAg-] [A,EAg] [A,EAa-] [F,CFa-] [F,CFa] [F,CFg] [F,CFg-] |
+% Bar 50 (2:10)
+[G,CGg-] [G,CGg-] [G,CGg-] [G,-C-G-g-] [G,CGg-] [G,CGg] [G,CGc'] [G,CGd] |
+[A,EAe-] [A,EAe] [A,EAc'] [A,EAc'-] [F,CFc'-] [F,CFc'-] [F,CFc'] [F,/-C/-F/-c'/] [F,/C/F/d/] |
+[A,EAe-] [A,EAe] [A,EAg] [A,EAa-] [F,CFa-] [F,CFa] [F,CFa] [F,CFg] |
+[CGcc'] [CGcc'-] [CGcc'] [C-G-c-^d] [CGc=d-] [CGcd-] [CGcd] [CGcc'] |
+[CGcc'-] [CGcc'-] [CGcc'-] [C-G-c-c'-] [CGcc'-] [CGcc'-] [CGcc'-] [CGcc'] |
+[A,EA] [A,EA] [A,EA] [A,-E-A-] [A,EAe-a-] [A,EAea] [A,EAe-a-] [A,EAea] |
+[A,CFg-c'-] [A,CFgc'] [A,CFa] [A,-C-F-f-c'-] [A,CFf-c'-] [A,CFf-c'-] [A,CFfc'] [A,CF] |
+[CGc] [CGc] [CGc] [C-G-c-] [CGcc'-] [C/-G/-c/-c'/] [C/G/c/c'/-] [CGcc'] [CGce] |
+[B,DGd-g-] [B,DGd-g-] [B,DGd-g-] [B,-D-G-d-g-] [B,DGd-g-] [B,DGd-g-] [B,DGd-g-] [B,DGdg] |
+[A,EA] [A,EA] [A,EA] [A,-E-A-ea] [A,EAe-a-] [A,EAea] [A,EAea] [A,EAeg] |
+% Bar 60 (2:37)
+[A,CFfa] [A,CFa-c'-] [A,CFa-c'-] [A,-C-F-a-c'-] [A,CFa-c'-] [A,CFa-c'-] [A,CFac'] [A,CFda] |
+[C3/4-G3/4-c3/4-e3/4] [C//G//c//d//-] [C//-G//-c//-d//] [C3/4G3/4c3/4c'3/4-] [CGcc'-] [C-G-c-c'-] [CGcc'-] [CGcc'] [CGce-] [C/-G/-c/-e/] [C/G/c/f/] |
+[B,/-D/-G/-e/] [B,/D/G/d/-] [B,DGd-] [B,DGd-] [B,-D-G-d-] [B,DGd-] [B,DGd] [B,DGc'] [B,DGd] |
+[A,EAe-a-c'-] [A,EAe-a-c'-] [A,EAe-a-c'-] [A,-E-A-e-a-c'-] [A,EAeac'] [A,EAd] [A,EAe] [A,EAg] |
+[A,CFf-a-c'-] [A,CFf-a-c'-] [A,CFf-a-c'-] [A,-C-F-f-a-c'-] [A,CFfac'] [A,CFg] [A,CFa] [A,CFc'] |
+[D,A,Dd-f-a-] [D,A,Dd-f-a-] [D,A,Dd-f-a-] [D,-A,-D-d-f-a-] [D,A,Ddfa] [D,A,De] [D,A,Dd] [D,A,Dc'] |
+[A,CFf-a-c'-] [A,CFf-a-c'-] [A,CFf-a-c'-] [A,-C-F-f-a-c'-] [A,CFfac'] [A,CFc'] [A,CFc'] [A,CFb] |
+[CGce-g-c'-] [CGce-g-c'-] [CGce-g-c'-] [C-G-c-e-g-c'-] [CGcegc'] [CGcc'] [CGcc'] [CGcd-f-a-] |
+[A,CFd-f-a-] [A,CFd-f-a-] [A,CFd-f-a-] [A,-C-F-dfa] [A,CF] [A,CFd] [A,CFc'] [A,CFd-g-b-] |
+[B,DGd-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,-D-G-d-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] |
+% Bar 70 (3:04)
+[B,DGd-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,-D-G-d-g-b-] [B,DGd-g-b-] [B,DGdgb] [B,DGc'] [B,DGd] |
+[A,EAe-a-c'-] [A,EAe-a-c'-] [A,EAe-a-c'-] [A,-E-A-e-a-c'-] [A,EAeac'] [A,EAd] [A,EAe] [A,EAg] |
+[A,CFf-a-c'-] [A,CFf-a-c'-] [A,CFf-a-c'-] [A,-C-F-f-a-c'-] [A,CFf-a-c'-] [A,CFfac'] [A,CFa] [A,CFc'] |
+[D,A,Ddfa] [D,A,De-a-c'-] [D,A,De-a-c'-] [D,-A,-D-e-a-c'-] [D,A,Deac'] [D,A,Dd-] [D,A,Dd] [D,A,Dc'] |
+[A,CFf-a-c'-] [A,CFf-a-c'-] [A,CFf-a-c'-] [A,-C-F-f-a-c'-] [A,CFfac'] [A,CFc'] [A,CFc'] [A,CFb] |
+[CGce-g-c'-] [CGce-g-c'-] [CGce-g-c'-] [C-G-c-e-g-c'-] [CGce-g-c'-] [CGcegc'] [CGcc'] [CGcd-f-a-] |
+[A,CFd-f-a-] [A,CFd-f-a-] [A,CFd-f-a-] [A,-C-F-dfa] [A,CF] [A,CFd] [A,CFd] [A,CFc'] |
+[B,DGd-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,-D-G-d-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] |
+[B,DGd-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,-D-G-d-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,DGd-g-b-] [B,DGdgb] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-c'] [A,CFc'-] [A,CFc'] [A,CFc'] [A,CFc'] |
+% Bar 80 (3:30)
+[A,CFe-] [A,CFe] [A,CFd-] [A,-C-F-d] [A,CFd-] [A,CFd] [A,CFc'] [A,CFa-] |
+[A,EAa-] [A,EAa-] [A,EAa-] [A,-E-A-a] [A,EAe-] [A,EAe] [A,EAf] [A,EAe] |
+[B,DGe] [B,DGd-] [B,DGd-] [B,-D-G-d-] [B,DGd-] [B,DGd-] [B,DGd-] [B,DGd] |
+[A,CF] [A,CF] [A,CF] [A,-C-F-a] [A,CFa] [A,CFc'] [A,CFa] [A,CFe-] |
+[A,EAe-] [A,EAe-] [A,EAe] [A,-E-A-a] [A,EAa] [A,EAc'] [A,EAa] [A,EAe-] |
+[CGce-] [CGce-] [CGce] [C-G-c-e] [CGce] [CGcf-] [CGcf] [CGce] |
+[B,DGe] [B,DGd-] [B,DGd-] [B,-D-G-d-] [B,DGd-] [B,DGd-] [B,DGd-] [B,DGd-] |
+[B,8D8G8d8] |
+[A,3-C3-F3-] [A,-C-F-a-] [A,2-C2-F2-a2] [A,-C-F-c'] [A,CFa] |
+[A,4-C4-E4-e4-] [A,-C-E-e] [A,-C-E-a] [A,-C-E-a] [A,CEc'] |
+% Bar 90 (3:57)
+[A,6-C6-F6-e6] [A,2C2F2a2] |
+[C,//-c'//-] [C,//-G,//-e//-c'//-] [C,//-G,//-C//-e//-g//-c'//] [C,29/4G,29/4-C29/4-e29/4-g29/4-c'29/4-] |
+[G,//C//-e//g//-c'//-] [C//g//c'//-] c'// z29/4 |]

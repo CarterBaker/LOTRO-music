@@ -1,0 +1,56 @@
+% Information fields
+X:1 % Reference Number
+T:Jingle Jangle (Drums) % Song title
+C:Composer: Melawe of Vilya % Composer
+N:Remarks: % Notes
+Q:1/4=100 % Tempo
+M:4/4 % Meter
+L:1/4 % Default note length
+K:C % Key
+%ABC Tune Notation
+
+
+E/2 E/2 E/2 z/4 A/4 A/2 A/2 A  | E/2 E/2 E/2 z/4 A/4 A/2 A/2 A  |E/4 E/4 z/4 E/4 E/2 E/2 E A |
+
+F,/4 A,/4 z/4 A,/4    G,/2 G,/2    G,/2 A/4 B/4        A/4 B/4 A/2 |
+F,/4 A,/4 z/4 A,/4    G,/2 G,/2    G,/2 _B,/2          _B,/2 _B,/2 |
+F,/4 A,/4 z/4 A,/4    G,/2 G,/2    F,/4 A,/4 z/4 A,/4    G,/2 G,/2 |
+F,/4 A,/4 z/4 A,/4    G,/2 G,/2    G,/2 B,/2             B,/2 B,/2 |
+F,/4 A,/4 z/4 A,/4    G,/2 G,/2    G,/2 A/4 B/4        A/4 B/4 A/2 |
+F,/4 A,/4 z/4 A,/4    G,/2 G,/2    G,/2 _B,/2          _B,/2 _B,/2 |
+F,/4 A,/4 z/4 A,/4    G,/2 G,/2    F,/4 A,/4 z/4 A,/4    G,/2 G,/2 |
+F,/4 A,/4 z/4 A,/4    G,/2 G,/2    G,/2 B,/2             B,/2 B,/2 |
+
+
+E/2 E/2 E/2 A/4 A/4  E/2 E/2 E/2 A/4 A/4 | E/2 E/2 E/2 E/2 E/2 A/2 A/2 A/2|
+E/2 E/2 E/2 E/4 E/4  E/2 E/2 E/2 E/4 E/4 | E/4 E/4 z/4 E/4 E/2 E/2 E/2 A/2 A/2 A/2 |
+E/2 E/2 E/2 A/4 A/4  E/2 E/2 E/2 A/4 A/4 | E/2 E/2 E/2 E/2 E/2 A/2 A/2 A/2|
+E/2 E/2 E/2 E/4 E/4  E/2 E/2 E/2 E/4 E/4 | E/4 E/4 z/4 E/4 E/2 E/2 E A |
+
+
+
+F,/4 A,/4 z/4 A,/4    G,/2 G,/2    G,/2 A/4 B/4        A/4 B/4 A/2 |
+F,/4 A,/4 z/4 A,/4    G,/2 G,/2    G,/2 _B,/2          _B,/2 _B,/2 |
+F,/4 A,/4 z/4 A,/4    G,/2 G,/2    F,/4 A,/4 z/4 A,/4    G,/2 G,/2 |
+F,/4 A,/4 z/4 A,/4    G,/2 G,/2    G,/2 B,/2             B,/2 B,/2 |
+F,/4 A,/4 z/4 A,/4    G,/2 G,/2    G,/2 A/4 B/4        A/4 B/4 A/2 |
+F,/4 A,/4 z/4 A,/4    G,/2 G,/2    G,/2 _B,/2          _B,/2 _B,/2 |
+F,/4 A,/4 z/4 A,/4    G,/2 G,/2    F,/4 A,/4 z/4 A,/4    G,/2 G,/2 |
+F,/4 A,/4 z/4 A,/4    G,/2 G,/2    G,/2 B,/2             B,/2 B,/2 |
+
+
+
+
+E/2 E/2 E/2 A/4 A/4  E/2 E/2 E/2 A/4 A/4 | E/2 E/2 E/2 E/2 E/2 A/2 A/2 A/2|
+E/2 E/2 E/2 E/4 E/4  E/2 E/2 E/2 E/4 E/4 | E/4 E/4 z/4 E/4 E/2 E/2 E/2 A/2 A/2 A/2 |
+E/2 E/2 E/2 A/4 A/4  E/2 E/2 E/2 A/4 A/4 | E/2 E/2 E/2 E/2 E/2 A/2 A/2 A/2|
+E/2 E/2 E/2 E/4 E/4  E/2 E/2 E/2 E/4 E/4 | E/4 E/4 z/4 E/4 E/2 E/2 E A |
+
+E/2 E/2 E/2 A/4 A/4  E/2 E/2 E/2 A/4 A/4 | E/2 E/2 E/2 E/2 E/2 A/2 A/2 A/2|
+E/2 E/2 E/2 E/4 E/4  E/2 E/2 E/2 E/4 E/4 | E/4 E/4 z/4 E/4 E/2 E/2 E/2 A/2 A/2 A/2 |
+E/2 E/2 E/2 A/4 A/4  E/2 E/2 E/2 A/4 A/4 | E/2 E/2 E/2 E/2 E/2 A/2 A/2 A/2|
+E/2 E/2 E/2 E/4 E/4  E/2 E/2 E/2 E/4 E/4 |      z4                        |A/2 A/2 A/2 A/2 A/2 _B,/4 _B,/4 _B,/4 _B,/4 _B,/2|]
+
+
+
+%End of file

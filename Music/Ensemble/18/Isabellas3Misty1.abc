@@ -1,0 +1,103 @@
+X: 2
+T: Isabellas Lullaby (2:16) - Misty Mountain Harp 1
+%%part-name Misty Mountain Harp 1
+C: Takahiro Obata
+Z: Raymiond of Gladden
+M: 3/4
+Q: 112
+K: C maj
+
++mp+ z6 |
+z6 |
+z6 |
+z6 |
+z2 F,//- [F,//-^A,//-] [F,3/2-A,3/2-D3/2-] [F,2A,2D2] |
+z2 F,//- [F,//-^A,//-] [F,3/2-A,3/2-^D3/2-] [F,2A,2D2] |
+z2 F,//- [F,//-^A,//-] [F,3/2-A,3/2-F3/2-] [F,2A,2F2] |
+F,//- [F,//-^A,//-] [F,7/2A,7/2^D7/2] +mf+ A,2 |
+D4 ^D2 |
+% Bar 10 (0:14)
+F4 ^A2 |
+^G4 ^F2 |
+F6 |
+^C4 F2 |
+C4 ^D2 |
+^A,6 |
+z4 ^G,2 |
+^A,3 F ^F2 |
+^G3 ^F =F2 |
+^D4 c2 |
+% Bar 20 (0:30)
+^G4 F2 |
+^G3 ^A F2 |
+^G3 ^A F2 |
+^D2 ^A,2 ^G2 |
+F4 ^A,2 |
+D4 ^D2 |
+F4 ^A2 |
+^G4 ^F2 |
+F6 |
+^C4 F2 |
+% Bar 30 (0:46)
+[^D4^G4] F2 |
+[^D^A] [^F^c] [DA] [Fc] [DA] [Fc] |
+^g g c c ^A A |
+z2 [^F2^A2] [A2^c2] |
+[^G3c3] G F2 |
+[F2^A2-] A2 [^c2f2] |
+[^G6c6] |
+[^D4^G4] ^A2 |
+[^G3c3] ^c =c2 |
+[F2^A2] [^G2c2] [A2^c2] |
+% Bar 40 (1:02)
+[^A6^d6] |
+[F2c2-] c4 |
+[c6f6] |
+f//- [f//-a//-] [f//a//-c'//-] [f21/4a21/4c'21/4] |
+z2 [F2c2f2] +f+ [^Af^a] [cc'] |
++ffff+ ^c3 +ff+ [=cc'] [^A2^a2] |
++ffff+ [^G2^g2] +ff+ [F2f2] [^D2^d2] |
++ffff+ [^D3^d3] +ff+ [^C^c] [^G2^g2] |
++ffff+ [F6f6] |
+[^A,3^A3] +ff+ [Cc] [^C2^c2] |
+% Bar 50 (1:18)
++ffff+ [^D2^d2] +ff+ [A,2A2] [D2d2] |
++ffff+ [^F3^f3] +ff+ [=F=f] [^D2^d2] |
++ffff+ [F3f3] +ff+ [Ff] [^A^a] [cc'] |
++ffff+ ^c3 +ff+ [=cc'] ^c2 |
++ffff+ ^d2 +ff+ [^G2^g2] d2 |
++ffff+ ^f3 +ff+ =f ^d2 |
++ffff+ ^c4 +ff+ ^A, C |
+[^A,3^C3] ^D F2 |
+[^G,6C6] |
+[^F,4^A,4] +fff+ F2 |
+% Bar 60 (1:34)
+[^G,2C2] [F2f2] [^A^a] [cc'] |
++ffff+ ^c3 +fff+ [=cc'] [^A2^a2] |
++ffff+ [^G2^g2] +fff+ [F2f2] [^D2^d2] |
++ffff+ [^D3^d3] +fff+ [^C^c] [^G2^g2] |
++ffff+ [F6f6] |
+[^A,3^A3] +fff+ [Cc] [^C2^c2] |
++ffff+ [^D2^d2] +fff+ [A,2A2] [D2d2] |
++ffff+ [^F3^f3] +fff+ [=F=f] [^D2^d2] |
++ffff+ [F3f3] +fff+ [Ff] [^A^a] [cc'] |
++ffff+ ^c3 +fff+ [=cc'] ^c2 |
+% Bar 70 (1:50)
++ffff+ ^d2 +fff+ [^G2^g2] d2 |
++ffff+ ^f3 +fff+ =f ^d2 |
++ffff+ ^c4 +fff+ ^g2 |
++ffff+ ^c6 |
+z2 +fff+ [^A2^a2] f2 |
++ffff+ [c6c'6] |
++fff+ [^G2^g2] ^d3 ^c |
+[c2c'2] [f2-^a2-] [f2a2] |
+z2 F,//- [F,//-^A,//-] [F,3/2-A,3/2-^D3/2-] [F,2A,2D2] |
+z2 F,//- [F,//-^A,//-] [F,3/2-A,3/2-F3/2-] [F,2A,2F2] |
+% Bar 80 (2:06)
+z2 F,//- [F,//-^A,//-] [F,3/2-A,3/2-^D3/2-] [F,2A,2D2] |
+z2 F,//- [F,//-^A,//-] [F,3/2-A,3/2-D3/2-] [F,2A,2D2] |
+z2 F,//- [F,//-^A,//-] [F,3/2-A,3/2-^D3/2-] [F,2A,2D2] |
+z2 F,//- [F,//-^A,//-] [F,3/2-A,3/2-F3/2-] [F,2A,2F2] |
+z2 F,//- [F,//-^A,//-] [F,3/2-A,3/2-^D3/2-] [F,2A,2D2] |
+z3 [F,//-^A,//-] [F,3/4-A,3/4-D3/4-] [F,2-A,2-D2-] |
+[F,6^A,6D6] |]

@@ -1,0 +1,17 @@
+X:1
+T:Star Ocean 2 1.06 - Arlia theorbo (2:18)
+Z:Transcribed by LotRO MIDI Player:http://lotro.acasylum.com/midi
+%  Original file:Star_Ocean_2_1.06_-_Arlia.mid
+%  Transpose:-18
+L:1/4
+Q:100
+K:C
+[^D,6^A,6] [^F,6^A,6] [^D,6^A,6] [^C,6^G,6] [^C,6=A,6] [^G,6^D,6]
+[^C,45/8A,45/8] z3/8 [^A,45/8^F,45/8] z3/8 ^D,45/8 z3/8 ^G,45/8 z3/8
+^C,45/8 z3/8 ^G,45/8 z3/8 ^G,21/8 z3/8 [^C,^F,] z/2 [^C,=F,] z/2 ^F,6
+[=C,6E,6] [B,6^D,6] [=D,6^F,6] [=F,27/8^C,53/4] ^F,13/4 =A,27/8
+[^G,27/8z13/4] ^C,/8 [^D,6^A,6] [^F,6^A,6] [^D,6^A,6] [^C,6^G,6]
+[^C,6=A,6] [^G,6^D,6] [^C,45/8A,45/8] z3/8 [^A,45/8^F,45/8] z3/8
+^D,45/8 z3/8 ^G,45/8 z3/8 ^C,45/8 z3/8 ^G,45/8 z3/8 ^G,21/8 z3/8
+[^C,^F,] z/2 [^C,=F,] z/2 ^F,6 [=C,6E,6] [B,6^D,6] [=D,6^F,6]
+[=F,13/4^C,53/4] ^F,27/8 =A,27/8 ^G,13/4 

@@ -1,0 +1,139 @@
+X: 41
+T: Sound of the End (4:28) - Misty Mountain Harp
+%%part-name Misty Mountain Harp
+%%made-for Misty Mountain Harp
+C: NieR Automata (MIDI by A'two korea)
+Z: Raymiond of Sting
+M: 4/4
+Q: 104
+K: C maj
+L: 1/8
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:20)
+z8 |
+z8 |
+z8 |
+d15/4 z17/4 |
+z8 |
+z8 |
+z8 |
+G8- |
+G29/4 z3/4 |
+G8- |
+% Bar 20 (0:43)
+G3- G/3 z2/3 E/ D/ E/ z5/2 |
+A2 z/ ^f/ z/ d/ d/ c/ d/ G/ z/ f/ z/ d/ |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+^a2 z6 |
+% Bar 30 (1:06)
+z8 |
+c'7- c'2/3 z/3 |
+a23/4 z9/4 |
+^a2 z6 |
+z8 |
+c'7- c'2/3 z/3 |
+c7- c2/3 z/3 |
+^a2 z6 |
+z8 |
+c'15/4 z17/4 |
+% Bar 40 (1:29)
+z8 |
+g8- |
+g3- g/3 z2/3 z4 |
+c'8- |
+c'21/4 z11/4 |
+z8 |
+z8 |
+z ^A, z2 A, z/ C/ z2 |
+z ^D z2 D/ F/ z3 |
+^a2 z2 a2 z2 |
+% Bar 50 (1:53)
+^a2 z2 a2 z2 |
+z9/2 ^d3/2 z2 |
+c'2 z2 c' z/ ^A/ z2 |
+G,/ G,/ ^A,/ G,/ G,/ =A,/ G,/ G,/ ^A,/ G,/ G,/ C/ G,/ G,/ D/ G,/ |
+G,/ G,/ D/ G,/ G,/ ^D/ G,/ G,/ F/ G/ F/ G,/ D/ =D/ C/ F,/ |
+G,/ G,/ ^A,/ G,/ G,/ =A,/ G,/ G,/ ^A,/ G,/ G,/ C/ G,/ G,/ D/ G,/ |
+G,/ G,/ ^D/ G,/ G,/ F/ G,/ G,/ D/ =D/ C/ ^A,/ ^G,/ =G,/ F,/ A,/ |
+G,/ G,/ ^A,/ G,/ G,/ =A,/ G,/ G,/ ^A,/ G,/ G,/ C/ G,/ G,/ D/ G,/ |
+G,/ G,/ D/ G,/ G,/ ^D/ G,/ G,/ F/ G/ F/ ^A,/ D/ =D/ C/ F,/ |
+G/ G/ ^A/ G/ G/ =A/ G/ G/ ^A/ G/ G/ c/ G/ G/ d/ G/ |
+% Bar 60 (2:16)
+G/ G/ ^d/ G/ G/ f/ G/ G/ d/ =d/ c/ ^A/ ^G/ =G/ F/ A/ |
+B8- |
+B8 |
+z8 |
+z6 z z |
+B8- |
+B8 |
+z8 |
+z6 z z |
+B15/4 z// B4- |
+% Bar 70 (2:39)
+B8- |
+B21/4 z11/4 |
+z6 z z |
+B15/4 z// B4- |
+B8- |
+B21/4 z11/4 |
+z6 z z |
+B15/4 z// B4 |
+z2 A2 D2 G2 |
+^F2 E2 F2 A,2 |
+% Bar 80 (3:02)
+z2 A2 D2 G2 |
+B,15/4 z// B,4 |
+z2 A2 D2 G2 |
+^F2 E2 F2 A,2 |
+z2 A2 D2 G2 |
+^A2 z6 |
+z8 |
+A,7- A,2/3 z/3 |
+A,23/4 z9/4 |
+^A,2 z6 |
+% Bar 90 (3:25)
+z8 |
+A,7- A,2/3 z/3 |
+C7- C2/3 z/3 |
+^A,2 z6 |
+z8 |
+C15/4 z17/4 |
+z8 |
+G8- |
+G3- G/3 z2/3 z4 |
+c8- |
+% Bar 100 (3:48)
+c21/4 z11/4 |
+z8 |
+z8 |
+z ^A, z2 A, z/ C/ z2 |
+z ^D z2 D/ F/ z3 |
+^a2 z2 a2 z2 |
+^a2 z2 a2 z2 |
+z9/2 ^d3/2 z2 |
+c'2 z2 c' z/ ^A/ z2 |
+G,/ G,/ ^A,/ G,/ G,/ =A,/ G,/ G,/ ^A,/ G,/ G,/ C/ G,/ G,/ D/ G,/ |
+% Bar 110 (4:11)
+G,/ G,/ D/ G,/ G,/ ^D/ G,/ G,/ F/ G/ F/ G,/ D/ =D/ C/ F,/ |
+G,/ G,/ ^A,/ G,/ G,/ =A,/ G,/ G,/ ^A,/ G,/ G,/ C/ G,/ G,/ D/ G,/ |
+G,/ G,/ ^D/ G,/ G,/ F/ G,/ G,/ D/ =D/ C/ ^A,/ ^G,/ =G,/ F,/ A,/ |
+G,/ G,/ ^A,/ G,/ G,/ =A,/ G,/ G,/ ^A,/ G,/ G,/ C/ G,/ G,/ D/ G,/ |
+G,/ G,/ D/ G,/ G,/ ^D/ G,/ G,/ F/ G/ F/ ^A,/ D/ =D/ C/ F,/ |
+G/ G/ ^A/ G/ G/ =A/ G/ G/ ^A/ G/ G/ c/ G/ G/ d/ G/ |
+G/ G/ ^d/ G/ G/ f/ G/ G/ d/ =d/ c/ ^A/ ^G/ =G/ F/ A/ |
+z8 |]

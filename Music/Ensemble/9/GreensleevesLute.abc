@@ -1,0 +1,674 @@
+X: 12
+T: 16c. Greensleeves [Basic Lute] (3:43)
+%%part-name Basic Lute
+C: Ritchie Blackmore's Rainbow
+Z: Transcribed by Dallofin Bolderbrook of Crickhollow
+M: 2/8
+Q: 162
+K: C maj
+
++mp+ A, [ce] |
+[df] [ce] |
+[Bd] [c-e-] |
+[c2e2] |
+[A2c2] |
+A, [B-d-] |
+[Bd] A, |
+B c |
+A, [ce] |
+% Bar 10 (0:03)
+[df] [ce] |
+[Bd] [c-e-] |
+[c2e2] |
+[A2c2] |
+A, [B-d-] |
+[Bd] A, |
+B c |
+A, [ce] |
+[df] [ce] |
+[Bd] [c-e-] |
+% Bar 20 (0:07)
+[c2e2] |
+[A2c2] |
+A, [B-d-] |
+[Bd] A, |
+B c |
+A, [E-A-c-] |
+[EAc] A, |
+[G,2D2G2B2] |
+G, F,- |
+F, C |
+% Bar 30 (0:10)
+F A |
+e B |
+A F |
+F, C |
+F A |
+e B |
+A F |
+F, C |
+F A |
+e B |
+% Bar 40 (0:14)
+A F |
+F, C |
+F A |
+e B |
+A F |
+A, E |
+A B |
+e B |
+A E |
+A, E |
+% Bar 50 (0:18)
+A B |
+e B |
+A E |
+A, E |
+A B |
+e B |
+A E |
+A, E |
+A B |
+e B |
+% Bar 60 (0:21)
+A E |
+A c |
+e c |
+B d |
+g2 |
+c e |
+g2- |
+g e |
+c G |
+G B |
+% Bar 70 (0:25)
+g B |
+^F B |
+g B |
+E G |
+B g- |
+g B |
+G B |
+A, c |
+a c |
+G B |
+% Bar 80 (0:29)
+g2- |
+g f |
+e2- |
+e2- |
+e2 |
+B e |
+^g B |
+e2- |
+e2 |
+e ^g |
+% Bar 90 (0:32)
+b e |
+e2- |
+e2 |
+A c |
+e c |
+B d |
+g2 |
+c e |
+g2- |
+g e |
+% Bar 100 (0:36)
+c G |
+G B |
+g B |
+^F B |
+g B |
+E G |
+B g |
+e B |
+G B |
+A c |
+% Bar 110 (0:40)
+a2- |
+a2- |
+a2 |
+E ^G |
+B e- |
+e2- |
+e2 |
+A,- [A,-E] |
+[A,-A] [A,-c] |
+[A,-e] [A,-c] |
+% Bar 120 (0:44)
+[A,-A] [A,E] |
+A,- [A,-E] |
+[A,-A] [A,-c] |
+[A,-e] [A,-c] |
+[A,-A] [A,E] |
+A,- [A,-E] |
+[A,-A] [A,-c] |
+[A,-e] [A,-c] |
+[A,-A] [A,E] |
+A,- [A,-E] |
+% Bar 130 (0:47)
+[A,-A] [A,-c] |
+[A,-e] [A,-c] |
+[A,-A] [A,E] |
+A c |
+e c |
+B d |
+g2 |
+c e |
+g2- |
+g e |
+% Bar 140 (0:51)
+c G |
+G B |
+g B |
+^F B |
+g B |
+E G |
+B g |
+e B |
+G B |
+A, c |
+% Bar 150 (0:55)
+a c |
+G B |
+g2- |
+g f |
+e2- |
+e2- |
+e2 |
+B e |
+^g B |
+e2- |
+% Bar 160 (0:58)
+e2 |
+e ^g |
+b e |
+e2- |
+e2 |
+A c |
+e c |
+B d |
+g2 |
+c e |
+% Bar 170 (1:02)
+g2- |
+g e |
+c G |
+G B |
+g B |
+^F B |
+g B |
+E G |
+B g |
+e B |
+% Bar 180 (1:06)
+G B |
+A c |
+a2- |
+a2- |
+a2 |
+E ^G |
+B e- |
+e2- |
+e2 |
+A,- [A,-E] |
+% Bar 190 (1:09)
+[A,-A] [A,-c] |
+[A,-e] [A,-c] |
+[A,-A] [A,E] |
+A,- [A,-E] |
+[A,-A] [A,-c] |
+[A,-e] [A,-c] |
+[A,-A] [A,E] |
+c e |
+g2- |
+g e |
+% Bar 200 (1:13)
+c G |
+c e |
+g2- |
+g e |
+c G |
+G B |
+g B |
+^F B |
+g B |
+E G |
+% Bar 210 (1:17)
+B G |
+e B |
+G E |
+A, c |
+a c |
+G B |
+g z |
+f c |
+A F- |
+F2- |
+% Bar 220 (1:21)
+F2 |
+B e |
+^g e |
+e2- |
+e2 |
+B e |
+^g e |
+e2- |
+e2 |
+c e |
+% Bar 230 (1:24)
+g2- |
+g e |
+c G |
+c e |
+g2- |
+g e |
+c G |
+G B |
+g B |
+^F B |
+% Bar 240 (1:28)
+g B |
+E G |
+B G |
+e B |
+G E |
+A c |
+f2- |
+f c |
+A F |
+B e |
+% Bar 250 (1:32)
+^g2- |
+^g e |
+B ^G |
+c e |
+a2- |
+a2- |
+a2 |
+c e |
+a2- |
+a2- |
+% Bar 260 (1:35)
+a2 |
+A,2- |
+A, G,- |
+G,2 |
+F,2 |
+E,2- |
+E,2 |
+[E,2B,2E2^G2B2e2] |
+z2 |
+A c |
+% Bar 270 (1:39)
+e c |
+B d |
+g2 |
+c e |
+g2- |
+g e |
+c G |
+G B |
+g B |
+^F B |
+% Bar 280 (1:43)
+g B |
+E G |
+B g- |
+g B |
+G B |
+A, c |
+a c |
+G B |
+g2- |
+g f |
+% Bar 290 (1:47)
+e2- |
+e2- |
+e2 |
+B e |
+^g B |
+e2- |
+e2 |
+e ^g |
+b e |
+e2- |
+% Bar 300 (1:50)
+e2 |
+A c |
+e c |
+B d |
+g2 |
+c e |
+g2- |
+g e |
+c G |
+G B |
+% Bar 310 (1:54)
+g B |
+^F B |
+g B |
+E G |
+B g |
+e B |
+G B |
+A c |
+a2- |
+a2- |
+% Bar 320 (1:58)
+a2 |
+E ^G |
+B e- |
+e2- |
+e2 |
+c e |
+a2- |
+a2- |
+a2 |
+c e |
+% Bar 330 (2:01)
+a2- |
+a2- |
+a2 |
+A, [ce] |
+[df] [ce] |
+[Bd] [c-e-] |
+[c2e2] |
+[A2c2] |
+A, [B-d-] |
+[Bd] A, |
+% Bar 340 (2:05)
+B c |
+A, [ce] |
+[df] [ce] |
+[Bd] [c-e-] |
+[c2e2] |
+[A2c2] |
+A, [B-d-] |
+[Bd] A, |
+B c |
+A, [ce] |
+% Bar 350 (2:09)
+[df] [ce] |
+[Bd] [c-e-] |
+[c2e2] |
+[A2c2] |
+A, [B-d-] |
+[Bd] A, |
+B c |
+A, [E-A-c-] |
+[EAc] A, |
+[G,2D2G2B2] |
+% Bar 360 (2:12)
+G, F,- |
+F,- [F,-C] |
+[F,-F] [F,-A] |
+[F,-e] [F,-c] |
+[F,-A] [F,F] |
+F,- [F,-C] |
+[F,-F] [F,-A] |
+[F,-e] [F,-c] |
+[F,-A] [F,F] |
+G,- [G,-D] |
+% Bar 370 (2:16)
+[G,-G] [G,-B] |
+[G,-g] [G,-B] |
+[G,-G] [G,D] |
+G,- [G,-D] |
+[G,-G] [G,-B] |
+[G,-g] [G,-B] |
+[G,-G] [G,D] |
+c ^d |
+g c' |
+d f |
+% Bar 380 (2:20)
+^a d |
+^D ^A |
+^d g |
+^a g |
+^d ^A |
+^A d |
+f d |
+A d |
+f ^a |
+G d |
+% Bar 390 (2:24)
+g ^a |
+d ^a |
+g d |
+c ^d |
+g c' |
+^A ^d |
+g c' |
+^G c |
+^d ^g |
+c' ^g |
+% Bar 400 (2:27)
+^d c |
+G B |
+d g |
+b g |
+d B |
+G B |
+d g |
+b g |
+d B |
+c ^d |
+% Bar 410 (2:31)
+g c' |
+d f |
+^a d |
+^D ^A |
+^d g |
+^a g |
+^d ^A |
+^A d |
+f d |
+A d |
+% Bar 420 (2:35)
+f ^a |
+G d |
+g ^a |
+d ^a |
+g d |
+^G c |
+^d ^g |
+c' ^g |
+^d c |
+G B |
+% Bar 430 (2:38)
+d g |
+b g |
+d B |
+C c |
+^d g |
+c' g |
+^d c |
+C c |
+^d g |
+c' g |
+% Bar 440 (2:42)
+^d c |
+^D ^A |
+^d g |
+^a g |
+^d ^A |
+^D ^A |
+^d g |
+^a g |
+^d ^A |
+^A d |
+% Bar 450 (2:46)
+f d |
+A d |
+f ^a |
+G d |
+g ^a |
+d ^a |
+g d |
+c ^d |
+g c' |
+^A ^d |
+% Bar 460 (2:49)
+g c' |
+^G c |
+^d ^g |
+c' ^g |
+^d c |
+G B |
+d g |
+b g |
+d B |
+G B |
+% Bar 470 (2:53)
+d g |
+b g |
+d B |
+^D ^A |
+^d g |
+^a g |
+^d ^A |
+^D ^A |
+^d g |
+^a g |
+% Bar 480 (2:57)
+^d ^A |
+^A d |
+f d |
+A d |
+f ^a |
+G d |
+g ^a |
+d ^a |
+g d |
+^G c |
+% Bar 490 (3:01)
+^d ^g |
+c' ^g |
+^d c |
+G B |
+d g |
+b g |
+d B |
+C c |
+^d g |
+c' g |
+% Bar 500 (3:04)
+^d c |
+C c |
+^d g |
+c' g |
+^d c |
+^G c |
+^d ^g |
+c' ^g |
+^d c |
+G B |
+% Bar 510 (3:08)
+d g |
+b g |
+d B |
+C c |
+^d g |
+c' g |
+^d c |
+C c |
+^d g |
+c' g |
+% Bar 520 (3:12)
+^d c |
+^G,- [G,-^G] |
+[^G,-c] [G,-^d] |
+[^G,-^g] [G,-^d] |
+[^G,-c] [G,^G] |
+^G,- [G,-^G] |
+[^G,-c] [G,-^d] |
+[^G,-^g] [G,-^d] |
+[^G,-c] [G,^G] |
+G,- [G,-G] |
+% Bar 530 (3:15)
+[G,-B] [G,-d] |
+[G,-g] [G,-d] |
+[G,-B] [G,G] |
+G,- [G,-G] |
+[G,-B] [G,-d] |
+[G,-g] [G,-d] |
+[G,-B] [G,G] |
+z [^dg] |
+[f^g] [^d=g] |
+[df] [^dg] |
+% Bar 540 (3:19)
+z2 |
+[c^d] z |
+z [df] |
+z2 |
+[Bd] [c^d] |
+z [^dg] |
+[f^g] [^d=g] |
+[df] [^dg] |
+z2 |
+[c^d] z |
+% Bar 550 (3:23)
+z [df] |
+z2 |
+[Bd] [c^d] |
+z [^dg] |
+[f^g] [^d=g] |
+[df] [^dg] |
+z2 |
+[c^d] z |
+z [df] |
+z2 |
+% Bar 560 (3:27)
+[Bd] [c^d] |
+z [C-G-c-^d-g-] |
+[C2G2c2^d2g2] |
+[^A,2-F2-^A2-d2-f2-^a2-] |
+[^A,F^Adf^a] [^G,-^D-^G-c-^d-^g-] |
+[^G,2-^D2-^G2-c2-^d2-^g2-] |
+[^G,2-^D2-^G2-c2-^d2-^g2-] |
+[^G,2-^D2-^G2-c2-^d2-^g2-] |
+[^G,2^D2^G2c2^d2^g2] |
+^G, G |
+% Bar 570 (3:30)
+c ^d- |
+^d2- |
+^d2 |
+^G, G |
+c ^d- |
+^d2- |
+^d2 |
+^G, G |
+c ^d- |
+^d2- |
+% Bar 580 (3:34)
+^d2 |
+^G, G |
+c ^d- |
+^d2- |
+^d2 |
++p+ ^G, G |
+c ^d- |
+^d2- |
+^d2 |
++pp+ ^G, G |
+% Bar 590 (3:38)
+c ^d- |
+^d2- |
+^d2 |
++ppp+ ^G, G |
+c ^d- |
+^d2- |
+^d2 |
+z2 |
+z2 |
+z2 |
+% Bar 600 (3:41)
+z2 |
+z2 |
+z2 |
+z2 |
+z2 |
+z2 |]

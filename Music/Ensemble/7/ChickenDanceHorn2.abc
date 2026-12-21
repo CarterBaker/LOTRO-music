@@ -1,0 +1,90 @@
+X: 62
+T: Chicken Dance [Horn 2]
+C: Werner Thomas
+Z: Carica Berrywine
+M: 4/4
+L: 1/16
+Q: 100
+K: C
+
++f+
+%intro
+z4 z4 z4 z4 |
+z4 z4 z4 z4 |
+z4 z4 z4 z4 |
+
+%1
+Cz3 G,z3 Cz3 G,zE,2 |
+D,z3 G,z3 D,z3 G,z3 |
+D,z3 G,z3 D,zG,z A,zB,z |
+Cz3 G,z3 CzG,z A,zB,z |
+Cz3 G,z3 Cz3 G,z3 |
+D,z3 G,z3 D,z3 G,z3 |
+D,z3 G,z3 D,zG,z A,zB,z |
+CzA,z G,zE,z zzG,z A,zB,z |
+
+Cz3 G,z3 Cz3 G,z3 |
+Cz3 G,z3 Cz3 G,z3 |
+Cz3 G,z3 Cz3 E,z3 |
+D,z3 G,z3 D,z3 G,z3 |
+D,z3 G,z3 D,z3 G,z3 |
+D,z3 G,z3 D,z3 G,z3 |
+D,z3 G,z3 D,zG,z A,zB,z |
+CzA,z G,zE,z zzG,z A,zB,z |
+
+%2
+Cz3 G,z3 Cz3 G,zE,2 |
+D,z3 G,z3 D,z3 G,z3 |
+D,z3 G,z3 D,zG,z A,zB,z |
+CzA,z G,zE,z zzG,z A,zB,z |
+Cz3 G,z3 Cz2G, G,zE,2
+D,z3 G,z3 D,z3 G,z3 |
+D,z3 G,z3 D,zG,z A,zB,z |
+CzA,z G,zE,z zzG,z A,zB,z |
+
+Cz3 G,z3 E,z3 zz3 |
+G,z3 G,z3 Cz3 G,z3 |
+Cz3 G,z3 Cz3 G,z3 |
+D,z3 G,z3 D,z3 G,z3 |
+D,z3 G,z3 D,z3 G,z3 |
+D,z3 G,z3 D,z3 G,z3 |
+D,z3 G,z3 D,zG,z A,zB,z |
+CzA,z G,zE,z zzG,z A,zB,z |
+
+%3
+Cz3 G,z3 Cz3 G,zE,z |
+D,z3 G,z3 D,z3 G,z3 |
+D,z3 G,z3 D,z3 G,zB,z |
+CzA,z G,zE,z zzG,z A,zB,z |
+Cz3 G,z3 Cz2G, G,zE,2
+D,z3 G,z3 D,z3 G,z3 |
+D,z3 G,z3 D,z3 G,zB,2 |
+CzA,z G,zE,z zzG,z A,zB,z |
+
+Cz3 G,z3 CzB,zA,zG,z |
+Cz2C G,z3 Cz3 G,z3 |
+CzB,zA,zG,z E,zG,z CzA,z |
+D,z3 G,z3 D,z3 G,z3 |
+D,z3 G,z3 D,z3 G,z3 |
+D,z3 G,z3 D,z3 G,z3 |
+D,z3 G,z3 D,z3 G,zB,z |
+CzA,z G,zE,z z2z2z4 z8 |
+
+%accelerando
+C2z6 G,2z6 C2z6 G,2z2E,2z2 |
+D,7/4z21/4 G,7/4z21/4 D,7/4z21/4 G,7/4z7/4G,7/4z7/4 |
+D,7/4z21/4 G,7/4z21/4 D,6/4z6/4G,6/4z6/4 A,6/4z6/4B,6/4z6/4 |
+C6/4z18/4 G,6/4z18/4 C6/4z6/4G,6/4z6/4 A,6/4z6/4B,6/4z6/4 |
+C5/4z15/4 G,5/4z15/4 C5/4z5/4A,5/4z5/4 G,5/4z5/4E,5/4z5/4 |
+D,5/4z15/4 G,5/4z15/4 D,z3 G,z3 |
+D,z3 G,z3 D,zG,z A,zB,z |
+CzA,z G,zE,z zzG,7/8z7/8 A,7/8z7/8B,7/8z7/8 |
+
+C7/8z21/8 G,7/8z21/8 C7/8z21/8 G,7/8z7/8E,7/8z7/8 |
+D,7/8z21/8 G,7/8z21/8 D,7/8z21/8 G,7/8z21/8 |
+D,7/8z21/8 G,7/8z21/8 D,7/8zG,7/8z7/8 A,7/8z7/8B,7/8z7/8 |
+C3/4z9/4 G,3/4z9/4 C3/4z3/4G,3/4z3/4 A,3/4z3/4B,3/4z3/4 |
+C3/4z9/4 G,3/4z9/4 C3/4z9/4 G,3/4z9/4 |
+D,3/4z9/4 G,3/4z9/4 D,3/4z9/4 G,3/4z9/4 |
+D,3/4z9/4 G,3/4z9/4 D,3/4z9/4 G,3/4z9/4 |
+C3/4z3/4A,3/4z3/4 G,3/4z3/4E,3/4z3/4 z3/4z9/4 C3/4z9/4 |

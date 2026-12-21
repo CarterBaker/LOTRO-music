@@ -1,0 +1,147 @@
+X: 41
+T: DiggyDiggyHole_Multi9 [Bagpipe] (4:12)
+%%part-name Bagpipe
+Z: Arranged by Fin
+M: 4/4
+Q: 120
+K: C maj
+
++mf+ z8 |
+z8 |
+z8 |
+z8 |
+F, ^G, F, G, F, G, =G,3/4 F,/ ^D,3/4 |
+F, ^G, F, G, F,2 C,2 |
+F, ^G, F, G, F, G, =G,3/4 F,/ ^D,3/4 |
+F, ^G, F, G, F,2 C,2 |
+F, ^G, F, G, F, G, =G,3/4 F,/ ^D,3/4 |
+% Bar 10 (0:18)
+F, ^G, F, G, F,2 C,2 |
+F, ^G, F, G, F, G, =G,3/4 F,/ ^D,3/4 |
+F, ^G, F, G, F,2 C,2 |
+z8 |
++mp+ [F,^G,^C] z [F,G,] z [F,G,] [^D,=G,] F,2 |
+z8 |
+[F,^G,^C] z [F,G,] z [F,G,] [^D,=G,] F,2 |
+z8 |
+[F,2^G,2] [F,2G,2] [F,2G,2] [F,2G,2] |
+z8 |
+% Bar 20 (0:38)
+[^D,2G,2] [D,2G,2] [D,2G,2] [D,2G,2] |
+z8 |
+^C2 =C ^A, C4 |
+^A, A, A, C A, ^G, F,2 |
+^C2 =C ^A, C3 ^G, |
+^A, A, A, C A, ^G, F,2 |
+^C2 =C ^A, C4 |
+^D2 C ^A, ^G,3 F, |
+^G, F, G,2 G, ^A, C2 |
+^A, A, A, ^C ^D F D2 |
+% Bar 30 (0:58)
+z8 |
+F,2 F, G, ^G,2 G, C |
+^A,2 ^G, =G, F,4 |
+^G, F, G, F, ^D,4 |
+^G, F, G, F, =G,4 |
+F,2 F, G, ^G,2 G, C |
+^A,2 ^G, =G, F,4 |
+^G, F, G, F, ^D,4 |
+^G, F, G, F, =G,4 |
++mf+ F, ^G, F, G, F, G, =G,3/4 F,/ ^D,3/4 |
+% Bar 40 (1:18)
+F, ^G, F, G, F,2 C,2 |
+z8 |
++mp+ [F,^G,^C] z [F,G,] z [F,G,] [^D,=G,] F,2 |
+z8 |
+[F,^G,^C] z [F,G,] z [F,G,] [^D,=G,] F,2 |
+z8 |
+[F,2^G,2] [F,2G,2] [F,2G,2] [F,2G,2] |
+z8 |
+[^D,2G,2] [D,2G,2] [D,2G,2] [D,2G,2] |
+z8 |
+% Bar 50 (1:38)
+^C2 =C ^A, C4 |
+^A, A, A, C A, ^G, F,2 |
+^C2 =C ^A, C3 ^G, |
+^A, A, A, C A, ^G, F,2 |
+^C2 =C ^A, C4 |
+^D2 C ^A, ^G,3 F, |
+^G, F, G,2 G, ^A, C2 |
+^A, A, A, ^C ^D F D2 |
+z8 |
+F,2 F, G, ^G,2 G, C |
+% Bar 60 (1:58)
+^A,2 ^G, =G, F,4 |
+^G, F, G, F, ^D,4 |
+^G, F, G, F, =G,4 |
+F,2 F, G, ^G,2 G, C |
+^A,2 ^G, =G, F,4 |
+^G, F, G, F, ^D,4 |
+^G, F, G, F, =G,4 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:18)
+z8 |
+^G,8 |
+^G,8 |
+G,8 |
+G,8 |
+z8 |
+z8 |
+^C2 =C ^A, C4 |
+^A, A, A, C A, ^G, F,2 |
+^C2 =C ^A, C4 |
+% Bar 80 (2:38)
+^D2 C ^A, ^G,3 F, |
+^G, F, G,2 G, ^A, C2 |
+^A, A, A, C ^D F D2 |
++mf+ F, ^G, F, G, F, G, =G,3/4 F,/ ^D,3/4 |
+F, ^G, F, G, F,2 C,2 |
+z8 |
++mp+ [F,^G,^C] z [F,G,] z [F,G,] [^D,=G,] F,2 |
+z8 |
+[F,^G,^C] z [F,G,] z [F,G,] [^D,=G,] F,2 |
+z8 |
+% Bar 90 (2:58)
+[F,2^G,2] [F,2G,2] [F,2G,2] [F,2G,2] |
+z8 |
+[^D,2G,2] [D,2G,2] [D,2G,2] [D,2G,2] |
+z8 |
+^C2 =C ^A, C4 |
+^A, A, A, C A, ^G, F,2 |
+^C2 =C ^A, C3 ^G, |
+^A, A, A, C A, ^G, F,2 |
+^C2 =C ^A, C4 |
+^D2 C ^A, ^G,3 F, |
+% Bar 100 (3:18)
+^G, F, G,2 G, ^A, C2 |
+^A, A, A, ^C ^D F D2 |
+z8 |
+F,2 F, G, ^G,2 G, C |
+^A,2 ^G, =G, F,4 |
+^G, F, G, F, ^D,4 |
+^G, F, G, F, =G,4 |
+F,2 F, G, ^G,2 G, C |
+^A,2 ^G, =G, F,4 |
+^G, F, G, F, ^D,4 |
+% Bar 110 (3:38)
+^G, F, G, F, =G,4 |
+z8 |
+z8 |
+z8 |
+z8 |
+^G,8 |
+^G,8 |
+G,8 |
+G,8 |
+z8 |
+% Bar 120 (3:58)
+z8 |
+^C2 =C ^A, C4 |
+^A, A, A, C A, ^G, F,2 |
+^C2 =C ^A, C4 |
+^D2 C ^A, ^G,3 F, |
+^G, F, G,2 G, ^A, C2 |
+^A, A, A, C ^D F D2 |
+z8 |]

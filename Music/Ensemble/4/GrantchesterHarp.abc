@@ -1,0 +1,122 @@
+X: 21
+T: Grantchester Meadows - [harp] (3:23)
+%%part-name harp
+C: Pink Floyd
+Z: Keli
+M: 4/4
+Q: 120
+K: C maj
+
++ppp+ E, z z E E, E E, E |
++pp+ E, E E, E E, E +p+ E, E |
+E, E E, E E, +mp+ E E, E |
++mf+ E, +mp+ E E, +mf+ E E, E E, E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
+% Bar 10 (0:18)
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ A, +p+ A A, A A, +mp+ A A, A |
++mf+ A, +mp+ A A, A +mf+ A, A +mp+ A, +p+ A |
++mp+ A, +p+ A A, A A, +mp+ A A, A |
++mf+ A, +mp+ A A, A +mf+ A, A +mp+ A, +p+ A |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
+% Bar 20 (0:38)
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
+A, +pp+ A A, A A, A A, A |
++mp+ G, +p+ G G, G G, +mp+ G G, G |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ A, +mp+ A A, A +mf+ A, A +mp+ A, +p+ A |
++mp+ G, +p+ G G, G ^F, +mp+ ^F F, F |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ A, +mp+ A A, A +mf+ A, A +mp+ A, +p+ A |
+% Bar 30 (0:58)
++mp+ G, +p+ G G, G ^F, +mp+ ^F F, F |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ A, +mp+ A A, A +mf+ A, A +mp+ A, +p+ A |
++mp+ G, +p+ G G, G ^F, +mp+ ^F F, F |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
+% Bar 40 (1:18)
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++f+ A, +mf+ A A, A A, A A, A |
++f+ A, +mf+ A A, A A, A A, A |
++f+ A, +mf+ A A, A A, A A, A |
++f+ A, +mf+ A A, A A, A A, A |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
+% Bar 50 (1:38)
+E, +p+ E E, E E, +mp+ E E, E |
+E, +p+ E E, E E, +mp+ E E, E |
+E, +p+ E E, E E, +mp+ E E, E |
++p+ A, +pp+ A A, A A, A A, A |
++mp+ G, +p+ G G, G G, +mp+ G G, G |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ A, +mp+ A A, A +mf+ A, A +mp+ A, +p+ A |
++mp+ G, +p+ G G, G ^F, +mp+ ^F F, F |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
+% Bar 60 (1:58)
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ A, +mp+ A A, A +mf+ A, A +mp+ A, +p+ A |
++mp+ G, +p+ G G, G ^F, +mp+ ^F F, F |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ A, +mp+ A A, A +mf+ A, A +mp+ A, +p+ A |
++mp+ G, +p+ G G, G ^F, +mp+ ^F F, F |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
+% Bar 70 (2:18)
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++f+ A, +mf+ A A, A A, A A, A |
++f+ A, +mf+ A A, A A, A A, A |
++f+ A, +mf+ A A, A A, A A, A |
+% Bar 80 (2:38)
++f+ A, +mf+ A A, A A, A A, A |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
+E, +p+ E E, E E, +mp+ E E, E |
+E, +p+ E E, E E, +mp+ E E, E |
+E, +p+ E E, E E, +mp+ E E, E |
++p+ A, +pp+ A A, A A, A A, A |
++mp+ G, +p+ G G, G G, +mp+ G G, G |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ A, +mp+ A A, A +mf+ A, A +mp+ A, +p+ A |
+% Bar 90 (2:58)
++mp+ G, +p+ G G, G ^F, +mp+ ^F F, F |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ A, +mp+ A A, A +mf+ A, A +mp+ A, +p+ A |
++mp+ G, +p+ G G, G ^F, +mp+ ^F F, F |
++mf+ E, +mp+ E E, E +mf+ E, E +mp+ E, +p+ E |
++mp+ E, +p+ E E, E E, +mp+ E E, E |
++mf+ A, +mp+ A A, A +mf+ A, A +mp+ A, +p+ A |
++mp+ G, +p+ G G, G ^F, +mp+ ^F F, F |
+E, +p+ E E, E E, E E, E |
+% Bar 100 (3:18)
++pp+ A, A A, A A, A A, +ppp+ A |
+G, G G, G ^F, z z2 |
+z8 |
+z8 |]

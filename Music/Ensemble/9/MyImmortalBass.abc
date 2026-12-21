@@ -1,0 +1,172 @@
+%abc-2.1
+%%song-title       MY IMMORTAL
+%%song-duration    3:43
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: MY IMMORTAL (3:43) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Kaoss & Ruin
+M: 4/4
+Q: 149
+K: C maj
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:14)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+A,8- |
+A,4- A, z +ff+ A,2 |
+^C8- |
+% Bar 20 (0:30)
+^C4- C3 z |
+A,8- |
+A,4 B,4 |
+^C8- |
+^C4- C3 z |
+^F,6 ^C2- |
+^C8 |
+^F,6 ^C2- |
+^C8 |
++fff+ ^F,6 ^C2- |
+% Bar 30 (0:46)
+^C8 |
+E,4- E, z E,2 |
+B,2 ^F2 E3 z |
+^F6 +ffff+ E2- |
+E2 D2- D4 |
++fff+ E6 +ffff+ ^C2- |
+^C8 |
+^F6 ^G2- |
+^G2- [D-G] D- D4 |
++fff+ B,6 +ffff+ ^G,2- |
+% Bar 40 (1:02)
+^G,8 |
+^F6 D2- |
+D8 |
+[B,6E6] +fff+ [^G,2-^C2-] |
+[^G,8^C8] |
++ffff+ [^C6^F6-] [D2-F2-] |
+[D8^F8] |
++fff+ E8- |
+E8 |
+z8 |
+% Bar 50 (1:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++ff+ A,8- |
+A,8 |
+^G,8- |
+^G,8 |
+z8 |
+% Bar 60 (1:35)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++f+ A,8- |
+A,4- A, z A,2 |
+^C8- |
+% Bar 70 (1:51)
+^C4- C3 z |
+A,8- |
+A,4 B,4 |
+^C8- |
+^C4- C3 z |
+^F,6 +ff+ ^C2- |
+^C8 |
+^F,6 ^C2- |
+^C8 |
+^F,6 ^C2- |
+% Bar 80 (2:07)
+^C8 |
+E,4- E, z E,2 |
+B,2 ^F2 E3 z |
++ffff+ ^F6 E2- |
+E2 D2- D4 |
++fff+ E6 +ffff+ ^C2- |
+^C8 |
+^F6 ^G2- |
+^G2- [D-G] D- D4 |
++fff+ B,6 +ffff+ ^G,2- |
+% Bar 90 (2:23)
+^G,8 |
+^F6 D2- |
+D8 |
+[B,6E6] +fff+ [^G,2-^C2-] |
+[^G,8^C8] |
++ffff+ [^C6^F6-] [D2-F2-] |
+[D8^F8] |
++fff+ E8- |
+E8- |
+E8- |
+% Bar 100 (2:39)
+E4- E/ z7/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 110 (2:55)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z +ff+ E, E, E, E, ^C, E, C, |
++ffff+ [^F,3A3-] +ff+ [^C,A-] [F,A-] [C,A-] [D,2-A2-] |
+[D,6A6-] [^C,A-] [D,A] |
++ffff+ [E,4E4-] +ff+ [E,E-] [D,E] +ffff+ [^C,2-E2-] |
+% Bar 120 (3:11)
+[^C,4E4-] +ff+ [C,2E2-] [C,2E2] |
++ffff+ [^F,3A3-] +ff+ [^C,A-] [F,A-] [C,A-] [D,2-A2-] |
+[D,6A6-] [^C,A-] [D,A] |
++ffff+ [E,4E4-] +ff+ [E,2E2] +ffff+ [^C,2-E2-] |
+[^C,4E4-] +ff+ [^CE-] [B,E-] [A,E-] [^G,E] |
+^F,4 ^C, C, +ffff+ [D,2-E2-] |
+[D,2-E2] [D,2D2-] +ff+ [D,2D2-] [^C,D-] [D,D] |
++fff+ [E,4E4-] +ff+ [E,E-] [D,E] +ffff+ [^C,2-^C2-] |
+[^C,2^C2-] +ff+ [C,2C2-] [C,4C4] |
++ffff+ [^F,4^F4-] +ff+ [F,F-] [^C,F] +ffff+ [D,2-^G2-] |
+% Bar 130 (3:27)
+[D,2-^G2-] [D,-D-G] [D,D-] +ff+ [D,4D4] |
++fff+ [E,3B,3-] +ff+ [E,B,-] [E,B,-] [D,B,] +ffff+ [^C,2-^G,2-] |
+[^C,2^G,2-] +ff+ [C,2G,2-] [G,-^C] [G,-B,] [G,A,] G, |
++ffff+ [^F,3^F3-] +ff+ [^C,F-] [F,F-] [C,F] +ffff+ [D,2-D2-] |
+[D,4D4-] +ff+ [D,2D2-] [^C,D-] [D,D] |
++ffff+ [E,4B,4-E4-] +ff+ [E,2B,2E2] +fff+ [^C,2-^G,2-^C2-] |
+[^C,2^G,2-^C2-] +ff+ [C,2G,2-C2-] [C,4G,4C4] |
++ffff+ [^F,4^C4-^F4-] +ff+ [F,C-F-] [^C,CF-] +ffff+ [D,2-D2-F2-] |
+[D,2D2-^F2-] +ff+ [D,2D2-F2-] [D,2D2-F2-] [^C,D-F-] [D,DF] |
++fff+ [E,8-E8-] |
+% Bar 140 (3:43)
+[E,8E8-] |
+E8- |
+E4- E/ z7/2 |]
+

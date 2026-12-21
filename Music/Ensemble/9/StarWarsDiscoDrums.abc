@@ -1,0 +1,141 @@
+%abc-2.1
+%%song-title       Meco STAR WARS
+%%song-duration    3:43
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 8
+T: Meco STAR WARS (3:43) - Basic Drum
+%%part-name Basic Drum
+Z: Kaoss of Gladden
+M: 4/4
+Q: 123
+K: C maj
+
++mf+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:17)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+C2- C- C3/4 z// +mp+ G4- |
+G2- G3/2 z/ +mf+ F3/2 +mp+ E5/4 z// +mf+ D |
+z// c11/4 G- G4- |
+G2- G- G// z3/4 F3/2 E3/2 D |
+c3 G- G4- |
+% Bar 20 (0:37)
+G2- G3/2 z/ F z// E5/4 z// +mp+ F z// |
++p+ D8- |
+D4- D2- D- D// z3/4 |
++mf+ C2- C- C3/4 z// G4- |
+G2- G3/2 z/ +mp+ F3/2 E5/4 z// D |
++mf+ c3 G- G4- |
+G2- G- G// z3/4 F3/2 E5/4 z// +mp+ D3/4 z// |
++mf+ c3 G- G4- |
+G2- G3/2 z/ +mp+ F- F// z// E z// +p+ F5/4 |
+z// D27/4 z |
+% Bar 30 (0:56)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++mf+ C2- C- C3/4 z// +mp+ G4- |
+G2- G3/2 z/ +mf+ F3/2 +mp+ E5/4 z// +mf+ D |
+% Bar 40 (1:16)
+z// c11/4 G- G4- |
+G2- G- G// z3/4 F3/2 E3/2 D |
+c3 G- G4- |
+G2- G3/2 z/ F z// E5/4 z// +mp+ F z// |
+D8- |
+D4- D- D// z11/4 |
++p+ [C2-F2-A2-] [C-F-A-] [C3/4F3/4A3/4-] A// [F2-A2-c2-] [F-A-c-] [F//A//-c//-] [A//-c//] A// z// |
+[F2-A2-] [F-A-] [F3/4-A3/4] F// [D-G-B-] [D3/4G3/4B3/4-] B// [B,-D-G-] [B,/D/-G/-] [D//G//-] G// |
++mp+ [C2-F2-] [C-F-] [C3/4F3/4] z// +p+ [F//-A//c//-] [F7/4-c7/4-] [F-c-] [F3/4c3/4] z// |
+[A-c-] [A/-c/] A// z// [F-A-] [F3/4A3/4-] A// [G2-B2-] [G-B-] [G//B//-] B// z/ |
+% Bar 50 (1:35)
++mp+ [C2-F2-A2-] [C-F-A-] [C3/4F3/4A3/4-] A// +p+ [F2-A2-c2-] [F-A-c-] [F3/4A3/4-c3/4] A// |
+[^F2-A2-] [F3/2-A3/2] F/ [D2-G2-] [D//-G//] D3/4- D// z3/4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:55)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:14)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z3 +pp+ [F-A-] [F-A] F// z3/4 +p+ [F/-A/] F// z5/4 |
+z8 |
+z3 [F-A-] [F-A-] [F//A//] z3/4 [F/A/] z3/2 |
+z8 |
+% Bar 80 (2:34)
+z8 |
+z8 |
+z8 |
+z8 |
+z3 +pp+ [F-A-] [F3/2A3/2] z/ +p+ [F/-A/] F// z5/4 |
+z8 |
+z3 +pp+ [F-A-] [F-A-] [F//A//] z3/4 +p+ [F3/4A3/4] z5/4 |
++mf+ A, z/ +mp+ A,// z// +f+ C/ z/ +mf+ A,3/2 z/ G,3/4 z// E,/ z/ G,/ z/ |
+A, z/ +mp+ A,/ +mf+ C/ z/ A,3/2 z/ G,3/4 z// E,/ z/ G,// z3/4 |
+A, z/ +mp+ A,/ +mf+ C/ z/ A,- A,// z3/4 G,3/4 z// +f+ E,/ z/ +mf+ G,/ z/ |
+% Bar 90 (2:53)
++f+ D z/ +mf+ D// z// D// z3/4 +f+ D/ z/ D/ z/ E- E- E// z3/4 |
++mf+ A,3/4 z3/4 A,/ C/ z/ A,3/2 z/ C/ z/ A,/ z/ G,/ z/ |
++p+ F,4- F,- F,// z11/4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++mf+ C2- C- C3/4 z// +mp+ G4- |
+% Bar 100 (3:13)
+G2- G3/2 z/ +mf+ F3/2 +mp+ E5/4 z// +mf+ D |
+z// c11/4 G- G4- |
+G2- G- G// z3/4 F3/2 E3/2 D |
+c3 G- G4- |
+G2- G3/2 z/ F z// E5/4 z// +mp+ F z// |
++p+ D8- |
+D4- D2- D- D// z3/4 |
++mf+ C2- C- C3/4 z// +mp+ G4- |
+G2- G3/2 z/ +mf+ F3/2 +mp+ E5/4 z// +mf+ D |
+z// c11/4 G- G4- |
+% Bar 110 (3:32)
+G2- G- G// z3/4 F3/2 E3/2 D |
+c3 G- G4- |
+G2- G3/2 z/ F z// E5/4 z// +mp+ F z// |
++p+ D8- |
+D4- D- D3/4 z// +f+ G z/ +mf+ G/ |
+z8 |]
+

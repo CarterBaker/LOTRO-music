@@ -1,0 +1,116 @@
+%abc-2.1
+%%song-title       Acoustic Grand Piano
+%%song-duration    2:53
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 5
+T: Acoustic Grand Piano (2:53) - Basic Clarinet
+%%part-name Basic Clarinet
+Z: Kaoss of Gladden
+M: 6/8
+Q: 95
+K: C maj
+
++fff+ z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+% Bar 10 (0:17)
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+^d3/8 z/8 +mf+ d/8 z/8 +ff+ d5/8 z/8 +fff+ d/ e/ d/- |
++f+ [^c/8-^d/8] c11/8 z/ +fff+ ^G/ +ff+ B3/8 z/8 |
++fff+ B- B/- [^C/8B/8] z/8 C// z// C// z// C/8 z/8 |
+^C3/8 z/8 C/8 z/8 C3/8 z/8 C/8 z/8 C/ z |
+^d3/8 z/8 +ff+ d/8 z/8 d5/8 z/8 +fff+ d/ +ff+ e/ +fff+ d/ |
+% Bar 20 (0:36)
+^c3/2 z/ ^G/ e/ |
+^d- d/- d/8 z11/8 |
+^C3/8 z/8 C/8 z/8 C3/8 z/8 C/8 z/8 C3/8 z/8 +ff+ C/8 z3/8 +fff+ C/8 z3/8 |
+^C// z// C/8 z/8 +ff+ C// z// +fff+ C/8 z/8 C// z3/4 C/8 z/8 C/8 z/8 |
+^C3/8 z/8 C/8 z/8 +ff+ C3/8 z/8 +fff+ C/8 z/8 C3/8 z/8 C/8 z/8 C// z// C/8 z/8 |
+^C3/8 z/8 C/8 z/8 C// z// C/8 z5/8 ^D/8 z/8 D/8 z/8 D/8 z/8 D/8 z/8 |
+^C// z// +ff+ C/8 z/8 +fff+ C// z// C/8 z/8 C// z3/4 C/8 z/8 C/8 z/8 |
+^C3/8 z/8 C/8 z/8 C// z// C/8 z/8 C3/8 z/8 +ff+ C/8 z/8 +fff+ C/ z// |
+^D/8 z3/8 D/8 z/8 D// z// D/8 z/8 D// z// D/8 z/8 D// z// D/8 z/8 |
+^D// z// D// z// D// z// D/- D/8 z7/8 |
+% Bar 30 (0:54)
+^g- g/- g3/8 z/8 +ff+ ^f/ e/- |
++fff+ [^d/8-e/8] d7/8- d/- d3/8 z/8 d/ +ff+ ^c/- |
++fff+ [^c/8^d/8-] d7/8 e- e/8 z3/8 c/ |
+^f +ff+ e/ ^d/- d/ +f+ ^c/ |
++fff+ ^g2 +ff+ ^f/ +fff+ e/- |
+[^d/8-e/8] d7/8- d3/4 z// d/ +f+ ^c/ |
++fff+ ^d- [d/8e/8-] e7/8 ^c/ +ff+ e/ |
++fff+ ^f +ff+ e/ +f+ ^d/- d/ e3/8 z/8 |
++ff+ e/ ^c/- c3/2 z/ |
++fff+ ^d3/8 z/8 +mf+ d/8 z/8 +ff+ d5/8 z/8 +fff+ d/ e/ d/- |
+% Bar 40 (1:13)
++f+ [^c/8-^d/8] c11/8 z/ +fff+ ^G/ +ff+ B3/8 z/8 |
++fff+ B- B/- [^C/8B/8] z/8 C// z// C// z// C/8 z/8 |
+^C3/8 z/8 C/8 z/8 C3/8 z/8 C/8 z/8 C/ z |
+^d3/8 z/8 +ff+ d/8 z/8 d5/8 z/8 +fff+ d/ +ff+ e/ +fff+ d/ |
+^c3/2 z/ ^G/ e/ |
+^d- d/- d/8 z11/8 |
+^C3/8 z/8 C/8 z/8 C3/8 z/8 C/8 z/8 C3/8 z/8 +ff+ C/8 z3/8 +fff+ C/8 z3/8 |
+^C// z// C/8 z/8 +ff+ C// z// +fff+ C/8 z/8 C// z3/4 C/8 z/8 C/8 z/8 |
+^C3/8 z/8 C/8 z/8 +ff+ C3/8 z/8 +fff+ C/8 z/8 C3/8 z/8 C/8 z/8 C// z// C/8 z/8 |
+^C3/8 z/8 C/8 z/8 C// z// C/8 z5/8 ^D/8 z/8 D/8 z/8 D/8 z/8 D/8 z/8 |
+% Bar 50 (1:32)
+^C// z// +ff+ C/8 z/8 +fff+ C// z// C/8 z/8 C// z3/4 C/8 z/8 C/8 z/8 |
+^C3/8 z/8 C/8 z/8 C// z// C/8 z/8 C3/8 z/8 +ff+ C/8 z/8 +fff+ C/ z// |
+^D/8 z3/8 D/8 z/8 D// z// D/8 z/8 D// z// D/8 z/8 D// z// D/8 z/8 |
+^D// z// D// z// D// z// D/- D/8 z7/8 |
+^g- g/- g3/8 z/8 +ff+ ^f/ e/- |
++fff+ [^d/8-e/8] d7/8- d/- d3/8 z/8 d/ +ff+ ^c/- |
++fff+ [^c/8^d/8-] d7/8 e- e/8 z3/8 c/ |
+^f +ff+ e/ ^d/- d/ +f+ ^c/ |
++fff+ ^g2 +ff+ ^f/ +fff+ e/- |
+[^d/8-e/8] d7/8- d3/4 z// d/ +f+ ^c/ |
+% Bar 60 (1:51)
++fff+ ^d- [d/8e/8-] e7/8 ^c/ +ff+ e/ |
+^g +f+ ^f/ g/- g/ f/- |
+[^f/8^g/8-] g23/8- |
+^g3- |
+^g- g/- g/8 z3/8 +ff+ ^c// z// +f+ c/ |
++ff+ d/- d/8 z/8 d/ z// +fff+ d/ z// +ff+ d3/4 |
++f+ ^c2- c// z3/4 |
++ff+ ^c- c/- c3/8 z9/8 |
++fff+ ^c2 z |
+d/- d/8 z/8 +ff+ d/ z// d/ z// d5/8 z/8 |
+% Bar 70 (2:10)
++f+ ^c- c3/4 z5/4 |
++ff+ ^c- c/- c/8 z11/8 |
+^c- c/- c/8 z11/8 |
++f+ a3- |
++mf+ [^g/8-a/8] g15/8 ^f/ e/ |
++f+ ^d- d/- d3/8 z/8 +ff+ d/ +f+ ^c/ |
+^d e z/ +mf+ ^c/ |
++f+ ^f/- f3/8 z/8 e/ +mf+ ^d/- d/- [^c/8-d/8] c// z/8 |
++f+ ^g2 +mf+ ^f/ +f+ e/- |
++mf+ [^d/8-e/8] d7/8- d3/4 z// +f+ d/ +mf+ ^c/- |
+% Bar 80 (2:29)
+[^c/8^d/8-] d7/8 +f+ e/- e/8 z3/8 c/ e/ |
++mf+ ^g +f+ ^f/ e/- e/ +mf+ ^d/ |
++f+ ^g- g3/4 z// g/ a/- |
++mf+ [^g/8-a/8] g15/8 ^f/ +f+ e/ |
++mf+ ^d +f+ e3/4 z// +mf+ ^c/ +ff+ e/ |
+^f +f+ e/ ^d/- d/ +mf+ ^c/ |
++ff+ ^g- g3/4 z// +mf+ g/ +f+ a/ |
++mf+ ^g2- [^f/8-g/8] f// z/8 e/- |
+[^d/8-e/8] d7/8 +f+ e ^c/ e/ |
++mf+ ^g +f+ ^f/- +mf+ [f/8g/8-] g3/8- g/ f/ |
+% Bar 90 (2:48)
+^g- g3/8 z13/8 |
+^g3/2 z/ z |
++f+ ^g3/2 z/ z |]
+

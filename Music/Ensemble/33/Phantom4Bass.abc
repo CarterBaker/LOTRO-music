@@ -1,0 +1,156 @@
+%abc-2.1
+%%song-title       AndrewLloydWebber Phantom of the Opera
+%%song-duration    4:13
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: Phantom of the Opera (4:15) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Kaoss of Gladden
+M: 4/4
+Q: 120
+K: C maj
+
++fff+ D D D D D D D D |
+D D D D +ffff+ D ^C =C B, |
+^A, A, A, A, A, A, A, A, |
+^G, ^A, A, A, A, A, A, A, |
+D D D D D D D D |
+D D D D D ^C =C B, |
+^A, A, A, A, A, A, A, A, |
+^G, ^A, A, A, A, B, C ^C |
+D D D D D D D D |
+% Bar 10 (0:18)
+D D D D D D D D |
+G G G G G G G G |
+C C C C C C C C |
+D D D D D D D C |
+D D D D D D D D |
+G G G G G G G G |
+C C C C C C C C |
+D D D D D D D D |
+D D D D D D D D |
+^A, A, A, A, A, A, A, A, |
+% Bar 20 (0:38)
+C C C C C C C C |
+D D D D D D D C |
+D D D D D D D D |
+D D D D D D D D |
+D D D D D D D D |
+^A, A, A, A, A, A, A, A, |
+^A, A, A, A, A, A, A, A, |
+D D D D D D D D |
+D D D D D ^C =C B, |
+^A, A, A, A, A, A, A, A, |
+% Bar 30 (0:58)
+^G, ^A, A, A, ^C =C B, A, |
+G G G G G G d2 |
+G G G G G G D D |
+C C C C C C C C |
+F F F F F F F F |
+G G G G G G d2 |
+G G G G G G D D |
+C C C C C C C C |
+F F F F F F F F |
+G G G G G G d2 |
+% Bar 40 (1:18)
+G G G G G G D D |
+^D D D D D D D D |
+F F F F F F F F |
+G G G G G G G D |
+G G G G G G D D |
+G G G G G G D D |
+G G G G G G G D |
+C C C C C C C C |
+^F F F F F F F F |
+G G G G G G G G |
+% Bar 50 (1:38)
+G G G G G ^F =F E |
+^D D D D D D D D |
+D D D D D D D D |
+E E z E E2 z E |
+E E z E E2 z E |
+A A z A A2 z A |
+^F F z F F2 z F |
+B B z B B2 z B |
+B B z B B2 z B |
+A A z A A2 z A |
+% Bar 60 (1:58)
+^F F z F F2 z F |
+B B z B B2 z B |
+B B z B B2 z B |
+C C z C C2 z C |
+D D z D D2 z D |
+E E z E E2 z E |
+E E z E E2 B, B, |
+E E z E E2 z E |
+E E z E E2 z E |
+C C z C C2 z C |
+% Bar 70 (2:18)
+C C z C C2 z C |
+E E E E E E E E |
+E E E E E ^D =D ^C |
+C C C C C C C C |
+C C C C C ^C D ^D |
+E E E E E E E E |
+E E E E E ^D =D ^C |
+C3/4 z// C3/4 z// C3/4 z// C3/4 z// C3/4 z// C3/4 z// C3/4 z// C3/4 z// |
+C3/4 z// C3/4 z// C3/4 z// C3/4 z// C3/4 z// ^C3/4 z// D3/4 z// E3/4 z// |
+F3/4 z// F3/4 z// F3/4 z// F3/4 z// F3/4 z// F3/4 z// F3/4 z// ^D3/4 z// |
+% Bar 80 (2:38)
+F3/4 z// F3/4 z// F3/4 z// F3/4 z// F3/4 z// F3/4 z// F3/4 z// F3/4 z// |
+^C3 C C3 C |
+^D3 D D3 D |
+F3 F F3 F |
+F3 F F3 F |
+^C3 C C3 C |
+^D3 D D3 D |
+F3 F F3 F |
+F3 F F F ^D C |
+^C C- C C C3 C |
+% Bar 90 (2:58)
+^D D- D D D3 D |
+F F- F F F3 F |
+F F- F F F3 F |
+F F- F F F3 F |
+F F- F F F3 F |
+^C C- C C C3 C |
+^C C- C C C3 C |
+F F F F F F F F |
+F F F F F F F F |
+^C C C C C C C C |
+% Bar 100 (3:18)
+^C C C C C D ^D E |
+F F F F F F F F |
+F F F F F E ^D =D |
+^C C C C C C C C |
+^C C C C C D ^D E |
+F F F ^D F F F F |
+F F F F F E ^D =D |
+^C C C B, C C C C |
+^C C C C C ^D F ^F |
+G G G F G G G G |
+% Bar 110 (3:38)
+G G G G G ^F =F E |
+^D D D ^C D D D D |
+^D D D D D E F ^F |
+G G G F G G G G |
+G G G G G ^F =F E |
+^D D D ^C D D D D |
+^D D D D D F G ^G |
+A A A G A A A A |
+A A A A A ^G =G ^F |
+F F F ^D F F F F |
+% Bar 120 (3:58)
+F F F F F ^F G ^G |
+A A A G A A A A |
+A A A A A ^G =G ^F |
+F F F ^D F F F F |
+F F F F F ^F G ^G |
+A A A G A A A A |
+A A A A A ^G =G ^F |
+A8- |
+%%Q: 125
+A96/25 z96/25 |]
+

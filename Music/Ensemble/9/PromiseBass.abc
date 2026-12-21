@@ -1,0 +1,82 @@
+X: 3
+T: Promise - Theorbo
+C: Kohmi Hirose
+N: Adapted and Arranged in ABC format for LotRO by Dolory,Elendilmir server(US)
+%%part-name Theorbo
+%%song-duration    4:48
+%%abc-creator Maestro v2.3.0
+%%abc-version 2.1
+M: 4/4
+Q: 31
+K: C maj
+
++f+ z4 [c4-f4-] |
+[c2-f2-] [c/8f/8] z47/8 |
+z8 |
+z8 |
+C// z/8 +ff+ c// z/8 +f+ C// +ff+ F// z/8 F/8 z/8 +f+ F/8 +ff+ ^D/8 C/8 F,/- F,/8 z/8 +f+ F// +ff+ D// z/8 D/8 z/8 +f+ D/8 +ff+ ^A,// ^D,/- D,/8 z/8 +f+ D//
+	+ff+ ^C// z/8 C/8 z/8 +f+ C/8 +ff+ ^G,// ^C,/- C,/8 z/8 +f+ C// +ff+ =C// z/8 C/8 z/8 +f+ C/8 +ff+ F,// |
+C/- C/8 z/8 +f+ C// +ff+ ^A,// z/8 A,/8 z/8 +f+ A,/8 +ff+ F,/8 ^G,/8 A,/- A,/8 z/8 +f+ A,// +ff+ C// z/8 C/8 z/8 +f+ C/8 +ff+ F,// C,/- C,/8 z/8 +f+ C// +ff+
+	F// z/8 F/8 z/8 +f+ F/8 +ff+ C/8 ^D/8 F// +f+ C// +ff+ F,// +f+ F// +ff+ =G,/8 z3/8 G,3/8 C/8 |
+z// +f+ F,/8 z/8 ^D,/8 z/8 ^C,3/8 z/8 C,/8 z/8 C,3/8 C,/8 C,/8 z/8 C,/ G,// C,/8 z/8 C,/8 z/8 C,3/8 C,/8 C,/8 z/8 C,/ ^G,// G,/8 z/8 G,/8 z/8 G,3/8 G,/8 G,/8
+	z/8 G,/ D,// G,/8 z/8 G,/8 z/8 G,3/8 G,/8 |
+^G,/8 z/8 G,// ^D,// =D,// ^C,/8 z/8 C,/8 z/8 C,3/8 C,/8 C,/8 z/8 C,/ =G,// C,/8 z/8 C,/8 z/8 C,3/8 C,/8 C,/8 z/8 C,/ ^G,// G,/8 z/8 G,/8 z/8 G,3/8 G,/8 G,/8
+	z/8 G,/ ^D,// G,/8 z/8 G,/8 z/8 G,3/8 G,/8 |
+^G,/8 z/8 G,// ^D,// =D,// ^C,/8 z/8 C,/8 z/8 C,3/8 C,/8 C,// G,// C,// G,// C/8 z/8 C/8 z/8 C3/8 C/8 C// E,// F,// =G,// F,/8 z/8 F,/8 z/8 F,3/8 F,/8 F,// G,//
+	F,/8 z/8 F,// ^A,/8 z/8 A,/8 z/8 A,3/8 A,/8 |
+% Bar 10 (1:09)
+^A,// F,// D,// F,// B,/8 z/8 B,/8 z/8 B,/8 z// B,/8 B,// B,// B,// B,// E,/8 z/8 E,/8 z/8 E,3/8 E,/8 E,// B,// E,// E,// +ff+ ^D/8 z3/8 D3/8 +f+ A,/8 +ff+ D//
+	D// =D// +f+ ^C// +ff+ =C/8 z3/8 C3/8 z/8 |
++f+ C3/8 z/8 +ff+ ^D3/8 z/8 F// z/8 F/8 z/8 +f+ F/8 +ff+ D/8 C/8 F,/- F,/8 z/8 +f+ F// +ff+ D// z/8 D/8 z/8 +f+ D/8 +ff+ ^A,// ^D,/- D,/8 z/8 +f+ D// +ff+ ^C//
+	z/8 C/8 z/8 +f+ C/8 +ff+ ^G,// ^C,/- C,/8 z/8 +f+ C// +ff+ =C// z/8 C/8 z/8 +f+ C/8 +ff+ F,// |
+C/- C/8 z/8 +f+ C// +ff+ ^A,// z/8 A,/8 z/8 +f+ A,/8 +ff+ F,/8 ^G,/8 A,/- A,/8 z/8 +f+ A,// +ff+ C// z/8 C/8 z/8 +f+ C/8 +ff+ F,// C,// C,// z// +f+ C// +ff+
+	F// z/8 F/8 z/8 +f+ F/8 +ff+ C/8 ^D/8 F// +f+ C// +ff+ F,// +f+ F// +ff+ =G,/8 z3/8 G,3/8 G,/8 |
+C/8 z/8 C/ C,// F// z/8 F/8 z/8 +f+ F/8 +ff+ ^D/8 C/8 F// C// F,// +f+ F// +ff+ D// z/8 D/8 z/8 +f+ D/8 +ff+ ^A,// ^D,/- D,/8 z/8 +f+ D// +ff+ ^C// z/8 C/8 z/8
+	+f+ C/8 +ff+ ^G,// C// C// G,// +f+ C// +ff+ =C// z/8 C/8 z/8 +f+ C/8 +ff+ F,// |
+C,/- C,/8 z/8 +f+ C// +ff+ ^A,// z/8 A,/8 z/8 +f+ A,/8 +ff+ F,/8 ^G,/8 A,// A,// F,// +f+ A,// +ff+ C// z/8 C/8 z/8 +f+ C/8 +ff+ F,// C// =G,// +f+ A,// C//
+	+ff+ F// z/8 F/8 z/8 +f+ F/8 +ff+ C/8 ^D/8 F// +f+ C// +ff+ F,// +f+ ^G,// +ff+ =G,// z// G,3/8 z/8 |
+C3/8 z/8 C/ +f+ F- F F- F F- F F |
+z// F,// ^D,// ^C,3/8 z/8 C,/8 z/8 C,3/8 C,/8 C,/8 z/8 C,/ G,// C,/8 z/8 C,/8 z/8 C,3/8 C,/8 C,/8 z/8 C,/ ^G,// G,/8 z/8 G,/8 z/8 G,3/8 G,/8 G,/8 z/8 G,/ D,//
+	G,/8 z/8 G,/8 z/8 G,3/8 G,/8 |
+^G,/8 z/8 G,// ^D,// =D,// ^C,/8 z/8 C,/8 z/8 C,3/8 C,/8 C,/8 z/8 C,/ =G,// C,/8 z/8 C,/8 z/8 C,3/8 C,/8 C,/8 z/8 C,/ ^G,// G,/8 z/8 G,/8 z/8 G,3/8 G,/8 G,/8
+	z/8 G,/ ^D,// G,/8 z/8 G,/8 z/8 G,3/8 G,/8 |
+^G,/8 z/8 G,// ^D,// =D,// ^C,/8 z/8 C,/8 z/8 C,3/8 C,/8 C,// G,// C,// G,// C/8 z/8 C/8 z/8 C3/8 C/8 C// E,// F,// =G,// F,/8 z/8 F,/8 z/8 F,3/8 F,/8 F,// G,//
+	F,/8 z/8 F,// [^A,/8^A/8-] A/8- [A,/8A/8-] A/8- [A,3/8A3/8-] [A,/8A/8-] |
+[^A,//^A//-] [F,//A//-] [D,//A//-] [F,//A//] B,/8 z/8 B,/8 z/8 B,/8 z// B,/8 B,// B,// B,// B,// E,/8 z/8 E,/8 z/8 E,3/8 E,/8 E,// B,// E,// E,// +ff+ ^D/8 z3/8
+	D3/8 +f+ A,/8 +ff+ D// D// =D// +f+ ^C// +ff+ =C/8 z3/8 C3/8 z/8 |
+% Bar 20 (2:27)
++f+ C3/8 z/8 +ff+ ^D3/8 z/8 F// z/8 F/8 z/8 +f+ F/8 +ff+ D/8 C/8 F,/- F,/8 z/8 +f+ F// +ff+ D// z/8 D/8 z/8 +f+ D/8 +ff+ ^A,// ^D,/- D,/8 z/8 +f+ D// +ff+ ^C//
+	z/8 C/8 z/8 +f+ C/8 +ff+ ^G,// ^C,/- C,/8 z/8 +f+ C// +ff+ =C// z/8 C/8 z/8 +f+ C/8 +ff+ F,// |
+C/- C/8 z/8 +f+ C// +ff+ ^A,// z/8 A,/8 z/8 +f+ A,/8 +ff+ F,/8 ^G,/8 A,/- A,/8 z/8 +f+ A,// +ff+ C// z/8 C/8 z/8 +f+ C/8 +ff+ F,// C,// C,// z// +f+ C// +ff+
+	F// z/8 F/8 z/8 +f+ F/8 +ff+ C/8 ^D/8 F// +f+ C// +ff+ F,// +f+ F// +ff+ =G,// z/8 G,/8 z/8 +f+ =D/8 +ff+ A,// |
+C/8 z/8 C/ E// F// z/8 F/8 z/8 +f+ F/8 +ff+ ^D/8 C/8 F// C// F,// +f+ F// +ff+ D// z/8 D/8 z/8 +f+ D/8 +ff+ ^A,// ^D,/- D,/8 z/8 +f+ D// +ff+ ^C// z/8 C/8 z/8
+	+f+ C/8 +ff+ ^G,// C// D// C// +f+ C// +ff+ =C// z/8 C/8 z/8 +f+ C/8 +ff+ F,// |
+C,/- C,/8 z/8 +f+ C// +ff+ ^A,// z/8 A,/8 z/8 +f+ A,/8 +ff+ F,/8 ^G,/8 A,// A,// F,// +f+ A,// +ff+ C// z/8 C/8 z/8 +f+ C/8 +ff+ F,// C// =G,// +f+ A,// C//
+	+ff+ F// z/8 F/8 z/8 +f+ F/8 +ff+ C/8 ^D/8 F// +f+ C// +ff+ F,// +f+ ^G,// +ff+ =G,// z/8 G,/8 z/8 +f+ =D/8 +ff+ A,// |
+C3/8 +f+ c/8 +ff+ C/8 z/8 +f+ c/8 z/8 F- F +mf+ ^d- d ^c- c =c- |
+c ^A- A c c +f+ F- F G, |
+C/ c/8 z/8 +mf+ C,// +f+ F3/2 +mf+ f/8 z3/8 +f+ ^d3/2 ^D// D// ^C3/2 +mf+ ^c/8 z3/8 +f+ =c- |
+c/ C// [C//^g//-] [^A,3/2g3/2-] [f/8g/8-] g/8- +mf+ [^A/8g/8-] g/8 +f+ c +mf+ c/ +f+ C// C// F +mf+ ^d/8 +f+ c/8 A/8 +mf+ ^G/8 F/8 E/8 ^D/8 ^C/8 +f+ =C/8 z3/8
+	c/- |
+c/- c3/8 z/8 +ff+ F// z/8 F/8 z/8 +f+ F/8 +ff+ ^D/8 C/8 F,/- F,/8 z/8 +f+ F// +ff+ D// z/8 D/8 z/8 +f+ D/8 +ff+ ^A,// ^D,/- D,/8 z/8 +f+ D// +ff+ ^C// z/8 C/8
+	z/8 +f+ C/8 +ff+ ^G,// ^C,/- C,/8 z/8 +f+ C// +ff+ =C// z/8 C/8 z/8 +f+ C/8 +ff+ F,// |
+C/- C/8 z/8 +f+ C// +ff+ ^A,// z/8 A,/8 z/8 +f+ A,/8 +ff+ F,/8 ^G,/8 A,/- A,/8 z/8 +f+ A,// +ff+ C// z/8 C/8 z/8 +f+ C/8 +ff+ F,// C,// C,// z// +f+ C// +ff+
+	F,// z/8 F,/8 z/8 +f+ C/8 +ff+ =G,/8 ^G,/8 F,// z/8 F,/8 z/8 +f+ C/8 +ff+ =G,/8 ^G,/8 =G,// z/8 G,/8 z/8 +f+ D/8 +ff+ A,// |
+% Bar 30 (3:44)
+C,3/8 +f+ C/8 +ff+ C,// +f+ C// +ff+ F// z/8 F/8 z/8 +f+ F/8 +ff+ ^D/8 C/8 F// C// F,// +f+ F// +ff+ D// z/8 D/8 z/8 +f+ D/8 +ff+ ^A,// ^D,/- D,/8 z/8 +f+ D//
+	+ff+ ^C// z/8 C/8 z/8 +f+ C/8 +ff+ ^G,// C// C// G,// +f+ C// +ff+ =C// z/8 C/8 z/8 +f+ C/8 +ff+ F,// |
+C,/- C,/8 z/8 +f+ C// +ff+ ^A,// z/8 A,/8 z/8 +f+ A,/8 +ff+ F,/8 ^G,/8 A,// A,// F,// +f+ A,// +ff+ C// z/8 C/8 z/8 +f+ C/8 +ff+ F,// C// =G,// +f+ A,// C//
+	+ff+ F// z/8 F/8 z/8 +f+ F/8 +ff+ C/8 ^D/8 F// +f+ C// +ff+ F,// +f+ ^G,// +ff+ =G,// z/8 G,/8 z/8 +f+ =D/8 +ff+ A,// |
+C3/8 +f+ c/8 +ff+ C/8 +f+ c/8 C// +ff+ F// z/8 F/8 z/8 +f+ F/8 +ff+ ^D/8 C/8 F// C// F,// +f+ F// +ff+ D// D// D/8 +f+ C/8 +ff+ ^A,// ^D,/- D,/8 z/8 +f+ D//
+	+ff+ ^C// z/8 C/8 z/8 +f+ C/8 +ff+ ^G,// C// C// G,// +f+ C// +ff+ =C// z/8 C/8 z/8 +f+ C/8 +ff+ F,// |
+C,/- C,/8 z/8 +f+ C// +ff+ ^A,// z/8 A,/8 z/8 +f+ A,/8 +ff+ F,/8 ^G,/8 z/8 ^A/8 z/8 +f+ A/8 +ff+ F,// +f+ A,// +ff+ C// z/8 C/8 z/8 +f+ C/8 +ff+ F,// C// =G,//
+	+f+ A,// C// +ff+ F// z/8 F/8 z/8 +f+ F/8 +ff+ C/8 ^D/8 F// +f+ C// +ff+ F,// +f+ ^G,// +ff+ =G,// z/8 G,/8 z/8 +f+ =D/8 +ff+ A,// |
+C3/8 +f+ c/8 +ff+ C/8 +f+ c/8 C// +ff+ F,// ^D/8 +f+ E/8 +ff+ F// +f+ F,// +ff+ F,/8 C/8 D/8 E/8 F// +f+ F,// +ff+ ^D,// ^C/8 +f+ =D/8 +ff+ ^D// +f+ D,// +ff+
+	D,/8 ^A,/8 C/8 =D/8 ^D// +f+ D,// +ff+ C// B/8 +f+ c/8 +ff+ ^c// +f+ C// +ff+ C/8 ^G/8 B/8 =c/8 ^c// +f+ C// +ff+ =C// ^A/8 +f+ B/8 +ff+ =c// +f+ C// |
++ff+ C/8 G/8 ^A/8 B/8 c// +f+ C// +ff+ ^A,// ^G/8 +f+ =A/8 +ff+ ^A// +f+ A,// +ff+ A,/8 F/8 G/8 =A/8 ^A// +f+ A,// +ff+ C// A/8 +f+ B/8 +ff+ c// +f+ C// +ff+
+	C/8 =G/8 A/8 B/8 c// +f+ C// +ff+ F,// ^D/8 +f+ E/8 +ff+ F// +f+ F,// +ff+ F,/8 C/8 D/8 E/8 F// +f+ F,// +ff+ G,// z/8 G,/8 +f+ G,/8 +ff+ G/8 G,/8 +f+ G/8 |
++ff+ C3/8 +f+ c/8 +ff+ C/8 +f+ c/8 C// +ff+ F,// ^D/8 +f+ E/8 +ff+ F// +f+ F,// +ff+ F,/8 C/8 D/8 E/8 F// +f+ F,// +ff+ ^D,// ^C/8 +f+ =D/8 +ff+ ^D// +f+ D,//
+	+ff+ D,/8 ^A,/8 C/8 =D/8 ^D// +f+ D,// +ff+ C// B/8 +f+ c/8 +ff+ ^c// +f+ C// +ff+ C/8 ^G/8 B/8 =c/8 ^c// +f+ C// +ff+ =C// ^A/8 +f+ B/8 +ff+ =c// +f+ C// |
++ff+ C/8 G/8 ^A/8 B/8 c// +f+ C// +ff+ ^A,// ^G/8 +f+ =A/8 +ff+ ^A// +f+ A,// +ff+ A,/8 F/8 G/8 =A/8 ^A// +f+ A,// +ff+ C// A/8 +f+ B/8 +ff+ c// +f+ C// +ff+
+	C/8 =G/8 A/8 B/8 c// +f+ C// +ff+ F,// ^D/8 +f+ E/8 +ff+ F// +f+ F,// +ff+ F,/8 C/8 D/8 E/8 F// +f+ F,// +ff+ G,// z/8 G,/8 +f+ G,/8 +ff+ G/8 G,/8 +f+ G/8 |
++ff+ C3/8 +f+ c/8 +ff+ C/8 +f+ c/8 C// z z2 z4 |]

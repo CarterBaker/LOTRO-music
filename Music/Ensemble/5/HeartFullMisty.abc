@@ -1,0 +1,108 @@
+%abc-2.1
+%%song-title       Heart-Full-Of-Soul
+%%song-duration    2:24
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 2
+T: Heart-Full-Of-Soul (2:24) - Misty Mountain Harp
+%%part-name Misty Mountain Harp
+Z: Turinthi of Gladden
+M: 4/4
+Q: 140
+K: C maj
+
++mp+ z4 z3 D/ D/ |
++f+ D2 +mf+ d2 +f+ d c +mp+ d +f+ e- |
+e2 d2 +mf+ c +f+ d +mp+ c- [D/c/] D/ |
++f+ D2- +mf+ [D/d/-] d z/ +f+ d +mf+ c d +f+ e- |
+e2 d2 +mf+ c +f+ d +mf+ c +mp+ D/ D/ |
++f+ D2- +mf+ [D/d/-] d3/2 +f+ d +mp+ c d +f+ e- |
+e2 +mf+ d2 c +f+ d +mf+ c- +mp+ [D/c/] D/ |
++f+ D2- +mf+ [D/d/-] d z/ +f+ d +mf+ c d +f+ e- |
+e2 +mf+ d2 +mp+ c +f+ d +mp+ c D/ D/ |
+% Bar 10 (0:15)
++f+ D3/2- [D-a] [D3/2-d3/2] [D2-a2] [D-d] [Df-] |
+f/ z/ d z2 z4 |
+z3/2 d d3/2 f3/2 g z/ a- |
+a3 c'2 d2 z |
+z2 d d f g3/2 z/ f- |
+f d3 z4 |
+z d d d f3/2 g z/ a- |
+a2- a/ z11/2 |
+z3/2 a d3/2 g2 d2 |
+f2 d3/2 z9/2 |
+% Bar 20 (0:32)
+z d3/2 z/ f2 z/ g/ f2 |
+a3 c'2 d2 z |
+z2 d3/2 z/ f f g f- |
+f d3/2 z11/2 |
+z2 d d f g f a |
+z4 z a a a |
+z4 z a a a |
+c'3/2 z/ c'3/2 z/ b g3/2 z/ a- |
+a3/2 z7/2 a a a |
+d d5/2 z/ c' g3/2 z/ a |
+% Bar 30 (0:49)
+z4 z a a g |
++ff+ [A,2-a2] +f+ [A,2-g2] [A,-e] [A,3A3] |
++ff+ [G,2-g2] +f+ [G,2-f2] [G,-d] [G,-d] [G,c] [D/d/-] +mf+ [D/d/-] |
++f+ [D-d] D- +mf+ [D/d/-] d z/ +f+ d +mf+ c d +f+ e- |
+e2 d2 +mf+ c +f+ d +mf+ c D/ D/ |
++f+ D2- +mf+ [D/d/-] d z/ +f+ d +mf+ c d +f+ e- |
+e2 d2 +mf+ c +f+ d +mf+ c D/ D/ |
++f+ D2 d +ff+ d f g z f- |
+f d6 z |
+z2 +f+ d d f z/ g z/ a- |
+% Bar 40 (1:06)
+a3/2 z3/2 c'2 d5/2 z/ |
+z2 +ff+ d d +f+ f g z f- |
+f d6 z |
+z +ff+ ^c d d f3/2 g f3/2 |
+a3/2 z/ +f+ a3/2 z3/2 a a a |
+z6 a a |
+c'3/2 z/ c'3/2 z/ b g3/2 z/ a- |
+a3/2 z7/2 a a a |
+d d5/2 z/ c' g3/2 z/ a |
+z4 z a a g |
+% Bar 50 (1:23)
+[A,2-a2] [A,2-g2] [A,-e] [A,3A3] |
+[G,2-g2] [G,2-f2] [G,-d] [G,-d] [G,c] [D/d/-] +mf+ [D/d/-] |
++f+ [D-d] D- +mf+ [D/d/-] d z/ +f+ d +mf+ c d +f+ e- |
+e2 d2 +mf+ c +f+ d +mf+ c D/ D/ |
++f+ D2- +mf+ [D/d/-] d z/ +f+ d c +mf+ d +f+ e- |
+e2 d2 +mf+ c +f+ d +mf+ c D/ D/ |
++f+ D3/2- [D-a] [D3/2d3/2] g2 g d |
+f d3/2 z/ d z4 |
+z3/2 d d3/2 f3/2 g f3/2 |
+a3 c'2 d2 z |
+% Bar 60 (1:41)
+z2 d d f z/ f g3/2 |
+f d3/2 z/ d2 z3 |
+z3/2 d d3/2 f z/ g f3/2 |
+a2 z2 z4 |
+z3/2 a z/ d g2 d2 |
+f2 d2 z4 |
+z d3/2 z/ f2 z/ g/ f2 |
+a3 c'2 d2 z |
+z2 d3/2 z/ f f g f- |
+f d3/2 z11/2 |
+% Bar 70 (1:58)
+z2 d d f g f a |
+z4 z a a a |
+z4 z a a a |
+c'3/2 z/ c'3/2 z/ b g3/2 z/ a- |
+a3/2 z7/2 a a a |
+d d5/2 z/ c' g3/2 z/ a |
+z4 z a a g |
+[A,2-a2] [A,2-g2] [A,-e] [A,3A3] |
+[G,2-g2] [G,2-f2] [G,-d] [G,-d] [G,-c] [G,d-] |
+[D-d] D- +mf+ [D/d/-] d z/ +f+ d +mf+ c d +f+ e- |
+% Bar 80 (2:15)
+e2 d2 +mf+ c +f+ d +mf+ c D/ D/ |
++f+ D2- +mf+ [D/d/-] d z/ +f+ d +mf+ c d +f+ e- |
+e2 d2 +mf+ c +f+ d +mf+ c D/ D/ |
++f+ D2- +mf+ [D/d/-] d z/ +f+ d +mf+ c d +f+ e- |
+e2 d2 +mf+ c +f+ d +mf+ c D/ D/ |
++f+ D8- |
+D4- D2- D/ z3/2 |]

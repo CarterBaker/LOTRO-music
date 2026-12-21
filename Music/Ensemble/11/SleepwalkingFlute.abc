@@ -1,0 +1,112 @@
+%abc-2.1
+%%song-title       Sleepwalking
+%%song-composer    Lindsey Stirling
+%%song-duration    3:36
+%%song-transcriber Secada Buttons
+%%abc-creator Maestro v3.1.8
+%%export-timestamp 2024-03-09 17:08:31
+%%swing-rhythm false
+%%mix-timings true
+%%abc-version 2.1
+
+X: 4
+T: Sleepwalking (3:36) - Basic Flute
+%%part-name Basic Flute
+%%made-for Basic Flute
+C: Lindsey Stirling
+Z: Secada Buttons
+M: 4/4
+Q: 89
+K: C maj
+L: 1/8
+
++fff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:24)
+z8 |
+z8 |
+z7 ^C |
+B,3/2 B,5/2 z4 |
+z7 ^C |
+B,3/2 B,5/2 z4 |
+z7 ^C |
+B,3/2 A,/ B,2 z4 |
+z7 ^C |
+B,3/2 A,/ B,2 z4 |
+% Bar 20 (0:51)
+z7 +f+ ^c |
+B8 |
+z7 ^c |
+B8 |
+z7 ^c |
+B8 |
+z7 ^c |
+B8 |
+z8 |
+z8 |
+% Bar 30 (1:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z7 +fff+ ^C |
+B,3/2 B,5/2 z4 |
+z7 ^C |
+% Bar 40 (1:45)
+B,3/2 B,5/2 z4 |
+z7 ^C |
+B,3/2 A,/ B,2 z4 |
+z7 ^C |
+B,3/2 A,/ B,2 z4 |
+z7 +f+ ^c |
+B8 |
+z7 ^c |
+B8 |
+z7 ^c |
+% Bar 50 (2:12)
+B8 |
+z7 ^c |
+B8 |
+z8 |
++ff+ ^F,/ z/ +f+ F,/ A,/ F,/ z/ F,/ A,/ F,/ z/ F,/ A,/ F,/ z/ F,/ A,/ |
++ff+ ^G,/ z/ +f+ E,/ ^C,/ G,/ z/ E,/ C,/ G,/ z/ E,/ C,/ A, +ff+ G, |
+A,/ z/ +f+ ^F,/ E,/ ^C,/ z/ +ff+ A,/ +f+ F,/ +ff+ ^C +f+ A,/ F,/ +ff+ C A,/ F,/ |
+D ^C/ B,/ C B,/ A,/ B, A,/ ^G,/ A, G,/ E,/ |
+^F, E,/ F,/ ^G, F,/ G,/ A, G,/ A,/ ^C B,/ A,/ |
+B, A,/ B,/ ^C B,/ C/ D C/ D/ E D/ E/ |
+% Bar 60 (2:39)
+^F E/ F/ ^G F/ G/ A G/ A/ B A/ B/ |
+d ^c/ B/ c B/ A/ B/ c/ A/ B/ ^G/ A/ ^F/ E/ |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (3:06)
+z8 |
+z8 |
+z8 |
+z8 |
+z7 +f+ ^c |
+B8 |
+z7 ^c |
+B8 |
+z7 ^c |
+B8 |
+% Bar 80 (3:33)
+z7 ^c |
+B8 |]
+

@@ -1,0 +1,83 @@
+X: 3
+T: Skyfall (3/3:Theorbo)
+C: Adele / Paul Epworth
+N: Adapted and Arranged in ABC format for LotRO by Dolory,Elendilmir server(US)
+M: 4/4
+L: 1/8
+Q:1/4=75
+K:C
++f+
+[A4A,4] E/4A/4B/4c/4e/4a/4b/4c'/4 e/4a/4b/4c'/4z|
+z8|z8|z8|z8|z8|z8|z8|z8|z8|
++mf+A-[e-A-] [c'-a-eA-][c'ae-A] [eF-][=f-F-] [c'-a-fF-][c'af-F]|
+%10
+[fD-][d-D-] [c'-a-f-dD-][c'afd-D-] [c'-a-f-dD-][c'afd-D-] [c'-a-f-dD-][c'afd-D]|
+[dA-][e-A-] [c'-a-eA-][c'ae-A] [eF-][f-F-] [c'-a-fF-][c'af-F]|
+[fD-][d-D-] [c'-a-f-dD-][c'afd-D-] [c'-a-f-dD-][c'afd-D-] [c'-a-f-dD-][c'afd-D]|
+[dA-][e-A-] [c'-a-eA-][c'ae-A] [eF-][f-F-] [c'-a-fF-][c'af-F]|
+[fD-][d-D-] [c'-a-f-dD-][c'afd-D-] [c'-a-f-dD-][c'afd-D-] [c'-a-f-dD-][c'afd-D]|
+[dE-][e-E-] [c'-eE-][c'e-E-] [c'-eE-][c'e-E-] [c'-eE-][c'e-E]|
+[eE-][e-E-] [b-a-eE-][bae-E] [eE-][e-E-] [b3/2^g3/2e3/2E3/2-]E/|
+A,-[e/-A,/-][c'/e/-A,/-] [a-eA,-][ae-A,] [c'-a-eF-][c'ac-F-] [c'-a-f-cF-][c'afc-F]|
+[a-cD-][aA-D-] [a-d-AD-][adA-D] [AD-][A-D-] [d-AD-][dA-D]|
+[c'-AA,-][c'e-A,-] [c'-a-eA,-][c'ae-A,] [a-eF-][ac-F-] [a-f-cF-][afc-F]|
+%20
+[a-cD-][aA-D-] [a-d-AD-][adA-D] [AD-][A-D-] [d-AD-][dAD]|
+[c'-A-][c'e-A-] [a-eA-][c'-ae-A] [c'/e/-F/-][e/F/-][c-F-] [c'f-cF-][fc-F]|
+[cD-][A-D-] [d-AD-][dA-D] +f+[AD-][dD] C-[cC]|
+B,-[BB,-] [aB,-][BB,] aB a+ff+B|[EE,]E eE [EE,]z3|
++fff+[c'-A,-][c'/A/-A,/-][A/-A,/-] [aA-A,-][c'eA-A,] [c'aA-][eA] [c'aAA,][c'aG=G,]|
+[c'-a-F,][c'/a/]F/- [fF-][c'acF-] [c'afF-][cF] [c'aFF,][c'aEE,]|
+[aDD,]D- [dD-][AD-] [dD-][AD] [dD][cC]|B,B af [EE,]E eE|
+[c'-A,][c'/A/-]A/- [aA-][c'eA-] [c'aA-][eA] [c'aAA,][c'aGG,]|
+%30
+[c'-a-FF,][c'/a/F/-]F/- [fF-][c'acF-] [c'afF-][cF] [c'aFF,][c'aEE,]|
+[a-DD,]+ff+[a/D/-]D/- [dD-][AD-] [dD-][AD] [dD][cC]|
+B,B [ba]d [EE,]E eE|[c'A,]E [c'aA]E [c'aF,]C [c'aF]C|
+[aD]A [ad]+f+A DA dA|[c'A,]E [c'aA]E [c'aF,]C [c'aF]C|
+[aD]A [ad]A [baD]+mf+A dA|A,e/-[c'/-e/] [c'a]e [c'aF]c [c'af]c|
+[aD]A [ad]A [aD]A dA|[c'A,]e ae [c'aF]c [c'af]c|
+%40
+[aD]A [ad]A DA dA|+f+[c'A,][c'/E/-][c'/-E/] [c'-A][c'E] [c'F]c fc|
+DA dA DA dA|+ff+[b-a-B,-][baFB,-] [AB,-][FB,-] [c'AB,-][F/-B,/-][c'/-F/B,/-] [c'/A/-B,/-][A/B,/]F|
++fff+E,E- [eE-][BE-] [eE-][BE-] [eE]B|
+[c'-A,][c'/A/-]A/- [aA-][c'/e/-A/-][c'/e/A/-] [c'aA][c'e] [c'aAA,][c'aGG,]|
+[c'-a-FF,][c'/a/F/-]F/- [fF-][c'/a/c/-F/-][c'/a/c/F/-] [c'afF-][c'acF] [c'aFF,][c'aEE,]|
+[a-DD,][a/D/-]D/- [dD-][AD-] [dD]A [dD][cC]|
+B,B af [EE,]E [ed]E|
+[c'-A,][c'/A/-]A/- [aA-][c'/e/-A/-][c'/e/A/-] [c'aA-][c'eA] [c'aAA,][c'aGG,]|
+%50
+[c'-a-FF,][c'/a/F/-]F/- [fF-][c'/a/c/-F/-][c'/a/c/F/-] [c'afF-][c'acF] [c'aFF,][c'aEE,]|
+[a-DD,][a/D/-]D/- [dD-][AD-] [dD]A [dD][cC]|
+B,B +f+[ba]d [EE,]E eE|[c'-AA,-][c'A,-] [AA,-]A,- [AA,-]A, Az|
+[c'-AA,-][c'A,-] [AA,-]A,- [AA,-]A, Az|
+[c'AA,-]A,- [AA,-]A,- [AA,-]A,- [AA,-][c'aA,]|
+[c'-a-AA,-][c'-a-A,-] [c'aAA,-][c'-a-A,-] [c'aAA,-]A, Az|
+[AA,-]A,- [AA,-]A,- [AA,-]A, Az|
+[c'-a-AA,-][c'aA,-] [AA,-]A, Az Az|
+[c'-a-AA,-][c'aA,-] [AA,-]A,- [AA,-]A,- [AA,-][c'aA,]|
+%60
+[c'4-a4-A4A,4] [c'a]z3|D-[AD-] [dD-][AD-] [afdD-][AD] Ee|
+[c'-F-][c'/c/-F/-][c'/-c/F/-] [c'-fF-][c'/c/-F/-][c/F/-] [c'-afF-][c'/c/-F/-][c/F/-] [fF]c|
+F-[dF-] [=gF-][dF-] [gF-][dF-] [gF]d|
+A,-[c'-EA,-] [c'AA,-][EA,-] [c'-a-AA,-][c'aEA,] [GG,]z|
+F-[cF-] [fF-][cF-] [c'afF]c Ee|
+D-[AD-] [dD-][AD-] [c'adD-][AD-] [dD]A|
+[BB,][BB,] [BB,][BB,] [BB,][BB,] [BB,][BB,]|
+[EE,][EE,] [EE,][b^gEE,] [EE,]z3|
++fff+[c'-A,][c'/A/-]A/- [aA-][c'/e/-A/-][c'/e/A/-] [c'aA][c'e] [c'aAA,][c'aGG,]|
+%70
+[c'-a-FF,][c'/a/F/-]F/- [fF-][c'/a/c/-F/-][c'/a/c/F/-] [c'afF-][c'acF] [c'aFF,][c'aEE,]|
+[a-DD,][a/D/-]D/- [dD-][AD-] [dD]A [dD][cC]|B,B af [EE,]E [ed]E|
+[c'-A,][c'/A/-]A/- [aA-][c'/e/-A/-][c'/e/A/-] [c'aA-][c'eA] [c'aAA,][c'aGG,]|
+[c'-a-FF,][c'/a/F/-]F/- [fF-][c'/a/c/-F/-][c'/a/c/F/-] [c'afF-][c'acF] [c'aFF,][c'aEE,]|
+[a-DD,][a/D/-]D/- [dD-][AD-] [dD]A [dD][cC]|
+B,B +f+[ba]^d [EE,]E eE|
+[c'-AA,][c'AA,] [AA,][AA,] [AA,][AA,] [c'-a-GG,][c'aGG,]|
+[c'-a-FF,][c'aFF,] [FF,][FF,] [c'-a-FF,][c'aFF,] [c'-a-EE,][c'aEE,]|
+[c'-a-DD,][c'aDD,] [DD,][DD,] [DD,][DD,] [c'aDD,][DD,]|
+%80
+[b-a-BB,][baBB,] [BB,][BB,] [EE,][EE,] [EE,][EE,]|
+[AA,][AA,] [AA,][AA,] [c'-a-AA,][c'aAA,] [c'-a-GG,][c'aGG,]|
+[c'-a-f-FF,][c'afFF,] [FF,][FF,] [c'-a-FF,][c'aFF,] [c'-a-EE,][c'aEE,]|
+[D8D,8]|

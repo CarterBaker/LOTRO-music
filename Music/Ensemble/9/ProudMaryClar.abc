@@ -1,0 +1,227 @@
+%abc-2.1
+%%song-title       ProudMary
+%%song-duration    5:06
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 5
+T: ProudMary (5:06) - Basic Clarinet
+%%part-name Basic Clarinet
+Z: Faninreth of Gladden
+M: 4/4
+Q: 174
+K: C maj
+
+%%Q: 100
++ff+ z348/25 |
+z348/25 |
+z348/25 |
+z348/25 |
+z348/25 |
+z348/25 |
+z348/25 |
+z348/25 |
+z348/25 |
+% Bar 10 (0:21)
+z348/25 |
+z348/25 |
+z348/25 |
+z348/25 |
+z348/25 |
+z348/25 |
+z348/25 |
+z348/25 |
+z174/25 z261/50 d87/50- |
+d87/50 B87/50 z87/25 z261/50 d87/50- |
+% Bar 20 (0:45)
+d87/50 B87/50- B87/200 z1653/200 d87/50- |
+d261/200 z87/200 d87/100 z87/100 B87/50 +f+ A87/200 z261/200 +ff+ d87/25 B87/50 z87/50 |
+z348/25 |
++fff+ d87/50 +ff+ d87/200 z261/200 +fff+ d87/200 z261/200 d87/50- d261/200 z87/200 +ff+ e87/100 z87/100 d87/100 z87/100 +fff+ e87/50 |
+f87/200 ^f261/200 f261/200 z87/8 |
+f87/50 +ff+ ^f87/200 z261/200 +fff+ f261/200 z87/200 +ff+ f87/100 z87/100 e87/50 d87/100 z87/100 +fff+ d261/200 z87/200 d87/200 z261/200 |
++ff+ f87/50 ^f261/200 z87/200 +fff+ f87/100 z957/100 |
+^f87/200 z87/200 +ff+ f87/50 z87/100 f261/200 z87/200 f87/200 z261/200 e87/50 d87/100 z87/100 d261/200 z87/200 f87/50- |
+^f261/200 z87/200 +fff+ f261/200 z87/200 +ff+ f87/200 z261/200 +fff+ e87/50- e261/200 z87/200 d87/100 z87/100 d261/200 z87/200 d87/100 z87/100 |
+^f261/200 z87/200 +ff+ f87/200 z261/200 +fff+ f261/200 z87/200 +ff+ f87/200 z261/200 +fff+ e261/200 d87/100 z261/200 +ff+ d87/50 z87/50 |
+% Bar 30 (1:09)
++fff+ e87/50 +ff+ ^f87/50 +fff+ f261/200 z1827/200 |
+e87/200 d87/100 e87/25 z87/200 +ff+ A87/200 z261/200 e87/200 z261/200 +fff+ e87/50- e261/200 z87/200 e87/50- |
+e261/200 z87/200 ^f87/100 z609/100 b261/200 z87/200 b87/200 z261/200 b87/50- |
+b87/50- b261/200 z87/200 a261/200 z87/200 +f+ ^f87/200 z87/100 +fff+ a87/200 z87/50 g87/50- g261/200 z87/200 ^d87/200 =f261/200 |
++ff+ e87/50 +fff+ d261/100 z87/20 a87/200 z261/200 b87/50 a87/50- |
+a87/50 +ff+ ^f87/50 z87/25 z261/50 +fff+ f87/50- |
+^f261/200 z87/200 f87/100 z957/100 e87/200 f261/200- |
+^f261/200 z87/200 f261/200 z87/200 e261/200 z87/200 +ff+ d87/200 z261/200 +fff+ e261/200- +mf+ [B87/200-e87/200] B261/200 +fff+ d87/25 z87/200 |
+z174/25 z261/50 c87/50- |
+c87/50 ^c87/200 d87/100 z87/200 d87/50 +ff+ B87/200 z261/200 +fff+ d87/50- d261/200 z87/200 e87/100 z87/100 ^f87/50- |
+% Bar 40 (1:33)
+^f261/200 z87/200 f261/200 z87/8 |
+^f261/200 z87/200 f87/200 z261/200 f261/200 z87/200 +ff+ f87/200 z261/200 +fff+ e87/25 d261/200 z87/200 +f+ d87/200 z261/200 |
++fff+ e87/50 +ff+ ^f87/50- f261/200 z87/200 f261/200 z1479/200 |
++fff+ ^f87/200 z87/200 +ff+ f87/50 z87/100 f261/200 z87/200 f87/200 z261/200 e87/50 d87/100 z87/100 d261/200 z87/200 f87/50- |
+^f261/200 z87/200 +fff+ f87/50 +ff+ e261/200 z87/200 e87/200 z261/200 +fff+ e87/50 d261/200 z87/200 d87/50 f261/200 z87/200 |
+z87/50 ^f261/200 z87/200 +ff+ e87/50 +fff+ f87/200 z261/200 +ff+ e87/50 d261/200 z87/200 d261/200 z87/200 d87/50 |
++fff+ e87/50 +ff+ ^f87/50 +fff+ f261/100 z87/100 f261/100 z87/20 |
+e87/200 d87/100 e87/25 z87/200 +ff+ A87/200 z261/200 e87/200 z261/200 +fff+ e87/50- e261/200 z87/200 e87/50- |
+e261/200 z87/200 ^f87/100 z609/100 b261/200 z87/200 b87/200 z261/200 b87/50- |
+b87/50- b261/200 z87/200 a87/50 +ff+ ^f87/200 z261/200 +fff+ a87/50 +ff+ b87/50- b87/50 =f87/200- +f+ [e87/200-f87/200] e87/200 d87/200- |
+% Bar 50 (1:57)
+d261/200 z87/200 +fff+ d87/50 z261/50 a87/200 z261/200 b87/50 a87/50- |
+a87/50 +ff+ ^f87/50 z87/25 z261/50 +fff+ f87/50- |
+^f261/200 z87/200 f87/100 z957/100 e87/200 f261/200- |
+^f261/200 z87/200 f261/200 z87/200 e261/200 z87/200 +ff+ d87/200 z261/200 +fff+ e261/200- +mf+ [B87/200-e87/200] B261/200 +fff+ d87/25 z87/200 |
+z174/25 z87/50 d261/200 z87/200 d87/200 z261/200 ^f87/50- |
+%%Q: 94
+^f261/188 z87/188 f87/94 z957/94 f87/47- |
+%%Q: 90
+^f29/20 z29/60 +ff+ f29/30 z319/30 +fff+ f29/15- |
+%%Q: 84
+^f87/56 z29/56 +ff+ f29/56 z87/56 +fff+ e29/14 +ff+ d29/56 z87/56 +fff+ e29/14 +f+ B29/14 +fff+ d29/7- |
+%%Q: 80
+d87/20
+	%%Q: 76
+	z87/19
+	%%Q: 72
+	z29/3 |
+%%Q: 100
+z348/25 |
+% Bar 60 (2:23)
+%%Q: 174
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 z b c'/ z/ c'- |
+c'/ z/ a g/ z3/2 ^f2 d/ z/ +f+ B/ z/ |
++fff+ d d z2 z3 c'- |
+% Bar 70 (2:37)
+c'/ z/ a +ff+ g/ z/ g/ z/ +fff+ ^f2 d/ z/ d/ z/ |
+d +ff+ d3/2 z/ +fff+ d z4 |
+a/ z/ +ff+ a/ z/ +fff+ g/ z/ g ^f3/2 z/ +ff+ d z |
++fff+ a +ff+ ^f/ +f+ d/ z +fff+ f3/2 z/ f z c'- |
+c' a/ z/ +ff+ g/ z/ d +fff+ ^f z f3/2 z/ |
+d +ff+ d2 d z4 |
++fff+ a z a z a a z b |
+^c z/ c/ z2 z3 c'/ d/- |
+d2 b +ff+ a/ z/ +fff+ b/ z/ ^f2 +ff+ d- |
+d +fff+ d z2 z3 a/ b/- |
+% Bar 80 (2:50)
+b/ z/ +ff+ a z2 z3 +fff+ ^a/ b/- |
+b a z2 z3 a/ b/- |
+b a/ z/ a +ff+ ^f/ z/ +fff+ a2 +f+ f/ +ff+ e/ d- |
+d z6 +fff+ a/ b/- |
+b +ff+ a z2 z3/2 +fff+ a/ +ff+ a +fff+ a/ b/- |
+b a z2 z3 [^a/b/-] b/- |
+b +ff+ a/ z/ +fff+ a +ff+ ^f +fff+ a2 f2- |
+^f/ z11/2 =f/ z/ ^f |
+z d z d z d z ^f |
+z d z d z d z ^f |
+% Bar 90 (3:04)
+z d z d z d z2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 z b c'/ z/ c'- |
+c'/ z/ a g/ z3/2 ^f2 d/ z/ +f+ B/ z/ |
+% Bar 100 (3:18)
++fff+ d d z2 z3 c'- |
+c'/ z/ a +ff+ g/ z/ g/ z/ +fff+ ^f2 d/ z/ d/ z/ |
+d +ff+ d3/2 z/ +fff+ d z4 |
+a/ z/ +ff+ a/ z/ +fff+ g/ z/ g ^f3/2 z/ +ff+ d z |
++fff+ a +ff+ ^f/ +f+ d/ z +fff+ f3/2 z/ f z c'- |
+c' a/ z/ +ff+ g/ z/ d +fff+ ^f z f3/2 z/ |
+d +ff+ d2 d z4 |
++fff+ a z a z a a z b |
+^c z/ c/ z2 z3 c'/ d/- |
+d2 b +ff+ a/ z/ +fff+ b/ z/ ^f2 +ff+ d- |
+% Bar 110 (3:32)
+d +fff+ d z2 z3 a/ b/- |
+b/ z/ +ff+ a z2 z3 +fff+ ^a/ b/- |
+b a z2 z3 a/ b/- |
+b a/ z/ a +ff+ ^f/ z/ +fff+ a2 +f+ f/ +ff+ e/ d- |
+d z6 +fff+ a/ b/- |
+b +ff+ a z2 z3/2 +fff+ a/ +ff+ a +fff+ a/ b/- |
+b a z2 z3 [^a/b/-] b/- |
+b +ff+ a/ z/ +fff+ a +ff+ ^f +fff+ a2 f2- |
+^f/ z11/2 =f/ z/ ^f |
+z d z d z d z ^f |
+% Bar 120 (3:46)
+z d z d z d z ^f |
+z d z d z d z2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 z b c'/ z/ c'- |
+% Bar 130 (3:59)
+c'/ z/ a g/ z3/2 ^f2 d/ z/ +f+ B/ z/ |
++fff+ d d z2 z3 c'- |
+c'/ z/ a +ff+ g/ z/ g/ z/ +fff+ ^f2 d/ z/ d/ z/ |
+d +ff+ d3/2 z/ +fff+ d z4 |
+a/ z/ +ff+ a/ z/ +fff+ g/ z/ g ^f3/2 z/ +ff+ d z |
++fff+ a +ff+ ^f/ +f+ d/ z +fff+ f3/2 z/ f z c'- |
+c' a/ z/ +ff+ g/ z/ d +fff+ ^f z f3/2 z/ |
+d +ff+ d2 d z4 |
++fff+ a z a z a a z b |
+^c z/ c/ z2 z3 c'/ d/- |
+% Bar 140 (4:13)
+d2 b +ff+ a/ z/ +fff+ b/ z/ ^f2 +ff+ d- |
+d +fff+ d z2 z3 a/ b/- |
+b/ z/ +ff+ a z2 z3 +fff+ ^a/ b/- |
+b a z2 z3 a/ b/- |
+b a/ z/ a +ff+ ^f/ z/ +fff+ a2 +f+ f/ +ff+ e/ d- |
+d z6 +fff+ a/ b/- |
+b +ff+ a z2 z3/2 +fff+ a/ +ff+ a +fff+ a/ b/- |
+b a z2 z3 [^a/b/-] b/- |
+b +ff+ a/ z/ +fff+ a +ff+ ^f +fff+ a2 f2- |
+^f/ z11/2 =f/ z/ ^f |
+% Bar 150 (4:27)
+z d z d z d z ^f |
+z d z d z d z ^f |
+z d z d z d z2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 160 (4:41)
+z4 z3 b- |
+b +ff+ a z2 z3 +fff+ ^a/ b/- |
+b a z2 z3 a/ b/- |
+b a/ z/ a +ff+ ^f/ z/ +fff+ a2 +f+ f/ +ff+ e/ d- |
+d z6 +fff+ a/ b/- |
+b +ff+ a z2 z3 +fff+ ^a/ b/- |
+b a z2 z3 a/ b/- |
+b a/ z/ a +ff+ ^f/ z/ +fff+ a2 +f+ f/ +ff+ e/ d- |
+d z6 +fff+ a/ b/- |
+b +ff+ a z2 z3 +fff+ ^a/ b/- |
+% Bar 170 (4:55)
+b a z2 z3 a/ b/- |
+b a/ z/ a +ff+ ^f/ z/ +fff+ a2 +f+ f/ +ff+ e/ d- |
+d z6 +fff+ a/ b/- |
+b +ff+ a z2 z3 +fff+ ^a/ b/- |
+b a z2 z3 a/ b/- |
+b a/ z/ a +ff+ ^f/ z/ +fff+ a2 +f+ f/ +ff+ e/ d- |
+d z7 |
+z8 |
+z8 |
+z8 |
+% Bar 180 (5:08)
+z8 |
+z8 |]
+
+
+

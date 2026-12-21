@@ -1,0 +1,199 @@
+%abc-2.1
+%%song-title       Mister Blue Sky
+%%song-composer    ELO
+%%song-duration    3:35
+%%song-transcriber Trystan Laryssa
+%%abc-creator Maestro v3.1.0
+%%export-timestamp 2024-03-23 23:18:08
+%%swing-rhythm false
+%%mix-timings true
+%%abc-version 2.1
+
+X: 1
+T: Mister Blue Sky (3:44) - Basic Lute
+%%part-name Basic Lute
+%%made-for Basic Lute
+C: ELO
+Z: Trystan Laryssa
+M: 4/4
+Q: 178
+K: C maj
+L: 1/8
+
++fff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[F,4/3F4/3] z2/3 [F,4/3F4/3] z2/3 [F,4/3F4/3] z2/3 [F,4/3F4/3] z2/3 |
+[F,4/3F4/3] z2/3 [F,4/3F4/3] z2/3 [F,F] z [F,F] z |
+[F,F] z [F,F] z [F,F] z [F,2/3F2/3] z4/3 |
+[F,F] z [F,F] z [F,F] z [F,F] z |
+% Bar 10 (0:12)
++ffff+ [F,/F/-] +mf+ [F,/F/] z +ffff+ [F,F] z [F,3/2F3/2] z/ [F,4/3F4/3] z2/3 |
+[F,3/2F3/2] z/ [F,3/2F3/2] z/ [F,F] z [F,F] z |
+[F,F] z [F,F] z [F,F] z [F,F] z |
+[F,F] z [F,F] z [F,F] z [F,F] z |
+[F,/F/-] +mf+ [F,/F/] z +ffff+ [F,F] z [F,3/2F3/2] z/ [F,4/3F4/3] z2/3 |
+[F,3/2F3/2] z/ [F,3/2F3/2] z/ [F,F] z [F,F] z |
+[F,F] z [F,F] z [F,F] z [F,F] z |
+[E,E] z [E,E] z [E,A,A] z [E,A,A] z |
+[D,2/3D2/3] z4/3 [D,D] z [D,D] z [D,/-D/] D,/ z |
+[G,G] z [G,2/3-G2/3] G,2/3 z2/3 [G,2/3-G2/3] G,2/3 z2/3 [G,2/3G2/3] z4/3 |
+% Bar 20 (0:25)
+[E,2/3E2/3] z4/3 [E,2/3E2/3] z4/3 [E,2/3E2/3] z4/3 [E,/E/] z3/2 |
+[A,-A] A,/ z/ [A,2/3-A2/3] A,2/3 z2/3 [A,A] z [A,2/3A2/3] z4/3 |
+[^A,2/3^A2/3] z4/3 [A,A] z [A,A] z [A,/-A/] A,/ z |
+[Cc] z [C2/3-c2/3] C2/3 z2/3 [C2/3-c2/3] C2/3 z2/3 [C2/3c2/3] z4/3 |
+[F,2/3F2/3] z4/3 [F,2/3F2/3] z4/3 [F,2/3F2/3] z4/3 [F,/F/] z3/2 |
+[C-c] C/ z/ [C2/3-c2/3] C2/3 z2/3 [Cc] z [C2/3c2/3] z4/3 |
+[F,/F/-] +mf+ [F,/F/] z +ffff+ [F,F] z [F,3/2F3/2] z/ [F,4/3F4/3] z2/3 |
+[F,3/2F3/2] z/ [F,3/2F3/2] z/ [F,F] z [F,F] z |
+[F,F] z [F,F] z [F,F] z [F,F] z |
+[E,E] z [E,E] z [E,A,A] z [E,A,A] z |
+% Bar 30 (0:39)
+[D,2/3D2/3] z4/3 [D,D] z [D,D] z [D,/-D/] D,/ z |
+[G,G] z [G,2/3-G2/3] G,2/3 z2/3 [G,2/3-G2/3] G,2/3 z2/3 [G,2/3G2/3] z4/3 |
+[E,2/3E2/3] z4/3 [E,2/3E2/3] z4/3 [E,2/3E2/3] z4/3 [E,/E/] z3/2 |
+[A,-A] A,/ z/ [A,2/3-A2/3] A,2/3 z2/3 [A,A] z [A,2/3A2/3] z4/3 |
+[^A,2/3^A2/3] z4/3 [A,A] z [A,A] z [A,/-A/] A,/ z |
+[Cc] z [C2/3-c2/3] C2/3 z2/3 [C2/3-c2/3] C2/3 z2/3 [C2/3c2/3] z4/3 |
+[F,2/3F2/3] z4/3 [F,2/3F2/3] z4/3 [F,2/3F2/3] z4/3 [F,/F/] z3/2 |
+[C-c] C/ z/ [C2/3-c2/3] C2/3 z2/3 [Cc] z [C2/3c2/3] z4/3 |
+D z7 |
+C z C z5 |
+% Bar 40 (0:52)
+^A,4/3 z2/3 z6 |
+A, z A,4/3 z2/3 z4 |
+G,3/2 z13/2 |
+F, z F,4/3 z2/3 z4 |
++fff+ [^D2-^A2-] +f+ [D2-A2-^d2-] +fff+ [D2G2A2d2g2-] [A4/3g4/3] z2/3 |
++f+ [^A,2-^A2-] [A,2A2-d2-] +fff+ [D2A2-d2-f2-] [F/-A/d/f/] F z/ |
++ffff+ D z7 |
+C z C z5 |
+^A,4/3 z2/3 z6 |
+A, z A,4/3 z2/3 z4 |
+% Bar 50 (1:06)
+G,3/2 z13/2 |
+F, z F,4/3 z2/3 z4 |
++fff+ [^D2-^A2-] +f+ [D2-A2-^d2-] +fff+ [D2G2A2d2g2-] [A4/3g4/3] z2/3 |
++f+ [^A,2-^A2-] [A,2A2-d2-] +fff+ [D2A2-d2-f2-] [F/-A/d/f/] F z/ |
++ffff+ C z C2/3 z4/3 C2/3 z4/3 C z |
+C z C z C z C2/3 z4/3 |
+F,4/3 z2/3 F,4/3 z2/3 F,3/2 z/ F,4/3 z2/3 |
+F,3/2 z/ F,4/3 z2/3 F, z F, z |
+F, z F, z F, z F,2/3 z4/3 |
+E, z E, z A, z A, z |
+% Bar 60 (1:19)
+D,2/3 z4/3 D, z D,2/3 z4/3 D,/ z3/2 |
+G,2/3 z4/3 G,2/3 z4/3 G, z G,2/3 z4/3 |
+E,2/3 z4/3 E,2/3 z4/3 E,2/3 z4/3 E,/ z3/2 |
+A,2/3 z4/3 A,2/3 z4/3 A,2/3 z4/3 A,2/3 z4/3 |
+^A,2/3 z4/3 A, z A,2/3 z4/3 A,/ z3/2 |
+C2/3 z4/3 C2/3 z4/3 C z C2/3 z4/3 |
+F,2/3 z4/3 F,2/3 z4/3 F,2/3 z4/3 F,/ z3/2 |
+C2/3 z4/3 C2/3 z4/3 C2/3 z4/3 C2/3 z4/3 |
+F,4/3 z2/3 F,4/3 z2/3 F,3/2 z/ F,4/3 z2/3 |
+F,3/2 z/ F,4/3 z2/3 F, z F, z |
+% Bar 70 (1:33)
+F, z F, z F, z F,2/3 z4/3 |
+E, z E, z A, z A, z |
+D,2/3 z4/3 D, z D,2/3 z4/3 D,/ z3/2 |
+G,2/3 z4/3 G,2/3 z4/3 G, z G,2/3 z4/3 |
+E,2/3 z4/3 E,2/3 z4/3 E,2/3 z4/3 E,/ z3/2 |
+A,2/3 z4/3 A,2/3 z4/3 A,2/3 z4/3 A,2/3 z4/3 |
+^A,2/3 z4/3 A, z A,2/3 z4/3 A,/ z3/2 |
+C2/3 z4/3 C2/3 z4/3 C z C2/3 z4/3 |
+F,2/3 z4/3 F,2/3 z4/3 F,2/3 z4/3 F,/ z3/2 |
+C2/3 z4/3 C2/3 z4/3 C2/3 z4/3 C2/3 z4/3 |
+% Bar 80 (1:46)
+D z7 |
+C z C z5 |
+^A,4/3 z2/3 z6 |
+A, z A,4/3 z2/3 z4 |
+G,3/2 z13/2 |
+F, z F,4/3 z2/3 z4 |
++fff+ [^D2-^A2-] +f+ [D2-A2-^d2-] +fff+ [D2G2A2d2g2-] [A4/3g4/3] z2/3 |
++f+ [^A,2-^A2-] [A,2A2-d2-] +fff+ [D2A2-d2-f2-] [F/-A/d/f/] F z/ |
++ffff+ D z7 |
+C z C z5 |
+% Bar 90 (2:00)
+^A,4/3 z2/3 z6 |
+A, z A,4/3 z2/3 z4 |
+G,3/2 z13/2 |
+F, z F,4/3 z2/3 z4 |
++f+ [^D2-^A2-] [D2-A2-^d2-] [D2A2-d2g2-] [A4/3g4/3] z2/3 |
+[^A,/^A/-] A3/2- [A2-d2-] [A5/2d5/2f5/2] z3/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 100 (2:13)
+z8 |
+z8 |
+[^D2-^A2-] [D2-A2-^d2-] [D2A2-d2g2-] [A4/3g4/3] z2/3 |
+[^A,/^A/-] A3/2- [A2-d2-] [A5/2d5/2f5/2] z3/2 |
++ffff+ C z C2/3 z4/3 C2/3 z4/3 C z |
+C z C z C z C2/3 z4/3 |
+[F,/F/-] +mf+ [F,/F/] z +ffff+ [F,F] z [F,3/2F3/2] z/ [F,4/3F4/3] z2/3 |
+[F,3/2F3/2] z/ [F,3/2F3/2] z/ [F,F] z [F,F] z |
+[F,F] z [F,F] z [F,F] z [F,F] z |
+[E,E] z [E,E] z [E,A,A] z [E,A,A] z |
+% Bar 110 (2:26)
+[D,2/3D2/3] z4/3 [D,D] z [D,D] z [D,/-D/] D,/ z |
+[G,G] z [G,2/3-G2/3] G,2/3 z2/3 [G,2/3-G2/3] G,2/3 z2/3 [G,2/3G2/3] z4/3 |
+[E,2/3E2/3] z4/3 [E,2/3E2/3] z4/3 [E,2/3E2/3] z4/3 [E,/E/] z3/2 |
+[A,-A] A,/ z/ [A,2/3-A2/3] A,2/3 z2/3 [A,A] z [A,2/3A2/3] z4/3 |
+[^A,2/3^A2/3] z4/3 [A,A] z [A,A] z [A,/-A/] A,/ z |
+[Cc] z [C2/3-c2/3] C2/3 z2/3 [C2/3-c2/3] C2/3 z2/3 [C2/3c2/3] z4/3 |
+[F,2/3F2/3] z4/3 [F,2/3F2/3] z4/3 [F,2/3F2/3] z4/3 [F,/F/] z3/2 |
+[C-c] C/ z/ [C2/3-c2/3] C2/3 z2/3 [Cc] z [C2/3c2/3] z4/3 |
+[F,/F/-] +mf+ [F,/F/] z +ffff+ [F,F] z [F,3/2F3/2] z/ [F,4/3F4/3] z2/3 |
+[F,3/2F3/2] z/ [F,3/2F3/2] z/ [F,F] z [F,F] z |
+% Bar 120 (2:40)
+[F,F] z [F,F] z [F,F] z [F,F] z |
+[E,E] z [E,E] z [E,A,A] z [E,A,A] z |
+[D,2/3D2/3] z4/3 [D,D] z [D,D] z [D,/-D/] D,/ z |
+[G,G] z [G,2/3-G2/3] G,2/3 z2/3 [G,2/3-G2/3] G,2/3 z2/3 [G,2/3G2/3] z4/3 |
+[E,2/3E2/3] z4/3 [E,2/3E2/3] z4/3 [E,2/3E2/3] z4/3 [E,/E/] z3/2 |
+[A,-A] A,/ z/ [A,2/3-A2/3] A,2/3 z2/3 [A,A] z [A,2/3A2/3] z4/3 |
+[^A,2/3^A2/3] z4/3 [A,A] z [A,A] z [A,/-A/] A,/ z |
+[Cc] z [C2/3-c2/3] C2/3 z2/3 [C2/3-c2/3] C2/3 z2/3 [C2/3c2/3] z4/3 |
+[^C2/3^c2/3] z4/3 [C2/3c2/3] z4/3 [C2/3c2/3] z4/3 [C/c/] z3/2 |
+[^D,^D-] D/ z/ [D,2/3D2/3-] D2/3 z2/3 [D,/D/-] D/ z [D,2/3D2/3] z4/3 |
+% Bar 130 (2:53)
+D z7 |
+C z C z5 |
+^A,4/3 z2/3 z6 |
+A, z A,4/3 z2/3 z4 |
+G,3/2 z13/2 |
+F, z F,4/3 z2/3 z4 |
++f+ [^D2-^A2-] [D2-A2-^d2-] [D2A2-d2g2-] [A4/3g4/3] z2/3 |
+[^A,/^A/-] A3/2- [A2-d2-] [A5/2d5/2f5/2] z3/2 |
+z8 |
+z8 |
+% Bar 140 (3:07)
+z8 |
+z8 |
+z8 |
+z8 |
+[^D2-^A2-] [D2-A2-^d2-] [D2A2-d2g2-] [A4/3g4/3] z2/3 |
+[^A,/^A/-] A3/2- [A2-d2-] [A5/2d5/2f5/2] z3/2 |
++ffff+ d3/2 z/ c2 A2 F2 |
+c2 A2- [F/-A/] F3/2 D2 |
+G,2 A,2 ^A,2 B,2 |
+C2 D2 E3/2 z/ F2 |
+% Bar 150 (3:20)
+G2 A2 ^A2 G2 |
+c2 A2 F2- [D/-F/] D3/2 |
+^A2 G2- [^D/-G/] D3/2 C2- |
+[^A,/-C/] A,3/2- [A,/F/-] F3/2 D2- [A,/-D/] A, z/ |
+d3/2 z/ c2 A2 F2 |
+c2 A2- [F/-A/] F3/2 D2 |
+G,2 A,2 ^A,2 B,2 |
+C2 D2 E3/2 z/ F2 |
+G2 A2 ^A2 G2 |
+c2 A2 F2- [D/-F/] D3/2 |
+% Bar 160 (3:34)
+z8 |]
+

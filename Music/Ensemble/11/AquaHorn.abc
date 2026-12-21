@@ -1,0 +1,38 @@
+% Information fields
+X:1 % Reference Number
+T:Aqua Harp (horn) % Song title
+C:Composer: Animusic % Composer
+N:Remarks: % Notes
+Q:1/4=90 % Tempo
+M:4/4 % Meter
+L:1/8 % Default note length
+K:Eb % Key
+%ABC Tune Notation
+
+z8 | z8 | z8| z8 | z8 | z8|
+z8 | z8 |z8 |z8|
+z8 | z8 |z8 |z8|
+z8 | z8 |z8 |z8|
+
+z8 |z8 |z8 |z8 |
+z8 |z8 | z8| z8 |
+z8 |z8 | z8| z8 |
+z8 |z8 | z8| z8 |
+z8 |z8 | z8| z8 |
+
+z8 |z8 | z8| z8 |
+z8 |z8 | z8| z8 |
+
+z8 |z8 | z8| z8 |
+z8 |z8 | z8| z8 |
+z8 |C5 B, =A, F,-|F,8| z5 E, D, F,-|
+F,8 |C5 B, =A, F,-|F,8| z4 B,3 =A,-|
+
+=A,4 G, F, E, D,-|D,4 D C B, =A,-|=A, C F, G,-|G,6 =A,2|
+C,2 F, G, =A, B, C D-|D5 C B, =A,-|=A,8| G,5 =A, F, G,-|
+
+G,5 =A,. G, F,-|F,8-|F,5 F, A, F,-|F,8-|
+F,8|F,8|F,5 F, A, F,-|
+
+F,8|z8 |z8 |z8 |]
+%End of file

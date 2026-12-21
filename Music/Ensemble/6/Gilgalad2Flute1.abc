@@ -1,0 +1,89 @@
+X: 51
+T: The Fall of Gil-Galad [flute 1] (3:20)
+C: The Lonely Mountain Band
+Z: Astleigh
+L: 1/8
+Q: 160
+K: F
+
+
+% ----- bridge
+
+z12 z12 z12 z12
+z12 z12 z12 z12
+z12 z12
+
+% ----- instrumental
+
+z12 z12 z12 z12
+z12 z12 z12 z12
+
+% ----- verse A
+
+E4 E z E4 E E		% Gil Ga-lad was an
+A4 A z G4 G z		% El-ven King of
+E4 E z E4 E z		% Him the har-pers
+D4 D z C4 C2		% Sad-ly sing, the
+
+% ----- verse B
+
+G4 G z G4 G z		% Last whose realm was
+G3 A3 B4 B2		% fair and free, Be-
+C4 C z C4 C z		% tween the moun-tains
+E3 D3 C4 z2		% and the sea
+
+% ----- instrumental
+
+z12 z12 z12 z12
+z12 z12 z12 z6
+z4 E2			% His
+
+% ----- verse A
+
+E4 E z E4 E z		% sword was long, his
+A4 A z G4 G z		% lance was keen, his
+E4 E z E4 E z		% Shi-ning helm a-
+D4 D z C4 C2		% far was seen, the
+
+% ----- verse B
+
+G4 G z G4 G z		% count-less stars of
+G3 A3 B4 B2		% hea-vens field were
+C2 C3 z C4 C z		% mir-rored in his
+E3 D3 C4 z2		% sil-ver shield
+
+% ----- bridge
+
+z12 z12 z12 z12
+z12 z12 z12 z12
+z12 z12
+
+% ----- instrumental
+
+z12 z12 z12 z12
+z12 z12 z12 z12
+
+% ----- verse C
+
+G4 G z G4 G z		% Long a-go he
+^F4 F z F4 F z		% rode a-way and
+=F4 F z F G3 F2		% where he dwelleth
+E3 C3 C4 C2		% none can say, for
+
+% ----- verse D
+
+G4 G z G4 G z		% in-to dark-ness
+G3 A3 B4 B2		% fell his star, in
+C4 C z C4 C z		% Mor-dor where the
+E3 D3 C4 z2		% sha-dows are
+
+% ----- instrumental
++p+
+z12
+A6 G6			% ah-ah
+z12
+D6 C6			% ah-ah
+z12
+A6 G6			% ah-ah
+z12
+D6 C6			% ah-ah

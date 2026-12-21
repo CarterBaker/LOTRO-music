@@ -1,0 +1,135 @@
+X: 1
+T: Fear Not This Night (3:07) - Lute of Ages
+%%part-name Lute of Ages
+%%made-for Lute of Ages
+C: Jeremy Soule
+Z: Helefrey of Gladden
+M: 3/4
+Q: 106
+K: C maj
+L: 1/8
+
+%%Q: 105
++fff+ B,106/105 ^F106/105 B106/105 F106/105 B,106/105 d106/105 |
+G,106/105 D106/105 G106/105 D106/105 G,106/105 B106/105 |
+A,106/105 E106/105 A106/105 E106/105 A,106/105 e106/105 |
+E,106/105 B,106/105 E106/105 B,106/105 E,106/105 B106/105 |
+B,106/105 ^F106/105 B106/105 F106/105 B,106/105 d106/105 |
+G,106/105 D106/105 G106/105 D106/105 G,106/105 B106/105 |
+A,106/105 E106/105 A106/105 E106/105 A,106/105 e106/105 |
+E,106/105 B,106/105 E106/105 B,106/105 E,106/105 B106/105 |
+B,106/105 ^F106/105 B106/105 F106/105 B,106/105 d106/105 |
+% Bar 10 (0:15)
+G,106/105 D106/105 G106/105 D106/105 G,106/105 B106/105 |
+A,106/105 E106/105 A106/105 E106/105 A,106/105 e106/105 |
+E,106/105 B,106/105 E106/105 B,106/105 E,106/105 B106/105 |
+B,106/105 ^F106/105 B106/105 F106/105 B,106/105 d106/105 |
+G,106/105 D106/105 G106/105 D106/105 G,106/105 B106/105 |
+A,106/105 E106/105 A106/105 E106/105 A,106/105 e106/105 |
+E,106/105 B,106/105 E106/105 B,106/105 E,106/105 B106/105 |
+%%Q: 106
+B, ^F B F B, d |
+G, D G D G, B |
+A, E A E A, e |
+% Bar 20 (0:32)
+E, B, E B, E, B |
+B, ^F B F B, d |
+G, D G D G, B |
+A, E A E A, e |
+E, B, E B, E, B |
+E, B, E B, E, B |
+B, ^F B F B, d |
+A, E A E A, e |
+E, B, E B, E, B |
+G, D G D G, B |
+% Bar 30 (0:49)
+B, ^F B F B, d |
+A, E A E A, e |
+E, B, E B, E, B |
+B, ^F B F B, d |
+G, D G D G, B |
+A, E A E A, e |
+E, B, E B, E, B |
+B, ^F B F B, d |
+G, D G D G, B |
+A, E A E A, e |
+% Bar 40 (1:06)
+E, B, E B, E, B |
+G, D G D G, B |
+B, ^F B F B, d |
+A, E A E A, E |
+A, E A E A, e |
+G, D G D G, B |
+B, ^F B F B, d |
+A, E A E A, E |
+A, E A E A, e |
+G, D G D G, B |
+% Bar 50 (1:23)
+B, ^F B F B, d |
+A, E A E A, e |
+A, E A E A, e |
+G, D G D G, B |
+B, ^F B F B, d |
+A, E A E A, E |
+A, E A E A, E |
+E, B, E B, E, B |
+B, ^F B F B, d |
+G, D G D G, B- |
+% Bar 60 (1:40)
+B/3 A, E A E A, e2/3- |
+e/3 E, B, E B, E, B2/3- |
+B/3 B, ^F B F B, d2/3- |
+d/3 G, D G D G, B2/3- |
+B/3 A, E A E A, e2/3- |
+e/3 E, B, E B, E,4/3 B/3- |
+B2/3 B, ^F B F B, d/3- |
+d2/3 G, D G D G, B/3- |
+B2/3 A, E A E A, e/3- |
+e2/3 E, B, E B, E, B/3- |
+% Bar 70 (1:57)
+B2/3 B, ^F B F B, d/3- |
+d2/3 G, D G D G, B/3- |
+B2/3 A, E A E A, e/3- |
+e2/3 E, B, E B, E, B/3- |
+B2/3 E, B, E B, E, B/3- |
+B2/3 B, ^F B F B, d/3- |
+d2/3 A, E A E A, e/3- |
+e2/3 E, B, E B, E, B/3- |
+B2/3 G, D G D G, B/3- |
+B2/3 B, ^F B F B, d/3- |
+% Bar 80 (2:14)
+d2/3 A, E A E A, e/3- |
+e2/3 E, B, E B, E, B/3- |
+B2/3 B, ^F B F B, d/3- |
+d2/3 G, D G D G, B/3- |
+B2/3 A, E A E A, e/3- |
+e2/3 E, B, E B, E, B/3- |
+B2/3 B, ^F B F B, d/3- |
+d2/3 G, D G D G, B/3- |
+B2/3 A, E A E A, e/3- |
+e2/3 E, B, E B, E, B/3- |
+% Bar 90 (2:31)
+B2/3 G, D G D G, B/3- |
+B2/3 B, ^F B F B, d/3- |
+d2/3 A, E A E A, E/3- |
+E2/3 A, E A E A, e/3- |
+e2/3 G, D G D G, B/3- |
+B2/3 B, ^F B F B, d/3- |
+d2/3 A, E A E A, E/3- |
+E2/3 A, E A E A, e/3- |
+e2/3 G, D G D G, B/3- |
+B2/3 B, ^F B F B, d/3- |
+% Bar 100 (2:48)
+d2/3 A, E A E A, e/3- |
+e2/3 A, E A E A, e/3- |
+e2/3 G, D G D G, B/3- |
+B2/3 B, ^F B F B, d/3- |
+d2/3 A, E A E A, E/3- |
+E2/3 A, E A E A, E/3- |
+E2/3 G, D G B d g/3- |
+g2/3 B, ^F B d ^f d/3- |
+d2/3 A, E A ^c e c/3- |
+^c2/3 A, E A c e c/3- |
+% Bar 110 (3:05)
+^c2/3 A E A,10/3- |
+A,2/3 z/3 |]

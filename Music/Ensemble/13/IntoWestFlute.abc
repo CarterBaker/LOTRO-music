@@ -1,0 +1,33 @@
+X: 51
+T: Into The West [Flute] (4:19)
+% Composed by Fran Walsh, Howard Shore, and Annie Lennox
+Z: Arranged and transcribed by Dallofin Bolderbrook of Crickhollow
+%  Original file: into the west.mid
+%  Transpose: 0
+L: 1/4
+Q: 100
+K: C
+
++ppp+ [G8C8z6] g2 [C8G8g/2] c/2 z/2 g/2 c/2 z7/2 [g4z2] +pp+ [G4E4C4G,8] [B,4D8]
+[F,4A8] [C4E,4] [E4C4G,8] [B,4D8] [F,4A8] [C4E,4] [E4C4G,8] [B,4D8]
+[F,4A8] [C4E,4] [E4C4G,8] [B,4D8] [F,4A8] [C8E,4] [A,4e31/8A4] z/8
+[E4c8G4G,4] [F4C4A,4] [d4B,4D,4G4] [A,4e31/8A4] z/8 [E4c8G,4G4]
+[F4C4A,4] [d4B,4D,4G4] +p+ [A,4e31/8A4] z/8 [E4c8G,4G4] [F4C4A,4]
+[d4B,4D,4G4] +mp+ [E,4G4C4] [G4C63/8E,33/8] [F,4A,4] [F,31/8A,4C4] z/8
++mf+ [E,4C4G4] [E,4C4G8] [B,8D,4G,63/8] [G4D,4] [C4G4E,4] [C63/8G4E,33/8]
+[F,4A,4] [F,31/8A,4C4] z/8 [C4G4E,4] [E,4C4G4] [B,8D,4G,63/8] [G4D,4]
++mp+ [E,8c4A,4e8] [B,4G31/8] z/8 [A,4F33/8d8D,8] [G4B,31/8] z/8
+[E,4e4A4C4] [e4E,4G4C4] +p+ [F4F,4D4G8] [B,4D4B4] +pp+ [E4C4G,8] [B,4D8]
+[F,4A8] [C4E,4] [E4C4G,8] [B,4D8] [F,4A8] [C4E,4] [E4C4G,8] [B,4D8]
+[F,4A8] [C4E,4] [E4C4G,8] [B,4D8] [F,4A8] [C8E,4] +p+ [A,4e31/8A4] z/8
+[E4c8G,4G4] [F4C4A,4] +mp+ [G,4D,4z/4] [A,/2z/4] [B,/2z/4] [C/2z/4] [Dz/4]
+[E/2z/4] [F/2z/4] [G/2z/4] +mf+ [D2z/4] [E/2z/4] [F/2z/4] [G5/4z/4]
+[A/2z/4] [B/2z/4] [c/2z/4] [d/2z/4] +f+ [G4C4e4c4] [C63/8G4c4e4E,33/8]
+[F,4c4A4A,4] [F,31/8C31/8d4c4A4A,4] z/8 [C4G4E,4e4c4] [E,4C4G8e4c4]
+[d4B,8D,4G,63/8] [d4B4G4D,4] [C4G31/8e4c4E,4] z/8 [C63/8G4e4c4E,33/8]
+[F,4f4c4A4A,4] [F,31/8C31/8d4c4A4A,4] z/8 [C4G4E,4e4c4] [G8C4E,4e4c4]
+[d4c4B,8D,4G,63/8] [d4B4G4D,4] +mf+ [E,8c4A,4e8] [B,4G31/8] z/8
+[A,4F33/8d8D,8] +mp+ [G4B,31/8] z/8 [E,4e4A4C4] +p+ [e4E,4G4C4] [F4F,4D4G8]
+B,4 [c4E4G4G,4] [D2F4B,4d2] c B [C4G,4E4c2G4] z2 +pp+ [C4G,4z2] E2 [G,4z2]
+[C,4z2] [E,/2C/2] [G,/2E/2] [C/2e7G/2] +ppp+ [E5/2c5/2z/8] G19/8
+[C8G,8C,8c4]

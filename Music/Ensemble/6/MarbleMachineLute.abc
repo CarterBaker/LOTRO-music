@@ -1,0 +1,188 @@
+X: 1
+T: Marble Machine (3:44) - Basic Lute (6)
+%%part-name Basic Lute (6)
+%%made-for Basic Lute
+C: Wintergatan (MIDI by Klaus Lightsbane)
+Z: Raymiond of Gladden
+M: 4/4
+Q: 147
+K: C maj
+L: 1/8
+
++mf+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:14)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+E,2 E z e E,2 e |
+E E, z E, E G A d |
+z G G, z G G, z d |
+% Bar 20 (0:31)
+z G z G, ^F G A d |
+B, z B, z B B, z B, |
+B B, z B B B, D E |
+C2 z2 c2 z2 |
+D2 z d z2 e2 |
+E,2 E z e E,2 e |
+E E, z E, E G A d |
+z G G, z G G, z d |
+z G z G, ^F G A d |
+C z C z B C z C |
+% Bar 30 (0:47)
+c C z c z G A d |
+z d D2 d D2 d |
+z d2 B z G A e |
+E,2 E z e E,2 e |
+E E, z E, E G A d |
+z G G, z G G, z d |
+z G z G, ^F G A d |
+B, z B, z B B, z B, |
+B B, z B B B, D E |
+C2 z2 c2 z2 |
+% Bar 40 (1:03)
+D2 z d z2 e2 |
+E,2 E z e E,2 e |
+E E, z E, E G A d |
+z G G, z G G, z d |
+z G z G, ^F G A d |
+C z C z B C z C |
+c C z c z G A d |
+%%Q: 72
+z49/3 |
+z49/3 |
+z49/3 |
+% Bar 50 (1:25)
+z49/3 |
+z49/3 |
+z49/3 |
+z49/3 |
+z49/3 |
+z49/12
+	%%Q: 89
+	z588/89
+	%%Q: 12
+	z343/16
+	%%Q: 89
+	z147/356 |
+%%Q: 72
+E,49/12 E49/24 z49/24
+	%%Q: 76
+	e147/76 E,147/38 e147/76 |
+%%Q: 83
+E147/83 E,147/83 z147/83 E,147/83
+	%%Q: 89
+	E147/89 G147/89 A147/89 d147/89 |
+%%Q: 97
+z147/97 G147/97 G,147/97 z147/97
+	%%Q: 100
+	G147/100 G,147/100 z147/100 d147/100 |
+%%Q: 103
+z147/103 G147/103 z147/103 G,147/103
+	%%Q: 107
+	^F147/107 G147/107 A147/107 d147/107 |
+% Bar 60 (1:59)
+%%Q: 112
+B,21/16 z21/16 B,21/16 z21/16
+	%%Q: 113
+	B147/113 B,147/113 z147/113 B,147/113 |
+%%Q: 120
+B49/40 B,49/40 z49/40 B49/40
+	%%Q: 126
+	B7/6 B,7/6 D7/6 E7/6 |
+%%Q: 132
+C49/11
+	%%Q: 137
+	c588/137 |
+%%Q: 142
+D147/71 z147/142 d147/142
+	%%Q: 145
+	z294/145 e294/145 |
+%%Q: 147
+E,2 E z e E,2 e |
+E E, z E, E G A d |
+z G G, z G G, z d |
+z G z G, ^F G A d |
+B, z B, z B B, z B, |
+B B, z B B B, D E |
+% Bar 70 (2:16)
+C2 z2 c2 z2 |
+D2 z d z2 e2 |
+E,2 E z e E,2 e |
+E E, z E, E G A d |
+z G G, z G G, z d |
+z G z G, ^F G A d |
+B, z B, z B B, z B, |
+B B, z B B B, D E |
+C2 z2 c2 z2 |
+D2 z d z2 e2 |
+% Bar 80 (2:32)
+E,2 E z e E,2 e |
+E E, z E, E G A d |
+z G G, z G G, z d |
+z G z G, ^F G A d |
+C z C z B C z C |
+c C z c z G A d |
+%%Q: 142
+z588/71 |
+z588/71 |
+%%Q: 147
+E,2 E z e E,2 e |
+E E, z E, E G A d |
+% Bar 90 (2:49)
+z G G, z G G, z d |
+z G z G, ^F G A d |
+B, z B, z B B, z B, |
+B B, z B B B, D E |
+C2 z2 c2 z2 |
+D2 z d z2 e2 |
+E,2 E z e E,2 e |
+E E, z E, E G A d |
+z G G, z G G, z d |
+z G z G, ^F G A d |
+% Bar 100 (3:05)
+C z C z B C z C |
+c C z c z G A d |
+z d D2 d D2 d |
+z d2 B z G A e |
+E,2 E z e E,2 e |
+E E, z E, E G A d |
+z G G, z G G, z d |
+z G z G, ^F G A d |
+B, z B, z B B, z B, |
+B B, z B B B, D E |
+% Bar 110 (3:21)
+C2 z2 c2 z2 |
+D2 z d z2 e2 |
+E,2 E z e E,2 e |
+%%Q: 139
+E147/139 E,147/139 z147/139 E,147/139 E147/139 G147/139 A147/139 d147/139 |
+%%Q: 127
+z147/127 G147/127 G,147/127 z147/127 G147/127 G,147/127 z147/127 d147/127 |
+%%Q: 115
+z147/115 G147/115 z147/115 G,147/115 ^F147/115 G147/115 A147/115 d147/115 |
+%%Q: 104
+C147/104 z147/104 C147/104 z147/104 B147/104 C147/104 z147/104 C147/104 |
+%%Q: 100
+c147/100 C147/100 z147/100 c147/100 z147/100 G147/100 A147/100 d147/100 |
+%%Q: 83
+z147/83 d147/83 D294/83 d147/83 D294/83 d147/83 |
+%%Q: 70
+z21/10 d21/5
+	%%Q: 60
+	B49/20 z49/20 G49/20
+	%%Q: 50
+	A147/50 e147/50 |
+% Bar 120 (3:44)
+z588/25 |]

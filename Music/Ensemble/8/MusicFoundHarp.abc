@@ -1,0 +1,62 @@
+X: 2
+T: Music For A Found Harmonium (Duet) (1:05) - Basic Harp
+%%part-name Basic Harp
+C: Simon Jeffes
+Z: Raymiond of Gladden
+M: 4/4
+Q: 180
+K: C maj
+
++mf+ z2 D, z [D^FA] z D, z |
+[D^FA] z D, z [DFA] z D, z |
+[D^FA] z D, z [DFA] z D, z |
+[D^FA] z A, z [A^ce] z D, z |
+[D^FA] z D, z [DFA] z D, z |
+[D^FA] z D, z [DFA] z D, z |
+[D^FA] z D, z [DFA] z D, z |
+[D^FA] z A, z [A^ce] z D, z |
+[D^FA] z A, z [A^ce] z A, z |
+% Bar 10 (0:18)
+[A^ce] z D, z [D^FA] z D, z |
+[D^FA] z G, z [GBd] z G, z |
+[GBd] z D, z [D^FA] z D, z |
+[D^FA] z A, z [A^ce] z A, z |
+[A^ce] z D, z [D^FA] z D, z |
+[D^FA] z G, z [GBd] z G, z |
+[GBd] z D, z [D^FA] z D, z |
+[D^FA] z F, z [=FAc] z F, z |
+[FAc] z F, z [FAc] z A, z |
+[A^ce] z F, z [FA=c] z F, z |
+% Bar 20 (0:38)
+[FAc] z F, z [FAc] z A, z |
+[A^ce] z F, z [FA=c] z F, z |
+[FAc] z F, z [FAc] z A, z |
+[A^ce] z F, z [FA=c] z F, z |
+[FAc] z F, z [FAc] z A, z |
+[A^ce] z ^A, z [^Adf] z A, z |
+[^Adf] z ^A, z [Adf] z A, z |
+[^Adf] z E, z [EGA] z E, z |
+[EG^A] z E, z [EGA] z E, z |
+[EG^A] z A, z [=A^ceg] z A, z |
+% Bar 30 (0:58)
+[A^ceg] z A, z [Aceg] z A, z |
+[A^ceg] z A, z [Aceg] z A, z |
+[A^ceg] z A, z [Aceg] z A, z |
+[A^ceg] z D, z [D^FA] z D, z |
+[D^FA] z D, z [DFA] z D, z |
+[D^FA] z D, z [DFA] z D, z |
+[D^FA] z A, z [A^ce] z D, z |
+[D^FA] z D, z [DFA] z D, z |
+[D^FA] z D, z [DFA] z D, z |
+[D^FA] z D, z [DFA] z D, z |
+% Bar 40 (1:18)
+[D^FA] z A, z [A^ce] z D, z |
+[D^FA] z A, z [A^ce] z A, z |
+[A^ce] z D, z [D^FA=c] z D, z |
+[D^FAc] z G, z [GBd] z A, z |
+[A^ce] z D, z [D^FA] z D, z |
+[D^FA] z A, z [A^ce] z A, z |
+[A^ce] z D, z [D^FA=c] z D, z |
+[D^FAc] z G, z [GBd] z A, z |
+[A^ce] z D, z [D^FA] z D, z |
+[D^FA] z7 |]

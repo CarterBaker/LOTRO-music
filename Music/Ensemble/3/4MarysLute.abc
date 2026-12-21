@@ -1,0 +1,28 @@
+X:1
+T:Four Marys (1:50) Lute
+Z:Transcribed by LotRO MIDI Player:http://lotro.acasylum.com/midi
+%  Original file:4marys.mid
+%  Transpose:-7
+L:1/4
+Q:120
+K:C
++ff+
+z2 [GB] [B15/8d15/8z7/4] [A/8c/8] [B/8d/8] [Ac] [GB] [Bd] [dg] [e3g3]
+[d2g2] [B/2d/2] [A/2c/2] [G2B2] [Bd] [dg] [ce] [Bd] [A5c5] [d/2^f/2]
+[d/2^f/2] [g2c'2] [gc'] [^fa] [^f3/4a] [e/8^f/8] [^f/8g/8] [e^f]
+[d2g2] [B/2d/2] [A/2d/2] [Ge] [Ge] [Ae] [B3/2d3/2] [c3/8e3/8z/4]
+[B/8d/8] [c/8e/8] [Bd] [A3/2c3/2] [B/2d/2] [Ac] [G5B6] z16 z16 z16
+[GB] [B15/8d15/8z7/4] [A/8c/8] [B/8d/8] [Ac] [GB] [Bd] [dg] [e3g3]
+[d2g2] [B/2d/2] [A/2c/2] [G2B2] [Bd] [dg] [ce] [Bd] [A5c5] [d/2^f/2]
+[d/2^f/2] [g2c'2] [gc'] [^fa] [^f3/4a] [e/8^f/8] [^f/8g/8] [e^f]
+[d2g2] [B/2d/2] [A/2d/2] [Ge] [Ge] [Ae] [B3/2d3/2] [c3/8e3/8z/4]
+[B/8d/8] [c/8e/8] [Bd] [A3/2c3/2] [B/2d/2] [Ac] [G5B6] z
+[^c15/8e15/8z7/4] [B/8d/8] [^c/8e/8] [Bd] [A^c] [^ce] [ea] [^f3a3]
+[e2a2] [^c/2e/2] [B/2d/2] [A2^c2] [^ce] [ea] [d^f] [^ce] [B5d5]
+[e/2^g/2] [e/2^g/2] [a2d2] [ad] [^gb] [^g3/4b] [^f/8^g/8] [^g/8a/8]
+[^f^g] [e2a2] [^c/2e/2] [B/2e/2] [A^f] [A^f] [B^f] [^c3/2e3/2]
+[d3/8^f3/8z/4] [^c/8e/8] [d/8^f/8] [^ce] [B3/2d3/2] [^c/2e/2] [Bd]
+[A5^c6] [e/2^g/2] [e/2^g/2] [a2d2] [ad] [^gb] [^g3/4b] [^f/8^g/8]
+[^g/8a/8] [^f^g] [e2a2] [^c/2e/2] [B/2e/2] [A^f] [A^f] [B^f]
+[^c3/2e3/2] [d3/8^f3/8z/4] [^c/8e/8] [d/8^f/8] [^c9/8e9/8]
+[B13/8d13/8] [^c/2e/2] [B9/8d9/8] [A6^c59/8] 

@@ -1,0 +1,283 @@
+X: 101
+T: Soraidh Slan & The Rise (5:34) - Basic Flute
+%%part-name Basic Flute
+%%made-for Basic Flute
+C: (Valorye MacSiolesean) Skerryvore
+Z: Raymiond of Sting
+M: 4/4
+Q: 215
+K: C maj
+L: 1/8
+
+%%Q: 120
++fff+ z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+% Bar 10 (0:18)
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+% Bar 20 (0:38)
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+% Bar 30 (0:58)
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z43/3 |
+z215/24 C,43/8- |
+C,43/3- |
+C,43/4 F,43/12- |
+F,43/3- |
+F,215/24 G,43/8- |
+% Bar 40 (1:18)
+G,215/24 F,43/8- |
+F,215/24 ^D,43/8- |
+^D,43/3- |
+^D,43/16 =D,301/48 C,43/8- |
+C,43/3- |
+C,43/4- [C,43/96F,43/96-] F,301/96- |
+F,43/3- |
+F,215/24 ^D,43/8- |
+^D,301/32 F,473/96- |
+F,301/24 ^D,43/24- |
+% Bar 50 (1:38)
+^D,43/3- |
+^D,43/16 =D,301/48 C,43/8- |
+C,43/3- |
+C,43/4 F,43/12- |
+F,43/3- |
+F,215/24 G,43/8- |
+G,215/24 F,43/8- |
+F,215/24 ^D,43/8- |
+^D,43/3- |
+^D,43/16 =D,301/48 C,43/8- |
+% Bar 60 (1:58)
+C,43/3- |
+C,43/4 F,43/12- |
+F,43/3- |
+F,215/24 ^D,43/8- |
+^D,301/32 =D,473/96- |
+D,43/3- |
+D,215/24 d43/96 +ff+ ^d473/96- |
+^d43/3- |
+^d43/3 |
+%%Q: 215
+z8 |
+% Bar 70 (2:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (2:29)
+z8 |
+C3 ^D C ^A, C C |
+C ^D C ^A, C A, C D |
+C ^D F D F G F D |
++fff+ [^A,/C/-] C5/2 +ff+ ^D C A, C C |
+C ^D C ^A, G F D F |
+G ^A G F ^D F D ^A, |
+C ^A, C ^D C A, C C |
+C ^D C ^A, C A, C D |
+C ^D F D F G F D |
+% Bar 90 (2:40)
++fff+ [^A,/C/-] C5/2 +ff+ ^D C A, C C |
+C ^D C ^A, G F D F |
+G ^A G F ^D F D ^A, |
+G F ^D F G ^A2 G |
+F G F ^D F D ^A, C |
+^D F2 D F G F D |
++fff+ [^A,/C/-] C5/2 +ff+ ^D C A, C C |
+C ^D C ^A, C A, C D |
+C ^D F D F G F D |
+G F ^D F G ^A2 G |
+% Bar 100 (2:51)
+F G F ^D F D ^A, C |
+^D F2 D F G F D |
++fff+ [^A,/C/-] C5/2 +ff+ ^D C A, C C |
+C ^D C ^A, C A, C D |
+C ^D F D F G F D |
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A c A c d |
+c ^d f d f g f d |
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A g f d f |
+% Bar 110 (3:02)
+g ^a g f ^d f d ^A |
+c ^A c ^d c A c c |
+c ^d c ^A c A c d |
+c ^d f d f g f d |
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A g f d f |
+g ^a g f ^d f d ^A |
+g f ^d f g ^a2 g |
+f g f ^d f d ^A c |
+^d f2 d f g f d |
+% Bar 120 (3:13)
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A c A c d |
+c ^d f d f g f d |
+g f ^d f g ^a2 g |
+f g f ^d f d ^A c |
+^d f2 d f g f d |
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A +fff+ [A/c/-] c5/2 +ff+ d- |
+^d2 f3 g3 |
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+% Bar 130 (3:25)
+c ^d c ^A c A c d |
+c ^d f d f g f d |
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A g f d f |
+g ^a g f ^d f d ^A |
+c ^A c ^d c A c c |
+c ^d c ^A c A c d |
+c ^d f d f g f d |
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A g f d f |
+% Bar 140 (3:36)
+g ^a g f ^d f d ^A |
+f ^d c c d f2 d |
+d ^d =d c d ^A F G |
+^A c d ^d f d =d A |
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A c A c d |
+c ^d f d f g f d |
+f ^d c c d f2 d |
+d ^d =d c d ^A F G |
+^A c d ^d f d =d A |
+% Bar 150 (3:47)
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A +fff+ [A/c/-] c5/2 +ff+ d- |
+^d2 f3 g3 |
+g8- |
+g8- |
+g2 z6 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 160 (3:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 170 (4:09)
+z8 |
+F8- |
+F F D2 +fff+ F/ +ff+ G7/2- |
+G4 +fff+ ^D/ +ff+ G3/2 +fff+ F +ff+ D |
+C8- |
+C8- |
+C8 |
+z8 |
+z8 |
+z8 |
+% Bar 180 (4:20)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 190 (4:32)
+z8 |
+z8 |
+C ^A, C ^D C A, C A, |
+C ^D C ^A, C A, C D |
+C ^A, C A, C ^D C A, |
+F ^D F G F D F D |
+F G F G ^A G A c |
+^A c ^d c d f d f |
+[^A/c/-] c5/2 ^d c A c c |
+c ^d c ^A c A c d |
+% Bar 200 (4:43)
+c ^d f d f g f d |
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A g f d f |
+g ^a g f ^d f d ^A |
+c ^A c ^d c A c c |
+c ^d c ^A c A c d |
+c ^d f d f g f d |
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A g f d f |
+g ^a g f ^d f d ^A |
+% Bar 210 (4:54)
+f ^d c c d f2 d |
+d ^d =d c d ^A F G |
+^A c d ^d f d =d A |
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A c A c d |
+c ^d f d f g f d |
+f ^d c c d f3- |
+f4 d ^A F G |
+^A c d6 |
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+% Bar 220 (5:05)
+c ^d c ^A c A c d |
+c ^d f d f g f g |
+[^A/c/-] c5/2 ^d c A c c |
+c ^d c ^A c A c d |
+c ^d f d f g f d |
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A g f d f |
+g ^a g f ^d f d ^A |
+c ^A c ^d c A c c |
+c ^d c ^A c A c d |
+% Bar 230 (5:16)
+c ^d f d f g f d |
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A g f d f |
+g ^a g f ^d f d ^A |
+[^A/c/-] c5/2 ^d c A c c |
+c ^d c ^A c A c d |
+c ^d f d f g f d |
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A g3 +fff+ g- |
+g2 g3 +ff+ f ^d ^A |
+% Bar 240 (5:27)
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A c A c d |
+c ^d f d f g f d |
++fff+ [^A/c/-] c5/2 +ff+ ^d c A c c |
+c ^d c ^A g f d f |
+g c z6 |
+z2 |]

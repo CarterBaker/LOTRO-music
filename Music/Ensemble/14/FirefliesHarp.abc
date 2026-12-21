@@ -1,0 +1,100 @@
+X: 21
+T: Fireflies (3:38) - Harp
+%%part-name Harp
+C: Owl City
+Z: Linaric
+M: 4/4
+Q: 90
+K: C maj
+
++f+ z8 |
+z8 |
+z8 |
+z4 z3 [^D^d] |
+[D3/2d3/2] [^A,3/2^A3/2] [^D^d] [=D3/2=d3/2] [A,3/2A3/2] [C-c-] |
+[C3c3] [^A,^A] [C3/2c3/2] [^D3/2^d3/2] [F-f-] |
+[F2-f2-] [F/f/] [^A,/^A/] [A,A] [G3/2g3/2] [F3/2f3/2] [^D-^d-] |
+[^D8^d8] |
+z8 |
+% Bar 10 (0:24)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++mf+ [^G,4^D4] [=G,4D4] |
+[^A,8^D8] |
+[^G,4^D4] [=G,4D4] |
+% Bar 20 (0:50)
+[^A,4D4] [^G,4^D4] |
+[^G,4^D4] [=G,4D4G4] |
+[^G,2^D2] [^A,2F2] [C,4C4G4] |
+[^G,4^D4] [=G,4^A,4] |
+[F,6A,6C6] [F,2^A,2^D2] |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:17)
+z8 |
+z8 |
+z8 |
+^d/ ^A/ ^D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ |
+^A/ ^D/ ^d/ A/ D/ d/ A/ D/ =d/ A/ D/ d/ A/ D/ ^d/ A/ |
+^D/ ^d/ ^A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ |
+^d/ ^A/ ^D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ |
+^A/ ^D/ ^d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ |
+^A/ ^D/ ^d/ A/ D/ d/ A/ D/ =d/ A/ D/ d/ A/ D/ ^d/ A/ |
+^D/ ^d/ ^A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ |
+% Bar 40 (1:44)
+^d/ ^A/ ^D/ d/ A/ D/ =d/ A/ D/ d/ A/ D/ z2 |
+z8 |
++f+ ^A6 G2 |
+^G2- +mf+ [G3/2-^A3/2] [G-c] [G-^d] [G/A/] +f+ [Ac] +mf+ A |
++f+ [F2-^A2] F4 G2 |
+^D2- +mf+ [D3/2-^A3/2] [D-^G] [D-c] [D/A/] ^d- [df] |
++f+ [^A2d2] A2- A2 G2 |
+^G2- +mf+ [G3/2-^A3/2] [G-c] [G-^d] [G/A/] +f+ [Ac] +mf+ A |
++f+ [F2-^A2] F4 G2 |
+^D4 z4 |
+% Bar 50 (2:10)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++mf+ ^d/ ^A/ ^D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ |
+^A/ ^D/ ^d/ A/ D/ d/ A/ D/ =d/ A/ D/ d/ A/ D/ ^d/ A/ |
+% Bar 60 (2:37)
+^D/ ^d/ ^A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ |
+^d/ ^A/ ^D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ |
+^A/ ^D/ ^d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ |
+^A/ ^D/ ^d/ A/ D/ d/ A/ D/ =d/ A/ D/ d/ A/ D/ ^d/ A/ |
+^D/ ^d/ ^A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ |
+z8 |
+^d/ ^A/ ^D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ |
+^A/ ^D/ ^d/ A/ D/ d/ A/ D/ =d/ A/ D/ d/ A/ D/ ^d/ A/ |
+^D/ ^d/ ^A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ |
+^d/ ^A/ ^D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ |
+% Bar 70 (3:04)
+^A/ ^D/ ^d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ |
+^A/ ^D/ ^d/ A/ D/ d/ A/ D/ =d/ A/ D/ d/ A/ D/ ^d/ A/ |
+^D/ ^d/ ^A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ d/ A/ D/ |
+^d/ ^A/ ^D/ d/ A/ D/ =d/ A/ D/ d/ A/ D/ z2 |
+[^G,4^D4] [=G,4D4] |
+[^A,8^D8] |
+[^G,4^D4] [=G,4D4] |
+[^A,4D4] [^G,4^D4] |
+[^G,4^D4] [=G,4D4G4] |
+[^G,2^D2] [^A,2F2] [C,4C4G4] |
+% Bar 80 (3:30)
+[^G,4^D4] [=G,4^A,4] |
+%%Q: 50
+[F,72/5^A,72/5F72/5] |
+z72/5 |]

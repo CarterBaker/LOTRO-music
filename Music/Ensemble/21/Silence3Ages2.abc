@@ -1,0 +1,125 @@
+X: 12
+T: SoundofSilenceV4_Multi12 [Lute of Ages 2] (3:05)
+%%part-name Lute of Ages 2
+Z: Arranged by Fin
+M: 4/4
+Q: 105
+K: C maj
+
++fff+ z8 |
+z8 |
+z8 |
+z2 d/ d3/2 d +ff+ d f +fff+ f |
+e8 |
+z +ff+ c +fff+ c +ff+ c c c e e |
+d8 |
+z +fff+ f +ff+ f f f f +fff+ a +ff+ a |
+^a2 a =a- a4 |
+% Bar 10 (0:20)
+z2 +fff+ f f f +ff+ f +fff+ a +ff+ a |
++fff+ ^a2 +ff+ a +fff+ =a- a4 |
+z2 +ff+ d d +fff+ ^a a- a2- |
+^a/ z3/2 a +ff+ a +fff+ d +ff+ d- d2 |
+^a a- a =a- a4- |
+a3/2 z/ ^a =a f4- |
+f z z3 +fff+ d d +ff+ d |
++fff+ e4- e3 +ff+ c |
+d +fff+ d- d2- d4 |
+z +ff+ d +fff+ d d +ff+ d +fff+ d f +ff+ f |
+% Bar 20 (0:43)
+e8 |
+z2 c c c +fff+ c e e |
++ff+ d8 |
+z2 +fff+ f +ff+ f f f a a |
++fff+ ^a2 a +ff+ =a- a4 |
+z f +fff+ f +ff+ f f +fff+ f a a |
++ff+ ^a2 a +fff+ =a- a4- |
+a z d d +ff+ ^a2 +fff+ a a- |
+^a2 a a d2 +ff+ d +fff+ d |
++ff+ ^a a- a +fff+ =a- a4 |
+% Bar 30 (1:06)
+z +ff+ f +fff+ ^a +ff+ =a +fff+ f4- |
+f2 z3 +ff+ d d +fff+ d |
+e4- e3 +ff+ c |
++fff+ d d- d2- d4 |
+z +ff+ d +fff+ d +ff+ d +fff+ d d +ff+ f f |
+e8 |
+z +fff+ c +ff+ c +fff+ c +ff+ c +fff+ c e e |
+d8 |
+z2 +ff+ f +fff+ f +ff+ f f a +fff+ a |
+^a2 +ff+ a =a- a4- |
+% Bar 40 (1:29)
+a/ z3/2 f f f +fff+ f +ff+ a a |
++fff+ ^a2 a +ff+ =a- a4- |
+a/ z3/2 d +fff+ d +ff+ f a- a2 |
+^a6 +fff+ a2 |
++ff+ d d- d2 +fff+ ^a +ff+ a- a =a- |
+a6 ^a =a |
++fff+ f8 |
+z d d d +ff+ e4- |
+e3 +fff+ c +ff+ d +fff+ d- d2- |
+d4- d z +ff+ d +fff+ d |
+% Bar 50 (1:52)
+d +ff+ d +fff+ f f e4- |
+e6 +ff+ c +fff+ c |
++ff+ c +fff+ c +ff+ e +fff+ e d4- |
+d4 z2 +ff+ f +fff+ f |
+f f a +ff+ a ^a2 a =a- |
+a4- a3/2 z/ f f |
++fff+ f f a +ff+ a +fff+ ^a2 a +ff+ =a- |
+a6 +fff+ d +ff+ d |
+^a6 a2 |
+d d- d2 ^a2 +fff+ a2 |
+% Bar 60 (2:14)
++ff+ a2 z2 z4 |
+z4 z3 +fff+ e |
++ff+ f +fff+ f- f2- f3 d |
+e4- e3 +ff+ c |
+d d- d2- d4 |
+z2 +fff+ d d +ff+ d +fff+ d +ff+ f f |
+e8 |
+z2 +fff+ c +ff+ c +fff+ c c +ff+ e +fff+ e |
++ff+ d8 |
+z2 f +fff+ f +ff+ f +fff+ f +ff+ a a |
+% Bar 70 (2:37)
++fff+ ^a2 a =a- a4- |
+a2 f +ff+ f f +fff+ f +ff+ a a |
++fff+ ^a2 a +ff+ =a- a2 z2 |
+z2 +fff+ d +ff+ d +fff+ d2 f a |
++ff+ ^a2 +fff+ a a a +ff+ a a2 |
++fff+ d +ff+ d d +fff+ d +ff+ ^a a- a =a- |
+a z z3 +fff+ f +ff+ ^a +fff+ =a |
++ff+ f4 z3 d |
+d +fff+ d- d3 z z +ff+ d |
+%%Q: 99
++fff+ e35/66-
+	%%Q: 96
+	e35/64-
+	%%Q: 88
+	e105/176-
+	%%Q: 85
+	e21/34-
+	%%Q: 79
+	e315/79 z105/79 z105/79 c105/79 |
+% Bar 80 (3:01)
+%%Q: 105
++ff+ d//-
+	%%Q: 101
+	d105/404-
+	%%Q: 93
+	d35/62 d35/124-
+	%%Q: 86
+	d105/86-
+	%%Q: 81
+	d245/108-
+	%%Q: 77
+	d30/11-
+	%%Q: 75
+	d14/5- |
+d7/5 z7/5 z14/5 z28/5 |
+%%Q: 105
+z2
+	%%Q: 104
+	z105/104 z315/416
+	%%Q: 99
+	z595/132 |]

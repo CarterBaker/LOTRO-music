@@ -1,0 +1,140 @@
+X: 8
+T: Blue Da-Ba-Dee (3:39) - Basic Drum
+%%part-name Basic Drum
+%%made-for Basic Drum
+C: Eiffel65
+Z: Raymiond of Gladden
+M: 4/4
+Q: 129
+K: C maj
+L: 1/8
+
++ff+ z8 |
+[^C2A2-] A6 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:16)
++p+ ^F,/3 z2/3 +mf+ ^C,/ z/ +p+ F,/ +mf+ C,/ C,/ z/ +p+ F,/3 z2/3 +mf+ C,/ z/ +p+ F,/ +mf+ C,/ C,/ z/ |
++p+ ^F,/3 z2/3 +mf+ ^C,/ z/ +p+ F,/ +mf+ C,/ C,/ z/ +p+ F,/3 z2/3 +mf+ C,/ z/ +p+ F,/ +mf+ C,/ C,/ z/ |
++p+ ^F,/3 z2/3 +mf+ ^C,/ z/ +p+ F,/ +mf+ C,/ C,/ z/ +p+ F,/3 z2/3 +mf+ C,/ z/ +p+ F,/ +mf+ C,/ C,/ z/ |
++p+ ^F,/3 z2/3 +mf+ ^C,/ z/ +p+ F,/ +mf+ C,/ C,/ z/ +p+ F,/3 z2/3 +mf+ C,/ z/ +p+ F,/ +mf+ C,/ C,/ z/ |
++p+ ^F,/3 z2/3 +mf+ ^C,/ z/ +p+ F,/ +mf+ C,/ C,/ z/ +p+ F,/3 z2/3 +mf+ C,/ z/ +p+ F,/ +mf+ C,/ C,/ z/ |
++p+ ^F,/3 z2/3 +mf+ ^C,/ z/ +p+ F,/ +mf+ C,/ C,/ z/ +p+ F,/3 z2/3 +mf+ C,/ z/ +p+ F,/ +mf+ C,/ C,/ z/ |
++p+ ^F,/3 z2/3 +mf+ ^C,/ z/ +p+ F,/ +mf+ C,/ C,/ z/ +p+ F,/3 z2/3 +mf+ C,/ z/ +p+ F,/ +mf+ C,/ C,/ z/ |
++p+ ^F,/3 z2/3 z F,/3 z2/3 z5 |
+z8 |
++ffff+ ^C/ z3/2 C/ z3/2 C/ z3/2 C/ z3/2 |
+% Bar 20 (0:35)
+^C/ z3/2 C/ z3/2 C/ z3/2 C/ z3/2 |
+^C/ z3/2 C/ z3/2 C/ z3/2 C/ z3/2 |
+^C/ z3/2 C/ z3/2 C/ z3/2 C/ z3/2 |
+^C/ z3/2 C/ z3/2 C/ z3/2 C/ z3/2 |
+^C/ z3/2 C/ z3/2 C/ z3/2 C/ z3/2 |
+^C/ z3/2 C/ z3/2 C/ z3/2 C/ z3/2 |
+^C/ z3/2 C/ z3/2 C/ z +ff+ ^F/ +ffff+ [C/F/] z/ +ff+ F/ z/ |
++ffff+ [^C/A/-] A/- +ff+ [G/A/-c/] A/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
+% Bar 30 (0:53)
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ [^C/A/-] A/- +ff+ [G/A/-c/] A/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
+% Bar 40 (1:12)
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z9/2 |
++ffff+ [^C/A/-] A3/2- [C/3F/3^F/3A/3] z2/3 z C/ z3/2 [C/=F/^F/] z3/2 |
+^C/ z3/2 [C/F/^F/] z3/2 C/ z/ +ff+ [=F/^F/] z/ +ffff+ [C/=F/^F/] +ff+ [=F/^F/] z/ [=F/^F/] |
++ffff+ [^C/A/-] A/- +ff+ [G/A/-c/] A/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
+% Bar 50 (1:31)
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z7/2 +ff+ [=F/^F/] z3/2 |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ [^C/A/-] A/- +ff+ [G/A/-c/] A/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
+% Bar 60 (1:49)
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z +ff+ F/ +ffff+ [C/F/] z/ +ff+ F/ z/ |
++ffff+ [^C/A/-] A/- +ff+ [G/A/-c/] A/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ [^C/A/-] A/- +ff+ [G/A/-c/] A/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
+% Bar 70 (2:08)
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ [^C/A/-] A/- +ff+ [G/A/-c/] A/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
+% Bar 80 (2:26)
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z9/2 |
++ffff+ [^C/A/-] A3/2- [C/3F/3^F/3A/3] z2/3 z C/ z/ +ff+ [=F/^F/] z/ +ffff+ [C/=F/^F/] +ff+ [=F/^F/] z/ [=F/^F/] |
++ffff+ [^C/A/-] A3/2 [C/F/^F/] z3/2 C/ z3/2 [C/=F/^F/] z3/2 |
+^C/ z3/2 [C/F/^F/] z3/2 C/ z3/2 [C/=F/^F/] z3/2 |
+^C/ z3/2 [C/F/^F/] z3/2 C/ z3/2 [C/=F/^F/] z3/2 |
+^C/ z3/2 [C/F/^F/] z3/2 C/ z3/2 [C/=F/^F/] z3/2 |
+% Bar 90 (2:45)
+^C/ z3/2 [C/F/^F/] z3/2 C/ z3/2 [C/=F/^F/] z3/2 |
+^C/ z3/2 [C/F/^F/] z3/2 C/ z3/2 [C/=F/^F/] z3/2 |
+^C/ z3/2 [C/F/^F/] z7/2 +ff+ [=F/^F/] z3/2 |
++ffff+ ^C/ z3/2 [C/F/^F/] z3/2 C/ z C/ C/ z/ C/ z/ |
+[^C/A/-] A/- +ff+ [G/A/-c/] A/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
+% Bar 100 (3:04)
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z +ff+ F/ +ffff+ [C/F/] z/ +ff+ F/ z/ |
++ffff+ [^C/A/-] A/- +ff+ [G/A/-c/] A/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
+% Bar 110 (3:22)
++ffff+ [^C/A/-] A/- +ff+ [G/A/-c/] A/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
++ffff+ ^C/ z/ +ff+ [G/c/] z/ +ffff+ [C/F/^F/] z/ +ff+ [G/c/] z/ +ffff+ C/ z/ +ff+ [G/c/] z/ +ffff+ [C/=F/^F/] z/ +ff+ [G/c/] z/ |
+z8 |
+z8 |]

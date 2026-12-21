@@ -1,0 +1,40 @@
+X: 1
+T: Biogra11.mid (v2) (1:31) - Basic Lute
+%%part-name Basic Lute
+C: Unknown
+Z: Raymiond of Gladden
+M: 4/4
+Q: 74
+K: C maj
+
++f+ [C,-c-] +ff+ [C,-Cc] +fff+ [C,-c-] [C,-Cc] [C,-^A-] [C,-^A,A] +ff+ [C,-G-] [C,G,G] |
++f+ [F,-D-F-f-] +ff+ [C,F,-D-F-f] [^D,F,-DF] +fff+ [C,F,-C^D^d] [=D,2-F,2-=D2F2] [D,-F,-^Dd] [D,/-F,/-F/f/-] [D,/F,/f/] |
++ff+ [G,-Gg] +fff+ [G,-^A^a] [G,2-G2g2] [G,-F] +ff+ [G,-^D] +fff+ [G,-C] [G,^A,] |
+C,- +ff+ [C,-G,] [C,-^D] [C,-=D] [C,-C] C,3 |
++f+ C2 +mf+ ^D3/4 =D z// +f+ G3 F |
+G3/4 z// ^A3/4 G- [G//A//-] A3/4 z// G2- G/ z/ ^D/ z/ |
+F G3/4 F +mf+ G +f+ F13/4 +mf+ ^D |
++f+ F3/4- +ff+ [F//G//-] G/ z// ^A G +f+ F4 C//- |
+C2 ^D/ z/ F/ z// +ff+ G3 z// +f+ F |
+% Bar 10 (0:29)
+G3/4 z// ^A3/4 +ff+ G- +f+ [G//A//-] A3/4 z// G2- G// z/ +mf+ ^D3/4 z/ |
+F3/2 z/ F3/4 z// +f+ G3/4 z// F- F// z3/4 +mf+ ^D3/4 =D5/4 |
+C4- C- C3/4 z// ^D +f+ F |
+G2- G3/4 z// +ff+ G3/4 z// ^A2- A/ z/ A/ z/ |
+^A2- A3/4 z// +f+ G// z// F// z// G- G// z3/4 ^D/ z/ F3/4 A//- |
+^A2- A3/4 z// c A- A3/4 z// G3/4 z// A3/4 F//- |
+F4- F- F// z3/4 ^D/ z/ F3/4 z// |
+G2- G3/4 z// +ff+ G ^A2- A/ z// +f+ A3/4 z/ |
+^A2- A3/4 z// G/ F/ +mf+ G- G// z3/4 +f+ ^D/ z/ F/ z/ |
+^A2- A3/4 z// c A- A3/4 G- [G//A//-] A3/4 z// |
+% Bar 20 (1:01)
+F4- F- F3/4 G/ F/ z// ^D |
+C2 ^D =D3/4 z// G3 F |
++ff+ G ^A3/4 z// G A +f+ G2- G3/4 z// ^D3/4 z// |
+F G F G F3 +mf+ ^D3/4 z// |
++f+ F3/4 z// G/ z/ ^A3/4 G z// F4 |
+C2 ^D3/4 F z// G2- G3/4 z// +ff+ F3/4- +f+ [F//G//-] |
+G3/4 +ff+ ^A z// G +f+ A G2- G/ z/ ^D/ z/ |
+F3/2 z/ F/ z// G3/4 z/ F- F3/4 z// +mf+ ^D3/4 z// +mp+ =D |
+C8- |
+C// z31/4 |]

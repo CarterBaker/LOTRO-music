@@ -1,0 +1,64 @@
+X: 17
+T: Miami Vice Theme (1:24) - Basic Bagpipe
+%%part-name Basic Bagpipe
+C: Jan Hammer
+Z: Raymiond of Gladden
+M: 4/4
+Q: 122
+K: C maj
+
+%%Q: 140
++ffff+ z244/35 |
+z61/35 z183/140
+	%%Q: 125
+	z1037/250
+	%%Q: 122
+	z// |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2 ^F- F3/4 z// E4 |
+B,2 A,2- A,4 |
+% Bar 10 (0:17)
+z8 |
+z8 |
+z2 ^F- F3/4 z// E4 |
+B,2 A,2 ^F, A,- A,2 |
+z8 |
+z8 |
+z4 E2 D- D3/4 z// |
+B,2 G,/ A,3/2 G,4 |
+z8 |
+z8 |
+% Bar 20 (0:36)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:56)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++fff+ [A,3D3E3] A, E, A, A, [A,-D-E-] |
+[A,3D3E3] A, E, A, A, [A,DE] |
+% Bar 40 (1:16)
+A,/- [G,/-A,/-] [E,/-G,/-A,/-] [D,/E,/G,/A,/] B,/- [A,/-B,/-] [G,/-A,/-B,/-] [E,/G,/A,/B,/] D/- [B,/-D/-] [A,/-B,/-D/-] [G,/A,/B,/D/] E/- [B,/-E/-]
+	[A,/-B,/-E/-] [G,/A,/B,/E/] |
+G/- [D/-G/-] [B,/-D/-G/-] [A,/B,/D/G/] A/- [E/-A/-] [D/-E/-A/-] [B,/D/E/A/] A/- [G/-A/-] [E/-G/-A/-] [D/E/G/A/] A/- [A/-B/-] [A/-B/-d/-] [A/B/d/e/] |
+z8 |
+z4 z2 z z3/4
+	%%Q: 120
+	z61/240 |]

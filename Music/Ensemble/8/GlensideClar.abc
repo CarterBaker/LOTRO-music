@@ -1,0 +1,108 @@
+%abc-2.1
+%%song-title       Down by the Glenside
+%%song-duration    2:11
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 5
+T: Down by the Glenside (2:15) - Basic Clarinet
+%%part-name Basic Clarinet
+Z: Kaoss of Gladden
+M: 3/4
+Q: 110
+K: C maj
+
++ff+ z6 |
+z6 |
+z6 |
+z4 B3/2 z/ |
+B2- B- B3/4 E3/2 ^F/ E//- |
+E2 +fff+ D2- D- D// E/ z// |
+G3 z// +ff+ A3/4 +fff+ B- B3/4 z// |
++ff+ d- d3/4 +fff+ B3 z/ B// z/ |
+B2 +ff+ E3 ^F3/4 E//- |
+% Bar 10 (0:14)
+E3/2 z// D13/4 E3/4 z// |
+G3 z// A/ +fff+ B2 z// |
+d- d3/4 B3 z/ +ff+ B/ z// |
+B- B3/4 z// e2- e3/4 z/ e// z/ |
++fff+ e2- e- e3/4 z// +ff+ E- E// ^F/ G//- |
+G2- G- G3/4 +fff+ A3/2 +ff+ G/ z// |
+^F z// +fff+ E/ +ff+ D17/4- |
+D2- D3/4 z5/4 +fff+ E- E// +ff+ ^F/ z// |
+G2- G- G3/4 z// A- A// B/ z// |
+z// d15/4- [B//-d//] B3/4- B// A3/4 |
+% Bar 20 (0:31)
+B2 E3/2 z/ +fff+ E3/2 z// +ff+ E//- |
+E6- |
+E4- [E3/2B3/2] z/ |
+B2- B- B3/4 E3/2 ^F/ E//- |
+E2 +fff+ D2- D- D// E/ z// |
+G3 z// +ff+ A3/4 +fff+ B- B3/4 z// |
++ff+ d- d3/4 +fff+ B3 z/ B// z/ |
+B2 +ff+ E3 ^F3/4 E//- |
+E3/2 z// D13/4 E3/4 z// |
+G3 z// A/ +fff+ B2 z// |
+% Bar 30 (0:47)
+d- d3/4 B3 z/ +ff+ B/ z// |
+B- B3/4 z// e2- e3/4 z/ e// z/ |
++fff+ e2- e- e3/4 z// +ff+ E- E// ^F/ G//- |
+G2- G- G3/4 +fff+ A3/2 +ff+ G/ z// |
+^F z// +fff+ E/ +ff+ D17/4- |
+D2- D3/4 z5/4 +fff+ E- E// +ff+ ^F/ z// |
+G2- G- G3/4 z// A- A// B/ z// |
+z// d15/4- [B//-d//] B3/4- B// A3/4 |
+B2 E3/2 z/ +fff+ E3/2 z// +ff+ E//- |
+E6- |
+% Bar 40 (1:03)
+E4- [E3/2B3/2] z/ |
+B2- B- B3/4 E3/2 ^F/ E//- |
+E2 +fff+ D2- D- D// E/ z// |
+G3 z// +ff+ A3/4 +fff+ B- B3/4 z// |
++ff+ d- d3/4 +fff+ B3 z/ B// z/ |
+B2 +ff+ E3 ^F3/4 E//- |
+E3/2 z// D13/4 E3/4 z// |
+G3 z// A/ +fff+ B2 z// |
+d- d3/4 B3 z/ +ff+ B/ z// |
+B- B3/4 z// e2- e3/4 z/ e// z/ |
+% Bar 50 (1:20)
++fff+ e2- e- e3/4 z// +ff+ E- E// ^F/ G//- |
+G2- G- G3/4 +fff+ A3/2 +ff+ G/ z// |
+^F z// +fff+ E/ +ff+ D17/4- |
+D2- D3/4 z5/4 +fff+ E- E// +ff+ ^F/ z// |
+G2- G- G3/4 z// A- A// B/ z// |
+z// d15/4- [B//-d//] B3/4- B// A3/4 |
+B2 E3/2 z/ +fff+ E3/2 z// +ff+ E//- |
+E6- |
+E4- [E3/2B3/2] z/ |
+B2- B- B3/4 E3/2 ^F/ E//- |
+% Bar 60 (1:36)
+E2 +fff+ D2- D- D// E/ z// |
+G3 z// +ff+ A3/4 +fff+ B- B3/4 z// |
++ff+ d- d3/4 +fff+ B3 z/ B// z/ |
+B2 +ff+ E3 ^F3/4 E//- |
+E3/2 z// D13/4 E3/4 z// |
+G3 z// A/ +fff+ B2 z// |
+d- d3/4 B3 z/ +ff+ B/ z// |
+B- B3/4 z// e2- e3/4 z/ e// z/ |
++fff+ e2- e- e3/4 z// +ff+ E- E// ^F/ G//- |
+G2- G- G3/4 +fff+ A3/2 +ff+ G/ z// |
+% Bar 70 (1:52)
+^F z// +fff+ E/ +ff+ D17/4- |
+D2- D3/4 z/
+	%%Q: 108
+	z55/72 +fff+ E55/54- E55/216 +ff+ ^F55/108 z55/216 |
+G55/27- G55/54- G55/72 z55/216 A55/54- A55/216 B55/108 z55/216 |
+z55/216 d275/72- [B55/216-d55/216] B55/72- B55/216 A55/72 |
+B55/27 E55/36 z55/108 +fff+ E55/36 z55/216 +ff+ E55/216- |
+E55/9- |
+E55/27- E55/36 z55/108
+	%%Q: 90
+	+fff+ E11/9- E11/36 +ff+ ^F11/18 z11/36 |
+G22/9- G11/9- G11/12 z11/36 A11/9- A11/36 B11/18 z11/36 |
+z11/36 d55/12- [B11/36-d11/36] B11/12- B11/36 A11/12 |
+B22/9 e11/6 z11/18 +fff+ e11/6 z11/36 +ff+ e11/36- |
+% Bar 80 (2:10)
+e22/3- |
+e44/9- e11/6 z11/18 |]
+

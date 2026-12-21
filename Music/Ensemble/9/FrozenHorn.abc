@@ -1,0 +1,93 @@
+X: 6
+T: Frozen (4:00) - Basic Horn
+Z: Turinthi of Gladden
+%%part-name Basic Horn
+M: 4/4
+Q: 77
+K: C maj
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+^f6 z2 |
+z2 +ff+ ^d/ d/ d- d +f+ ^c- c ^G- |
+^G2 ^c c- c3 z |
+z2 +ff+ ^d/ d/ d- d +f+ b ^g g- |
+^g8 |
+% Bar 10 (0:28)
+e3 ^f- f e- e2 |
+^g ^d/ ^f d/ e- e3 z/ e/ |
+[^c3e3] [^d-b-] [db] [^f-b-] [fb] [e-^g-] |
+[e4^g4] z4 |
+z2 +ff+ ^g +f+ e- e ^c- c c- |
+^c2 e e- e3 z |
+z2 e/ e/ +mf+ ^d- d B- B2 |
++f+ ^g/ ^f/ g- g2- g2 z2 |
+^g3/2 ^f e/ f- f2 z2 |
+^f ^d/ d ^c/ d- d z z c/ d/ |
+% Bar 20 (0:59)
+e3 ^d- d ^c- c d- |
+^d2 z2 a a ^g ^f- |
+^f2 a a- a2 f/ ^g/ a |
+^g4- g b a g |
+e// f/ ^f/ g// ^g// a// +ff+ [e//a//-] a3/4 a- a3/2 +f+ a/ ^c/ +ff+ c/ +f+ b |
+^c4 c c/ c b/ c- |
+^c2- c3/2 b/ c b/ b ^g/ a- |
+a2- a3/2 ^g/ a a/ g ^f/ +ff+ a- |
+a3 +f+ ^g- g2 ^f3/4 =g3/4 ^g/ |
++ff+ [^f//^g//-] g15/4 +f+ ^c c/ c b/ +mp+ c- |
+% Bar 30 (1:30)
+^c2 +mf+ c2 c2 c2 |
+z2 +ff+ ^d/ d/ d- d +f+ ^c- c ^G- |
+^G2 ^c c- c2 z2 |
+z8 |
+z4 z2 z/ [^G/B/] [A/^c/] [G/B/] |
+[A2^c2] +ff+ ^g +f+ e- e c- c c- |
+^c2 e e- e/- [B/e/-] [c/e/-] [c/e/-] [^G/e/-] [G/B/e/] [A/c/] [G/B/] |
+[A2^c2] e/ e/ +mf+ ^d- d B- B2 |
++f+ ^g/ ^f/ g- g2- g2 [^G/B/] [B/^d/] [A/^c/] [G/B/] |
+[^c3/2-e3/2-^g3/2] [c/e/^f/-] f/ e/ f- f2 z2 |
+% Bar 40 (2:01)
+^f ^d/ d ^c/ d- d z z c/ d/ |
+e3 ^d- d ^c- c d- |
+^d2 z2 a a ^g ^f- |
+^f2 a a- a2 f/ ^g/ a |
+^g4- g b a g |
+e// f/ ^f/ g// ^g// a// +ff+ [e//a//-] a3/4 a- a3/2 +f+ a/ ^c/ +ff+ c/ +f+ b |
+^c4 c c/ c b/ c- |
+^c2- c3/2 [^g/b/] c b/ b g/ a- |
+a2- a3/2 +mp+ ^g/ +f+ a a/ g ^f/ +ff+ a- |
+a3 +f+ ^g- g2 ^f3/4- [f3/4-=g3/4] [f/^g/] |
+% Bar 50 (2:32)
+[^f//^g//-] g11/4 z ^c c/ c b/ c- |
+^c3 [c/a/] [c/a/] [ca] [^g/b/] [gb] [^f/a/] [g-b-] |
+[^g2b2] z b/ b/ b ^c/ ^f d/ c- |
+^c2 z ^f f ^g a a- |
+a ^g ^f a- a e e2- |
+e z z [^c/a/] [c/a/] [ca] [^g/b/] [gb] [^f/a/] [g-b-] |
+[^g2b2] z b/ b/ b ^f/ f d/ [^c-a-] |
+[^c3a3] [^g-b-] [gb] [^fa] [eg] [fa] |
+[e4^g4-] g2 z2 |
+z2 +ff+ ^g/ g/ g- g +f+ ^f- f ^c- |
+% Bar 60 (3:03)
+^c2 ^f f- f2 z2 |
+z2 +ff+ ^g/ g/ g- g +f+ e ^c c- |
+^c8 |
+z2 [d^f] [e-a-] [e4a4] |
+[e2^g2] z2 +ff+ ^c c/ c b/ c- |
+^c2 +f+ [d^f] [e-a-] [e4a4] |
++mf+ [e2^g2] z2 +f+ a a g ^f- |
++mf+ [^c2^f2] +f+ a a- a2 f/ ^g/ a |
+^g4 z b a g |
+e// f/ ^f/ g// ^g// a// +ff+ [e//a//-] a3/4 a- a3/2 +f+ a/ ^c/ +ff+ c/ +f+ b |
+% Bar 70 (3:35)
+^c4 c c/ c b/ c- |
+^c2- c3/2 b/ c b/ b ^g/ a- |
+a2- a3/2 ^g/ a a/ g ^f/ +ff+ a- |
+a3 +f+ ^g- g2 ^f3/4 =g3/4 ^g/ |
++ff+ [^f//^g//-] g11/4 z z4 |
++mf+ [^c^f] +mp+ [e-a-] [e2-a2-] [e3a3] [c-^g-] |
+[^c4^g4] z4 |
+z8 |
+z8 |]

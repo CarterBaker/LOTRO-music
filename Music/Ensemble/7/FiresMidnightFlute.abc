@@ -1,0 +1,249 @@
+X: 101
+T: Fires at Midnight v2 (7:14) - Basic Flute
+%%part-name Basic Flute
+%%made-for Basic Flute
+C: Blackmore's Night (MIDI by kesmo)
+Z: Raymiond of Sting
+M: 4/4
+Q: 120
+K: C maj
+L: 1/8
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:38)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:38)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 E2 B2 |
+B3 A/3 B/3 A/3 G ^F G A |
+B2 E2 E2 B2 |
+% Bar 80 (2:38)
+B2 A/ B/ A G ^F E2 |
+G4 E2 B2 |
+B3 A/3 B/3 A/3 G ^F G A |
+B2 E2 E2 B2 |
+B2 A/ B/ A G ^F E2 |
+G4 B2 ^c2 |
+A3 B ^c2 d c |
+B2 A2 B3 c |
+B2 A/ B/ A G2 A2 |
+B2 z2 B2 ^c2 |
+% Bar 90 (2:58)
+A3 B ^c2 d c |
+B2 A2 B3 c |
+B2 A/ B/ A G ^F E2 |
+E4 B3 c |
+B2 A/ B/ A G ^F E2 |
+E8- |
+E8 |
+^F8- |
+^F8 |
+z8 |
+% Bar 100 (3:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 110 (3:38)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 120 (3:58)
+z4 E2 B2 |
+B3 A/3 B/3 A/3 G ^F G A |
+B2 E2 E2 B2 |
+B2 A/ B/ A G ^F E2 |
+G4 E2 B2 |
+B3 A/3 B/3 A/3 G ^F G A |
+B2 E2 E2 B2 |
+B2 A/ B/ A G ^F E2 |
+G4 B2 ^c2 |
+A3 B ^c2 d c |
+% Bar 130 (4:18)
+B2 A2 B3 c |
+B2 A/ B/ A G2 A2 |
+B2 z2 B2 ^c2 |
+A3 B ^c2 d c |
+B2 A2 B3 c |
+B2 A/ B/ A G ^F E2 |
+E4 B3 c |
+B2 A/ B/ A G ^F E2 |
+E8- |
+E7 A- |
+% Bar 140 (4:38)
+A4 B B A2 |
+^F/ +f+ A// z// +ff+ F/ E/ E2 E2 z B/3 B/3 B/3 |
+B/3 B/3 B/3 B/3 B/3 B/3 B/3 B/3 B/3 D/3 D/3 D/3 D/3 D/3 D/3 D/3 D/3 D/3 D/ G,3/2 |
+A,8 |
+G, E4 z E2/3 D2/3 ^C2/3 |
+E2/3 B,2/3 ^C2/3 D C/ D/ C/ D/ C/ D/ B,/ B,/ E/ B,/ |
+A,8- |
+A,3/4 ^G,// G,5 z2 |
+B2/3 ^c2/3 d2/3 c/3 +f+ d/3 c/3 B/3 +ff+ A/3 [A/3B/3] A4 |
+B2/3 A2/3 G2/3 ^F3 E F G |
+% Bar 150 (4:58)
+^F/ G/ F/ G/ =F/ ^F/ B/ F/ E E3- |
+E B A/ ^F/ =F/ ^F/ B/ F/ E/3 +f+ =F/3 E/3 D/ +ff+ B,/ E/ D/ |
+E/ D// z// +f+ ^C/3 D/3 C/3 D/ C/ D/ C/ +ff+ B,/ C/ A,3- |
+A,6 D,2 |
+z e ^f g +f+ f// g// f// g// f2 +ff+ e/ +f+ f/ |
++ff+ ^f f/ f/ f2 ^F2/3 E2/3 D2/3 ^C2/3 E2/3 B,2/3 |
+^C2/3 D2/3 B,2/3 C/ D/ C/ D/ C/ D/ B,/ B,/ B,/ B,/ A,- |
+A,6 B,/ B,/ D/ z/ |
+B A B +f+ A +ff+ B5/2 B,/ D/ z/ |
+B A ^f e f e/ +f+ f/ e +ff+ d |
+% Bar 160 (5:18)
++f+ e/ d/ e/ d/ +ff+ ^c d c/3 +f+ d/3 c/3 d/3 c/3 d/3 c/3 d/3 c/3 +ff+ A- |
+A8 |
+A3/4 B/ A// B/ ^c/ B// A/ d/ B// A/ B// c/ B// A/ d3/4 B// A/ B/ |
+^c/ B/ A/ B/ A2/3 B2/3 B2/3- B2 G c- |
+^c e3/4 e// e3/4 e// e3/4 e// e3/4 e// e3/4 e// e e |
+e/3 +f+ d/3 ^c/3 +ff+ B/3 e/3 d/3 +f+ c/3 d/3 c/3 +ff+ B/ c/ d/3 +f+ c/3 +ff+ B/3 A/3 +f+ ^G/3 ^F/3 +ff+ A/ +f+ F/ +ff+ E/ +f+ =F/ |
+E/ D/ E7- |
+E2 +ff+ ^G, z [EA] [E3A3] |
+[EA] [E3A3] z4 |
+D [E7A7] |
+% Bar 170 (5:38)
+[^FB] [F3B3] z3 [E-A-] |
+[E8A8] |
+e2 +f+ d/ ^c/ d/ +ff+ B/ c/3 +f+ B/3 +ff+ A/3 ^F/3 =F/3 ^F/3 B2/3 z2/3 =F/3 +f+ E/3 |
+D/ +ff+ B,/ E/ B,/ D/ +f+ E/ +ff+ D5 |
+G,3 A A3 B |
+A/ ^F// E// E/ F/ B/ F/ =F/3 +f+ E/3 D/3 +ff+ B,/ E/ D/ +f+ ^C/ D/ C/ D/ +ff+ E/- |
+E2 ^C2/3 E2/3 D2/3 E2/3 D2/3 +f+ E2/3 D +ff+ B,/ +f+ A,/ |
++ff+ B,6 z/ E B/- |
+B6 G3/4- [G//e//] [ea] |
+e3 z7/4 f// f f2- |
+% Bar 180 (5:58)
+f ^f =f2/3 ^f2/3 =f2/3 ^f2/3 =f2/3 ^f2/3 =f2/3 ^f2/3 =f2/3 |
++f+ ^f/3 =f/3 ^f/3 =f/3 ^f/3 =f/3 +ff+ d5 e |
+d2/3 ^c/3 +f+ d/3 c/3 B/3 +ff+ A/ B/ A/ B/ A G/3 +f+ A/3 G/3 +ff+ ^F/ E/ G/ F/ |
+^F6 z E,// z3/4 |
+E ^F +f+ =F2 +ff+ E D +f+ ^C/ +ff+ B,/ C/ E/ |
+B, B, A,/ B,// A,/ G,// A,/ B,// A,// B,/ A,/ B,/ C/ +f+ B,/ +ff+ A,/ ^D,/ |
+A,/3 +f+ G,/3 ^F,/3 +ff+ E,/ F,/ G, F,/3 G,/3 F,/3 E,/ F,/ G,/ +f+ F,/ +ff+ E, D,/3 +f+ E,/3 D,/3 |
++ff+ B,/ D,/ ^F, B,/ A,11/2 |
+z8 |
+z8 |
+% Bar 190 (6:18)
+A,8 |
+z8 |
+z23/4 A// A7/4 A// |
+A6 A2 |
+E2 B2 B3 A/3 B/3 A/3 |
+G ^F G A B2 E2 |
+E2 B2 B2 A/ B/ A |
+G ^F E2 G4 |
+E2 B2 B3 A/3 B/3 A/3 |
+G ^F G A B2 E2 |
+% Bar 200 (6:38)
+E2 B2 B2 A/ B/ A |
+G ^F E2 G4 |
+B2 ^c2 A3 B |
+^c2 d c B2 A2 |
+B3 c B2 A/ B/ A |
+G2 A2 B2 z2 |
+B2 ^c2 A3 B |
+^c2 d c B2 A2 |
+B3 c B2 A/ B/ A |
+G ^F E2 E4 |
+% Bar 210 (6:58)
+B3 c B2 A/ B/ A |
+G ^F E D E4 |
+B3 c B2 A/ B/ A |
+G ^F E D E4 |
+B3 c B A A2 |
+G ^F E D5 |
+z8 |
+z8 |]

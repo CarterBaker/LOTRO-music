@@ -1,0 +1,47 @@
+X:10
+T:Noontide [flute]
+C:Composer:Alana Cook
+N:Remarks:
+Q:1/8=380
+M:6/8
+L:1/8
+K:G
+%intro portion-----------------------------------------------------
+| +ff+ z6 | z6 | z6 | z6 | z6 | z6 | z6 | z6 |
+| g3 f2 g | e2 g2 e2 | d3 c2 g | B2 g2 c2 | B3 A2 g | G2 g2 G2 | A2 B2 c2 | d4 z2 |
+%first verse--------------------------------------------------------
+| B3 c d2 | c2 B2 G2 | F3 G A2 | G2 F2 D2 | E2 F G3 | D2 C2 B,2 | C2 B,2 A, G, | A,4 z2 |
+| B3 c d2 | c2 B2 G2 | F3 G A2 | G2 F2 D2 | E2 F G3 | A2 G2 F2 | G6 | z6 |
+| B3 c d2 | c2 B2 G2 | F3 G A2 | G2 F2 D2 | E2 F G3 | D2 C2 B,2 | C2 B,2 A, G, | A,4 z2 |
+| B3 c d2 | c2 B2 G2 | F3 G A2 | G2 F2 D2 | E2 F G3 | A2 G2 F2 | G6 | z2 G2 F2 |
+%bridge---------------------------------------------------------------
+| E4 z2 | B2 A2 G2 | F G F D B,2 | z6 | z2 A,2 B,2 | C2 D2 E2 | E2 F2 G2 | A2 G2 F2 |
+| E4 z2 | B2 A2 G2 | F G A F D2 | z6 | C2 B,2 A,2 | G, A, B, C D z | C2 E G3 | A B A2 G2 |
+%second verse--------------------------------------------------------
+| B3 c d2 | c2 B2 G2 | F3 G A2 | G2 F2 D2 | E2 F G3 | D2 C2 B,2 | C2 B,2 A, G, | A,4 z2 |
+| B3 c d2 | c2 B2 G2 | F3 G A2 | G2 F2 D2 | E2 F G3 | A2 G2 F2 | G4 z2 | c B A G E D |
+| B3 c d2 | c2 B2 G2 | F3 G A2 | G2 F2 D2 | E2 F G3 | D2 C2 B,2 | C2 B,2 A, G, | A,4 z2 |
+| B3 c d2 | c2 B2 G2 | F3 G A2 | G2 F2 D2 | E2 F G3 | A2 G2 F2 | G6 | z2 G2 F2 |
+%bridge---------------------------------------------------------------
+| E4 z2 | B2 A2 G2 | F G F D B,2 | z6 | z2 A,2 B,2 | C2 D2 E2 | E2 F2 G2 | A2 G2 F2 |
+| E4 z2 | B2 A2 G2 | F G A F D2 | z6 | z2 C B, A, B, | G,4 z2 | C E G C E G | D F A D F A |
+%break----------------------------------------------------------------
+| B6 | B2 A2 G2 | A6 | z2 B2 A2 | G6 | E2 F2 G2 | F D B,4 | z6 | E6 | E2 D2 C2 | B,2 C2 A,2 | G,4 z2 | A, B, C D E F | G2 F2 E2 | G3 A B c | A4 z2 |
+| B6 | d2 c2 B2 | A6 | c2 B2 A2 | G6 | B2 A2 G2 | F2 G A3 | F3 E D2 | C2 D2 E2 | G6 | B,2 C2 D2 | G4 z2 | C E D C D C | B, C B, A, G,2 | z2 C E G E | F G A B A2 |
+%third verse-----------------------------------------------------------
+| B3 c d2 | c2 B2 G2 | F3 G A2 | G2 F2 D2 | E2 F G3 | D2 C2 B,2 | C2 B,2 A, G, | A,4 z2 |
+| B3 c d2 | c2 B2 G2 | F3 G A2 | G2 F2 D2 | E2 F G3 | A2 G2 F2 | G4 z2 | d e d c B A |
+| B3 c d2 | c2 B2 G2 | F3 G A2 | G2 F2 D2 | E2 F G3 | D2 C2 B,2 | C2 B,2 A, G, | A,4 z2 |
+| B3 c d2 | c2 B2 G2 | F3 G A2 | G2 F2 D2 | E2 F G3 | A2 G2 F2 | G6 | z2 G2 F2 |
+%bridge---------------------------------------------------------------
+| E4 z2 | B2 A2 G2 | F G F D B,2 | z6 | z2 A,2 B,2 | C2 D2 E2 | E2 F2 G2 | A2 G2 F2 |
+| E4 z2 | B2 A2 G2 | F G A F D2 | z6 | z2 C B, A, B, | G,4 z2 | C E G C E G | D F A D F A |
+| B G E B G E | B E G B G E | A F D A F D | F A F D F A | c A E c A E | c E A c A E | c G E c G E | d A F d A F |
+| E F G A B c | B A G F E F | D E F G A B | A G F E D E | C E D C D C | B, C A, B, G,2 | C D E F G A | D E F G A c |
+%outro------------------------------------------------------------------
+| B3 c d2 | c2 B2 G2 | F3 G A2 | G2 F2 D2 | E2 F G3 | D2 C2 B,2 | C2 B,2 A, G, | A,4 z2 |
+| B3 c d2 | c2 B2 G2 | F3 G A2 | G2 F2 D2 | E2 F G3 | A2 G2 F2 | G4 z2 | d e c d B c |
+| B3 c d2 | c2 B2 G2 | F3 G A2 | G2 F2 D2 | E2 F G3 | D2 C2 B,2 | C2 B,2 A, G, | A,4 z2 |
+| B3 c d2 | c2 B2 G2 | F3 G A2 | G2 F2 D2 | E2 F G3 | F2 G2 A2 | D2 E F3 | ^G2 E2 B,2 |
+| E3 F G2 | B2 A2 =G A | G6 |
+%End of file

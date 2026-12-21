@@ -1,0 +1,150 @@
+%abc-2.1
+%%song-title       AllForYou
+%%song-duration    3:29
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: AllForYou (3:29) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Faninreth of Gladden
+M: 4/4
+Q: 139
+K: C maj
+
++mf+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z6 C, +p+ ^D, |
+% Bar 10 (0:15)
++mf+ F,4- F,3/2 z/ F, +mp+ ^G, |
+^A,2 z +mf+ A,5/2 z/ A, +mp+ C |
++f+ F,4- F, z +mf+ F, ^G, |
++mp+ ^A,2 z +mf+ A,5/2 z/ +p+ A, +mf+ C |
++ff+ F,4- F,3/2 z/ +mf+ F, +mp+ ^G, |
++f+ ^A,2- A,/ z/ +mp+ A,2 z A, +f+ C/ z/ |
+z2 +ff+ ^D3 z +mp+ D/ z3/2 |
+^D/ z/ +mf+ D/ z/ +p+ D/ z/ +mp+ D/ z/ D/ z/ D/ z/ D/ z/ D/ z/ |
++fff+ ^G,3/2 z3/2 +f+ ^C z +fff+ C/ z3/2 ^A,/ z/ |
+z +ff+ ^A,/ z3/2 ^D,3/2 z/ +fff+ D, z +f+ ^G,/ z/ |
+% Bar 20 (0:32)
++fff+ ^G,2 z +ff+ ^C/ z3/2 +fff+ C/ z3/2 ^A,- |
+^A,/ z/ +mf+ ^C/ z/ +f+ D/ z/ ^D2 C/ z/ +fff+ =C z/ +f+ ^G,/ |
++fff+ ^G,2- G,/ z/ ^C3/2 z/ C z ^A, |
+z +ff+ ^A,/ z3/2 ^D, z +f+ D, z +fff+ ^G,/ z/ |
+^G,2 z ^C z C/ z3/2 ^A,- |
+^A,/ z/ +ff+ C/ z/ +f+ ^C/ z/ +fff+ ^D3/2 z/ +f+ C/ z/ +fff+ =C/ z/ +f+ ^G,/ z/ |
++fff+ ^G,2 z G,3/2 z/ G, z +mp+ G,/ z/ |
++fff+ ^G,2- G,/ z11/2 |
+z8 |
+z8 |
+% Bar 30 (0:50)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z6 +mf+ C, +p+ ^D, |
++mf+ F,4- F,3/2 z/ F, +mp+ ^G, |
+^A,2 z +mf+ A,5/2 z/ A, +mp+ C |
++f+ F,4- F, z +mf+ F, ^G, |
++mp+ ^A,2 z +mf+ A,5/2 z/ +p+ A, +mf+ C |
+% Bar 40 (1:07)
++ff+ F,4- F,3/2 z/ +mf+ F, +mp+ ^G, |
++f+ ^A,2- A,/ z/ +mp+ A,2 z A, +f+ C/ z/ |
+z2 +ff+ ^D3 z +mp+ D/ z3/2 |
+^D/ z/ +mf+ D/ z/ +p+ D/ z/ +mp+ D/ z/ D/ z/ D/ z/ D/ z/ D/ z/ |
++fff+ ^G,3/2 z3/2 +f+ ^C z +fff+ C/ z3/2 ^A,/ z/ |
+z +ff+ ^A,/ z3/2 ^D,3/2 z/ +fff+ D, z +f+ ^G,/ z/ |
++fff+ ^G,2 z +ff+ ^C/ z3/2 +fff+ C/ z3/2 ^A,- |
+^A,/ z/ +mf+ ^C/ z/ +f+ D/ z/ ^D2 C/ z/ +fff+ =C z/ +f+ ^G,/ |
++fff+ ^G,2- G,/ z/ ^C3/2 z/ C z ^A, |
+z +ff+ ^A,/ z3/2 ^D, z +f+ D, z +fff+ ^G,/ z/ |
+% Bar 50 (1:24)
+^G,2 z ^C z C/ z3/2 ^A,- |
+^A,/ z/ +ff+ C/ z/ +f+ ^C/ z/ +fff+ ^D3/2 z/ +f+ C/ z/ +fff+ =C/ z/ +f+ ^G,/ z/ |
++fff+ ^G,2 z G,3/2 z/ G, z +mp+ G,/ z/ |
++fff+ ^G,2- G,/ z11/2 |
+^C3/2 z13/2 |
+F,4- F,/ z5/2 +mf+ ^G,/ z/ |
++fff+ ^C4- C/ z7/2 |
+F,/ z/ ^G,/ z/ +f+ ^A,/ z/ +ff+ A,/ C3/2 A, +f+ G,/ z/ F, |
++fff+ ^C4- C z3 |
++ff+ F,4- F, z2 +mp+ ^G,/ z/ |
+% Bar 60 (1:41)
++ff+ ^C8 |
+z2 +f+ ^D/ z/ +mf+ D/ z/ +mp+ D/ z/ D/ z/ D/ z/ +f+ D/ z/ |
++mf+ ^D/ z/ D/ z/ D/ z/ +ff+ D/ z/ D/ z/ D/ z/ D/ z/ +fff+ D/ z/ |
+^G,/ z/ +ff+ G, z +fff+ ^C z +ff+ C z G, |
++fff+ ^A,/ z/ A,/ z3/2 ^D, z D,/ z/ D,/ z3/2 |
+^G,/ z/ G, z +ff+ ^C z +fff+ C z +ff+ G, |
++f+ ^A, +fff+ ^C,- +f+ [C,/D,/-] D,/ +fff+ ^D,3/2 z/ +f+ D,/ z/ +fff+ D,3/2 z/ |
+^G,/ z/ G, z +ff+ ^C z +fff+ C/ z3/2 +ff+ G, |
++fff+ ^A, +f+ ^C +fff+ D +f+ ^D z +fff+ D/ z/ D/ z3/2 |
+^G,/ z/ G, z ^C z C z +ff+ G, |
+% Bar 70 (1:59)
++fff+ ^A, ^C,- [C,/D,/-] D,/ +f+ ^D,3/2 z/ +ff+ D,/ z/ +fff+ D, z |
+^G,/ z/ G, z +ff+ ^C3/2 z/ +fff+ C z G, |
+^A, ^G, F, ^D,3/2 z/ +ff+ D,/ z/ +fff+ D,2 |
+^G,/ z/ G, z ^C z +ff+ C z G, |
++fff+ ^A, ^C D ^D2 C =C3/2 z/ |
++f+ ^G,/ z/ +ff+ G, z +fff+ ^C z C z ^A, |
+z ^A, z ^D, z D,/ z/ D, z |
+^G,/ z/ G, z ^C z C/ z3/2 +ff+ G, |
++fff+ ^A, +ff+ ^C +f+ D +fff+ ^D2 +ff+ C +fff+ =C +ff+ ^G, |
+^A,4 z4 |
+% Bar 80 (2:16)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z6 +mf+ C, +p+ ^D, |
++mf+ F,4- F,3/2 z/ F, +mp+ ^G, |
+^A,2 z +mf+ A,5/2 z/ A, +mp+ C |
++f+ F,4- F, z +mf+ F, ^G, |
+% Bar 90 (2:33)
++mp+ ^A,2 z +mf+ A,5/2 z/ +p+ A, +mf+ C |
++ff+ F,4- F,3/2 z/ +mf+ F, +mp+ ^G, |
++f+ ^A,2- A,/ z/ +mp+ A,2 z A, +f+ C/ z/ |
+z2 +fff+ ^D,3/2 z5/2 +mf+ D,/ z/ D,/ z/ |
++mp+ ^D,/ z/ +mf+ D,/ z/ D,/ z/ D,/ z/ D,/ z/ D,/ z/ D,/ z/ +mp+ D,/ z/ |
++fff+ ^G,3/2 z13/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 100 (2:50)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++f+ ^G,2 z ^C3/2 z/ +fff+ C z +ff+ ^A,- |
+^A,/ z/ +f+ C/ z/ +mf+ ^C/ z/ +fff+ ^D2 +mf+ C/ z/ +fff+ =C3/2 z/ |
+^G,2 z ^C3/2 z/ C z +ff+ ^A, |
+z +fff+ ^A, z ^D, z D,3/2 z/ +mf+ G, |
++fff+ ^G,2 z ^C z C z +ff+ ^A,- |
+% Bar 110 (3:08)
+^A, +f+ C/ z/ +mf+ ^C/ z/ +fff+ ^D3/2 z/ +f+ C +fff+ =C z |
+^G,2 z ^C3/2 z/ C z ^A,- |
+^A,/ z/ A,3/2 z/ ^D,2 z D, z |
+^G,3/2 z3/2 +f+ ^C z +fff+ C/ z3/2 ^A,/ z/ |
+z +ff+ ^A,/ z3/2 ^D,3/2 z/ +fff+ D, z +f+ ^G,/ z/ |
++fff+ ^G,2 z +ff+ ^C/ z3/2 +fff+ C/ z3/2 ^A,- |
+^A,/ z/ +mf+ ^C/ z/ +f+ D/ z/ ^D2 C/ z/ +fff+ =C z/ +f+ ^G,/ |
++fff+ ^G,2- G,/ z/ ^C3/2 z/ C z ^A, |
+z +ff+ ^A,/ z3/2 ^D, z +f+ D, z +fff+ ^G,/ z/ |
+^G,2 z ^C z C/ z3/2 ^A,- |
+% Bar 120 (3:25)
+^A,/ z/ +ff+ C/ z/ +f+ ^C/ z/ +fff+ ^D3/2 z/ +f+ C/ z/ +fff+ =C/ z/ +f+ ^G,/ z/ |
++fff+ ^G,2 z G,3/2 z/ G, z +mp+ G,/ z/ |
++fff+ ^G,2- G,/ z11/2 |]
+
+

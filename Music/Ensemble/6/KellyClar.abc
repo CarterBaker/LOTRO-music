@@ -1,0 +1,105 @@
+%abc-2.1
+%%song-title       Kelly Of Killane
+%%song-duration    2:57
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 5
+T: Kelly Of Killane (2:57) - Basic Clarinet
+%%part-name Basic Clarinet
+Z: Kaoss of Gladden
+M: 4/4
+Q: 110
+K: C maj
+
++f+ z8 |
+z6 C E3/4 +ff+ G//- |
+G3/2 z// G3/4 z// G z// c3/2 z/ +f+ c +ff+ A3/4 +f+ G//- |
+G2 E C +ff+ A,- A,3/4 z// +f+ C3/4 +ff+ D z// |
++f+ E- E3/4 z// D3/4 E G F D B,5/4 |
++ff+ C4- C- C// z3/4 +f+ C +ff+ E3/4 z// |
+G3/2 z// G3/4 z// G z// c3/2 z/ +f+ c +ff+ A3/4 +f+ G//- |
+G2 E C +ff+ A,- A,3/4 z// +f+ C3/4 +ff+ D z// |
++f+ E- E3/4 z// D3/4 E G F D B,5/4 |
+% Bar 10 (0:19)
++ff+ C4- C- C// z3/4 +f+ C +ff+ E3/4 z// |
+G- G3/4 z// G/ z/ G3/4 +fff+ c7/4 z/ +f+ c +ff+ A3/4 z// |
+G7/4- +f+ [E//-G//] E3/4 +ff+ C z// A,2 +f+ C3/4 z// +ff+ D3/4 E//- |
+E2 +f+ D +ff+ E3/4 +f+ G5/4 F D B, |
+z// +ff+ C4 z7/4 G z// G3/4- |
+[G//A//-] A7/4 +fff+ F A +ff+ c2 +fff+ B +ff+ A3/4 z// |
++fff+ G2 +ff+ c A- A// +f+ G3/2 z// +ff+ G3/4 z// G |
++fff+ A- A3/4 +ff+ F A c2 B5/4 A3/4 z// |
+G6 C E |
+G- G3/4 z// G3/4 z// +f+ G3/4 z// +fff+ c3/2 z/ +f+ c3/4- +ff+ [A//-c//] A3/4 G//- |
+% Bar 20 (0:41)
+G- G3/4 E5/4 C A,2 C D |
+E2 +f+ D +ff+ E3/4 +mf+ G5/4 +fff+ F3/4 z// +f+ D3/4 +ff+ B,5/4 |
+z6 +f+ C E3/4 +ff+ G//- |
+G3/2 z// G3/4 z// G z// c3/2 z/ +f+ c +ff+ A3/4 +f+ G//- |
+G2 E C +ff+ A,- A,3/4 z// +f+ C3/4 +ff+ D z// |
++f+ E- E3/4 z// D3/4 E G F D B,5/4 |
++ff+ C4- C- C// z3/4 +f+ C +ff+ E3/4 z// |
+G- G3/4 z// G/ z/ G3/4 +fff+ c7/4 z/ +f+ c +ff+ A3/4 z// |
+G7/4- +f+ [E//-G//] E3/4 +ff+ C z// A,2 +f+ C3/4 z// +ff+ D3/4 E//- |
+E2 +f+ D +ff+ E3/4 +f+ G5/4 F D B, |
+% Bar 30 (1:03)
+z// +ff+ C4 z7/4 G z// G3/4- |
+[G//A//-] A7/4 +fff+ F A +ff+ c2 +fff+ B +ff+ A3/4 z// |
++fff+ G2 +ff+ c A- A// +f+ G3/2 z// +ff+ G3/4 z// G |
++fff+ A- A3/4 +ff+ F A c2 B5/4 A3/4 z// |
+G6 C E |
+G- G3/4 z// G3/4 z// +f+ G3/4 z// +fff+ c3/2 z/ +f+ c3/4- +ff+ [A//-c//] A3/4 G//- |
+G- G3/4 E5/4 C A,2 C D |
+E2 +f+ D +ff+ E3/4 +mf+ G5/4 +fff+ F3/4 z// +f+ D3/4 +ff+ B,5/4 |
++fff+ C4- C3/2 z/ +f+ D ^F3/4 +ff+ A//- |
+A3/2 z// A3/4 z// A z// d3/2 z/ +f+ d +ff+ B3/4 +f+ A//- |
+% Bar 40 (1:25)
+A2 ^F D +ff+ B,- B,3/4 z// +f+ D3/4 +ff+ E z// |
++f+ ^F- F3/4 z// E3/4 F A G E ^C5/4 |
++ff+ D4- D- D// z3/4 +f+ D +ff+ ^F3/4 z// |
+A3/2 z// A3/4 z// A z// d3/2 z/ +f+ d +ff+ B3/4 +f+ A//- |
+A2 ^F D +ff+ B,- B,3/4 z// +f+ D3/4 +ff+ E z// |
++f+ ^F- F3/4 z// E3/4 F A G E ^C5/4 |
++ff+ D4- D- D// z3/4 +f+ D +ff+ ^F3/4 z// |
+A- A3/4 z// A/ z/ A3/4 +fff+ d7/4 z/ +f+ d +ff+ B3/4 z// |
+A7/4- +f+ [^F//-A//] F3/4 +ff+ D z// B,2 +f+ D3/4 z// +ff+ E3/4 F//- |
+^F2 +f+ E +ff+ F3/4 +f+ A5/4 G E ^C |
+% Bar 50 (1:46)
+z// +ff+ D4 z7/4 A z// A3/4- |
+[A//B//-] B7/4 +fff+ G B +ff+ d2 +fff+ ^c +ff+ B3/4 z// |
++fff+ A2 +ff+ d B- B// +f+ A3/2 z// +ff+ A3/4 z// A |
++fff+ B- B3/4 +ff+ G B d2 ^c5/4 B3/4 z// |
+A6 D ^F |
+A- A3/4 z// A3/4 z// +f+ A3/4 z// +fff+ d3/2 z/ +f+ d3/4- +ff+ [B//-d//] B3/4 A//- |
+A- A3/4 ^F5/4 D B,2 D E |
+^F2 +f+ E +ff+ F3/4 +mf+ A5/4 +fff+ G3/4 z// +f+ E3/4 +ff+ ^C5/4 |
+z6 +f+ D ^F3/4 +ff+ A//- |
+A3/2 z// A3/4 z// A z// d3/2 z/ +f+ d +ff+ B3/4 +f+ A//- |
+% Bar 60 (2:08)
+A2 ^F D +ff+ B,- B,3/4 z// +f+ D3/4 +ff+ E z// |
++f+ ^F- F3/4 z// E3/4 F A G E ^C5/4 |
++ff+ D4- D- D// z3/4 +f+ D +ff+ ^F3/4 z// |
+A- A3/4 z// A/ z/ A3/4 +fff+ d7/4 z/ +f+ d +ff+ B3/4 z// |
+A7/4- +f+ [^F//-A//] F3/4 +ff+ D z// B,2 +f+ D3/4 z// +ff+ E3/4 F//- |
+^F2 +f+ E +ff+ F3/4 +f+ A5/4 G E ^C |
+z// +ff+ D4 z7/4 A z// A3/4- |
+[A//B//-] B7/4 +fff+ G B +ff+ d2 +fff+ ^c +ff+ B3/4 z// |
++fff+ A2 +ff+ d B- B// +f+ A3/2 z// +ff+ A3/4 z// A |
++fff+ B- B3/4 +ff+ G B d2 ^c5/4 B3/4 z// |
+% Bar 70 (2:30)
+A6 D ^F |
+A- A3/4 z// A3/4 z// +f+ A3/4 z// +fff+ d3/2 z/ +f+ d3/4- +ff+ [B//-d//] B3/4 A//- |
+A- A3/4 ^F5/4 D B,2 D E |
+^F2 +f+ E +ff+ F3/4 +mf+ A5/4 +fff+ G3/4 z// +f+ E3/4 +ff+ ^C5/4 |
+z// D4 z7/4 A z// A3/4- |
+[A//B//-] B7/4 +fff+ G B +ff+ d2 +fff+ ^c +ff+ B3/4 z// |
++fff+ A2 +ff+ d B- B// +f+ A3/2 z// +ff+ A3/4 z// A |
++fff+ B- B3/4 +ff+ G B d2 ^c5/4 B3/4 z// |
+A6 D ^F |
+A- A3/4 z// A3/4 z// +f+ A3/4 z// +fff+ d3/2 z/ +f+ d3/4- +ff+ [B//-d//] B3/4 A//- |
+% Bar 80 (2:52)
+A- A3/4 ^F5/4 D B,2 D E |
+^F2 +f+ E +ff+ F3/4 +mf+ A5/4 +fff+ G3/4 z// +f+ E3/4 +ff+ ^C5/4 |
++fff+ D4- D2- D- D3/4 z// |]
+

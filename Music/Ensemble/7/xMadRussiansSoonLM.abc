@@ -1,0 +1,164 @@
+X: 10
+T: A Mad Russians Christmas (4:41) - Lonely Mountain Bassoon
+%%part-name Lonely Mountain Bassoon
+%%made-for Lonely Mountain Bassoon
+C: Trans Siberian Orchestra
+Z: Leneriel of Gladden
+M: 4/4
+Q: 138
+K: C maj
+L: 1/8
+
+%%Q: 50
++ff+ z552/25 |
+z414/25 a138/25- |
+a276/25 z276/25 |
+z276/25 a276/25- |
+a483/40- a2001/200 |
+z552/25 |
+z552/25 |
+z552/25 |
+z552/25 |
+% Bar 10 (0:43)
+z552/25 |
+z552/25 |
+z414/25
+	%%Q: 29
+	z276/29 |
+z2139/116 z2277/116 |
+z2139/116 z2277/116 |
+%%Q: 50
+z414/25
+	%%Q: 138
+	[G,G] z |
+z2 g g g G [Gg] z |
+z2 d d d [G,G] z [Cc] |
+z [B,B] z [A,A] z [Cc] z [Dd] |
+z [B,B] z [Cc] [Dd] z [G,G] z |
+% Bar 20 (1:26)
+z2 g g g G [Gg] z |
+z2 d d d [G,G] z [Cc] |
+z [B,B] z [A,A] z [Cc] z [Dd] |
+z [Cc] z [B,B] z [Dd] z [Cc] |
+z [B,B] z [A,A] z [Cc] z [Dd] |
+z [Cc] z [B,B] z [Dd] z [Cc] |
+z [A,A] z [B,B] z [Dd] z [Cc] |
+z [A,A] z [B,B] z [Dd] z [Cc] |
+z [B,B] z [Cc] z [B,B] z [Cc] |
+z [B,B] z [Dd] [G,2G2] [^F,2^F2] |
+% Bar 30 (1:43)
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+% Bar 40 (2:00)
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [G,G] z |
+z8 |
+z5 [G,G] [G,G] z |
+z8 |
+z6 [G,G] z |
+% Bar 50 (2:18)
+z8 |
+z5 [G,G] [G,G] z |
+z7 +fff+ [G,G] |
+[G,G] +ffff+ [G,G] [G,G] [G,G] [G,G] [G,G] [^F,2^F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+% Bar 60 (2:35)
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+% Bar 70 (2:52)
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [F,2F2] |
+z ^C [^F,2^F2] z C [G,2G2] |
+z8 |
+z3 [G,G] [G,G] [G,G] [G,2G2] |
+z8 |
+z3 [G,G] [G,G] [G,G] [E,2-E2-] |
+% Bar 80 (3:10)
+[E,8-E8-] |
+[E,2E2] [E,E] [E,E] [E,E] [E,E] [E,2E2] |
+z8 |
+z3 E E E +fff+ [B,2-^F2-B2-] |
+[B,8-^F8-B8-] |
+[B,6^F6B6] z2 |
+z8 |
+z6 [B,2-^F2-B2-] |
+[B,8-^F8-B8-] |
+[B,6^F6B6] z2 |
+% Bar 90 (3:27)
+z8 |
+z8 |
+z6
+	%%Q: 80
+	z69/20 |
+z69/5 |
+z69/5 |
+z207/20
+	%%Q: 138
+	[G,G] z |
+z2 g g g G [Gg] z |
+z2 d d d [G,G] z [Cc] |
+z [B,B] z [A,A] z [Cc] z [Dd] |
+z [B,B] z [Cc] [Dd] z [G,G] z |
+% Bar 100 (3:48)
+z2 g g g G [Gg] z |
+z2 d d d [G,G] z [B,B] |
+z [Dd] z [Cc] z [Dd] z [B,B] |
+z [Cc] z [Cc] [G,G] z d d/ ^c/ |
+d c B2 E2 A A/ ^G/ |
+A G ^F2 E2 E E |
+^F F G G ^G G A/ B/ ^c/ d/ |
+e/ ^d/ e/ f/ ^f f/ =d/ A2 d d/ ^c/ |
+d c B2 E2 A A/ ^G/ |
+A G ^F2 E2 E E |
+% Bar 110 (4:06)
+^F F G G ^G G A2 |
+B2 ^c2 d [Dd] [^D^d] z |
+z [E2G2A2] [^F2A2] [G^f] [^D^d] z |
+z [E2G2A2] [^F2A2] [G^f] [^D^d] z |
+z [Dd] [^D^d] z2 [=D=d] [^D^d] [=D=d] |
+[^D^d] [=D=d] [^D^d] [=D=d] [Dd] z [G,G] z |
+z2 g g g G [Gg] z |
+z2 d d d [G,G] z [Cc] |
+z [B,B] z [A,A] z [Cc] z [Dd] |
+z [B,B] z [Cc] [Dd] z [G,G] z |
+% Bar 120 (4:23)
+z2 g g g G [Gg] z |
+z2 d d d [G,G] z [Cc] |
+z [B,B] z [A,A] z [Cc] z [Dd] |
+z [Cc] z [B,B] z [Dd] z [Cc] |
+z [B,B] z [A,A] z [Cc] z [Dd] |
+z [Cc] z [B,B] z [Dd] z [Cc] |
+z [A,A] z [B,B] z [Dd] z [Cc] |
+z [A,A] z [B,B] z [Dd] z [Cc] |
+z [B,B] z [Cc] z [B,B] z [Cc] |
+z [B,B] z [Dd] [G,2G2] z2 |
+% Bar 130 (4:41)
+z8 |]

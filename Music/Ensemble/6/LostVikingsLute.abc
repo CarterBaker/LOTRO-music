@@ -1,0 +1,161 @@
+%abc-2.1
+%%song-title       The Lost Vikings
+%%song-duration    4:24
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 1
+T: The Lost Vikings (4:24) - Basic Lute
+%%part-name Basic Lute
+Z: Kaoss & Ruin
+M: 4/4
+Q: 120
+K: C maj
+
++mp+ c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+^a a/ a/ a a/ a/ a/ a/ a a a/ a/ |
+a a/ a/ a a/ a/ a/ a/ a a a/ a/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ [^d2^g2] [f2^a2] |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+% Bar 10 (0:18)
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+^a a/ a/ a a/ a/ a/ a/ a a a/ a/ |
+a a/ a/ a a/ a/ a/ a/ a a a/ a/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c c/ c/ [^d2g2] |
+[^d^g] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] |
+[^d^a] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+% Bar 20 (0:38)
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+[^d^g] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] |
+[^d^a] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ [^d2^g2] [f2^a2] |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+^a a/ a/ a a/ a/ a/ a/ a a a/ a/ |
+% Bar 30 (0:58)
+a a/ a/ a a/ a/ a/ a/ a a a/ a/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c c/ c/ [^d2g2] |
+[^d^g] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] |
+[^d^a] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+[^d^g] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] |
+[^d^a] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+% Bar 40 (1:18)
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+[^d^g] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] |
+[^d^a] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+[^d^g] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] |
+[^d^a] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] |
+g g/ g/ g g/ g/ g/ g/ g g g/ g/ |
+g/ g/ g/ g/ g/ g/ g/ g/ g/ g/ g/ g/ g/ g/ g/ g/ |
+c c/ c/ c c/ c/ c c/ c/ d d/ d/ |
+% Bar 50 (1:38)
+^d d/ d/ d d/ d/ d d/ d/ f f/ f/ |
+g g/ g/ g g/ g/ g g/ g/ g g/ g/ |
+b b/ b/ b b/ b/ b b/ b/ b b/ b/ |
+c c/ c/ c c/ c/ c c/ c/ d d/ d/ |
+^d d/ d/ d d/ d/ d d/ d/ f f/ f/ |
+g g/ g/ g g/ g/ g g/ g/ g g/ g/ |
+b b/ b/ b b/ b/ b b/ b/ b b/ b/ |
+c c/ c/ c c/ c/ c c/ c/ d d/ d/ |
+^d d/ d/ d d/ d/ d d/ d/ f f/ f/ |
+g g/ g/ g g/ g/ g g/ g/ g g/ g/ |
+% Bar 60 (1:58)
+b b/ b/ b b/ b/ b b/ b/ b b/ b/ |
+c c/ c/ c c/ c/ c c/ c/ d d/ d/ |
+^d d/ d/ d d/ d/ d d/ d/ f f/ f/ |
+g g/ g/ g g/ g/ g g/ g/ g g/ g/ |
+b/ b/ b/ b/ b/ b/ b/ b/ b/ b/ b/ b/ b/ b/ b/ b/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+^a a/ a/ a a/ a/ a/ a/ a a a/ a/ |
+% Bar 70 (2:18)
+a a/ a/ a a/ a/ a/ a/ a a a/ a/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ [^d2^g2] [f2^a2] |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+^a a/ a/ a a/ a/ a/ a/ a a a/ a/ |
+a a/ a/ a a/ a/ a/ a/ a a a/ a/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+% Bar 80 (2:38)
+c c/ c/ c c/ c/ c c/ c/ [^d2g2] |
+[^d^g] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] |
+[^d^a] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+[^d^g] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] |
+[^d^a] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+[^d^g] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] |
+% Bar 90 (2:58)
+[^d^a] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+[^d^g] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] [dg] [d/g/] [d/g/] |
+[^d^a] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] [da] [d/a/] [d/a/] |
+[dg] [dg] [dg] [dg] [dg] [dg] [dg] [dg] |
+[dg] [dg] [dg] [dg] [dg] [dg] [dg] [dg] |
+c c/ c/ c c/ c/ c c/ c/ d d/ d/ |
+^d d/ d/ d d/ d/ d d/ d/ f f/ f/ |
+g g/ g/ g g/ g/ g g/ g/ g g/ g/ |
+% Bar 100 (3:18)
+b b/ b/ b b/ b/ b b/ b/ b b/ b/ |
+c c/ c/ c c/ c/ c c/ c/ d d/ d/ |
+^d d/ d/ d d/ d/ d d/ d/ f f/ f/ |
+g g/ g/ g g/ g/ g g/ g/ g g/ g/ |
+b b/ b/ b b/ b/ b b/ b/ b b/ b/ |
+c c/ c/ c c/ c/ c c/ c/ d d/ d/ |
+^d d/ d/ d d/ d/ d d/ d/ f f/ f/ |
+g g/ g/ g g/ g/ g g/ g/ g g/ g/ |
+b b/ b/ b b/ b/ b b/ b/ b b/ b/ |
+c c/ c/ c c/ c/ c c/ c/ d d/ d/ |
+% Bar 110 (3:38)
+^d d/ d/ d d/ d/ d d/ d/ f f/ f/ |
+g g/ g/ g g/ g/ g g/ g/ g g/ g/ |
+b/ b/ b/ b/ b/ b/ b/ b/ b/ b/ b/ b/ b/ b/ b/ b/ |
+c c/ c/ c c/ c/ c c/ c/ d d/ d/ |
+^d d/ d/ d d/ d/ d d/ d/ f f/ f/ |
+g g/ g/ g g/ g/ g g/ g/ g g/ g/ |
+b b/ b/ b b/ b/ b b/ b/ b b/ b/ |
+c c/ c/ c c/ c/ c c/ c/ d d/ d/ |
+^d d/ d/ d d/ d/ d d/ d/ f f/ f/ |
+g g/ g/ g g/ g/ g g/ g/ g g/ g/ |
+% Bar 120 (3:58)
+b b/ b/ b b/ b/ b b/ b/ b b/ b/ |
+c c/ c/ c c/ c/ c c/ c/ d d/ d/ |
+^d d/ d/ d d/ d/ d d/ d/ f f/ f/ |
+g g/ g/ g g/ g/ g g/ g/ g g/ g/ |
+b b/ b/ b b/ b/ b b/ b/ b b/ b/ |
+c c/ c/ c c/ c/ c c/ c/ d d/ d/ |
+^d d/ d/ d d/ d/ d d/ d/ f f/ f/ |
+g g/ g/ g g/ g/ g g/ g/ g g/ g/ |
+b b/ b/ b b/ b/ b b/ b/ b b/ b/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+% Bar 130 (4:18)
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c c c/ c/ |
+c c/ c/ c c/ c/ c/ c/ c z2 |]
+

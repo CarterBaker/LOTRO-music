@@ -1,0 +1,116 @@
+X: 22
+T: Fishers Hornpipe [Harp 2] (1:31)
+%%part-name Harp
+M: 2/4
+Q: 131
+K: C maj
+
++mp+ z8 |
+z2 [c^d^g] z3 [^cfg] z |
+z2 [c^d^g] z3 [^cfg] z |
+z2 [c^d^g] z3 [d=g^a] z |
+z2 +mf+ [c^d^g] z3 +mp+ [d=g^a] z |
+z2 [c^d^g] z3 [^cfg] z |
+z2 [c^d^g] z3 [^cfg] z |
+z2 +mf+ [c^d^g] z3 +mp+ [cdg] z |
+z2 [c^d^g] z [cdg] z3 |
+% Bar 10 (0:08)
+z2 [c^d^g] z3 [^cfg] z |
+z2 [c^d^g] z3 [^cfg] z |
+z2 [c^d^g] z3 [d=g^a] z |
+z2 [c^d^g] z3 [d=g^a] z |
+z2 [c^d^g] z3 [^cfg] z |
+z2 +mf+ [c^d^g] z3 +mp+ [^cfg] z |
+z2 +mf+ [c^d^g] z3 +mp+ [d=g^a] z |
+z2 +mf+ [c2^d2^g2] z [cdg] z2 |
+z3 +mp+ [^dg^a] z3 [dga] |
+z3 +mf+ [c^d^g] z3 +mp+ [cdg] |
+% Bar 20 (0:17)
+z3 [^dg^a] z3 [dga] |
+z3 [^dg^a] z3 [dga] |
+z3 [^cf^g] z3 [cfg] |
+z3 +mf+ [c^d^g] z3 [cdg] |
+z3 +mp+ [^cf^g] z3 [^d=g^a] |
+z3 +mf+ [c^d^g] z [cdg] z2 |
+z3 +mp+ [^dg^a] z3 [dga] |
+z3 [c^d^g] z3 [cdg] |
+z3 [^dg^a] z3 [dga] |
+z3 [^dg^a] z3 [dga] |
+% Bar 30 (0:26)
+z3 [^cf^g] z3 [cfg] |
+z3 +mf+ [c^d^g] z3 [cdg] |
+z3 +mp+ [^cf^g] z3 [^d=g^a] |
+z3 +mf+ [c^d^g] z +mp+ [cdg] z2 |
+z3 [B^d^g] z3 [^ceg] |
+z3 +mf+ [B^d^g] z3 [^ceg] |
+z3 [B^d^g] z3 [d=g^a] |
+z3 [B^d^g] z3 [d=g^a] |
+z3 +mp+ [B^d^g] z3 +mf+ [^ceg] |
+z3 +mp+ [B^d^g] z3 [^ceg] |
+% Bar 40 (0:35)
+z3 +mf+ [B^d^g] z3 [d=g^a] |
+z3 [B^d^g] z [Bdg] z2 |
+z3 [B^d^g] z3 +mp+ [^ceg] |
+z3 +mf+ [B^d^g] z3 +mp+ [^ceg] |
+z3 +mf+ [B^d^g] z3 [d=g^a] |
+z3 [B^d^g] z3 [d=g^a] |
+z3 +mp+ [B^d^g] z3 +mf+ [^ceg] |
+z3 +mp+ [B^d^g] z3 [^ceg] |
+z3 [B^d^g] z3 +mf+ [d=g^a] |
+z3 [B^d^g] z +mp+ [Bdg] z2 |
+% Bar 50 (0:44)
+z4 +mf+ [^dg^a] z3 |
++mp+ [^dg^a] z3 [Bd^g] z3 |
++mf+ [B^d^g] z3 +mp+ [d=g^a] z3 |
++mf+ [^dg^a] z3 +mp+ [dga] z3 |
+[^dg^a] z3 [^ce^g] z3 |
++mf+ [^ce^g] z3 +mp+ [B^dg] z3 |
++mf+ [B^d^g] z3 +mp+ [^ceg] z3 |
++mf+ [^dg^a] z3 [Bd^g] z +mp+ [Bdg] z |
+z4 [^dg^a] z3 |
+[^dg^a] z3 +mf+ [Bd^g] z3 |
+% Bar 60 (0:54)
++mp+ [B^d^g] z3 [d=g^a] z3 |
+[^dg^a] z3 [dga] z3 |
+[^dg^a] z3 [^ce^g] z3 |
+[^ce^g] z3 +mf+ [B^dg] z3 |
+[B^d^g] z3 +mp+ [^ceg] z3 |
+[^dg^a] z3 +mf+ [d^g] z +mp+ [Bdg] z |
+z4 [c^d^g] z3 |
+[^cf^g] z3 [=c^dg] z3 |
+[^cf^g] z3 [=c^dg] z3 |
+[^dg^a] z3 [cd^g] z3 |
+% Bar 70 (1:03)
+[^dg^a] z3 +mf+ [cd^g] z3 |
++mp+ [^cf^g] z3 +mf+ [=c^dg] z3 |
++mp+ [^cf^g] z3 +mf+ [=c^dg] z3 |
++mp+ [^dg^a] z3 +mf+ [cd^g] z3 |
++mp+ [c^d^g] z3 [cdg] z3 |
+[^cf^g] z3 [=c^dg] z3 |
+[^cf^g] z3 [=c^dg] z3 |
+[^dg^a] z3 [cd^g] z3 |
+[^dg^a] z3 [cd^g] z3 |
+[^cf^g] z3 [=c^dg] z3 |
+% Bar 80 (1:12)
+[^cf^g] z3 [=c^dg] z3 |
+[^dg^a] z3 +mf+ [cd^g] z +mp+ [cdg] z |
+z4 [^dg^a] z3 |
+z [^dg^a] z3 [cd^g] z2 |
+z [c^d^g] z3 [d=g^a] z2 |
+z +mf+ [^dg^a] z3 +mp+ [dga] z2 |
+z [^dg^a] z3 [^cf^g] z2 |
+z [^cf^g] z3 [=c^dg] z2 |
+z +mf+ [c^d^g] z3 +mp+ [^cfg] z2 |
+z [^dg^a] z3 [cd^g] z [cdg] |
+% Bar 90 (1:21)
+z5 [^dg^a] z2 |
+z [^dg^a] z3 [cd^g] z2 |
+z [c^d^g] z3 [d=g^a] z2 |
+z [^dg^a] z3 [dga] z2 |
+z [^dg^a] z3 [^cf^g] z2 |
+z [^cf^g] z3 +mf+ [=c^dg] z2 |
+z [c^d^g] z3 +mp+ [^cfg] z2 |
+z [^dg^a] z3 [cd^g] z [cdg] |
+z8 |
+z7 +mf+ [^G-c-^d-^g-] |
+[^Gc^d^g] z7 |]

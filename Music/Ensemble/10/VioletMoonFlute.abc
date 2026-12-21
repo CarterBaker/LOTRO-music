@@ -1,0 +1,218 @@
+%abc-2.1
+%%song-title       UnderAVioletMoon
+%%song-duration    4:20
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 4
+T: UnderAVioletMoon (4:20) - Basic Flute
+%%part-name Basic Flute
+Z: Kaoss of Gladden
+M: 4/4
+Q: 170
+K: C maj
+
++fff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:12)
+C2 C2 C3 ^D |
+F2 D C ^A,4 |
+C2 C2 D2 ^D2 |
+D2 C ^A,3 z2 |
+C2 C C C2 z ^D |
+F2 D C ^A,2 z2 |
+^D2 =D C ^A,2 A,2 |
+C8 |
+z8 |
+z8 |
+% Bar 20 (0:26)
+z8 |
+C2 C2 C3 ^D |
+F2 D C ^A,4 |
+C2 C2 D2 ^D2 |
+D2 C ^A,3 z2 |
+C2 C C C2 z ^D |
+F2 D C ^A,2 z2 |
+^D2 =D C ^A,2 A,2 |
+C8 |
+z8 |
+% Bar 30 (0:40)
+z8 |
+z8 |
+G2 G2 G2 F G |
+^G2 =G2 F4 |
+F2 F2 F3 F |
+G2 F2 ^D4 |
+C2 D ^D ^A,2 =D ^D |
+^G,2 ^D2 D4 |
+G2 F ^D =D2 ^D2 |
+C8 |
+% Bar 40 (0:55)
+z8 |
+z8 |
+z8 |
+C2 C C C3 ^D |
+F2 D C ^A,4 |
+G2 G2 F2 ^D2 |
+F4 z4 |
+C2 C2 C2 D ^D |
+F2 D C ^A,4 |
+^D2 =D C ^A,2 A,2 |
+% Bar 50 (1:09)
+C8 |
+z8 |
+C2 C2 C2 ^D2 |
+F2 D C ^A,4 |
+C2 C2 z2 D ^D |
+F4 z4 |
+C2 C2 C2 ^D2 |
+F2 D C ^A,4 |
+^D2 =D C ^A,2 A,2 |
+D3 ^D/ =D/ C4 |
+% Bar 60 (1:23)
+C6 ^A, C- |
+C8 |
+z8 |
+G2 G2 G2 F G |
+^G2 =G2 F4 |
+F2 F2 F3 F |
+G2 F2 ^D4 |
+C2 D ^D ^A,2 =D ^D |
+^G,2 ^D2 D4 |
+G2 F ^D =D2 ^D2 |
+% Bar 70 (1:37)
+C8 |
+G2 G2 G2 F G |
+^G2 =G2 F4 |
+F2 F2 F3 F |
+G2 F2 ^D4 |
+C2 D ^D ^A,2 =D ^D |
+^G,2 ^D2 D4 |
+G2 F ^D =D2 ^D2 |
+C8 |
+z8 |
+% Bar 80 (1:51)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (2:05)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+C2 C C C3 ^D |
+% Bar 100 (2:19)
+F2 D C ^A,4 |
+G2 G2 F2 ^D2 |
+F4 z4 |
+C2 C2 C2 D ^D |
+F2 D C ^A,4 |
+^D2 =D C ^A,2 A,2 |
+C8 |
+z8 |
+C2 C2 C2 ^D2 |
+F2 D C ^A,4 |
+% Bar 110 (2:33)
+C2 C2 z2 D ^D |
+F4 z4 |
+C2 C2 C2 ^D2 |
+F2 D C ^A,4 |
+^D2 =D C ^A,2 A,2 |
+D3 ^D/ =D/ C4 |
+C6 ^A, C- |
+C8 |
+z8 |
+G2 G2 G2 F G |
+% Bar 120 (2:47)
+^G2 =G2 F4 |
+F2 F2 F3 F |
+G2 F2 ^D4 |
+C2 D ^D ^A,2 =D ^D |
+^G,2 ^D2 D4 |
+G2 F ^D =D2 ^D2 |
+C8 |
+G2 G2 G2 F G |
+^G2 =G2 F4 |
+F2 F2 F3 F |
+% Bar 130 (3:02)
+G2 F2 ^D4 |
+C2 D ^D ^A,2 =D ^D |
+^G,2 ^D2 D4 |
+G2 F ^D =D2 ^D2 |
+C8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 140 (3:16)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 150 (3:30)
+z8 |
+G2 G2 G2 F G |
+^G2 =G2 F4 |
+F2 F2 F3 F |
+G2 F2 ^D4 |
+C2 D ^D ^A,2 =D ^D |
+^G,2 ^D2 D4 |
+G2 F ^D =D2 ^D2 |
+C8 |
+G2 G2 G2 F G |
+% Bar 160 (3:44)
+^G2 =G2 F4 |
+F2 F2 F3 F |
+G2 F2 ^D4 |
+C2 D ^D ^A,2 =D ^D |
+^G,2 ^D2 D4 |
+G2 F ^D =D2 ^D2 |
+C8 |
+G2 G2 G2 F G |
+^G2 =G2 F4 |
+F2 F2 F3 F |
+% Bar 170 (3:58)
+G2 F2 ^D4 |
+C2 D ^D ^A,2 =D ^D |
+^G,2 ^D2 D4 |
+G2 F ^D =D2 ^D2 |
+C8 |
+G2 G2 G2 F G |
+^G2 =G2 F4 |
+F2 F2 F3 F |
+G2 F2 ^D4 |
+C2 D ^D ^A,2 =D ^D |
+% Bar 180 (4:12)
+^G,2 ^D2 D4 |
+G2 F ^D =D2 ^D2 |
+^G2 =G F ^D2 D2 |
+^G2 =G ^G B2 B2 |
+c8- |
+c4 c2 z2 |]
+

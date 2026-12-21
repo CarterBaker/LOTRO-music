@@ -1,0 +1,115 @@
+X: 3
+T: Apache (2:58) - Basic Theorbo
+%%part-name Theorbo
+C: The Shadows
+Z: Gundurwarth
+M: 4/4
+Q: 130
+K: C maj
+
++mp+ z8 |
+z8 |
+A, +p+ A, +mp+ A, A, A, A, A, A, |
++mf+ D +mp+ D +p+ D +mp+ D D +p+ D D +mp+ D |
++p+ A, A, +mp+ A, A, A, A, A, A, |
++mf+ D +p+ D +mp+ D D +p+ D +mp+ D D D |
++f+ A2- A/ z/ A E3/2 z/ A,3/2 z/ |
++mf+ D4 +f+ B3/2 z/ +mf+ ^A2 |
+A2- A/ z/ A +f+ E3/2 z/ C3/2 z/ |
+% Bar 10 (0:16)
+A,2- A,3/2 z/ C2 E2 |
++mf+ A,2- A,3/2 z/ +f+ A2 E3/2 z/ |
++mf+ D4 +f+ B2 ^A2 |
+A2- A/ z/ A E3/2 z/ C2 |
+A,4 +ff+ C2 +f+ E3/2 z/ |
++mf+ D4 +f+ F2 E2 |
++mf+ G2- G3/2 z/ +f+ B2 +mf+ ^A2 |
+D2- D3/2 z/ +f+ F2 +mf+ E2 |
++mp+ D4 +f+ F2 +mf+ E2 |
+A,4 A2 +f+ E2 |
+% Bar 20 (0:35)
++mf+ D4 ^F2 +f+ =F2 |
+E2- E/ z/ E +mf+ A3/2 z/ +f+ E2 |
++mp+ A,4 +f+ C3/2 z/ +mf+ E3/2 z/ |
++f+ C z F z +mf+ C z +f+ F z |
+C z F z C z F z |
+E4 A2- A/ z/ E/ z/ |
++mf+ A,3/2 z/ +f+ C3/2 z/ E3/2 z/ A,3/2 z/ |
+C z F z C z F z |
+C z F z C z F z |
+E2- E3/2 z/ A2- A/ z/ +mf+ E/ z/ |
+% Bar 30 (0:53)
++f+ A,3/2 z/ +mf+ C3/2 z/ +f+ E3/2 z/ C3/2 z/ |
+F4 +mf+ A2 c2 |
+G4 B2 +mp+ d2 |
++mf+ c4 +mp+ A2 +f+ E3/2 z/ |
++mf+ A,2- A,3/2 z/ C2 +mp+ E2 |
++mf+ F4 +mp+ A2 +mf+ c2 |
+G4 B2 +mp+ d2 |
+c3 c +mf+ G2 E2 |
++mp+ C4 +f+ E2 +mp+ G2 |
++f+ F4 +mf+ A2 +mp+ c2 |
+% Bar 40 (1:11)
++mf+ G2- G3/2 z/ B2 +p+ d2 |
++mf+ c4 +mp+ A2 +mf+ E2 |
++mp+ A,4 +mf+ C2 +mp+ E3/2 z/ |
++mf+ c z +f+ F z +mf+ c z +f+ F z |
++mf+ c z C z +f+ F z C z |
+E2- E3/2 z/ +mf+ A,3 +f+ E |
+A3/2 z/ E3/2 z/ A,2- A,3/2 z/ |
++mf+ c +f+ C/ z/ F +mf+ c +f+ C +mf+ F c +f+ C |
+F +mf+ c/ z/ +f+ C/ z/ +mf+ F/ z/ c +f+ C/ z/ +mf+ F/ z/ c/ z/ |
++f+ E2- E3/2 z/ +mf+ A,4 |
+% Bar 50 (1:30)
++f+ C3/2 z/ +mf+ E3/2 z/ +mp+ A, z +f+ C A, |
+A, z2 A,/ z/ A, z2 D |
+D z2 D/ z/ D z2 A,/ z/ |
+A, z2 A, A, z2 A, |
+A, z2 +mf+ A,/ z/ +f+ A, z2 A, |
+A, z2 A,/ z/ A, z2 D/ z/ |
+D z2 D/ z/ D z2 A,/ z/ |
+A, z2 A,/ z/ A, z2 A, |
+A, z2 +mf+ A, +f+ C A, C +mf+ A, |
+D4 F2 E2 |
+% Bar 60 (1:48)
+G4 B3/2 z/ ^A2 |
+D4 F2 E3/2 z/ |
+D4 +f+ F2 E A, |
+A, z2 A,/ z/ A, z2 A, |
+A, z2 A, +ff+ A, z2 +f+ A, |
++ff+ A, z2 +f+ A, +ff+ A, z2 +f+ A,/ z/ |
++ff+ A,4 +f+ C2 E3/2 z/ |
+F4 A2 +ff+ c2 |
++f+ G4 B2 d3/2 z/ |
++ff+ c4 +f+ A2 E2 |
+% Bar 70 (2:07)
+A,4 C2 +ff+ E3/2 z/ |
+F4 +f+ A3/2 z/ +ff+ c3/2 z/ |
++f+ G4 B2 d2 |
+c2- c/ z/ c G2 +mf+ E2 |
+C4 +f+ E2 c2 |
++mf+ F4 +f+ A2 +ff+ c2 |
++f+ G4 B3/2 z/ d2 |
+c4 A2 +mf+ E2 |
++f+ A,4 C2 +ff+ E3/2 z/ |
++f+ c/ z3/2 +ff+ F z c z F z |
+% Bar 80 (2:25)
++f+ c z +ff+ F z c z +f+ F z |
++ff+ E4 +f+ A3 E |
+A,2 C2 +ff+ E2 +f+ C3/2 z/ |
++ff+ F/ z/ +f+ F/ z/ +ff+ F/ z/ F/ z/ +f+ A/ z/ A/ z/ A/ z/ A |
++ff+ c/ z/ c/ z/ c/ z/ c F/ z/ +f+ F/ z/ F/ z/ +ff+ F |
++f+ E4 A2 E2 |
+A,4 C2 +ff+ E3/2 z/ |
++mp+ A,/ z/ A,/ z/ A,/ z/ A,/ z/ A,/ z/ A,/ z/ A,/ z/ A,/ z/ |
+D/ z/ D/ z/ +p+ D/ z/ D/ z/ D/ z/ D/ z/ D/ z/ D/ z/ |
++mp+ A,/ z/ A,/ z/ A,/ z/ A,/ z/ A,/ z/ A,/ z/ A,/ z/ A,/ z/ |
+% Bar 90 (2:44)
+D/ z/ D/ z/ D/ z/ +p+ D/ z/ D/ z/ D/ z/ D/ z/ D/ z/ |
++mp+ A,/ z/ A,/ z/ A,/ z/ A,/ z/ +p+ A,/ z/ +mp+ A,/ z/ A,/ z/ A,/ z/ |
+D/ z/ +p+ D/ z/ D/ z/ D/ z/ D/ z/ D/ z/ +mp+ D/ z/ D/ z/ |
+A,/ z/ A,/ z/ A,/ z/ A,/ z/ A,/ z/ A,/ z/ A,/ z/ A,/ z/ |
+D/ z/ D/ z/ +p+ D/ z/ D/ z/ +mp+ D/ z/ +p+ D/ z/ +mp+ D/ z/ D/ z/ |
+A,/ z/ +p+ A,/ z/ +mp+ A,/ z/ A,/ z/ A,/ z/ A,/ z/ A,/ z/ A,/ z/ |
+D/ z/ +p+ D/ z/ D/ z/ +mp+ D/ z/ +p+ D/ z/ D/ z/ +mp+ D/ z/ +p+ D/ z/ |
+z8 |]

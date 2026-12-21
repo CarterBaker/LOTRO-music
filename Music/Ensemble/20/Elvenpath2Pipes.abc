@@ -1,0 +1,220 @@
+%abc-2.1
+%%song-title       Nightwish_-_Elvenpath
+%%song-duration    4:24
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 17
+T: Nightwish_-_Elvenpath v2 (4:24) - Basic Bagpipe
+%%part-name Basic Bagpipe
+Z: Turinthi of Gladden
+M: 4/4
+Q: 150
+K: C maj
+
++fff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:14)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:30)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:46)
+z8 |
+z8 |
+E2 A,2- A,4 |
+F F F E D E F2 |
+E2 A,2- A,4 |
+G2 G F E D E F |
+E2 A,2- A,3 E |
+F2 F E D E F2 |
+E8 |
+z8 |
+% Bar 40 (1:02)
+[Ac] [Ac] [E2A2] [A2c2] [E2A2] |
+[^Ad] [Ad] [Ad] [=Ac] [Ge] [Fd] [G2e2] |
+[A2c2] [EA] [EA] [A2c2] [E2A2] |
+[Ad] [Ad] [Ad] [Ac] [FB] [FA] [F2B2] |
+[A2c2] [EA] [EA] [A2c2] [E2A2] |
+[^A2d2] [Ad] [=Ac] [GB] [Ac] [B2d2] |
+[E3c3] [F3d3] [D2B2] |
+[E6c6] c d |
+e4 d2 c2 |
+d4 [B2d2] [Be] [Be] |
+% Bar 50 (1:18)
+[^A4f4] [A2f2] [A2d2] |
+[A3e3] c c2 d2 |
+c2 c2 c2 c2 |
+A4 [A2d2] [A2d2] |
+[B8-e8-] |
+[B4e4] [B2c2] [B2d2] |
+[ce] [c2e2] [ce] [c2d2] [G2c2] |
+[G4d4] [B2d2] [B2e2] |
+[^A2f2] [Af] [Ag] [Af] [ce] [A2d2] |
+[A3e3] [Ac] [A2c2] [A2d2] |
+% Bar 60 (1:34)
+[F2c2] [F2c2] [F2c2] [F2c2] |
+[E4B4] A2 ^G2 |
+A8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (1:50)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z6 D E |
+E2 A,2- A,3 F- |
+F F F E D2 E F |
+% Bar 80 (2:06)
+E2 A,2- A,2 E E |
+G G G F E D E F |
+E2 A,2- A,4 |
+F2 F E D E F2 |
+E2 E F3 D2 |
+E4 z2 [EA] [EA] |
+[A2c2] [EA] [A2c2] [EA] [EA] [EA] |
+[^A2d2] [Ad] [Ac] [Ge] [Gd] [G2e2] |
+[A2c2] [E2A2] [A2c2] [E2A2] |
+[A2d2] [Ad] [Ac] [FB] [FA] [F2B2] |
+% Bar 90 (2:22)
+[A2c2] [E2A2] [A2c2] [E2A2] |
+[F2d2] [Fd] [Fc] [GB] [GA] [GB] [GB] |
+[E3/2c3/2] [E3/2c3/2] [E-c] [E/F/-d/-] [F3/2d3/2] [D2B2] |
+[E6c6] c d |
+e4 d2 c2 |
+d4 [B2d2] [Be] [Be] |
+[^A4f4] [A2f2] [A2d2] |
+[A3e3] c c2 d2 |
+c2 c2 c2 c2 |
+A4 [A2d2] [A2d2] |
+% Bar 100 (2:38)
+[B8-e8-] |
+[B4e4] [B2c2] [B2d2] |
+[ce] [c2e2] [ce] [c2d2] [G2c2] |
+[G4d4] [B2d2] [B2e2] |
+[^A2f2] [Af] [Ag] [Af] [ce] [A2d2] |
+[A3e3] [Ac] [A2c2] [A2d2] |
+[F2c2] [F2c2] [F2c2] [F2c2] |
+[E4B4] A2 ^G2 |
+A8- |
+A8 |
+% Bar 110 (2:54)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 120 (3:10)
+z4 e f e2- |
+e2 z2 e f3- |
+f z3 e f e2- |
+e2 f2 g2-
+	%%Q: 75
+	g2
+	%%Q: 150
+	a- |
+a4- [A2a2-] [Aa] A- |
+A3 G A2 E2- |
+E3 z [A2e2] [Ae] [^A-d-] |
+[^Ad] [A2d2] [Ad] [A2e2] [Ad] [=A-c-] |
+[A3c3] c2 c c2- |
+c2 z B2 c A2- |
+% Bar 130 (3:26)
+A2 z [ce] [ce] [c2e2] [A-d-] |
+[Ad] A2 [AB] [A2c2] [A2-c2-] |
+[A2c2] z A2 A2 A- |
+A3 G A2 E2- |
+E2 [ce] [c2e2] [c2e2] [^A-d-] |
+[^A2d2] [A2d2] [A2e2] [Ad] [=A-c-] |
+[Ac] z2 c2 c2 c- |
+c3 B c2 A2- |
+A2 [ce] [c2e2] [c2e2] [B-d-] |
+[B3d3] [c4e4] c- |
+% Bar 140 (3:42)
+c4- c B3- |
+B3 z5 |
+z8 |
+z8 |
+z3 e f e3- |
+e z2 e f4 |
+z3 e f e3- |
+e f2 g2-
+	%%Q: 75
+	g2
+	%%Q: 150
+	[A2-a2-] |
+[A6a6] z2 |
+z8 |
+% Bar 150 (3:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 160 (4:14)
+z8 |
+z8 |
+z8 |
+z6
+	%%Q: 149
+	z300/149 |
+%%Q: 143
+z300/143
+	%%Q: 136
+	z75/34
+	%%Q: 130
+	z30/13
+	%%Q: 124
+	z75/31 |
+%%Q: 117
+z100/39
+	%%Q: 111
+	z100/37
+	%%Q: 105
+	z20/7
+	%%Q: 80
+	z15/4 |]

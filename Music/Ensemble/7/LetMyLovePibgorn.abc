@@ -1,0 +1,79 @@
+%abc-2.1
+%%song-title       LetMyLoveOpenTheDoor
+%%song-duration    2:41
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 7
+T: LetMyLoveOpenTheDoor (2:41) - Basic Pibgorn
+%%part-name Basic Pibgorn
+Z: Faninreth of Gladden
+M: 4/4
+Q: 82
+K: C maj
+
++mf+ z8 |
+C,/ D,/ G,/ C,/ D,/ E,/ C,/ G,/ A,/ D/ E/ C/ G/ c/ d/ e/ |
+g/ a/ c'/ a/ g/ ^f/ e/ c/ G/ C/ E/ G/ E/ C/ G,/ C,/ |
+G,/ E,/ C,/ A,/ G,/ C,/ E,/ G,/ A,/ C,/ E,/ G,/ C,/ A,/ G,/ G/ |
+C/ G/ c/ G/ e/ c/ A/ G/ C/ C/ A,/ G,/ C,/ C,/ A,/ G,/ |
+[C,E,] [C,E,] B, [D,//B,//-] B,3/4 +ff+ F,/ C/ F/ G/ F/ C/- [F,//-C//] F,/ z// |
++mf+ [C,E,] [C,E,] B, [D,//B,//-] B,3/4 +ff+ F,/ C/ F/ G/ F/ C/- [F,//-C//] F,/ z// |
++mf+ [C,E,] [C,E,] B, [D,//B,//-] B,3/4 +ff+ F,/ C/ F/ G/ F/ C/- [F,//-C//] F,/ z// |
++mf+ [C,E,] [C,E,] B, [D,//B,//-] B,3/4 +ff+ F,/ C/ F/ G/ F/ C/- [F,//-C//] F,/ z// |
+% Bar 10 (0:26)
++mf+ [C,E,] [C,E,] B, [D,//B,//-] B,3/4 +ff+ F,/ C/ F/ G/ F/ C/- [F,//-C//] F,/ z// |
++mf+ [C,E,] [C,E,] B, [D,//B,//-] B,3/4 +ff+ F,/ C/ F/ G/ F/ C/- [F,//-C//] F,/ z// |
++f+ [CE] [CE] [B,/D/] [B,/D/] [B,/D/] [A,3/2C3/2] z z [B,/D/G/] z/ |
+[CE] [CE] [B,/D/] [B,/D/] [B,/D/] [A,3/2C3/2] z z [B,/D/G/] z/ |
++mf+ [A,C] [A,3/4-C3/4] A,// [G,-B,-] [G,//B,//] z// [F,13/4A,13/4-C13/4-] [A,//C//] [G,B,] |
+[A,C] [A,3/4-C3/4] A,// [G,-B,-] [G,//B,//] z// [F,13/4A,13/4-C13/4-] [A,//C//] [G,B,] |
+[A,C] [A,3/4-C3/4] A,// [G,-B,-] [G,//B,//] z// [F,13/4A,13/4-C13/4-] [A,//C//] [G,B,] |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:55)
+z8 |
++f+ [CE] [CE] [B,/D/] [B,/D/] [B,/D/] [A,3/2C3/2] z z [B,/D/G/] z/ |
+[CE] [CE] [B,/D/] [B,/D/] [B,/D/] [A,3/2C3/2] z z [B,/D/G/] z/ |
+[CE] [CE] [B,/D/] [B,/D/] [B,/D/] [A,3/2C3/2] z z [B,/D/G/] z/ |
+[CE] [CE] [B,/D/] [B,/D/] [B,/D/] [A,3/2C3/2] z z [B,/D/G/] z/ |
++mf+ [A,C] [A,3/4-C3/4] A,// [G,-B,-] [G,//B,//] z// [F,13/4A,13/4-C13/4-] [A,//C//] [G,B,] |
+[A,C] [A,3/4-C3/4] A,// [G,-B,-] [G,//B,//] z// [F,13/4A,13/4-C13/4-] [A,//C//] [G,B,] |
+[A,C] [A,3/4-C3/4] A,// [G,-B,-] [G,//B,//] z// [F,13/4A,13/4-C13/4-] [A,//C//] [G,B,] |
+z8 |
+z8 |
+% Bar 30 (1:24)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:54)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[CE] [CE] [B,/D/] [B,/D/] [B,/D/] [A,3/2C3/2] z z [B,/D/G/] z/ |
+[CE] [CE] [B,/D/] [B,/D/] [B,/D/] [A,3/2C3/2] z z [B,/D/G/] z/ |
+[CE] [CE] [B,/D/] [B,/D/] [B,/D/] [A,3/2C3/2] z z [B,/D/G/] z/ |
+[CE] [CE] [B,/D/] [B,/D/] [B,/D/] [A,3/2C3/2] z z [B,/D/G/] z/ |
+% Bar 50 (2:23)
++mp+ [A,C] [A,3/4-C3/4] A,// [G,-B,-] [G,//B,//] z// [F,13/4A,13/4-C13/4-] [A,//C//] [G,B,] |
+[A,C] [A,3/4-C3/4] A,// [G,-B,-] [G,//B,//] z// [F,13/4A,13/4-C13/4-] [A,//C//] [G,B,] |
+[A,C] [A,3/4-C3/4] A,// [G,-B,-] [G,//B,//] z// [F,13/4A,13/4-C13/4-] [A,//C//] [G,B,] |
+z +fff+ C,/ G,/ +ff+ C,/ +fff+ G,/ E,/ C,/ G,/ C,/ G,/ C/ G,/ C,/ G,/ +ff+ F,/ |
++fff+ E,/ C,/ C,/ G,/ +ff+ C,/ +fff+ G,/ E,/ C,/ G,/ C,/ G,/ C/ G,/ C,/ G,/ +ff+ F,/ |
++fff+ E,/ C,/ C,/ G,/ +ff+ C,/ +fff+ G,/ E,/ C,/ G,/ C,/ G,/ C/ G,/ C,/ G,/ +ff+ F,/ |
+[C,8E,8G,8] |
+z8 |]
+
+
+

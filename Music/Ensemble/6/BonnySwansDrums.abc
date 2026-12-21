@@ -1,0 +1,281 @@
+%abc-2.1
+%%song-title       TheBonnySwans
+%%song-duration    6:42
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 8
+T: TheBonnySwans (6:42) - Basic Drum
+%%part-name Basic Drum
+Z: Kaoss & Ruin
+M: 4/4
+Q: 144
+K: C maj
+
++ffff+ z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 D, =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D,2 D,2 |
+z3 [^D,C] =D, D, C z |
+% Bar 10 (0:15)
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 D, =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 D, =D, D, C z |
+z3 [^D,C] =D, D, C z |
+% Bar 20 (0:31)
+^D,3 D, =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+% Bar 30 (0:48)
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+z3 C D,2 C [D,-a-] |
+[D,a] C ^a2 z3 [^D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, z4 [D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, z4 [D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, z4 [D,C] |
+% Bar 40 (1:05)
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, C a C a a |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, z |
+% Bar 50 (1:21)
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+z3 C D,2 C [D,-a-] |
+[D,a] C ^a2 z3 [^D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, z4 [D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, z4 [D,C] |
+D,2 C2 ^D,3 [D,C] |
+% Bar 60 (1:38)
+D, C ^D, z4 [D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, C a C a a |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+% Bar 70 (1:55)
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+z3 C D,2 C [D,-a-] |
+[D,a] C ^a2 z3 [^D,C] |
+% Bar 80 (2:11)
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, z4 [D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, z4 [D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, z4 [D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, C a C a a |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+% Bar 90 (2:28)
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+z3 C D,2 C [D,-a-] |
+% Bar 100 (2:45)
+[D,a] C ^a2 z3 [^D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, z4 [D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, z4 [D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, z4 [D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, C a C a a |
+z4 z3 [^D,C] |
+% Bar 110 (3:01)
+D, D, C z ^D,3 [D,C] |
+D, D, C z4 [^D,C] |
+D, D, C z ^D,3 [D,C] |
+D, D, C z4 [^D,C] |
+D, D, C z ^D,3 [D,C] |
+D, D, C z4 [^D,C] |
+D, D, C z ^D,3 [D,C] |
+D, D, C z4 [^D,C] |
+D, D, C z ^D,3 [D,C] |
+D, D, C z4 [^D,C] |
+% Bar 120 (3:18)
+D, D, C z ^D,3 [D,C] |
+D, D, C z4 [^D,C] |
+D, D, C z ^D,3 [D,C] |
+D, D, C z4 [^D,C] |
+D, D, C z ^D,3 [D,C] |
+D, D, C z5 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 130 (3:35)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 140 (3:51)
+z8 |
+z8 |
+z4 z3 [^D,C] |
+D, D, C z ^D,3 [D,C] |
+D, D, C z4 [^D,C] |
+D, D, C z ^D,3 [D,C] |
+D, D, C z4 [^D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, z4 [D,C] |
+D,2 C2 ^D,3 [D,C] |
+% Bar 150 (4:08)
+D, C ^D, z4 [D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, z4 [D,C] |
+D,2 C2 z3 C |
+D,2 C [D,2a2] C ^a2 |
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+% Bar 160 (4:25)
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, C |
+a C a a z3 [^D,C] |
+D, D, C z ^D,3 [D,C] |
+D, D, C z4 [^D,C] |
+D, D, C z ^D,3 [D,C] |
+D, D, C z4 [^D,C] |
+D, D, C z ^D,3 [D,C] |
+D, D, C z4 [^D,C] |
+% Bar 170 (4:41)
+D, D, C z ^D,3 [D,C] |
+D, D, C z4 [^D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, z4 [D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, z4 [D,C] |
+D,2 C2 ^D,3 [D,C] |
+D, C ^D, z4 [D,C] |
+D,2 C2 z3 C |
+D,2 C [D,2a2] C ^a2 |
+% Bar 180 (4:58)
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, z |
+z3 [^D,C] =D,2 C2 |
+^D,3 [D,C] =D, C ^D, C |
+a C a a ^A3 [^D,CA] |
+D, D, C z [^D,3^A3] [D,CA] |
+% Bar 190 (5:15)
+D, D, C z ^A z2 [^D,CA] |
+D, D, C z [^D,3^A3] [D,CA] |
+D, D, C z ^A z2 [^D,CA] |
+D, D, C z [^D,3^A3] [D,CA] |
+D, D, C z5 |
+z8 |
+^A z2 [^D,CA] =D, D, C z |
+^A D, z [^D,CA] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+% Bar 200 (5:31)
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+% Bar 210 (5:48)
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+% Bar 220 (6:05)
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+% Bar 230 (6:21)
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |
+% Bar 240 (6:38)
+z3 [^D,C] =D, D, C z |
+^D,3 [D,C] =D, D, C z |]
+

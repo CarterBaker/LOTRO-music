@@ -1,0 +1,100 @@
+%abc-2.1
+%%song-title       Jesu Joy of Man's Desiring
+%%song-composer    Bach
+%%song-duration    3:19
+%%song-transcriber Converted by Kellinore of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 6
+T: Jesu Joy of Man's Desiring (3:19) - Basic Horn
+%%part-name Basic Horn
+C: Bach
+Z: Converted by Kellinore of Gladden
+M: 3/4
+Q: 65
+K: C maj
+
++p+ G,2 [G,2d2] [E,2e2] |
+[B,2g2] [E,2e2] [E,2B2] |
+[A,2A2] [B,2d2] [C,2c2-] |
+[D,2c2] [^F,2A2] [D,2^f2] |
+[G,2g2] [E,2G2] [C,2e2] |
+[B,2g2] [E,2e2] [D,2B2] |
+[C,2c2] [^C,2e2] [D,2d2] |
+[G,2d2] z3/2 [G,//d//] z// [D,3/2B3/2] [B,//g//] z// |
+[G,2d2-] [^F,2d2] +mp+ [E,2e2] |
+% Bar 10 (0:24)
+[^F,2A2-] +p+ [E,2A2] +mp+ [D,2B2] |
+[E,2B2] [^F,2A2] [G,2G2] |
+[D,2^F2] +p+ A3/2 [D,//A//-] A// [D,3/2d3/2] [D,//d//-] d// |
+[D,3/2-^f3/2] [D,/a/] f3/2 [D,//d//-] d// [D,3/2A3/2] [D,//d//-] d// |
+[G,2d2] [^F,2d2] [E,2e2] |
++mp+ [B,2d2g2] [B,2B2d2] +p+ [E,2B2] |
+[C,-c] [C,A] [D,-d] [D,B] [D,-c-] [D,Ac] |
+[G,2B2-] [G,3/2-B3/2d3/2-] [G,/d/] [E,2e2] |
+[B,2g2] [E,2e2] [E,2B2] |
+[A,2A2] [B,2d2] [C,2c2-] |
+% Bar 20 (0:52)
+[D,2c2] [^F,2A2] [D,2^f2] |
+[G,2g2] [E,2G2] [C,2e2] |
+[B,2g2] [E,2e2] [D,2B2] |
+[C,2c2] [^C,2e2] [D,2d2] |
+[G,2d2-] [^F,2d2] +mp+ [E,2e2] |
+[^F,2A2-] +p+ [E,2A2] +mp+ [D,2B2] |
+[E,2B2] [^F,2A2] [G,2G2] |
+[D,2^F2] +p+ A3/2 [D,//A//-] A// [D,3/2d3/2] [D,//d//-] d// |
+[D,-^f-] [D,/-f/] [D,//a//-] a// f3/2 [D,//d//-] d// [D,3/2A3/2] [D,//d//-] d// |
+[G,2d2] [^F,2d2] [E,2e2] |
+% Bar 30 (1:20)
++mp+ [B,2d2g2] [B,2B2d2] +p+ [E,2B2] |
+[C,-c] [C,A] [D,-d] [D,B] [D,-c-] [D,Ac] |
+[G,2B2-] [G,3/2-B3/2d3/2-] [G,/d/] [E,2e2] |
+[B,2g2] [E,2e2] [E,2B2] |
+[A,2A2] [B,2d2] [C,2c2-] |
+[D,2c2] [^F,2A2] [D,2^f2] |
+[G,2g2] +mp+ [E,2G2] [C,2e2] |
+[B,2g2] [E,2e2] [D,2B2] |
+[C,2c2] [^C,2e2] [D,2d2] |
+[G,2d2] z3/2 +mf+ [G,//g//] z// [^F,3/2d3/2] [E,//e//] z// |
+% Bar 40 (1:48)
+[D,2d2^f2] [C,2d2] [B,2d2] |
+[A,2e2-] [A,A-e-] [G,Ae] [F,f-a-] [E,fa-] |
+[D,2f2a2] [B,2d2a2] [E,2e2^g2] |
+[A,2c2e2] [F,-A-c-] [F,3/4-A3/4-c3/4] [F,//A//] [D,2f2] |
+[C,2a2] [F,2f2] +f+ [E,2c2] |
+[D,2d2] [^D,2^f2] [E,2e2] |
+[A,2e2-] [A,2e2] [B,2d2] |
+[C2c2-] [A,2c2a2] [E,2c2g2] |
+[F,2A2-d2] [D,2A2f2] [G,2B2g2] |
+[C,2e2g2] [E,2e2] [C,2g2] |
+% Bar 50 (2:15)
+[F,2f2] +mf+ [D,2a2] +mp+ [G,2g2] |
+[C,2g2] z3/2 [C,//d//] z// +p+ [B,3/2d3/2] [D,//d//] z// |
+[G,2d2] [G,2d2] [E,2e2] |
++mp+ [B,2d2g2] [E,2B2e2] +p+ [E,2B2] |
++mp+ [A,2A2c2] +p+ [B,2d2] +mp+ [C,2c2-e2] |
+[D,2A2c2] +p+ A3/2 [D,//A//-] A// [D,3/2d3/2] [D,//d//-] d// |
+[D,3/2-^f3/2] [D,/a/] f3/2 [D,//d//-] d// [D,3/2A3/2] [D,//d//-] d// |
+[G,2d2] [^F,2d2] [E,2e2] |
++mp+ [B,2d2g2] [B,2B2d2] +p+ [E,2B2] |
+[C,-c] [C,A] [D,-d] [D,B] [D,-c-] [D,Ac] |
+% Bar 60 (2:43)
+[G,7/2-B7/2-] [G,//-B//-g//] [G,//-B//-] [G,3/2-B3/2d3/2] [G,//-g//] G,//- |
+[G,2-d2] G,3/2- [G,//-g//] G,//- [G,3/2-e3/2] [G,//-c//] G,// |
+[G,2-A2] G,3/2- [G,//-d//] G,//- [G,3/2-B3/2] [G,/-e/] |
+[G,3/2-E3/2] [G,/-A/] [G,3/2-^F3/2] [G,/-a/] [G,3/2-^f3/2] [G,/-d/] |
+[G,2d2] [G,2d2] [E,2e2] |
+[B,2g2] [E,2e2] [E,2B2] |
+[A,2A2] [B,2d2] [C,2c2-] |
+[D,2c2] [^F,2A2] [D,2^f2] |
+[G,2g2] [E,2G2] [C,2e2] |
+[B,2g2] [E,2e2] [D,2B2] |
+% Bar 70 (3:11)
+%%Q: 60
+[C,13/6c13/6]
+	%%Q: 45
+	[^C,26/9e26/9]
+	%%Q: 40
+	[D,13/4d13/4] [G,39/4d39/4] |
+z39/4 |]

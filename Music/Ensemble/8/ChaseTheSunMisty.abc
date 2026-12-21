@@ -1,0 +1,202 @@
+%abc-2.1
+%%song-title       Chase the sun
+%%song-duration    4:59
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 2
+T: Chase the sun (4:59) - Misty Mountain Harp
+%%part-name Misty Mountain Harp
+Z: Kaoss of Gladden
+M: 4/4
+Q: 136
+K: C maj
+
++mf+ z8 |
+z2 [^d3/2-^a3/2] d/ +ff+ [f3/2-a3/2] f/ a2 |
+^g2- g/ z/ g3 +mf+ f2- |
+f/ z/ +f+ ^d +ff+ d3/2 z/ d +f+ f3 |
++ff+ f2- f/ z/ f2 f5/2 z/ |
+z +mf+ ^a/ z/ +ff+ a2 a2 +fff+ a3/2 z/ |
++ff+ ^g3 g4 z |
+z +mp+ ^d +f+ d2 +ff+ d +fff+ f5/2 z/ |
++ff+ f3 f5/2 z/ +f+ f2 |
+% Bar 10 (0:15)
+z8 |
+z8 |
+z6 +ff+ f3/2 z/ |
+f ^d ^c +f+ =c5/2 z/ +ff+ c ^c |
+c +f+ ^A3/2 z/ +ff+ ^G3 +f+ F G |
++ff+ ^A c3/2 z/ A5 |
+z6 f3/2 z/ |
+f ^d ^c +f+ =c5/2 z/ +ff+ c ^c |
+c ^A3/2 z/ ^G3 F +f+ G |
++ff+ ^A c3/2 z/ A5 |
+% Bar 20 (0:33)
+z6 f3/2 z/ |
+f ^d ^c +f+ =c5/2 z/ +ff+ c ^c |
++f+ c +ff+ ^A3/2 z/ ^G3 +f+ F G |
++ff+ ^A c3/2 z/ A5 |
+z2 +fff+ f3/2 z/ f ^d [^cf-] [=c/-f/] c/- |
++ff+ [c-f] [c/^d/-] d/ +fff+ [c^c] c =c ^A- +ff+ [A/c/-] c/ +fff+ [^G-^c] |
++f+ [^G-c] [G^A-] +fff+ [F/-A/] F/ G A c- +f+ [F/-c/] F/ +fff+ [GA-] |
++ff+ [F/^A/-] A5/2- +f+ [F/A/-] A/- A- +ff+ [^D-A-] [D3/2-A3/2] D/ |
+z8 |
+z8 |
+% Bar 30 (0:51)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:08)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:26)
+z8 |
+z3 +f+ [^A,^C] z [^G,3=C3] |
+[F,8-^A,8-] |
+[F,4^A,4-] A,/ z7/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:44)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2 +mf+ [^d3/2-^a3/2] d/ +ff+ [f3/2-a3/2] f/ a2 |
+^g2- g/ z/ g3 +mf+ f2- |
+% Bar 70 (2:01)
+f/ z/ +f+ ^d +ff+ d3/2 z/ d f3 |
+f2- f/ z/ f2 f5/2 z/ |
+z +mf+ ^a/ z/ +ff+ a2 a2 +fff+ a3/2 z/ |
++ff+ ^g3 g4 z |
+z +mp+ ^d +f+ d2 +ff+ d +fff+ f5/2 z/ |
++ff+ f3 f5/2 z/ +f+ f2 |
+z6 +mp+ f3/2 z/ |
++mf+ f +p+ ^d +mp+ ^c =c5/2 z/ +mf+ c +p+ ^c |
++mp+ c +mf+ ^A3/2 z/ ^G3 +mp+ F G |
+^A +mf+ c z +mp+ A9/2 z/ |
+% Bar 80 (2:19)
+z6 +ff+ f3/2 z/ |
+f ^d ^c +f+ =c5/2 z/ +ff+ c ^c |
++f+ c +ff+ ^A3/2 z/ ^G3 F +f+ G |
++ff+ ^A c3/2 z/ A5 |
+z6 f3/2 z/ |
+f ^d ^c +f+ =c5/2 z/ +ff+ c ^c |
++f+ c ^A3/2 z/ +ff+ ^G3 +f+ F G |
++ff+ ^A c3/2 z/ A5 |
+z6 f3/2 z/ |
+f ^d ^c +f+ =c5/2 z/ +ff+ c ^c |
+% Bar 90 (2:37)
+c +f+ ^A3/2 z/ +ff+ ^G3 F +f+ G |
++ff+ ^A c3/2 z/ A5 |
+z6 f3/2 z/ |
+f ^d ^c +f+ =c5/2 z/ +ff+ c ^c |
+c ^A3/2 z/ ^G3 +f+ F G |
++ff+ F/ z5/2 +f+ F/ z3/2 +ff+ ^D3 |
+z +mp+ ^a [f-^g] f +mf+ f +mp+ [^da] [^cg] [=c-f-] |
+[c/-f/] c/- +mf+ [c/^a/-] a/ +mp+ [c^g] [^cf-] [=c/-f/] c/ +mf+ [^Aa] +mp+ g [^G-f-] |
+[^G/-f/] G/- +mf+ [G^a] +mp+ [F^g] [Gf-] [^A/-f/] A/ +mf+ [c-a] +mp+ [c/g/-] g/ [A-f-] |
+[^A/-f/] A/- +mf+ [A-^a] +mp+ [A-^g] +p+ [A-f-] [A/-f/] A/ [^G-a] +mp+ [G-g] +p+ [Gf-] |
+% Bar 100 (2:54)
+f/ z/ +mp+ ^a [f-^g] f +mf+ f +mp+ [^da] [^cg] [=c-f-] |
+[c/-f/] c/- +mf+ [c/^a/-] a/ +mp+ [c^g] [^cf-] [=c/-f/] c/ +mf+ [^Aa] +mp+ g [^G-f-] |
+[^G/-f/] G/- +mf+ [G^a] +mp+ [F^g] [Gf-] [^A/-f/] A/ +mf+ [c-a] +mp+ [c/g/-] g/ [A-f-] |
+[^A/-f/] A/- +mf+ [A-^a] +mp+ [A-^g] +p+ [A-f-] [A/-f/] A/ [^G-a] +mp+ [G-g] +p+ [Gf-] |
+f/ z/ +mp+ ^a [f-^g] f +mf+ f +mp+ [^da] [^cg] +p+ [=c-f-] |
+[c/-f/] c/- +mf+ [c/^a/-] a/ +mp+ [c^g] [^cf-] [=c/-f/] c/ +mf+ [^Aa] +mp+ g [^G-f-] |
+[^G/-f/] G/- +mf+ [G^a] +mp+ [F^g] [Gf-] [^A/-f/] A/ +mf+ [c-a] +mp+ [c/g/-] g/ [A-f-] |
+[^A/-f/] A/- +mf+ [A-^a] +mp+ [A-^g] +p+ [A-f-] [A/-f/] A/ +mp+ [^G-a] [G-g] [Gf-] |
+f/ z/ ^a [f-^g] f +mf+ f +mp+ [^da] [^cg] [=c-f-] |
+[c/-f/] c/- +mf+ [c/^a/-] a/ +mp+ [c^g] +p+ [^cf-] +mp+ [=c/-f/] c/ +mf+ [^Aa] +mp+ g [^G-f-] |
+% Bar 110 (3:12)
+[^G/-f/] G/- +mf+ [G^a] +mp+ [F^g] [Gf-] [^A/-f/] A/ +mf+ [c-a] +mp+ [c/g/-] g/ [A-f-] |
+[^A/-f/] A/- +mf+ [A-^a] +mp+ [A-^g] +p+ [A-f-] [A/-f/] A/ +mp+ [^G-a] [G-g] +p+ [Gf-] |
+f/ z/ +mp+ ^a [f-^g] f +mf+ f +mp+ [^da] [^cg] [=c-f-] |
+[c/-f/] c/- +mf+ [c/^a/-] a/ +mp+ [c^g] [^cf-] [=c/-f/] c/ +mf+ [^Aa] +mp+ g [^G-f-] |
+[^G/-f/] G/- +mf+ [G^a] +mp+ [F^g] [Gf-] [^A/-f/] A/ +mf+ [c-a] +mp+ [c/g/-] g/ [A-f-] |
+[^A/-f/] A/- +mf+ [A-^a] +mp+ [A-^g] +p+ [A-f-] [A/-f/] A/ +mp+ [^G-a] [G-g] +p+ [Gf-] |
+f/ z/ +mp+ ^a [f-^g] f +mf+ f +mp+ [^da] [^cg] [=c-f-] |
+[c/-f/] c/- +mf+ [c/^a/-] a/ +mp+ [c^g] [^cf-] [=c/-f/] c/ +mf+ [^Aa] +mp+ g [^G-f-] |
+[^G/-f/] G/- +mf+ [G^a] +mp+ [F^g] [Gf-] [^A/-f/] A/ +mf+ [c-a] +mp+ [c/g/-] g/ [A-f-] |
+[^A/-f/] A/- +mf+ [A-^a] +mp+ [A-^g] +p+ [A-f-] [A/-f/] A/ [^G-a] +mp+ [G-g] [Gf-] |
+% Bar 120 (3:29)
+f/ z15/2 |
+z8 |
+z8 |
+z8 |
+z6 +ff+ f3/2 z/ |
+f ^d ^c +f+ =c5/2 z/ +ff+ c ^c |
+c +f+ ^A3/2 z/ +ff+ ^G3 F +f+ G |
++ff+ ^A c3/2 z/ A5 |
+z6 f3/2 z/ |
+f ^d ^c +f+ =c5/2 z/ +ff+ c ^c |
+% Bar 130 (3:47)
++f+ c +ff+ ^A3/2 z/ ^G3 +f+ F G |
++ff+ ^A c3/2 z/ A5 |
+z6 f3/2 z/ |
+f ^d ^c +f+ =c5/2 z/ +ff+ c ^c |
+c +f+ ^A3/2 z/ +ff+ ^G3 +f+ F G |
++ff+ ^A c3/2 z/ A5 |
+z6 f3/2 z/ |
+f ^d ^c +f+ =c5/2 z/ +ff+ c ^c |
+c ^A3/2 z/ ^G3 F +f+ G |
++ff+ F/ z5/2 +f+ F/ z3/2 +ff+ ^D3 |
+% Bar 140 (4:05)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z6 f3/2 z/ |
+f ^d ^c +f+ =c5/2 z/ +ff+ c ^c |
+% Bar 150 (4:22)
++f+ c +ff+ ^A3/2 z/ ^G3 +f+ F G |
++ff+ ^A c3/2 z/ A5 |
+z6 f3/2 z/ |
+f ^d ^c +f+ =c5/2 z/ +ff+ c ^c |
+c +f+ ^A3/2 z/ +ff+ ^G3 F +f+ G |
++ff+ ^A c3/2 z/ A5 |
+z6 f3/2 z/ |
+f ^d ^c +f+ =c5/2 z/ +ff+ c ^c |
++f+ c +ff+ ^A3/2 z/ ^G3 F +f+ G |
++ff+ ^A c3/2 z/ A5 |
+% Bar 160 (4:40)
+z6 f3/2 z/ |
+f ^d ^c +f+ =c5/2 z/ +ff+ c ^c |
++f+ c ^A3/2 z/ +ff+ ^G3 +f+ F G |
++ff+ F/ z5/2 +f+ F/ z3/2 +ff+ ^D3 |
+z +mp+ ^a [f-^g] f f [^da] +p+ [^cg] [=c-f-] |
+[c/-f/] c/- +mf+ [c/^a/-] a/ +mp+ [c^g] +p+ [^cf-] +mp+ [=c/-f/] c/ [^Aa] g [^G-f-] |
+[^G/-f/] G/- +mf+ [G^a] +p+ [F^g] [Gf-] +mp+ [^A/-f/] A/ +mf+ [c-a] +mp+ [c/g/-] g/ +p+ [A-f-] |
+[^A/-f/] A/- +mp+ [A-^a] [A-^g] +p+ [A-f-] [A/-f/] A/ [^G-a] +mp+ [G-g] +p+ [Gf-] |
+f/ z/ +mp+ ^a ^g +p+ f3/2 z/ +mp+ a +p+ g f- |
+f/ z/ +mf+ ^a +p+ ^g +mp+ a +p+ g f +ff+ g +f+ f |
+% Bar 170 (4:58)
+^A z7 |]
+

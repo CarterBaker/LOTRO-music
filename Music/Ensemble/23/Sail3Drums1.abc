@@ -1,0 +1,272 @@
+X: 8
+T: Come Sail Away (6:02) - Basic Drum 1
+%%part-name Basic Drum 1
+C: Styx
+Z: Raymiond of Gladden
+M: 4/4
+Q: 140
+K: C maj
+
+%%Q: 117
++ffff+ z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+% Bar 10 (0:18)
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+% Bar 20 (0:38)
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+% Bar 30 (0:59)
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z1120/117 |
+z560/117 G560/117 |
+z560/117 G560/117 |
+z560/117 G560/117 |
+% Bar 40 (1:20)
+z560/117 G560/117 |
+z560/117 G560/117 |
+z560/117 G560/117 |
+z560/117 G560/117 |
+z560/117 G560/117 |
+z560/117 G560/117 |
+z560/117 G560/117 |
+z560/117 G560/117 |
+z560/117 G560/117 |
+z560/117 G560/117 |
+% Bar 50 (1:40)
+z560/117 G560/117 |
+z560/117 G560/117 |
+z560/117 G560/117 |
+z560/117 G560/117 |
+z560/117 G560/117 |
+z560/117 G560/117 |
+z560/117 G560/117 |
+z560/117 G560/117 |
+z560/117 B,140/117 a140/117 ^C140/117 z140/117 |
+[^C280/117c280/117] c280/117 [^D280/117c280/117] c280/117 |
+% Bar 60 (2:01)
+[^C280/117c280/117] c280/117 [^D280/117c280/117] [C280/117c280/117] |
+[^C280/117c280/117] c280/117 [^D280/117c280/117] c280/117 |
+[^C280/117c280/117] c280/117 [^D280/117c280/117] [C280/117c280/117] |
+[^C280/117c280/117] c280/117 [^D280/117c280/117] c280/117 |
+[^C280/117c280/117] c280/117 [^D280/117c280/117] [C280/117c280/117] |
+[^C280/117c280/117] c280/117 [^D280/117c280/117] c280/117 |
+[^C280/117c280/117] c280/117 [^D280/117c280/117] [C280/117c280/117] |
+[^C280/117c280/117] c280/117 [^D280/117c280/117] c280/117 |
+[^C280/117c280/117] c280/117 [^D280/117c280/117] [C280/117c280/117] |
+[^C280/117c280/117] c280/117 [^D280/117c280/117] c280/117 |
+% Bar 70 (2:21)
+[^C280/117c280/117] c280/117 [^D280/117c280/117] [C280/117c280/117] |
+[^C70/117-^F70/117-]
+	%%Q: 118
+	[C35/59F35/59] +ff+ F35/59-
+	%%Q: 119
+	F10/17
+	%%Q: 120
+	+ffff+ [C7/12-F7/12-]
+	%%Q: 121
+	[C70/121F70/121] +ff+ F70/121-
+	%%Q: 122
+	F35/61
+	%%Q: 123
+	+ffff+ [C70/123-F70/123-] [C70/123F70/123]
+	%%Q: 124
+	+ff+ F35/62-
+	%%Q: 125
+	F14/25
+	%%Q: 126
+	+ffff+ [C5/9-F5/9-] [C5/9F5/9]
+	%%Q: 127
+	+ff+ F70/127-
+	%%Q: 128
+	F35/64 |
++ffff+ [^C35/64-^F35/64-]
+	%%Q: 129
+	[C70/129F70/129]
+	%%Q: 130
+	F7/13-
+	%%Q: 131
+	F70/131 [C70/131-F70/131-]
+	%%Q: 132
+	[C35/66F35/66]
+	%%Q: 133
+	F10/19-
+	%%Q: 134
+	F35/67 [C35/67-F35/67-]
+	%%Q: 135
+	[C14/27F14/27]
+	%%Q: 136
+	F35/68- F35/68
+	%%Q: 137
+	[C70/137-F70/137-]
+	%%Q: 138
+	[C35/69F35/69]
+	%%Q: 139
+	F70/139- F70/139 |
+%%Q: 140
+[^C3/2A3/2] G,/ G,/ z [C/^d/] [C/d/] z/ B,/ z/ [C/d/] [G,/B,/] [C/d/] [B,/C/] |
+[^CA] ^F/ F/ F/ z/ [CA] [CF] [G,A] z/ B,/ B,/ [B,/C/] |
+[^CA] ^F/ F/ F/ z/ [G,/C/] z/ [B,/C/] B,/ [B,/C/] z/ [C/a/] a/ C/ C/ |
+[^CA] ^F F [CA] [CF] B, a a/ C/ |
+[^CA] G,2 ^d [B,/C/] B,/ [B,C] [C/a/] a/ C/ C/ |
+[^CA] ^F/ F/ F/ ^d/ [G,/C/] G,/ G,/ z/ B, [B,/C/] B,/ a/ [C/a/] |
+[^CA] ^F/ F/ F [CA] [CF] G, B,/ C/ [Ca] |
+% Bar 80 (2:39)
+^C [^FA] [FA] [G,C] [CFA] B, a [CF] |
+[^CA] +ff+ B B +ffff+ [CB] [C2^F2B2] +ff+ B +ffff+ [CB] |
+[^C^FB] +ff+ B +ffff+ [FB] [CA] [CB] [FA] [FA] [B,/C/] B,/ |
+[^C2a2] B [CB] [C^FB] +ff+ B +ffff+ B [CB] |
+[^C^FB] +ff+ B +ffff+ B [CB] [CFB] +ff+ B +ffff+ [FB] [C/F/B/] [F/B/] |
+[^CA] +ff+ B B +ffff+ [CB] [C^FB] +ff+ B +ffff+ [FB] [CB] |
+[^C^FB] +ff+ B +ffff+ B [CB] [CFB] +ff+ B +ffff+ [FB] [CB] |
+[^CA] +ff+ B +ffff+ B [CB] [C^FB] +ff+ B +ffff+ [CFB-] [FB] |
+[^C/^F/] F/ F/ F/ [CA] [C/F/] F/ F/ F/ [B,/C/] B,/ a/ [C/a/] C/ C/ |
+[^CA] [^FB] +ff+ B +ffff+ [CB] [C2F2B2] [FB] [CB] |
+% Bar 90 (2:56)
++ff+ B +ffff+ [^CB] +ff+ B +ffff+ [CB] [C^FA] +ff+ B B +ffff+ [CB] |
+[^CB] +ff+ B B +ffff+ [CB] [C^FB] +ff+ B +ffff+ [FA] [CB] |
+B ^C ^F [G,C] G,/ [G,/C/] [B,C] B,/ C/ C |
+[^CA] +ff+ B B +ffff+ [CB] [C^FB] +ff+ B +ffff+ [FB] [CB] |
++ff+ B +ffff+ [^CB] +ff+ B +ffff+ [CB] [CA] +ff+ B +ffff+ [^FB] [CB] |
+[^CB] +ff+ B B +ffff+ [CB] [C^FB] F/ F/ [FA] C/ F/ |
+[^C3B3] C [C/^F/] F/ [B,/C/] B,/ [C/a/] a/ C/ C/ |
+[^CA] +ff+ B B +ffff+ [CB] [C^FB] F/ F/ B, [CA-] |
+A [^C2A2] [CA] [B,/C/] ^F/ F B, [C/F/] F/ |
+[^CA] z +ff+ B +ffff+ C [C^FB] z [FB] C |
+% Bar 100 (3:13)
+[^C2^F2A2] +ff+ B +ffff+ [CF] [CB^d] G, [B,B] [B,/C/] a/ |
+[^C2A2] [CB] C ^F2 [FB] [CA-] |
+A [^CA] [^FA] [G,C] B, B, a C |
+[^C2A2] +ff+ B +ffff+ C [^FA] F/ F/ A [C/F/] F/ |
+[^C2A2] +ff+ B +ffff+ C [^F2B2] B C |
+B2 B ^C [^F2B2] B C |
+[^C2A2] B C [^F2B2] B C |
+^C ^d/ d/ [G,/C/] G,/ B,/ B,/ [B,/C/] B,/ a/ a/ [C/a/] C/ C/ C/ |
+[^C8A8] |
+G/ +ff+ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+% Bar 110 (3:30)
+G/ +f+ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ z15/2 |
+z8 |
+z8 |
+z8 |
++ffff+ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+% Bar 120 (3:47)
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+% Bar 130 (4:05)
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ G/ |
+[^C8A8] |
+z8 |
+z8 |
+z8 |
+[^C8A8] |
+% Bar 140 (4:22)
+[^C3B3] [C2B2] z2 C/ B,/ |
+[^C3A3] [G,2C2] [C^d] d/ B,/ [B,C] |
+[^CA] ^F/ F/ [CF] F/ F/ [C/F/] F/ [C/F/] G,/ B,/ B,/ C/ C/ |
+[^C2A2] ^F [CA] F B, B,/ a/ C |
+[^C2A2] ^F [CA] [CF] ^d [B,/C/] B,/ a/ [C/a/] |
+[^C/-A/-a/] [C3/2A3/2] +ff+ ^F +ffff+ [CF] [C2F2A2] F [CF] |
+[^C/^d/] d/ G,/ G,/ [G,C] [B,/C/] B,/ B,/ B,/ a/ [C/a/] B,/ B,/ [C/a/] C/ |
+[^C2A2] A C [C^FA] F +ff+ F +ffff+ C |
+[^C2A2] [^FA] C F C a C |
+[^C2A2] A C [^FA] C F [C/F/] F/ |
+% Bar 150 (4:39)
+[^CA] ^F/ F/ F [CA] [C/^d/] d/ [B,/C/] B,/ [C/a/] a/ C/ C/ |
+[^C2A2] [CB] C [^F2B2] +ff+ B +ffff+ C |
+[^C2B2] [CB] C [^F2B2] B C |
+[^C2B2] [CB] C [^F2A2] B C |
+[^C2B2] [CB] C [^F2A2] B C |
+[^C2B2] [CB] C [^F2A2] B C |
+[^C2B2] [CB] C [^F2A2] B C |
+[^C2B2] [CB] C [^F2A2] B C |
+[G,/^C/] G,/ G,/ ^d/ [Cd] d/ B,/ [B,/C/] B,/ B, C/ C/ C/ C/ |
+[^C2A2] +ff+ B +ffff+ C [C2^F2A2] +ff+ B +ffff+ C |
+% Bar 160 (4:56)
+B ^C B C [C2^F2A2] +f+ B +ffff+ C |
+B ^C B C [C2^F2A2] +f+ B +ffff+ C |
+[^C2B2] B C [^FA] F [B,/B/] B,/ C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+B ^C +ff+ B +ffff+ C [^F2A2] +ff+ B +ffff+ C |
+B ^C +ff+ B +ffff+ C [^F2A2] +ff+ B +ffff+ [C/F/] F/ |
+[^CB] ^F B C [FB] F/ F/ F/ B,/ a/ C/ |
+[^C2A2] +ff+ B +ffff+ C [^F2A2] [CB] C |
+B ^C B C [^F2A2] +f+ B +ffff+ C |
+[^C2B2] B C [^F2A2] B C |
+% Bar 170 (5:13)
+B ^C B C [^F2A2] [CB] F/ F/ |
+[^C2A2] +f+ B +ffff+ C [^F2A2] [CB] C |
+B ^C +ff+ B +ffff+ C [^F2A2] +ff+ B +ffff+ C |
+[^C2B2] +ff+ B +ffff+ C [^F2A2] +ff+ B +ffff+ [CF] |
+[^CA] B, ^F [B,Ca] [B,Ca] [B,a] [B,a] [B,Ca] |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+% Bar 180 (5:30)
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+% Bar 190 (5:47)
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
+[^C2B2] +f+ B +ffff+ C [^F2A2] [CB] C |
++fff+ [^C2B2] +f+ B +fff+ C [^F2A2] +ff+ [CB] C |
++f+ [^C2B2] +mp+ B +mf+ C +f+ [^F2A2] +mf+ [CB] +mp+ C |
+[^C2B2] +p+ B C [^F2A2] +pp+ [CB] C |
+z8 |]

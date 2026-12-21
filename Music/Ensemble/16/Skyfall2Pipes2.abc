@@ -1,0 +1,110 @@
+X: 42
+T: Skyfall_Multi13 [Bagpipe 2] (4:44)
+%%part-name Bagpipe 2
+Z: Arranged by Fin
+M: 4/4
+Q: 76
+K: C maj
+
++pp+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:28)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (1:00)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[G,2C2^D2G2] [G,3/2C3/2D3/2G3/2] +ppp+ [G,/C/D/G/] +pp+ [G,CDG] [G,-C-D-G-] [G,CDG] +ppp+ [G,CDG] |
++pp+ [^G,2C2^D2G2] +ppp+ [G,3/2C3/2D3/2G3/2] [G,/C/D/G/] [G,CDG] +pp+ [G,-C-D-G-] [G,CDG] [G,CDG] |
+% Bar 30 (1:31)
+[^G,2C2F2^G2] [G,3/2C3/2F3/2G3/2] +ppp+ [G,/C/F/G/] +pp+ [G,CFG] [G,CFG] +ppp+ [G,2C2^D2G2] |
++pp+ [G,2-C2-D2-^D2-G2-] [G,3/2C3/2=D3/2^D3/2G3/2] z/ +ppp+ [G,B,=DFG] [G,B,DFG] [G,B,DFG] +pp+ [G,B,DFG] |
+[G,2C2^D2G2] [G,3/2C3/2D3/2G3/2] +ppp+ [G,/C/D/G/] +pp+ [G,CDG] [G,-C-D-G-] [G,CDG] +ppp+ [G,CDG] |
++pp+ [^G,2C2^D2G2] +ppp+ [G,3/2C3/2D3/2G3/2] [G,/C/D/G/] [G,CDG] +pp+ [G,-C-D-G-] [G,CDG] [G,CDG] |
+[A,2C2F2A2] [A,3/2C3/2F3/2A3/2] +ppp+ [A,/C/F/A/] +pp+ [A,CFA] [A,CFA] +ppp+ [^G,2C2^D2^G2] |
++pp+ [^G,2C2D2F2^G2] [G,3/2C3/2D3/2F3/2G3/2] +ppp+ [G,/C/D/F/G/] [=G,B,DF=G] [G,B,DFG] [G,B,DFG] +pp+ [G,B,DFG] |
++ppp+ [G,2C2^D2G2] [G,CDG] [G,CDG] [^G,2C2D2^G2] [G,CDG] [G,CDG] |
+[A,2C2^D2A2] [A,CDA] [A,CDA] [^G,2C2D2^G2] [G,CDG] [G,CDG] |
+[G,2C2^D2G2] [G,CDG] [G,CDG] [^G,2C2D2^G2] [G,CDG] [G,CDG] |
+[A,2C2^D2A2] [A,CDA] [A,CDA] [^G,2C2D2^G2] [G,CDG] [G,CDG] |
+% Bar 40 (2:03)
+[G,2C2^D2] [G,CD] +pppp+ [G,CD] [^G,2C2D2] [G,CD] [G,CD] |
++ppp+ [A,2C2^D2] [A,CD] +pppp+ [A,CD] +ppp+ [^G,2C2D2] +pppp+ [G,CD] +ppp+ [G,CD] |
+[G,2C2^D2] [G,CD] [G,CD] [^G,2C2D2] [G,CD] [G,CD] |
+[A,2C2^D2] [A,CD] +pppp+ [A,CD] +ppp+ [^G,2C2D2] [G,CD] [G,CD] |
+[G,2C2^D2] [G,CD] [G,CD] [^G,2C2D2] [G,CD] +pppp+ [G,CD] |
++ppp+ [A,2C2^D2] [A,CD] [A,CD] [^G,2C2D2] [G,CD] [G,CD] |
+[G,2C2^D2] [G,2C2D2] [G,2C2D2] [G,2C2D2] |
+[G,3/4C3/4D3/4G3/4] z// [G,3/4C3/4D3/4G3/4] z// [G,3/4C3/4D3/4G3/4] z// [G,//-C//-D//-] [G,/C/D/-G/] [G,//-D//] +pp+ [G,//-B,//-D//-] [G,7/4-B,7/4-D7/4-G7/4-]
+	[G,-B,-D-G-] [G,3/4B,3/4D3/4G3/4] z// |
+[G,2C2^D2G2] [G,3/2C3/2D3/2G3/2] +ppp+ [G,/C/D/G/] +pp+ [G,CDG] [G,-C-D-G-] [G,CDG] +ppp+ [G,CDG] |
++pp+ [^G,2C2^D2G2] +ppp+ [G,3/2C3/2D3/2G3/2] [G,/C/D/G/] [G,CDG] +pp+ [G,-C-D-G-] [G,CDG] [G,CDG] |
+% Bar 50 (2:34)
+[^G,2C2F2^G2] [G,3/2C3/2F3/2G3/2] +ppp+ [G,/C/F/G/] +pp+ [G,CFG] [G,CFG] +ppp+ [G,2C2^D2G2] |
++pp+ [^G,2C2D2F2^G2] [G,3/2C3/2D3/2F3/2G3/2] +ppp+ [G,/C/D/F/G/] [=G,B,DF=G] [G,B,DFG] [G,B,DFG] +pp+ [G,B,DFG] |
+[G,2C2^D2G2] [G,3/2C3/2D3/2G3/2] +ppp+ [G,/C/D/G/] +pp+ [G,CDG] [G,-C-D-G-] [G,CDG] +ppp+ [G,CDG] |
++pp+ [^G,2C2^D2G2] +ppp+ [G,3/2C3/2D3/2G3/2] [G,/C/D/G/] [G,CDG] +pp+ [G,-C-D-G-] [G,CDG] [G,CDG] |
+[A,2C2F2A2] [A,3/2C3/2F3/2A3/2] +ppp+ [A,/C/F/A/] +pp+ [A,CFA] [A,CFA] +ppp+ [^G,2C2^D2^G2] |
++pp+ [^G,2C2D2F2^G2] [G,3/2C3/2D3/2F3/2G3/2] +ppp+ [G,/C/D/F/G/] [=G,B,DF=G] [G,B,DFG] [G,B,DFG] +pp+ [G,B,DFG] |
++pppp+ C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// |
+C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// |
+C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// |
+C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// |
+% Bar 60 (3:06)
+C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// |
+C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// |
+C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// |
+C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// |
++ppp+ [A,2C2^D2G2] [A,2C2D2G2] +pppp+ [A,CDG] [A,CDG] +ppp+ [G,2B,2=D2G2] |
+[^G,2C2^D2^G2] [G,2C2D2G2] [G,2C2D2=G2] [G,2C2D2F2] |
++pp+ [G,2^A,2C2^D2G2] +ppp+ [G,A,CDG] [G,A,CDG] [G,A,CDG] [G,A,CDG] [G,A,CDG] [G,A,CDG] |
+[^D,2G,2C2^D2] [D,G,CD] [D,G,CD] [D,G,CD] [D,G,CD] [D,G,CD] [D,G,CD] |
+[^G,2C2^D2G2] [G,CDF] [G,CDF] +pppp+ [F,G,CD] [F,G,CD] +ppp+ [F,G,CD] [F,G,CD] |
+[F,2^G,2C2^D2F2] [F,G,CDF] [F,G,CDF] +pppp+ [F,G,CDF] +ppp+ [F,G,CDF] [F,G,CDF] [F,G,CDF] |
+% Bar 70 (3:37)
+[^D,4G,4^A,4D4] +pp+ [D,4G,4A,4C4] |
+[G,2C2D2G2] +ppp+ [G,CDG] +pppp+ [G,CDG] +ppp+ [G,4B,4D4G4] |
++pp+ [G,2C2^D2G2] [G,3/2C3/2D3/2G3/2] +ppp+ [G,/C/D/G/] +pp+ [G,CDG] [G,-C-D-G-] [G,CDG] +ppp+ [G,CDG] |
++pp+ [^G,2C2^D2G2] +ppp+ [G,3/2C3/2D3/2G3/2] [G,/C/D/G/] [G,CDG] +pp+ [G,-C-D-G-] [G,CDG] [G,CDG] |
+[^G,2C2F2^G2] [G,3/2C3/2F3/2G3/2] +ppp+ [G,/C/F/G/] +pp+ [G,CFG] [G,CFG] +ppp+ [G,2C2^D2G2] |
++pp+ [^G,2C2D2F2^G2] [G,3/2C3/2D3/2F3/2G3/2] +ppp+ [G,/C/D/F/G/] [=G,B,DF=G] [G,B,DFG] [G,B,DFG] +pp+ [G,B,DFG] |
+[G,2C2^D2G2] [G,3/2C3/2D3/2G3/2] +ppp+ [G,/C/D/G/] +pp+ [G,CDG] [G,-C-D-G-] [G,CDG] +ppp+ [G,CDG] |
++pp+ [^G,2C2^D2G2] +ppp+ [G,3/2C3/2D3/2G3/2] [G,/C/D/G/] [G,CDG] +pp+ [G,-C-D-G-] [G,CDG] [G,CDG] |
+[A,2C2F2A2] [A,3/2C3/2F3/2A3/2] +ppp+ [A,/C/F/A/] +pp+ [A,CFA] [A,CFA] +ppp+ [^G,2C2^D2^G2] |
++pp+ [^G,2C2D2F2^G2] [G,3/2C3/2D3/2F3/2G3/2] +ppp+ [G,/C/D/F/G/] [=G,B,DF=G] [G,B,DFG] [G,B,DFG] +pp+ [G,B,DFG] |
+% Bar 80 (4:09)
+[G,2C2^D2G2] [G,3/2C3/2D3/2G3/2] +ppp+ [G,/C/D/G/] +pp+ [G,CDG] [G,-C-D-G-] [G,CDG] +ppp+ [G,CDG] |
++pp+ [^G,2C2^D2G2] +ppp+ [G,3/2C3/2D3/2G3/2] [G,/C/D/G/] [G,CDG] +pp+ [G,-C-D-G-] [G,CDG] [G,CDG] |
+[^G,2C2F2^G2] [G,3/2C3/2F3/2G3/2] +ppp+ [G,/C/F/G/] +pp+ [G,CFG] [G,CFG] +ppp+ [G,2C2^D2G2] |
++pp+ [^G,2C2D2F2^G2] [G,3/2C3/2D3/2F3/2G3/2] +ppp+ [G,/C/D/F/G/] [=G,B,DF=G] [G,B,DFG] [G,B,DFG] +pp+ [G,B,DFG] |
+[G,2C2^D2G2] [G,3/2C3/2D3/2G3/2] +ppp+ [G,/C/D/G/] +pp+ [G,CDG] [G,-C-D-G-] [G,CDG] +ppp+ [G,CDG] |
++pp+ [^G,2C2^D2G2] +ppp+ [G,3/2C3/2D3/2G3/2] [G,//-C//-D//-G//-]
+	%%Q: 70
+	[G,19/70C19/70D19/70G19/70] [G,76/35-C76/35-D76/35-G76/35-] [G,38/35-C38/35-D38/35-G38/35-] [G,19/70C19/70D19/70G19/70] z57/70 |
++pp+ [C152/35-^D152/35-G152/35-^A152/35-] [C76/35-D76/35-G76/35-A76/35-] [C38/35-D38/35-G38/35-A38/35-] [C19/35-D19/35G19/35-A19/35] [z19/70C19/70G19/70] z19/70 |
+z304/35 |
+z304/35 |
+z304/35 |
+% Bar 90 (4:42)
+z304/35 |]

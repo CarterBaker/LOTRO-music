@@ -1,0 +1,116 @@
+%abc-2.1
+%%song-title       TimeAfterTime
+%%song-duration    4:12
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 8
+T: TimeAfterTime (4:12) - Basic Drum
+%%part-name Basic Drum
+C: The Beloved
+Z: Kaoss & Ruin
+M: 4/4
+Q: 85
+K: C maj
+
++mf+ z8 |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/a/] C,/ [C,/E/] C,/ [C,/a/] [C,/a/] |
+% Bar 10 (0:25)
+[^C,/^C/A/a/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] [C,/E/] [C,/E/] [C,/E/] |
+[^C,/B,/^C/A/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+% Bar 20 (0:53)
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] [C,/E/] [C,/E/] [C,/E/] |
+% Bar 30 (1:21)
+[^C,/^C/A/a/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] [C,/E/] [C,/C/E/] [C,/E/] [C,/E/] [C,/E/] [C,/E/] [C,/E/] |
+[^C,/B,/^C/E/A/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+% Bar 40 (1:50)
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ [C,/E/] [C,/E/] |
+[^C,/^C/E/A/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] [C,/E/] [C,/C/E/] [C,/E/] [C,/E/] [C,/E/] [C,/E/] [C,/E/] |
+% Bar 50 (2:18)
+[^C,/^C/E/A/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ [C,/E/] [C,/E/] |
+[^C,/^C/E/A/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+% Bar 60 (2:46)
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ [C,/E/] [C,/E/] |
+[^C,/^C/E/A/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+% Bar 70 (3:14)
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+% Bar 80 (3:43)
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] [C,/E/] [C,/C/E/] [C,/E/] [C,/E/] [C,/E/] [C,/E/] [C,/E/] |
+[^C,/^C/E/A/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+[^C,/^C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ [C,/C/] C,/ [C,/C/] C,/ [C,/E/] C,/ C,/ C,/ |
+% Bar 90 (4:11)
+^C,/ C,/ C,/ C,/ z2 z4 |]
+

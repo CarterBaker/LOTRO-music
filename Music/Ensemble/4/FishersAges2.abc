@@ -1,0 +1,116 @@
+X: 12
+T: Fishers Hornpipe [Lute OA 2] (1:31)
+%%part-name Lute
+M: 2/4
+Q: 131
+K: C maj
+
++mf+ z6 ^d [fg] |
++f+ [^G-^g] +ff+ [G^d] +f+ c +ff+ d +f+ [^C-^c] [Cf] +ff+ d +f+ c |
++ff+ [^Gc] +f+ G c +ff+ ^d +f+ [^C-^c] +ff+ [Cf] +f+ d c |
++ff+ [^G-c] +f+ [G^d] G c +mf+ ^D- +f+ [D=G] ^A +ff+ ^c |
++f+ [^G-c] [G^d] +mf+ ^g +f+ c' [^D-^a] +mf+ [D=g] +f+ d c' |
++ff+ [^G-^g] +f+ [G^d] c +ff+ d +f+ [^C-^c] [Cf] +ff+ d +f+ c |
+[^Gc] G c +ff+ ^d +f+ [^C-^c] [Cf] d c |
+[^G-c] [G^d] ^g c' [^D-^a] [D=g] d a |
+[^G2^g2] c'2 [^D2g2] ^d f |
+% Bar 10 (0:08)
++ff+ [^G-g^g] +f+ [G^d] c +ff+ d +f+ [^C-^c] +ff+ [Cf] d +f+ c |
++ff+ [^Gc] +mf+ G +f+ c +ff+ ^d [^C-^c] +f+ [Cf] +ff+ d +f+ c |
+[^G-c] +ff+ [G^d] +f+ G c ^D- [D=G] ^A +ff+ ^c |
++f+ [^G-c] +ff+ [G^d] +f+ ^g c' [^D-^a] [D=g] d c' |
++ff+ [^G-^g] [G^d] +f+ c +ff+ d +f+ [^C-^c] [Cf] +ff+ d +f+ c |
+[^Gc] G c +ff+ ^d +f+ [^C-^c] [Cf] d c |
++mf+ [^G-c] +ff+ [G^d] +f+ ^g c' [^D-^a] [D=g] d +ff+ a |
++f+ [^G2^g2] c'2 +ff+ g- +mf+ [G-g] +f+ [G=g] ^g |
+^a [^D-g] [D^d] z g [^A-a] [Ag] a |
++ff+ ^d +f+ [^G-c'] [G^g] d g [^D-c'] [Dg] c' |
+% Bar 20 (0:17)
+^g +ff+ [^D-^a] +mf+ [D=g] +f+ ^d +mf+ g +f+ [^A-a] +mf+ [Ag] +ff+ ^c |
+c' +f+ [^D-^a] [D^g] +mf+ =g f +f+ [^A-^d] [Ac] +ff+ d |
++f+ ^g [^C-f] [C^c] ^G c [G-f] [G^a] g |
+f +ff+ [^G-^d] +f+ [Gc] G +ff+ c +f+ [^D-d] +ff+ [Dc] +f+ ^g |
++ff+ ^d [^C-f] +f+ [C^g] +mf+ =g +f+ f +ff+ [^D-d] +f+ [D^c] =c |
+^A ^G2 +ff+ c2 +f+ G2 +mp+ g |
++ff+ ^g +f+ [^D-^a] [D=g] ^d g [^A-a] [Ag] a |
+^d +ff+ [^D-c'] +f+ [D^g] d g [^A-c'] [Ag] c' |
+^g [^D-^a] +mf+ [D=g] +f+ ^d g [^A-a] +mf+ [Ag] +ff+ ^c |
++f+ c' [^D-^a] [D^g] +mf+ =g +f+ f [^A-^d] [Ac] d |
+% Bar 30 (0:26)
+^g [^C-f] [C^c] ^G +ff+ c +f+ [G-f] [G^a] +mf+ g |
++f+ f +ff+ [^G-^d] +f+ [Gc] +mf+ G +f+ c +ff+ [^D-d] +f+ [Dc] ^g |
++fff+ ^d +f+ [^C-f] [C^g] +mf+ =g +f+ f +ff+ [^D-d] +f+ [D^c] =c |
+^A ^G2 +ff+ c2 +f+ G2 ^d |
+[eg] [^G-^g] +ff+ [G^d] +mp+ B +ff+ d +f+ [^C-^c] +mf+ [Ce] +f+ d |
+^c +mf+ [^GB] +f+ G +mf+ B +ff+ ^d +f+ [^C-c] +mf+ [Ce] +f+ d |
+^c [^GB] G +mf+ B +ff+ ^d +f+ ^D- +mp+ [D=G] +ff+ ^A |
+^c +f+ [^G-B] +ff+ [G^d] +f+ ^g b [^D-^a] [D=g] d |
++ff+ ^a +f+ [^G-^g] +ff+ [G^d] +mf+ B +ff+ d +f+ [^C-^c] [Ce] +ff+ d |
++f+ ^c +mf+ [^GB] +f+ G +mf+ B +ff+ ^d [^C-c] +f+ [Ce] d |
+% Bar 40 (0:35)
+^c +mf+ [^G-B] +f+ [G^d] ^g b [^D-^a] +mf+ [D=g] +f+ d |
++ff+ ^a +f+ [^G2^g2] b2 +ff+ [G2g2] +f+ ^d |
+e +fff+ [^G-g^g] +ff+ [G^d] +mf+ B +ff+ d +f+ [^C-^c] [Ce] +ff+ d |
++f+ ^c [^GB] G +mf+ B +ff+ ^d [^C-c] +f+ [Ce] d |
++ff+ ^c +mf+ [^GB] +f+ G +mf+ B +ff+ ^d [^C-^D] +mf+ [C=G] +f+ ^A |
++ff+ ^c +mf+ [^G-B] +ff+ [G^d] +f+ ^g b +ff+ [^D-^a] +f+ [D=g] d |
++ff+ ^a +f+ [^G-^g] +ff+ [G^d] +mf+ B +ff+ d +f+ [^C-^c] [Ce] +ff+ d |
++f+ ^c +mf+ [^GB] +f+ G +mf+ B +ff+ ^d [^C-c] +mp+ [Ce] +f+ d |
+^c [^G-B] +ff+ [G^d] +f+ ^g b [^D-^a] [D=g] d |
+^a +ff+ [^G2^g2] +f+ b2 +ff+ [G2g2] +mf+ =g |
+% Bar 50 (0:44)
+z +f+ ^g +ff+ [^D-^a] +f+ [D=g] ^d +mf+ g +f+ [^A-a] +mp+ [Ag] |
++f+ ^a +ff+ ^d +mf+ [^G-b] +f+ [Gd] d b [^D-d] [Dd] |
+b ^g [^D-^a] [D=g] ^d g [^A-a] [Ag] |
++ff+ ^c +mf+ b +f+ [^D-^a] [D^g] =g e +ff+ [^A-^d] +f+ [AB] |
++ff+ ^d ^g +f+ [^C-e] [C^c] ^G +ff+ c +f+ [G-e] +ff+ [G^a] |
++f+ ^g e +ff+ [^G-^d] +f+ [GB] G +mf+ B +ff+ [^D-d] +mf+ [DB] |
++f+ ^g +ff+ ^d +f+ [^C-e] +ff+ [Cg] +mp+ =g +f+ e +ff+ [^D-d] +f+ [D^c] |
+B +ff+ ^A +f+ ^G2 +ff+ [B2^d2] G2 |
++f+ g +ff+ ^g +f+ [^D-^a] +mf+ [D=g] +f+ ^d g [^A-a] [Ag] |
++ff+ ^a ^d +f+ [^G-b] +ff+ [Gd] +f+ d b [^D-d] [Dd] |
+% Bar 60 (0:54)
++mf+ b +f+ ^g [^D-^a] +mf+ [D=g] +f+ ^d g [^A-a] +mf+ [Ag] |
++ff+ ^c +mf+ b +f+ [^D-^a] [D^g] =g e +ff+ [^A-^d] +f+ [AB] |
++ff+ ^d ^g +f+ [^C-e] +ff+ [C^c] +f+ ^G c [G-e] +ff+ [G^a] |
++f+ ^g e +ff+ [^G-^d] +mf+ [GB] G B +ff+ [^D-d] +mf+ [DB] |
++f+ ^g +ff+ ^d [^C-e] [Cg] +mf+ =g +f+ e +ff+ [^D-d] +f+ [D^c] |
+B ^A +ff+ ^G2 [B2^d2] +f+ G2 |
++ff+ B c +f+ [^G-^g] +ff+ [G^d] +f+ c +ff+ d +f+ [^C-^c] [Cf] |
++mp+ ^c +ff+ ^d +f+ [^G=c] G +ff+ d +f+ c [^C-^c] [Cd] |
+f +ff+ ^c +f+ [^G-=c] [G^d] G c +mf+ ^D- [D=G] |
++ff+ ^A +f+ ^c [^G-^d] [G=c] G +ff+ c [^D2A2] |
+% Bar 70 (1:03)
++f+ ^g =g [^G2^g2] g ^d [^C-f] [C^c] |
+f ^g +ff+ [^G^d] +f+ G c G [^C-^c] +ff+ [Cd] |
++f+ f ^c +mf+ [^G-=c] +f+ [G^g] +ff+ ^d +f+ c [^D-^A] [D^c] |
+G +ff+ ^d +f+ ^G2 +ff+ [c2d2] +mf+ [^D-G] +f+ [Dd] |
++ff+ ^g +p+ c' +f+ [^G-g] +ff+ [G^d] +f+ c' g [^C-^c] [Cf] |
++ff+ ^d +f+ ^c +ff+ [^G-c'] +f+ [G^g] c' d [^C-c] [Cf] |
+^d ^c +ff+ [^G-c'] [G^g] d +f+ =c +ff+ ^D- +mf+ [D=G] |
++f+ ^A ^c ^G- [G^d] +ff+ ^g c' +f+ [^D-^a] [D=g] |
++ff+ ^d c' [^G-^g] +f+ [Gd] c' g +ff+ [^C-^c] +f+ [Cf] |
+^d ^c +ff+ [^G-c'] +f+ [G^g] d =c [^C-^c] [Cf] |
+% Bar 80 (1:12)
++ff+ ^d +f+ ^c [^G-=c] [Gd] +mf+ G +f+ c [^D-^A] [D^c] |
++mf+ G +ff+ ^d +f+ ^G2 +ff+ [c2d2] +f+ [^D2G2] |
++mf+ G +f+ ^G [^D-^A] [D=G] +ff+ D +mp+ G z +ff+ A- |
++f+ [^A^d] g +ff+ ^a [^G-c'] +f+ [G^g] d +ff+ g +f+ [^D-c'] |
++ff+ [^D^d] ^g c' [D-^a] [D=g] +f+ d ^c +ff+ [^A-a] |
++mf+ [^Ag] +f+ ^d ^c [^D-A] [D^G] +mp+ =G +f+ A +ff+ [DA-] |
++mf+ [G^A] +ff+ A ^d [^C-f] [C^c] +f+ ^G +ff+ c +f+ [G-f] |
+[^G^g] +ff+ ^c +f+ f [G-^d] [Gc'] g d [^D-=c] |
++ff+ [^D^d] +f+ ^g c' [^C-g] +ff+ [Cc'] +f+ =g +ff+ f [D-d] |
++f+ [^D^c] =c ^A ^G2 +ff+ [c2^d2] +f+ G- |
+% Bar 90 (1:21)
+^G +mp+ =G +f+ ^G [^D-^A] [D=G] D +mf+ G +ff+ A- |
+[^A^d] +f+ g +ff+ ^a +f+ [^G-c'] [G^g] d g +ff+ [^D-c'] |
+[^D^d] +f+ ^g c' +ff+ [D-^a] +f+ [D=g] +ff+ f +f+ ^c [^A-a] |
+[^Ag] +ff+ ^d +f+ ^c [^D-A] [D^G] +mp+ =G +ff+ A [DA-] |
++mf+ [G^A] +ff+ A ^d [^C-f] [C^c] +f+ ^G +ff+ c [G-f] |
++mf+ [^G^g] +ff+ ^c f [G-^d] [Gc'] +f+ g d [^D-=c] |
++ff+ [^D^d] +f+ ^g c' [^C-f] +ff+ [Cg] +f+ =g f +ff+ [D-d] |
++f+ [^D^c] +ff+ =c +f+ ^A +ff+ ^G2 [c2^d2] G- |
+^G ^d [fg] ^g d f +f+ g +ff+ d |
++f+ c ^c f +ff+ ^d +f+ c =c ^A +ff+ [^G-d-] |
+[^G3^d3] z5 |]

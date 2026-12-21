@@ -1,0 +1,184 @@
+X: 8
+T: MotherEarth (4:33) - Basic Drum
+Z: Turinthi of Gladden
+%%part-name Basic Drum
+M: 6/8
+Q: 105
+K: C maj
+
++f+ z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+% Bar 10 (0:15)
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+[^C/A/] C// C// C// C// +fff+ [^A,/E/c/] +f+ C// C// C// C// |
+[^C/c/] C// C// C// C// [E//c//] C/ C/ C// |
+[^C/A/] C// C// C// C// +fff+ [^A,/E/c/] +f+ C// C// C// C// |
+% Bar 20 (0:32)
+[^C/c/] C// C// C// C// [E/c/] C/ C/ |
+[^C/A/] C// C// C// C// [^A,/E/c/] C// C// C// C// |
+[^C/c/] C// C// C// C// [E//c//] C/ C/ C// |
+[^C/E/c/] [B,/C/] [C/E/c/] [C/E/c/] [B,/C/] [C/E/c/] |
+[^C/E/c/] [C/a/] [C/E/c/] [C/E/c/] E// E// E// E// |
+[^C/A/] C// C// C// C// [^A,/E/c/] C// C// C// C// |
+[^C/c/] C// C// C// C// [E//c//] C/ C/ C// |
+[^C/A/] C// C// C// C// [^A,/E/c/] C// C// C// C// |
+[^C/c/] C// C// C// C// [E/c/] C/ C/ |
+[^C/A/] C// C// C// C// [^A,/E/c/] C// C// C// C// |
+% Bar 30 (0:49)
+[^C/c/] C// C// C// C// [E//c//] C/ C/ C// |
+[^C/E/c/] [B,/C/] [C/E/c/] [C/E/c/] [B,/C/] [C/E/c/] |
+[^C/E/c/] [C/a/] [C/E/c/] [C/E/c/] E// E// E// E// |
+[^C/A/] C/ C/ [C/E/A/] C/ C/ |
+[^C/E/A/] C/ C/ [C/E/A/] C/ C/ |
+[^C/E/A/] C/ C/ [C/E/A/] C/ C/ |
+[^C/A/] C/ C/ E// B,/ B,/ a// |
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// B,// |
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// a// |
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// B,// |
+% Bar 40 (1:06)
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// a// |
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// B,// |
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// a// |
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// B,// |
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// a// |
+[^C/A/] [C//c//] C// [C//c//] C// [E/c/] [C//c//] C// [C//c//] C// |
+[^C/c/] [C//c//] C// [C//c//] C// [E/c/] [C//c//] C// [C//c//] C// |
+[^C/c/] [C//c//] C// [C//c//] C// [E/c/] [C//c//] C// [C//c//] C// |
+[^C/c/] [C//c//] C// [C//c//] C// [C/E/A/] [C/A/] [C/A/] |
+[^C/A/] [C//c//] C// [C//c//] C// [C/E/c/] [C/c/] [C/c/] |
+% Bar 50 (1:24)
+[^C/c/] [C//c//] C// [C//c//] C// [C/E/c/] [C/c/] [C/c/] |
+[^C/c/] [C//c//] C// [C//c//] C// [C/E/c/] [C/c/] [C/c/] |
+E/ B,/8 B,/8 a// ^C/ E/ B,// a// C/ |
+[^C/A/] [C//c//] C// [C//c//] C// [E/c/] [C//c//] C// [C//c//] C// |
+[^C/c/] [C//c//] C// [C//c//] C// [E/c/] [C//c//] C// [C//c//] C// |
+[^C/c/] [C//c//] C// [C//c//] C// [E/c/] [C//c//] C// [C//c//] C// |
+[^C/c/] [C//c//] C// [C//c//] C// [C/E/A/] [C/A/] [C/A/] |
+[^C/A/] [C//c//] C// [C//c//] C// [C/E/c/] [C/c/] [C/c/] |
+[^C/c/] [C//c//] C// [C//c//] C// [C/E/c/] [C/c/] [C/c/] |
+[^C/c/] [C//c//] C// [C//c//] C// [C/E/c/] [C/c/] [C/c/] |
+% Bar 60 (1:41)
+E/ B,/8 B,/8 a// ^C/ E/ B,// a// C/ |
+[B,/^C/] [B,/C/] [C/a/] [E/-A/-] [E/A/] G,/ |
+^C/ G,/ C/ [G,/-E/-] [G,/E/] G,/ |
+[B,/^C/] [B,/C/] [C/a/] [E/-A/-] [E/A/] G,/ |
+^C/ G,/ C/ [G,/-E/-] [G,/E/] A/ |
+[^C/A/] G,/ G,/ [G,/E/] G,/ [G,/C/] |
+[G,/^C/] G,/ G,/ [G,/E/] G,/ [G,/C/] |
+[G,/^C/] G,/ G,/ [G,/E/] G,/ [G,/C/] |
+[G,/^C/] G,/ G,/ [G,/E/] G,/ [G,/C/] |
+[B,/^C/] [B,/C/] [C/a/] [E/-A/-] [E/A/] G,/ |
+% Bar 70 (1:58)
+^C/ G,/ C/ [G,/-E/-] [G,/E/] G,/ |
+[B,/^C/] [B,/C/] [C/a/] [E/-A/-] [E/A/] G,/ |
+^C/ G,/ C/ [G,/-E/-] [G,/E/] A/ |
+[^C/A/] G,/ G,/ [G,/E/] G,/ [G,/C/] |
+[G,/^C/] G,/ G,/ [G,/E/] G,/ [G,/C/] |
+[G,/^C/] G,/ G,/ [G,/E/] G,/ [G,/C/] |
+[G,/^C/] G,/ G,/ [G,/E/] G,/ [G,/C/] |
+[G,/^C/] G,/ G,/ [G,/E/] G,/ [G,/C/] |
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// B,// |
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// a// |
+% Bar 80 (2:15)
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// B,// |
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// a// |
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// B,// |
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// a// |
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// B,// |
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// a/8 a/8 |
+[^A,/^C/] C/- C3/2 z/ |
+z3 |
+z3 |
+z3 |
+% Bar 90 (2:32)
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
+% Bar 100 (2:49)
+z3 |
+z3 |
+z3 |
+z3 |
+z3 |
++p+ ^C/ +pp+ C/ C/ +f+ B,// B,/ +ppp+ a// C/ |
++pp+ ^C/ +p+ C/ C/ +f+ B,// B,/ +p+ a// C/ |
+^C/ C/ C/ +f+ B,// B,/ +mf+ a// C/ |
++p+ ^C/ C/ C/ +f+ B,// B,/ +mf+ a// C/ |
++f+ ^C/ C/ C/ B,// B,/ a// C// C// |
+% Bar 110 (3:06)
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// B,// |
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// B,// |
+^C/ +p+ C/ C/ +f+ B,// B,/ B,// a// B,// |
+^C/ +p+ C/ C/ +f+ [B,//E//] B,/ B,// a// B,// |
+^C/ +p+ C/ C/ +f+ [B,//E//] B,/ B,// a// B,// |
+^C/ +p+ C/ C/ +f+ [B,//E//] B,/ B,// a// B,// |
+^C/ +p+ C/ C/ +f+ [B,//E//] B,/ B,// a// B,// |
+^C/ +p+ C/ C/ +f+ [B,//E//] B,/ B,// a// B,// |
+^C/ +p+ C/ C/ +f+ [B,//E//] B,/ B,// a// B,// |
+^C/ +p+ C/ C/ +f+ [B,//E//] B,/ B,// a// B,// |
+% Bar 120 (3:24)
+^C/ +p+ C/ C/ +f+ [B,//E//] B,/ B,// a// B,// |
+[^C/A/] C// C// C// C// +fff+ [^A,/E/c/] +f+ C// C// C// C// |
+[^C/c/] C// C// C// C// [E//c//] C/ C/ C// |
+[^C/A/] C// C// C// C// +fff+ [^A,/E/c/] +f+ C// C// C// C// |
+[^C/c/] C// C// C// C// [E/c/] C/ C/ |
+[^C/A/] C// C// C// C// [^A,/E/c/] C// C// C// C// |
+[^C/c/] C// C// C// C// [E//c//] C/ C/ C// |
+[^C/E/c/] [B,/C/] [C/E/c/] [C/E/c/] [B,/C/] [C/E/c/] |
+[^C/E/c/] [C/a/] [C/E/c/] [C/E/c/] E// E// E// E// |
+[^C/A/] C// C// C// C// [^A,/E/c/] C// C// C// C// |
+% Bar 130 (3:41)
+[^C/c/] C// C// C// C// [E//c//] C/ C/ C// |
+[^C/A/] C// C// C// C// [^A,/E/c/] C// C// C// C// |
+[^C/c/] C// C// C// C// [E/c/] C/ C/ |
+[^C/A/] C// C// C// C// [^A,/E/c/] C// C// C// C// |
+[^C/c/] C// C// C// C// [E//c//] C/ C/ C// |
+[^C/E/c/] [B,/C/] [C/E/c/] [C/E/c/] [B,/C/] [C/E/c/] |
+[^C/E/c/] [C/a/] [C/E/c/] [C/E/c/] E// E// E// E// |
+[B,/^C/] [B,/C/] [C/a/] [E/-A/-] [E/A/] G,/ |
+^C/ G,/ C/ [G,/-E/-] [G,/E/] G,/ |
+[B,/^C/] [B,/C/] [C/a/] [E/-A/-] [E/A/] G,/ |
+% Bar 140 (3:58)
+^C/ G,/ C/ [G,/-E/-] [G,/E/] A/ |
+[^C/A/] G,/ G,/ [G,/E/] G,/ [G,/C/] |
+[G,/^C/] G,/ G,/ [G,/E/] G,/ [G,/C/] |
+[G,/^C/] G,/ G,/ [G,/E/] G,/ [G,/C/] |
+[G,/^C/] G,/ G,/ [G,/E/] G,/ [G,/C/] |
+[B,/^C/] [B,/C/] [C/a/] [E/-A/-] [E/A/] G,/ |
+^C/ G,/ C/ [G,/-E/-] [G,/E/] G,/ |
+[B,/^C/] [B,/C/] [C/a/] [E/-A/-] [E/A/] G,/ |
+^C/ G,/ C/ [G,/-E/-] [G,/E/] A/ |
+[^C/A/] C// C// C// C// [^A,/E/A/] C// C// C// C// |
+% Bar 150 (4:15)
+[^C/A/] C// C// C// C// [E/A/] C// C// C// C// |
+[^C/A/] C// C// C// C// [^A,/E/A/] C// C// C// C// |
+[^C/A/] C// C// C// C// [E/A/] C// C// C// C// |
+[^C/E/c/] C// C// C// C// [^A,/E/c/] C// C// C// C// |
+[^C/E/c/] C// C// C// C// [E/c/] C// C// C// C// |
+[^C3/2c3/2] [C/-A/-] [CA] |
+[^C3A3-] |
+A3 |
+[E//A//] ^C/ C/ C// [E//A//] C/ C/ C// |
+[E//A//] ^C/ C/ C// [E/A/] C/ C/ |
+% Bar 160 (4:32)
+[^C3A3] |]

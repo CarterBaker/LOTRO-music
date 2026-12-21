@@ -1,0 +1,124 @@
+X: 5
+T: the great escape (6:07) - Basic Clarinet
+%%part-name Basic Clarinet
+%%made-for Basic Clarinet
+Z: K&R
+M: 4/4
+Q: 65
+K: C maj
+L: 1/8
+
+%%Q: 120
++p+ z13/72
+	%%Q: 63
+	z1495/189 |
+%%Q: 65
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:33)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[C,5G,5-C5-] [C,G,C] [G,-CEG] [G,CEG] |
+[E,5A,5C5E5^F5] [EFA] [EFA] [A,E] |
+[D,6G,6B,6D6^F6] [G,2B,2D2] |
+[G,8B,8D8F8] |
+[E,4G,4C4E4] [E,2G,2C2E2] [G,2C2E2G2] |
+% Bar 20 (1:10)
+[A,4-C4E4-^F4] [A,2C2E2F2] [CF] [CE] |
+[D,8G,8B,8D8] |
+[D,8A,8D8] |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:47)
++ffff+ [F,8^A,8] |
+z8 |
+z8 |
++fff+ d8 |
++ffff+ G8 |
+e8- |
+e17/6 e31/6- |
+e17/3 e7/3- |
+e8 |
+e2 b6- |
+% Bar 40 (2:24)
+b29/6- b19/6- |
+b4 e4- |
+e41/6- e7/6 |
+z6 B// d// B// A// G// A// B// d// |
+e3/2 A3/2 B7/2 G/ ^F/ G/ |
+d/ ^F/ G/ E/ F/ A,7/2 d2 |
+e3/2 B3/2 e5/2 B/ e/ ^f/ g |
+b3/2 e3/2 d7/2 B/ d/ e/ |
+e3/2 d3/2 ^F3 b2/3 b2/3 b2/3 |
+b3/2 g// ^f// g d4 B/ d/ |
+% Bar 50 (3:00)
+a// g// d// a// g// d// a// g// d// b// a// g// b// b// a// g// b// b// b// b// b// b// b// b// d2 |
+[B,3E3B3-] B3 e d |
+B- [B9/2b9/2-] [B//-b//-] [G//B//b//] ^F/ G/ d/ F/ |
+G3 ^F4 D/ B,/ |
+E3 D13/3 z2/3 |
+B3 B5/3 ^A4/3 ^f/6 g11/6 |
+^f3/2 f// g// f// e// d/ B- +fff+ [B5/2-b5/2-] [B//-b//-] +ffff+ [B//e//b//] g// e// g// a// |
+b3 e5- |
+e35/6- e13/6 |
+z8 |
+% Bar 60 (3:37)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (4:14)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (4:51)
+z8 |
+B5/6 c/ B2/3 G3- +fff+ [G3c'3] |
++ffff+ G3 C4 B/ c/ |
+g3/2 f// e// d6- |
+d29/6- d/6 z/ A/3 z/6 c/ e c/ |
+B2/3 G2/3 A2/3 D6 |
+z/ B,/3 z/6 C/3 z/6 D/ E/ G/3 z/6 c/3 z/6 e/3 z/6 g/ B// e// d// e// g// e// d// e// g// e// d// e// g// e// |
+A// e// d// e// g// e// d// e// a// g// e// g// a// a// a// a// a//- [g//a//] a// g// e// g// a// g// c'// b// c'// b// c'// c'// g// b// |
+d3 d3/2 c'/ c' a// g// a g// e// |
+g3/2 f e/ d2 c/3 z/6 d/ e2/3- [e/3a/3-] a/3 e2/3 |
+% Bar 90 (5:28)
+e3/2 d// c// d4 d/ c'3/2 |
+z8 |
+z8 |
+z8 |
+d/6 ^d/ e2/3 =d/6 d// c// d10/3 g2/3 e4/3 c2/3 |
+A4 z2 f2/3 e2/3 c2/3 |
+B3 z3 g/6 ^g/3 a/ =g/6 ^g/3 a/ |
+e2 z c z2 c'2/3 b2/3 g2/3 |
+d3 z3 c2/3 B2/3 G2/3 |
+e3 z5 |
+% Bar 100 (6:05)
+z8 |]

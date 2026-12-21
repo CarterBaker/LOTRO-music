@@ -1,0 +1,109 @@
+X: 3
+T: omar (3:55) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+Z: Plus One
+M: 4/4
+Q: 91
+K: C maj
+L: 1/8
+
++ffff+ z4 ^D/3 z/3 D/3 z/3 D/3 z/3 D/3 z2/3 D/3 z2/3 |
+z8 |
+z8 |
+z8 |
+z8 |
+^D2 z2 C2 z2 |
+G2 z2 G2 ^A2 |
+^D D z2 C C z2 |
+G G z2 d ^A d A |
+% Bar 10 (0:23)
+^D D z2 C C z2 |
+G G z2 G G ^A A |
+^D D z2 C C z2 |
+G G G G +fff+ G z +ffff+ d ^A |
+^D2 z D C2 z C |
+G,2 z2 G,2 ^A, D |
+^D2 z D C2 z C |
+G,2 z G, G,2/3 z10/3 |
+^D2 z D C2 z C |
+G,2 z G, G,2 G, ^A, |
+% Bar 20 (0:50)
+^D2 z D C2 z C |
+G,2 z G, G, G, G, z |
+^D,2 z2 C,4 |
+G,4 ^A,4 |
+^D D D D C C C C |
+G/ G/ G/ G/ G/ G/ G/ G/ G// G// G// G// G// G// G// G// G G |
+^D D z2 C C z2 |
+G G z2 G G ^A A |
+^D D z2 C C z2 |
+G G z2 d ^A d z |
+% Bar 30 (1:16)
+^D2 z D C2 z C |
+G,2 z2 G,2 ^A, D |
+^D2 z D C2 z C |
+G,2 z2 G,2 ^A, D |
+z8 |
+z8 |
+z8 |
+z8 |
+^D4 C4 |
+G4 ^A4 |
+% Bar 40 (1:42)
+^D4 C4 |
+G4 ^A2 d2 |
+^D4 C4 |
+G4 ^A4 |
+^D4 C4 |
+G4 ^A2 z2 |
+^d z d z c z3 |
+G2 z2 G2 ^A2 |
+^D2 z2 C2 z2 |
+G2 z2 d ^A d A |
+% Bar 50 (2:09)
+^D2 z D C2 z C |
+G,2 z2 G,2 ^A,3/4 z// D3/4 z// |
+^D2 z D C2 z2 |
+G,2 z6 |
+z8 |
+z8 |
+z8 |
+z8 |
+^D2 z2 C2 z2 |
+G2 z2 G2 ^A A |
+% Bar 60 (2:35)
+^D2 z2 C2 z2 |
+G2 z2 d ^A d A |
+^D2 z D C2 z C |
+G,2 z2 G,2 ^A,3/4 z// D3/4 z// |
+^D2 z D C2 z C3/4 z// |
+G,2 z6 |
+^D D7 |
+F4 G4 |
+C4 C4 |
+^A,4 G,- G,/ z/ z2 |
+% Bar 70 (3:01)
+^D D/ D/ z2 C C/ C/ z2 |
+G G/ G/ z2 G G/ G/ ^A A/ A/ |
+^D D/ D/ z2 C C/ C/ z2 |
+G G/ G/ z2 d ^A d A |
+G,2 z2 G,/ z/ z3 |
+G,2 z2 G,/ z/ z3 |
+G,2 z2 G,/ z/ z3 |
+G,2 z2 G,/ z/ z G,/ G,/ G,/ G,/ |
+^D4 C4 |
+G4 ^A4 |
+% Bar 80 (3:28)
+^D4 C4 |
+G4 ^A4 |
+^D4 C4 |
+G4 ^A4 |
+^D4 C4 |
+G4 ^A4 |
+^D4 C4 |
+G4 ^A4 |
+^D4 C4 |
+G4 ^A3- A/ z/ |
+% Bar 90 (3:54)
+z8 |]

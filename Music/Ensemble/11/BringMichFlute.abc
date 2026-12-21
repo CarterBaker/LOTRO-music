@@ -1,0 +1,290 @@
+X: 51
+T: BringmichnachHaus_Multi11 [Flute] (3:23)
+%%part-name Flute
+C: Faun
+Z: Arranged by Finarphin
+M: 3/4
+Q: 180
+K: C maj
+
+%%Q: 179
++mf+ z1080/179 |
+z1080/179 |
+z360/179
+	%%Q: 180
+	z2 z2 |
+%%Q: 181
+z1080/181 |
+A180/181 z180/181
+	%%Q: 180
+	A ^A =A2 |
+z2 A +f+ ^A +mf+ =A2 |
+c/ +mp+ d c/ +mf+ ^A2 =A2 |
+G2 F2 G2 |
+A z A ^A =A2 |
+% Bar 10 (0:09)
+z2 A +f+ ^A +mf+ =A2 |
+c/ d c/ +f+ ^A2 +mf+ =A2 |
+G2 F2 E2 |
+A z +f+ A ^A =A2 |
+z2 +mf+ A ^A =A2 |
+c/ d c/ ^A2 =A2 |
++f+ G2 +mf+ F2 +mp+ E2 |
++mf+ D6- |
+D2 z2 +f+ D +mf+ E |
+F4 G2 |
+% Bar 20 (0:19)
+E/ F E/ +f+ D2 +mf+ C2 |
++f+ ^C D5- |
+D6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 30 (0:29)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
++mp+ A,4- A, ^A,/ =A,/ |
++p+ G,3 F, +mp+ G,2 |
+A,6 |
+z6 |
+A2 +mf+ c2- c2 |
+% Bar 40 (0:39)
++mp+ A6 |
+G6- |
+G6 |
+F6- |
+F6 |
+E4 ^C B, |
++p+ A,4 +mp+ E2 |
+A6- |
+A6 |
+G6- |
+% Bar 50 (0:49)
+G6 |
+A6 |
+B6 |
+^c6- |
+^c3 +mf+ G +mp+ A +mf+ ^A |
+c4- c3/2 [c/d/] |
++f+ ^A4 +mf+ G2 |
++mp+ A3 +mf+ G +mp+ ^F2 |
++mf+ D4 D2 |
+F6 |
+% Bar 60 (0:59)
+G3 F G2 |
+G2 A2- A2 |
++mp+ ^F2 G2 A2 |
++mf+ c4- c d/ c/ |
+^A4 G2 |
+A3 G A2 |
+c +f+ d5 |
++mf+ c +f+ d5 |
++mf+ c6 |
+d6 |
+% Bar 70 (1:09)
+^F2 G2 +f+ [=FA-] +mf+ [GA] |
+A2 A2 ^A2 |
+G4 E F |
+G2 +mp+ G2 +mf+ A2 |
+F4 D E |
+F2 G2 F2 |
+E2 D2 C2 |
+C2 D2- D2- |
+D4 F G |
+A2 A2 ^A2 |
+% Bar 80 (1:19)
+G4 E F |
+G2 G2 +mp+ A2 |
++mf+ F6 |
++f+ F6 |
++mf+ E4 C2 |
+D6- |
+D6 |
+z6 |
+z6 |
+z6 |
+% Bar 90 (1:29)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
++mp+ A,6 |
+D6 |
+C6- |
+C6 |
+A,4- A, ^A,/ =A,/ |
+% Bar 100 (1:39)
+G,4 F,2 |
+D,6- |
+D,6 |
+A2 +mf+ c2- c2 |
++mp+ A6 |
+G6- |
+G6 |
+F6- |
+F6 |
+E4 ^C B, |
+% Bar 110 (1:49)
++p+ A,4 +mp+ E2 |
+A6- |
+A6 |
+G6- |
+G6 |
+A6 |
+B6 |
+^c6- |
+^c3 +mf+ G +mp+ A +mf+ ^A |
+c4- c3/2 [c/d/] |
+% Bar 120 (1:59)
++f+ ^A4 +mf+ G2 |
++mp+ A3 +mf+ G +mp+ ^F2 |
++mf+ D4 D2 |
+F6 |
+G3 F G2 |
+G2 A2- A2 |
++mp+ ^F2 G2 A2 |
++mf+ c4- c d/ c/ |
+^A4 G2 |
+A3 G A2 |
+% Bar 130 (2:09)
+c +f+ d5 |
++mf+ c +f+ d5 |
++mf+ c6 |
+d6 |
+^F2 G2 +f+ [=FA-] +mf+ [GA] |
+A2 A2 ^A2 |
+G4 E F |
+G2 +mp+ G2 +mf+ A2 |
+F4 D E |
+F2 G2 F2 |
+% Bar 140 (2:19)
+E2 D2 C2 |
+C2 D2- D2- |
+D4 F G |
+A2 A2 ^A2 |
+G4 E F |
+G2 G2 +mp+ A2 |
++mf+ F6 |
++f+ F6 |
++mf+ E4 C2 |
+A z A ^A =A2 |
+% Bar 150 (2:29)
+z2 A +f+ ^A +mf+ =A2 |
+c/ +mp+ d c/ +mf+ ^A2 =A2 |
+G2 F2 G2 |
+A z A ^A =A2 |
+z2 A +f+ ^A +mf+ =A2 |
+c/ d c/ +f+ ^A2 +mf+ =A2 |
+G2 F2 E2 |
+D6- |
+D2 z2 +f+ D +mf+ E |
+F4 G2 |
+% Bar 160 (2:39)
+E/ F E/ +f+ D2 +mf+ C2 |
++f+ C/ ^C/ D5- |
+D6 |
++mf+ ^c4- c3/2 [c/^d/] |
++f+ B4 +mf+ ^G2 |
++mp+ ^A3 +mf+ ^G +mp+ =G2 |
++mf+ ^D4 D2 |
+^F6 |
+^G3 ^F G2 |
+^G2 ^A2- A2 |
+% Bar 170 (2:49)
++mp+ G2 ^G2 ^A2 |
++mf+ ^c4- c ^d/ c/ |
+B4 ^G2 |
+^A3 ^G A2 |
+^c +f+ ^d5 |
++mf+ ^c +f+ ^d5 |
++mf+ ^c6 |
+^d6 |
+G2 ^G2 +f+ [^F^A-] +mf+ [GA] |
+^A2 A2 B2 |
+% Bar 180 (2:59)
+^G4 F ^F |
+^G2 +mp+ G2 +mf+ ^A2 |
+^F4 ^D =F |
+^F2 ^G2 F2 |
+F2 ^D2 ^C2 |
+^C2 ^D2- D2- |
+^D4 ^F ^G |
+^A2 A2 B2 |
+^G4 F ^F |
+^G2 G2 +mp+ ^A2 |
+% Bar 190 (3:09)
++mf+ ^F6 |
++f+ ^F6 |
++mf+ F4 ^C2 |
+^D6- |
+^D6 |
+%%Q: 179
++mp+ B,720/179 z360/179 |
+%%Q: 178
++mf+ ^C540/89 |
++mp+ ^A,180/89- A,45/89-
+	%%Q: 177
+	A,30/59-
+	%%Q: 176
+	A,45/44-
+	%%Q: 175
+	A,18/35-
+	%%Q: 174
+	A,30/29-
+	%%Q: 173
+	A,90/173- |
+%%Q: 172
+^A,45/43-
+	%%Q: 171
+	A,10/19-
+	%%Q: 169
+	A,90/169-
+	%%Q: 165
+	A,6/11-
+	%%Q: 162
+	A,5/9-
+	%%Q: 158
+	A,45/79-
+	%%Q: 155
+	A,18/31-
+	%%Q: 151
+	A,90/151-
+	%%Q: 148
+	A,45/74-
+	%%Q: 144
+	A,5/4- |
+%%Q: 137
+^A,90/137-
+	%%Q: 128
+	A,45/64-
+	%%Q: 118
+	A,45/59-
+	%%Q: 109
+	A,90/109-
+	%%Q: 102
+	A,15/17-
+	%%Q: 97
+	A,90/97-
+	%%Q: 92
+	A,45/46-
+	%%Q: 87
+	A,30/29-
+	%%Q: 80
+	A,9/2- |
+% Bar 200 (3:20)
+%%Q: 70
+^A,36/7-
+	%%Q: 60
+	A,6-
+	%%Q: 51
+	A,120/17 |
+%%Q: 46
+z180/23 z360/23 |]

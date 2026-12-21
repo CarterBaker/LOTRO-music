@@ -1,0 +1,81 @@
+X: 1
+T: Kielbasa (harp) [v.1 by Cranberry]
+N: "Kielbasa" by Tenacious D, 2001.
+N: Song adapted to LotRO by Cranberry of Landroval, Mighty Mighty Bree Tones.
+M: 4/4
+L: 1/8
+Q:1/4=103
+K:C
+G,/2-[B/2-G/2-D/2-G,/2-][f6-B6-G6-D6-G,6-][f-B-G-D-G,-]| 
+[f8B8G8D8G,8]| 
+[E/2-C/2-][e6-c6-^A6-E6-C6-][e3/2-c3/2-^A3/2-E3/2-C3/2-]| 
+[e8c8^A8E8C8]|
+[E/2-=A,/2-][e6-^c6-G6-E6-A,6-][e3/2-^c3/2-G3/2-E3/2-A,3/2-]| 
+[e8^c8G8E8A,8]| 
+G,G, [^A3/2D3/2]G/2 [^A/2-D/2-D/2][^A/2D/2][G2-D2-][GDG,]| 
+[=AF][=c-G] [c/2D/2C/2-][c/2G/2E/2C/2-][G-E-C] [G/2E/2][c/2-G/2][c-GDC] [c/2-D/2C/2-][c/2-E/2C/2-][c/2D/2-C/2-][D/2C/2]|
+G,G, [^A3/2D3/2-][G/2D/2] [^AD][G2-D2-][GDG,]| 
+[=AF][c-G] [c/2D/2C/2-][c/2G/2E/2C/2-][GEC] x4| 
+[GG,][GG,] [^A3/2D3/2]G/2 [^A/2-D/2-D/2][^A/2D/2]x2[GG,]| 
+[=AF][c-G] [c/2F/2-D/2C/2-][c/2G/2F/2E/2C/2-][G-E-C] [G/2E/2-][c/2-G/2E/2][c/2-G/2-D/2C/2-][c/2-G/2E/2D/2C/2] [c/2-D/2C/2-][c/2-E/2C/2][c/2D/2-]D/2|
+G,[B,G,] [G/2-D/2-B,/2][G/2-D/2-C/2][G-D-B,] [GDA,]B, [D-G,][DF,]| 
+[G/2F/2-][A/2F/2][c-G] [c/2F/2-C/2-][c/2G/2F/2E/2C/2-][GEC] x4| 
+[GG,][GG,] [^A3/2D3/2]G/2 [^A/2-D/2-D/2][^A/2D/2]x2[GG,]| 
+[=AF][c-G] [c/2F/2-D/2C/2-][c/2G/2F/2E/2C/2-][G-E-C] [G/2E/2-][c/2-G/2E/2][c/2-G/2-D/2C/2-][c/2-G/2E/2D/2C/2] [c/2-D/2C/2-][c/2-E/2C/2][c/2D/2-]D/2|
+G,G, [^A3/2D3/2-][G/2D/2] [^AD][G2-D2-][GDG,]| 
+[G/2F/2-][=A/2F/2][c-G] [c/2F/2-C/2-][c/2G/2F/2E/2C/2-][GEC] x4| 
+G,G, [^A3/2D3/2]G/2 [^A/2-D/2-D/2][^A/2D/2][G2-D2-][GDG,]| 
+[=AF][c-G] [c/2D/2C/2-][c/2G/2E/2C/2-][G-E-C] [G/2E/2][c/2-G/2][c-GDC] [c/2-D/2C/2-][c/2-E/2C/2-][c/2D/2-C/2-][D/2C/2]|
+G,[B,G,] [G-D-C][G-D-B,] [GDA,]B, [D-G,][DF,]| 
+[G/2F/2-][A/2F/2][c-G] [c/2F/2-C/2-][c/2G/2F/2E/2C/2-][GEC] x4| 
+[^ag]x/2[^ag]x/2[^ag] x/2[^ag]x/2 [^ag]x| 
+xg fx2c  (3^A/2c/2^A/2G|
+xF/2G/2 ^A/2x/2e2F/2G/2 ^A/2x/2c-| 
+cc/2^c/2 =cx4x| 
+G,G, [^A3/2D3/2]G/2 [^A/2-D/2-D/2][^A/2D/2][G2-D2-][GDG,]| 
+[=AF][c-G] [c/2D/2C/2-][c/2G/2E/2C/2-][G-E-C] [G/2E/2][c/2-G/2][c-GDC] [c/2-D/2C/2-][c/2-E/2C/2-][c/2D/2-C/2-][D/2C/2]|
+G,G, [^A3/2D3/2-][G/2D/2] [^AD][G2-D2-][GDG,]| 
+[=AF][c-G] [c/2D/2C/2-][c/2G/2E/2C/2-][GEC] x4| 
+G,G, [^A3/2D3/2]G/2 [^A/2-D/2-D/2][^A/2D/2][G2-D2-][GDG,]| 
+[=AF][c-G-] [c/2G/2-D/2C/2-][c/2G/2E/2C/2-][G-E-C] [G/2E/2-][c/2-G/2E/2][c/2-G/2-D/2C/2-][c/2-G/2E/2D/2C/2] [c/2-D/2C/2-][c/2-E/2C/2][c/2D/2-]D/2|
+G,[B,G,] [G-D-C][G-D-B,] [GDA,]B, [D-G,][DF,]| 
+[G/2F/2-][A/2F/2][c-G] [c/2F/2-C/2-][c/2G/2F/2E/2C/2-][GEC] x4| 
+[G/2F/2-][A/2F/2][c-G] [c/2F/2-C/2-][c/2G/2F/2E/2C/2-][GEC] x4| 
+[G/2F/2-][A/2F/2][c-G] [c/2F/2-C/2-][c/2G/2F/2E/2C/2-][GEC] x4|
+[G/2F/2-][A/2F/2][c-G] [c/2F/2-C/2-][c/2G/2F/2E/2C/2-][GEC] x4| 
+[^ag][^ag] [^ag][^ag] [^ag][^ag] [^ag][^ag]| 
+xg fx2c  (3^A/2c/2^A/2G| 
+xF/2G/2 ^A/2x/2e2^A ^A/2c/2^A|
+=AG Ex4x| 
+[CG,][CG,] [CG,][B,G,] [B,G,][B,G,] [B,G,][B,G,]| 
+[FC][FC] [FC][EC] [EC][EC] [EC][EC]| 
+[CG,][CG,] [CG,][B,G,] [B,G,][B,G,] [B,G,][B,G,]|
+[FC][FC] [FC][EC] [EC][EC] [EC][EC]| 
+[CG,][CG,] [CG,][B,G,] [B,G,][B,G,] [B,G,][B,G,]| 
+[FC][FC] [FC][EC] [EC][EC] [EC][EC]| 
+[CG,][CG,] [CG,][B,G,] [B,G,][B,G,] [B,G,][B,G,]|
+[FC][FC] [FC][EC] [EC][EC] [EC][EC]| 
+[CG,][CG,] [CG,][B,G,] [B,G,][B,G,] [B,G,][B,G,]| 
+[FC][FC] [FC][EC] [EC][EC] [EC][EC]| 
+[CG,][CG,] [CG,][B,G,] [B,G,][B,G,] [B,G,][B,G,]|
+[FC][FC] [FC][EC] [EC][EC] [EC][EC]| 
+[CG,][CG,] [CG,][B,G,] [B,G,][B,G,] [B,G,][B,G,]| 
+[FC][FC] [FC][EC] [EC][EC] [EC][EC]| 
+[CG,][CG,] [CG,][B,G,] [B,G,][B,G,] [B,G,][B,G,]|
+[FC][FC] [FC][EC] [EC][EC] [EC][EC]| 
+[CG,][CG,] [CG,][B,G,] [B,G,][B,G,] [B,G,][B,G,]| 
+[FC][FC] [FC][EC] [EC][EC] [EC][EC]| 
+[CG,][CG,] [CG,][B,G,] [B,G,][B,G,] [B,G,][B,G,]|
+[FC][FC] [FC][EC] [EC][EC] [EC][EC]| 
+[CG,][CG,] [CG,][B,G,] [B,G,][B,G,] [B,G,][B,G,]| 
+[FC][FC] [FC][EC] [EC][EC] [EC][EC]| 
+[E2B,2E,2] [E3/2B,3/2E,3/2][EB,E,][E/2B,/2E,/2][EB,E,] [EB,E,][EB,E,]|
+[FCF,][FCF,] [FCF,][FCF,] [F2C2F,2] x2| 
+[G2D2G,2] [G3/2D3/2G,3/2][c/2G/2C/2] x/2[c/2G/2C/2][cGC] [cGC][cGC]| 
+[E2B,2E,2] [E3/2B,3/2E,3/2][F/2C/2F,/2] x/2[F/2C/2F,/2][FCF,] [FCF,][FCF,]| 
+[G2D2G,2] [G3/2D3/2G,3/2][c/2G/2C/2] x/2[c/2G/2C/2][cGC] [cGC][cGC]|
+[E2B,2E,2] [E3/2B,3/2E,3/2][F/2C/2F,/2] x/2[F/2C/2F,/2][FCF,] [FCF,][FCF,]| 
+[G2D2G,2] [G3/2D3/2G,3/2][c/2G/2C/2] x/2[c/2G/2C/2][cGC] [cGC][cGC]| 
+[E2B,2E,2] [E3/2B,3/2E,3/2][F/2C/2F,/2] x/2[F/2C/2F,/2][FCF,] [FCF,][FCF,]| 
+[GDG,][GDG,] [GDG,][GDG,] [GDG,][GDG,] [GDG,][GDG,]|
+[GDG,]x2d/2g/2 b4|

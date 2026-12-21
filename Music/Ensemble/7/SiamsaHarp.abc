@@ -1,0 +1,215 @@
+X: 2
+T: siamsa (4:34) - Basic Harp
+%%part-name Basic Harp
+%%made-for Basic Harp
+Z: k&r
+M: 4/4
+Q: 117
+K: C maj
+L: 1/8
+
++ffff+ z8 |
+z8 |
+A z/ A z/ +fff+ A z4 |
++ffff+ A z/ A z/ A z4 |
+A z/ A z/ A z4 |
+A z/ +fff+ A/ z +ffff+ A z4 |
++fff+ D3/4 z3/4 D3/4 z3/4 A- A/ z/ z8/3 +ff+ A/3- |
++fff+ [G//-A//] G3/4 z2/3 G/3- G// z3/4 A2/3 z13/3 |
+D2/3 z/3 z/ D/ z A/ z/ z11/3 +ff+ A/3- |
+% Bar 10 (0:18)
++ffff+ [G//-A//] G/ z// z2/3 +fff+ G/3- G// z3/4 A2/3 z13/3 |
+D2/3 z/3 z/ D3/4 z3/4 A3/4 z// z11/3 A/3- |
+[G//-A//] G3/4 z2/3 +ffff+ G/3- G// z3/4 +fff+ A2/3 z13/3 |
++ffff+ D2/3 z +fff+ D/3 z +ffff+ A2/3 z4 +fff+ A/3 |
+G3/4 z3/4 +ffff+ G/ z A/3 z11/3 z/ +fff+ A/ |
++ffff+ B z/ B3/4 z +fff+ A/ z// z11/3 +ff+ A/3 |
++fff+ G2/3 z/3 z/ G/ z A/ z/ z3 z/ A/ |
+B3/4 z3/4 B3/4 z/ A3/4 z/ z4 |
+E3/4 z3/4 E/- E/3 z2/3 +ff+ E3/4 z// +fff+ A3/4 z3/4 +ff+ A z/ z2/3 +fff+ A/3 |
++ffff+ B z/ +fff+ B3/4 z3/4 A/ z/ z4 |
+% Bar 20 (0:38)
+E3/4 z// z2/3 +ff+ G2/3 z2/3 z// +ffff+ A/ z// z11/3 +fff+ A/3 |
++ffff+ B3/4 z3/4 B3/4 z3/4 A2/3 z13/3 |
+z// E3/4 z2/3 +fff+ E2/3 z2/3 E/ z/ A3/4 z// z/3 A2/3- A// z3/4 A/3 z2/3 |
+D2/3 z/3 z/ D3/4 z3/4 A z11/3 A/3- |
+[G//-A//] G3/4 z2/3 G/3- G/ z/ A3/4 z// z4 |
++ffff+ D3/4 z3/4 +fff+ D3/4 z/ A//- A2/3 z4 A/3 |
+G3/4 z// z2/3 G/3- G// z3/4 A- A// z3/4 z3 |
+z/3 D2/3 z3/4 +ff+ D3/4 z/ +fff+ A3/4 z// z3 z/ A/ |
+G3/4 z// z2/3 G2/3 z2/3 A3/4 z// z4 |
+d2/3 z/3 z/ +ff+ d3/4 z3/4 +fff+ A3/4 z// z3 z/ A/ |
+% Bar 30 (0:59)
++ff+ G z/ +fff+ G/- G/3 z2/3 A3/4 z// z4 |
++ffff+ B3/4 z3/4 B3/4 z3/4 A3/4 z// z4 |
++fff+ G2/3 z/3 z/ G3/4 z3/4 A2/3 z13/3 |
++ffff+ B2/3 z/3 z/ B/ z A/ z/ z4 |
+E3/4 z3/4 +fff+ E/- E/3 z2/3 +ffff+ E2/3 z/3 +fff+ A z/ A/- A/3 z2/3 +ff+ A/ z/ |
++ffff+ B3/4 z3/4 B3/4 z3/4 A3/4 z// z4 |
++fff+ G2/3 z/3 z/ G3/4 z3/4 A2/3 z13/3 |
++ffff+ B2/3 z/3 z/ B/ z A/ z/ z4 |
+E3/4 z3/4 +fff+ E/- E/3 z2/3 +ffff+ E2/3 z/3 +fff+ A z/ A/- A/3 z2/3 +ff+ A/ z/ |
+z8 |
+% Bar 40 (1:20)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:40)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (2:01)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++ffff+ G z/ G- [G/B/] d/ g/ ^f/ g/ e/ g/ d/ g/ c/ g/ |
+B/ g/ d/ g/ e/ g/ d/ g/ c/ B/ A/- [G/A/] ^F/ D/ E/- [E/F/] |
+G z/ G B/ d/ g/ ^f/ g/ e/ g/ d/ g/ c/ g/ |
+% Bar 70 (2:21)
+B/ A/ G/ B/ A/ G/ ^F/ A/ G z/ G z/ B/ A/ |
+G z/ G- [G/B/] d/ g/ ^f/ g/ e/ g/ d/ g/ c/ g/ |
+B/ g/ d/ g/ e/ g/ d/ g/ c/ B/ A/- [G/A/] ^F/ D/ E/- [E/F/] |
+G z/ G B/- [B/d/] g/ ^f/ g/ e/ g/ d/ g/ c/ g/ |
+B/ A/ G/ B/ A/ G/ ^F/ A/ G z/ G/- G d/ c/ |
+B g/ B/ z/ B/ g/ B/ c g/ c/ z/ c/ g/- [c/g/] |
+d a/ d/ z/ d/ a/- [d/a/] g/ ^f/ e/ d/ c d/ c/ |
+B g/ B/ z/ B/ g/ B/ c g/ c/ z/ c/ g/- [c/g/] |
+a/ g/ ^f/ e/ d/- [d/e/] f/ d/ g- g3/4 z// z d/ c/ |
+B g/ B/ z/ B/ g/ B/ c g/ c/ z/ c/ g/- [c/g/] |
+% Bar 80 (2:42)
+d a/ d/ z/ d/ a/- [d/a/] g/ ^f/ e/ d/ c d/ c/ |
+B g/ B/ z/ B/ g/ B/ c g/ c/ z/ c/ g/- [c/g/] |
+a/ g/ ^f/ e/ d/- [d/e/] f/ d/ g- g3/4 z// z B/ A/ |
+G z/ G- [G/B/] d/ g/ ^f/ g/ e/ g/ d/ g/ c/ g/ |
+B/ g/ d/ g/ e/ g/ d/ g/ c/ B/ A/- [G/A/] ^F/ D/ E/- [E/F/] |
+G z/ G B/- [B/d/] g/ ^f/ g/ e/ g/ d/ g/ c/ g/ |
+B/ A/ G/ B/ A/ G/ ^F/ A/ G z/ G/- G B/ A/ |
+G z/ G- [G/B/] d/ g/ ^f/ g/ e/ g/ d/ g/ c/ g/ |
+B/ g/ d/ g/ e/ g/ d/ g/ c/ B/ A/- [G/A/] ^F/ D/ E/- [E/F/] |
+G z/ G B/- [B/d/] g/ ^f/ g/ e/ g/ d/ g/ c/ g/ |
+% Bar 90 (3:02)
+B/ A/ G/ B/ A/ G/ ^F/ A/ G z/ G/- G z |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 100 (3:23)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z16/3 z8/3 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 110 (3:43)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+%%Q: 90
+z13/5
+	%%Q: 91
+	z18/7
+	%%Q: 92
+	z117/46
+	%%Q: 93
+	z78/31 |
++fff+ D13/31-
+	%%Q: 94
+	D117/188 z351/376 D351/376
+	%%Q: 95
+	z78/95 A156/95
+	%%Q: 96
+	z39/16
+	%%Q: 97
+	z117/97 z117/388 +ff+ A117/194- |
++fff+ [G117/388-A117/388] G39/97-
+	%%Q: 98
+	G39/98 z39/49 G39/49 z39/98
+	%%Q: 99
+	z13/33 A26/33 z13/11
+	%%Q: 100
+	z117/50
+	%%Q: 101
+	z156/101 |
+% Bar 120 (4:05)
+D78/101 z39/101
+	%%Q: 102
+	z39/68 D39/68 z39/34
+	%%Q: 103
+	A117/206 z117/206 z117/103
+	%%Q: 104
+	z9/4
+	%%Q: 105
+	z26/35 +ff+ A13/35- |
++ffff+ [G39/140-A39/140] G39/70 z39/140
+	%%Q: 106
+	z39/53 +fff+ G39/106- G117/424 z351/424 A39/106-
+	%%Q: 107
+	A39/107 z195/107
+	%%Q: 108
+	z13/6
+	%%Q: 109
+	z351/436 |
+D117/436- D39/109 z78/109
+	%%Q: 110
+	z117/440 D351/440 z39/55 A39/55-
+	%%Q: 111
+	A39/148 z117/148 z39/37
+	%%Q: 112
+	z117/56
+	%%Q: 113
+	A117/452- A117/452 |
+G351/452 z351/452
+	%%Q: 114
+	+ffff+ G39/76 z39/76 z13/38 +fff+ A13/19 z13/38
+	%%Q: 115
+	z234/115
+	%%Q: 116
+	z117/58 |
+%%Q: 117
++ffff+ D2/3 z +fff+ D/3 z +ffff+ A2/3 z4 +fff+ A/3 |
+G3/4 z3/4 +ffff+ G/ z A/3 z11/3 z/ +fff+ A/ |
+%%Q: 119
++ffff+ B117/119 z117/238 B351/476 z117/119 +fff+ A117/238 z117/476 z429/119 +ff+ A39/119 |
+%%Q: 121
++fff+ G78/121 z39/121 z117/242 G117/242 z117/121 A117/242 z117/242 z351/121 z117/242 A117/242 |
+%%Q: 124
+B351/496 z351/496 B351/496 z117/248 A351/496 z117/248 z117/31 |
+%%Q: 127
+E117/127 z117/254 E117/254- E39/127 z78/127 +ff+ E78/127 z39/127 +fff+ A117/127 z117/254 +ff+ A117/127 z117/254 z78/127 +fff+ A39/127 |
+% Bar 130 (4:35)
++ffff+ B117/127 z117/254 B117/254- B39/127 z78/127 A117/127 z468/127 |
++fff+ G78/127 z39/127 z117/254 G117/254- G39/127 z78/127 A78/127 z507/127 |
++ffff+ B78/127 z39/127 z117/254 B117/254 z117/127 A117/254 z117/254 z468/127 |
+E117/127 z117/254 +fff+ E117/254- E39/127 z78/127 +ffff+ E78/127 z39/127 +fff+ A117/127 z117/254 A117/254- A39/127 z195/127 |
+z936/127 |]

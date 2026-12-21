@@ -1,0 +1,93 @@
+X: 21
+T: FortunateSon_Multi8 [Basic Lute] (2:10)
+%%T: FortunateSon_Multi8 [Misty Mountain Harp] (2:10)
+%%part-name Basic Lute
+C: CCR
+Z: Arranged by Fin
+M: 4/4
+Q: 140
+K: C maj
+
++mf+ ^A,/ C/ G7 |
+^G,/ A,/ F7 |
+F,/ G,/ E7 |
+F,/ G,/ D7 |
+[B,-D-] [B,DG] [B,-D-G] [B,DE] [B,2D2G2] [B,2D2] |
+[C-A] [CG] [A,-G] [A,E] [A,2G2] [A,2C2] |
+E2 ^A2 ^A,2 E [A,G] |
+[B,2D2G2] [B,2D2] [B,2D2] [B,2D2] |
+[B,-D-] [B,DG] G E [B,2D2G2] [B,2D2G2] |
+% Bar 10 (0:15)
+[C2A2] [A,-G] [A,E] [A,2G2] [A,2C2] |
+G,- [G,E] [G,-G] [G,G] [G,-G] [G,G] [G,-E-G] [G,EG] |
+[B,2D2G2] [B,2D2G2] [B,2D2G2] [B,2D2] |
+z G [B,2D2G2] [B,2D2G2] [B,2D2] |
+C- [CA] [C2^A2] [C-=A] [CG] C2 |
+E- [E^A] [^A,-A] [A,E] [A,-G] [A,G] [A,2E2G2] |
+[B,2D2G2] [B,2D2] [B,2D2] [B,2D2] |
+z G [B,2D2G2] [B,2D2G2] [B,2D2] |
+C- [CA] [C2^A2] [C-=A] [CG] C2 |
+z E2 ^A [^A,-A] [A,E] [A,-G] [A,G] |
+% Bar 20 (0:32)
+[B,2D2] [B,2D2] [B,2D2] z2 |
+[B,-D-] [B,DG] [B,-D-G] [B,DE] [B,2D2G2] [B,2D2] |
+[C-A] [CG] [A,-G] [A,E] [A,2G2] [A,2C2] |
+E2 ^A2 ^A,2 E [A,G] |
+[B,2D2G2] [B,2D2] [B,2D2] [B,2D2] |
+[B,-D-] [B,DG] G E [B,2D2G2] [B,2D2G2] |
+[C2A2] [A,-G] [A,E] [A,2G2] [A,2C2] |
+G,- [G,E] [G,-G] [G,G] [G,-G] [G,G] [G,-E-G] [G,EG] |
+[B,2D2G2] [B,2D2G2] [B,2D2G2] [B,2D2] |
+z G [B,2D2G2] [B,2D2G2] [B,2D2] |
+% Bar 30 (0:49)
+C- [CA] [C2^A2] [C-=A] [CG] C2 |
+z E2 ^A [^A,-A] [A,E] [A,-G] [A,G] |
+[B,2D2] [B,2D2] [B,2D2] z2 |
+z G [B,2D2G2] [B,2D2G2] [B,2D2] |
+C- [CA] [C2^A2] [C-=A] [CG] C2 |
+z E2 ^A [^A,-A] [A,E] [A,-G] [A,G] |
+[B,2D2] [B,2D2] [B,2D2] z2 |
+[D8F8] |
+[^C6E6] [C2E2] |
+[A,8C8] |
+% Bar 40 (1:06)
+[A,C] [B,7D7] |
+[D8F8] |
+[^C6E6] [C2E2] |
+[A,8C8] |
+[A,C] [B,7D7] |
+[B,-D-] [B,DG] [B,-D-G] [B,DE] [B,2D2G2] [B,2D2] |
+[C-A] [CG] [A,-G] [A,E] [A,2G2] [A,2C2] |
+E2 ^A2 ^A,2 E [A,G] |
+[B,2D2G2] [B,2D2] [B,2D2] [B,2D2] |
+[B,-D-] [B,DG] G E [B,2D2G2] [B,2D2G2] |
+% Bar 50 (1:23)
+[C2A2] [A,-G] [A,E] [A,2G2] [A,2C2] |
+G,- [G,E] [G,-G] [G,G] [G,-G] [G,G] [G,-E-G] [G,EG] |
+[B,2D2G2] [B,2D2G2] [B,2D2G2] [B,2D2] |
+z G [B,2D2G2] [B,2D2G2] [B,2D2] |
+C- [CA] [C2^A2] [C-=A] [CG] C2 |
+z E2 ^A [^A,-A] [A,E] [A,-G] [A,G] |
+[B,2D2] [B,2D2] [B,2D2] z2 |
+z G [B,2D2G2] [B,2D2G2] [B,2D2] |
+C- [CA] [C2^A2] [C-=A] [CG] C2 |
+z E2 ^A [^A,-A] [A,E] [A,-G] [A,G] |
+% Bar 60 (1:41)
+[B,2D2] [B,2D2] [B,2D2] z2 |
+z G [B,2D2G2] [B,2D2G2] [B,2D2] |
+C- [CA] [C2^A2] [C-=A] [CG] C2 |
+z E2 ^A [^A,-A] [A,E] [A,-G] [A,G] |
+[B,2D2] [B,2D2] [B,2D2] z2 |
+[G,4D4] +mp+ E [G2B2] E |
+[D,4A,4D4] B, D2 B, |
+z E2 ^A [^A,-A] [A,E] [A,-G] +p+ [A,G] |
+[B,2D2] [B,2D2] [B,2D2] z2 |
+z G [B,2D2G2] [B,2D2G2] [B,2D2] |
+% Bar 70 (1:58)
+C- [CA] [C2^A2] +pp+ [C-=A] [CG] C2 |
+z E2 ^A [^A,-A] [A,E] [A,-G] [A,G] |
+[B,2D2] [B,2D2] [B,2D2] z2 |
+z +ppp+ G [B,2D2G2] [B,2D2G2] [B,2D2] |
+C- [CA] [C2^A2] [C-=A] [CG] C2 |
+z E2 +pppp+ ^A [^A,-A] [A,E] [A,-G] [A,G] |
+[B,2D2] [B,2D2] [B,2D2] z2 |]

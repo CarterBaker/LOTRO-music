@@ -1,0 +1,161 @@
+X: 14
+T: The Sweet Hello, the Sad Goodbye (5:21) - Basic Flute 2
+%%part-name Basic Flute 2
+%%made-for Basic Flute
+C: Roxette
+Z: Raymiond of Gladden
+M: 4/4
+Q: 96
+K: C maj
+L: 1/8
+
++fff+ z8 |
+z8 |
+z8 |
+z2
+	%%Q: 89
+	z192/89
+	%%Q: 81
+	z64/27
+	%%Q: 74
+	z96/37 |
+%%Q: 66
+z16/11
+	%%Q: 96
+	z7 |
+z8 |
+z3 A G F E D |
+G4 F E D C |
+G8 |
+% Bar 10 (0:22)
+z8 |
+z3 A G F E D |
+G4 F E D C |
+G8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:47)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z3 A G F E D |
+G4 z4 |
+% Bar 30 (1:12)
+z8 |
+z8 |
+z3 A G F E D |
+G4 z4 |
+z8 |
+z8 |
+z3 A G F E D |
+G4 z4 |
+z8 |
+z8 |
+% Bar 40 (1:37)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (2:02)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z3 A G F E D |
+G4 z4 |
+z8 |
+% Bar 60 (2:27)
+z8 |
+z3 A G F E D |
+G4 z4 |
+z8 |
+z8 |
+z3 A G F E D |
+G4 z4 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:52)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (3:17)
+z8 |
+D- D/3 ^D4/3 F/3- F z4 |
+A- A/3 ^A4/3 c/3- c F- F/3 A4/3 =A/3- A |
+G8 |
+z8 |
+z7 C/ ^A,/ |
+A,5/4 z// ^A,/- A,2/3 z/3 C3/4 z// F,13/4 z3/4 |
+z3 C ^A, ^G, =G, F, |
+^A,4 z4 |
+z8 |
+% Bar 90 (3:42)
+z8 |
+z3 C ^A, ^G, =G, F, |
+^A,4 z4 |
+z8 |
+z8 |
+z3 C ^A, ^G, =G, F, |
+^A,4 z4 |
+z8 |
+z8 |
+z8 |
+% Bar 100 (4:07)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z3 C ^A, ^G, =G, F, |
+^A,4 ^G, =G, F, ^D, |
+^A,6- A,/3 z2/3 z |
+z8 |
+z3 C ^A, ^G, =G, F, |
+% Bar 110 (4:32)
+^A,4 ^G, =G, F, ^D, |
++ff+ ^A,6- A,/3 z2/3 z |
+z8 |
+z3 C ^A, ^G, =G, F, |
+^A,4 +f+ ^G, =G, F, ^D, |
+^A,6- A,/3 z2/3 z |
+z8 |
+z3 +mf+ C ^A, ^G, =G, F, |
+^A,4 ^G, =G, F, ^D, |
+^A,6- A,/3 z2/3 z |
+% Bar 120 (4:57)
+z8 |
+z3 +mp+ C ^A, ^G, =G, F, |
+^A,4 ^G, =G, F, ^D, |
+^A,6- A,/3 z2/3 z |
+z8 |
+z3 +p+ C ^A, ^G, =G, F, |
+^A,4 ^G, =G, F, ^D, |
+^A,6- A,/3 z2/3 z |
+z8 |
+z8 |]

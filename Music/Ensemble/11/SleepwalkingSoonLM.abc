@@ -1,0 +1,114 @@
+%abc-2.1
+%%song-title       Sleepwalking
+%%song-composer    Lindsey Stirling
+%%song-duration    3:41
+%%song-transcriber Secada Buttons
+%%abc-creator Maestro v3.1.8
+%%export-timestamp 2024-03-09 17:07:21
+%%swing-rhythm false
+%%mix-timings true
+%%abc-version 2.1
+
+X: 7
+T: Sleepwalking (3:41) - Lonely Mountain Bassoon
+%%part-name Lonely Mountain Bassoon
+%%made-for Lonely Mountain Bassoon
+C: Lindsey Stirling
+Z: Secada Buttons
+M: 4/4
+Q: 89
+K: C maj
+L: 1/8
+
++mp+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:24)
+z8 |
+z8 |
+z8 |
+[^F2^f2] [F2f2] z [^C^c] z [E/e/] z/ |
+[^C2^c2] [C2c2] [C2c2] [C2c2] |
+[^F2^f2] [F2f2] z [^C^c] z [B,B] |
+[^C2^c2] [C2c2] [C2c2] [C2c2] |
+[^F2^f2] [F2f2] z [^C^c] z [E/e/] z/ |
+[^C2^c2] [C2c2] [C2c2] [C2c2] |
+[^F2^f2] [F2f2] z [^C^c] z [B,B] |
+% Bar 20 (0:51)
+[^C2^c2] [C2c2] [C2c2] [C2c2] |
++p+ ^f4 d4 |
+e8 |
+^f4 d4 |
+e8 |
+^f4 d4 |
+e8 |
+^f4 d4 |
+e8 |
+z8 |
+% Bar 30 (1:18)
+^f8 |
+a6 e2 |
+^f8 |
+a6 e2 |
+^f8 |
+a6 e2 |
+[^f2-a2] [f2-a2] f4 |
+a6 e2 |
++mp+ [^F2^f2] [F2f2] z [^C^c] z [E/e/] z/ |
+[^C2^c2] [C2c2] [C2c2] [C2c2] |
+% Bar 40 (1:45)
+[^F2^f2] [F2f2] z [^C^c] z [B,B] |
+[^C2^c2] [C2c2] [C2c2] [C2c2] |
+[^F2^f2] [F2f2] z [^C^c] z [E/e/] z/ |
+[^C2^c2] [C2c2] [C2c2] [C2c2] |
+[^F2^f2] [F2f2] z [^C^c] z [B,B] |
+[^C2^c2] [C2c2] [C2c2] [C2c2] |
++p+ ^f4 d4 |
+e8 |
+^f4 d4 |
+e8 |
+% Bar 50 (2:12)
+^f4 d4 |
+e8 |
+^f4 d4 |
+e8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (2:39)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+^f4 d4 |
+e8 |
+^f4 d4 |
+% Bar 70 (3:06)
+e8 |
+^f4 d4 |
+e8 |
+^f4 d4 |
+e8 |
+^f4 d4 |
+e8 |
+^f4 d4 |
+e8 |
+^f4 d4 |
+% Bar 80 (3:33)
+e8 |
+^f4 d4 |
+e8 |
+z8 |]
+

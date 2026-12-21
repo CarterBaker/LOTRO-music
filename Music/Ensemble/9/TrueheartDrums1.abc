@@ -1,0 +1,153 @@
+X: 8
+T: Trueheart (3:02) - Basic Drum 1
+%%part-name Basic Drum 1
+%%made-for Basic Drum
+Z: k&r
+M: 4/4
+Q: 170
+K: C maj
+L: 1/8
+
++fff+ [D^A] [DA] z4 [DA] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D^A] [DA] z4 |
+[D^A] [DA] z4 [DA] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D^A] [DA] z2 a B, |
+[D^A] [DA] z4 [D/-E/A/-c'/] [D/A/] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D/-E/^A/-c'/] [D/A/] [DA] z4 |
+% Bar 10 (0:12)
+[D^A] [DA] z4 [D/-E/A/-c'/] [D/A/] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D/-E/^A/-c'/] [D/A/] [DA] z4 |
+[D^A] [DA] z4 [D/-E/A/-c'/] [D/A/] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D/-E/^A/-c'/] [D/A/] [DA] z4 |
+[D^A] [DA] z4 [D/-E/A/-c'/] [D/A/] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D/-E/^A/-c'/] [D/A/] [DA] z4 |
+[D^A] [D/-A/-a/] [D/A/] z +f+ a/ z3/2 a/ z/ +fff+ [D/-E/A/-c'/] [D/A/] [D/-A/-a/] [D/A/] |
+% Bar 20 (0:26)
+z +f+ a/ z3/2 a/ z/ +fff+ [D^A] [D/-A/-a/] [D/A/] z +f+ a/ z/ |
+z a/ z/ +fff+ [D/-E/^A/-c'/] [D/A/] [D/-A/-a/] [D/A/] z +f+ a/ z3/2 a/ z/ |
++fff+ [D^A] [D/-A/-a/] [D/A/] z +f+ a/ z3/2 a/ z/ +fff+ [D/-E/A/-c'/] [D/A/] [D/-A/-a/] [D/A/] |
+z +f+ a/ z3/2 a/ z/ +fff+ [D^A] [D/-A/-a/] [D/A/] z +f+ a/ z/ |
+z a/ z/ +fff+ [D/-E/^A/-c'/] [D/A/] [D/-A/-a/] [D/A/] z +f+ a/ z3/2 a/ z/ |
++fff+ [D^A] [D/-A/-a/] [D/A/] z +f+ a/ z3/2 a/ z/ +fff+ [D/-E/A/-c'/] [D/A/] [D/-A/-a/] [D/A/] |
+z +f+ a/ z3/2 a/ z/ +fff+ [D^A] [D/-A/-a/] [D/A/] z +f+ a/ z/ |
+z a/ z/ +fff+ [D/-E/^A/-c'/] [D/A/] [D/-A/-a/] [D/A/] z +f+ a/ z3/2 a/ z/ |
++fff+ [D^A] [D/-A/-a/] [D/A/] z +f+ a/ z3/2 a/ z/ +fff+ [D/-E/A/-c'/] [D/A/] [D/-A/-a/] [D/A/] |
+z +f+ a/ z3/2 a/ z/ +fff+ [D^A] [D/-A/-a/] [D/A/] z +f+ a/ z/ |
+% Bar 30 (0:40)
+z a/ z/ +fff+ [D/-E/^A/-c'/] [D/A/] [D/-A/-a/] [D/A/] +f+ [E/c'/] z/ [D/^c/a/] z/ +fff+ [E/g/a/-c'/] +f+ [^d/a/] [B,/-E/a/c'/] [B,/E/a/c'/] |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] +f+ [E/c'/] z3/2 z2 |
+z2 z [D/^c/] z/ +fff+ [D/-^A/-c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] |
++f+ [E/c'/] z3/2 z6 |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] +f+ [E/c'/] z3/2 z2 |
+z2 z [D/^c/] z/ +fff+ [D/-^A/-c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] |
+z [D/-^A/-^c/] [D/A/] +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [E/a/c'/] B,/ [D/c/] z/ |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] +f+ [E/c'/] z3/2 z2 |
+z2 z [D/^c/] z/ +fff+ [D/-^A/-c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] |
++f+ [E/c'/] z3/2 z6 |
+% Bar 40 (0:55)
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] +f+ [E/c'/] z3/2 z2 |
+z2 z [D/^c/] z/ +fff+ [D/-^A/-c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] |
+z [D/-^A/-^c/] [D/A/] +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [E/a/c'/] [B,/E/c'/] [D/E/c/c'/] z/ |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] z [D/-A/-c/] [D/A/] +f+ [E/c'/] z3/2 |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] |
+z [D/-^A/-^c/] [D/A/] +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [E/a/c'/] B,/ [D/c/] z/ |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] z [D/-A/-c/] [D/A/] +f+ [E/c'/] z3/2 |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] |
+z [D/-^A/-^c/] [D/A/] +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [E/a/c'/] B,/ [D/c/] z/ |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] z [D/-A/-c/] [D/A/] +f+ [E/c'/] z3/2 |
+% Bar 50 (1:09)
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] |
+z [D/-^A/-^c/] [D/A/] +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [E/a/c'/] B,/ [D/c/] z/ |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] z [D/-A/-c/] [D/A/] +f+ [E/c'/] z3/2 |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] |
+z [D/-^A/-^c/] [D/A/] +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [E/a/c'/] B,/ [D/c/] z/ |
++fff+ [D^A] [DA] z4 [DA] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D^A] [DA] z4 |
+[D^A] [DA] z4 [DA] [DA] |
+z4 [D^A] [DA] z2 |
+% Bar 60 (1:23)
+z2 [D^A] [DA] z2 a B, |
+[D,D^A] [DA] z4 [DA] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D^A] [DA] z4 |
+[D,D^A] [DA] z4 [DA] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D^A] [DA] z4 |
+[D,D^A] [DA] z4 [D/-E/A/-c'/] [D/A/] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D/-E/^A/-c'/] [D/A/] [DA] z4 |
+% Bar 70 (1:37)
+[D^A] [DA] z4 [D/-E/A/-c'/] [D/A/] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D/-E/^A/-c'/] [D/A/] [DA] z4 |
+[D^A] [DA] z4 [D/-E/A/-c'/] [D/A/] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D/-E/^A/-c'/] [D/A/] [DA] z4 |
+[D^A] [DA] z4 [D/-E/A/-c'/] [D/A/] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D/-E/^A/-c'/] [D/A/] [DA] z4 |
+[D^A] [D/-A/-a/] [D/A/] z +f+ a/ z3/2 a/ z/ +fff+ [D/-E/A/-c'/] [D/A/] [D/-A/-a/] [D/A/] |
+% Bar 80 (1:51)
+z +f+ a/ z3/2 a/ z/ +fff+ [D^A] [D/-A/-a/] [D/A/] z +f+ a/ z/ |
+z a/ z/ +fff+ [D/-E/^A/-c'/] [D/A/] [D/-A/-a/] [D/A/] z +f+ a/ z3/2 a/ z/ |
++fff+ [D^A] [D/-A/-a/] [D/A/] z +f+ a/ z3/2 a/ z/ +fff+ [D/-E/A/-c'/] [D/A/] [D/-A/-a/] [D/A/] |
+z +f+ a/ z3/2 a/ z/ +fff+ [D^A] [D/-A/-a/] [D/A/] z +f+ a/ z/ |
+z a/ z/ +fff+ [D/-E/^A/-c'/] [D/A/] [D/-A/-a/] [D/A/] z +f+ a/ z3/2 a/ z/ |
++fff+ [D^A] [D/-A/-a/] [D/A/] z +f+ a/ z3/2 a/ z/ +fff+ [D/-E/A/-c'/] [D/A/] [D/-A/-a/] [D/A/] |
+z +f+ a/ z3/2 a/ z/ +fff+ [D^A] [D/-A/-a/] [D/A/] z +f+ a/ z/ |
+z a/ z/ +fff+ [D/-E/^A/-c'/] [D/A/] [D/-A/-a/] [D/A/] z +f+ a/ z3/2 a/ z/ |
++fff+ [D^A] [D/-A/-a/] [D/A/] z +f+ a/ z3/2 a/ z/ +fff+ [D/-E/A/-c'/] [D/A/] [D/-A/-a/] [D/A/] |
+z +f+ a/ z3/2 a/ z/ +fff+ [D^A] [D/-A/-a/] [D/A/] z +f+ a/ z/ |
+% Bar 90 (2:05)
+z a/ z/ +fff+ [D/-E/^A/-c'/] [D/A/] [D/-A/-a/] [D/A/] +f+ [E/c'/] z/ [D/^c/a/] z/ +fff+ [E/g/a/-c'/] +f+ [^d/a/] [B,/-E/a/c'/] [B,/E/a/c'/] |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] +f+ [E/c'/] z3/2 z2 |
+z2 z [D/^c/] z/ +fff+ [D/-^A/-c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] |
++f+ [E/c'/] z3/2 z6 |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] +f+ [E/c'/] z3/2 z2 |
+z2 z [D/^c/] z/ +fff+ [D/-^A/-c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] |
+z [D/-^A/-^c/] [D/A/] +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [E/a/c'/] B,/ [D/c/] z/ |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] +f+ [E/c'/] z3/2 z2 |
+z2 z [D/^c/] z/ +fff+ [D/-^A/-c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] |
++f+ [E/c'/] z3/2 z6 |
+% Bar 100 (2:19)
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] +f+ [E/c'/] z3/2 z2 |
+z2 z [D/^c/] z/ +fff+ [D/-^A/-c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] |
+z [D/-^A/-^c/] [D/A/] +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [E/a/c'/] [B,/E/c'/] [D/E/c/c'/] z/ |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] z [D/-A/-c/] [D/A/] +f+ [E/c'/] z3/2 |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] |
+z [D/-^A/-^c/] [D/A/] +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [E/a/c'/] B,/ [D/c/] z/ |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] z [D/-A/-c/] [D/A/] +f+ [E/c'/] z3/2 |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] |
+z [D/-^A/-^c/] [D/A/] +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [E/a/c'/] B,/ [D/c/] z/ |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] z [D/-A/-c/] [D/A/] +f+ [E/c'/] z3/2 |
+% Bar 110 (2:33)
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] |
+z [D/-^A/-^c/] [D/A/] +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [E/a/c'/] B,/ [D/c/] z/ |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] z [D/-A/-c/] [D/A/] +f+ [E/c'/] z3/2 |
++fff+ [D/-^A/-^c/] [D/A/] z +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [D/c/] z/ +fff+ [D/-A/-c/] [D/A/] |
+z [D/-^A/-^c/] [D/A/] +f+ [E/c'/] z3/2 +fff+ [D/-A/-c/] [D/A/] z +f+ [E/a/c'/] B,/ [D/c/] z/ |
++fff+ [D^A] [DA] z4 [DA] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D^A] [DA] z4 |
+[D^A] [DA] z4 [DA] [DA] |
+z4 [D^A] [DA] z2 |
+% Bar 120 (2:47)
+z2 [D^A] [DA] z2 a B, |
+[D^A] [DA] z4 [DA] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D^A] [DA] z4 |
+[D^A] [DA] z4 [DA] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D^A] [DA] z2 a B, |
+[D/-^A/-^c/] [D/A/] [DA] z4 [DA] [DA] |
+z4 [D^A] [DA] z2 |
+z2 [D^A] [DA] z4 |
+% Bar 130 (3:02)
+z8 |]

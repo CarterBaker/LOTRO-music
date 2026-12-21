@@ -1,0 +1,103 @@
+X: 21
+T: HesaPirate_Multi4 [Harp] (1:18)
+%%part-name Harp
+Z: Arranged by Fin
+M: 6/8
+Q: 200
+K: C maj
+
++ff+ d d/ d d/ |
+d d/ d/ d/ d/ |
+d d/ d d/ |
+d d/ d/ d/ d/ |
+d d/ d d/ |
+d d/ d/ A/ c/ |
+[FAd] [FAd] [F/A/d/] [A/c/e/] |
+[^Adf] [Adf] [A/d/f/] [d/g/] |
+[Ace] [Ace] [A/d/] [G/c/] |
+% Bar 10 (0:08)
+[A/c/] [Ad] z/ A/ c/ |
+[F^Ad] [FAd] [A/d/] [A/e/] |
+[Acf] [Acf] [c/f/] [c/g/] |
+[Ace] [Ace] [A/d/] [G/c/] |
+[F3/4A3/4d3/4] z5/4 A/ c/ |
+[FAd] [FAd] [A/d/] [A/f/] |
+[^Adg] [Adg] [d/g/] [d/a/] |
+[dg^a] [dga] [f/=a/] [e/g/] |
+[f/a/] d z/ d/ e/ |
+[^Adf] [Adf] [Adg] |
+% Bar 20 (0:17)
+[f/a/] d z/ d/ f/ |
+[A^ce] [Ace] [d/f/] [B/d/] |
+[A3/2^c3/2e3/2] z/ a/ c'/ |
+[dfa] [dfa] [d/f/a/] [e/a/c'/] |
+[df^a] [dfa] [d/f/a/] [d/g/] |
+[eac'] [eac'] [d/a/] [g/c'/] |
+[a/c'/] [da] z/ a/ c'/ |
+[df^a] [dfa] [d/a/] [e/a/] |
+[fac'] [fac'] [f/c'/] [g/c'/] |
+[ec'] [ec'] [d/a/] c'/ |
+% Bar 30 (0:26)
+[d3/4f3/4a3/4] z5/4 a/ c'/ |
+[dfa] [dfa] [d/a/] [f/a/] |
+[dg^a] [dga] [d/g/] [d/=a/] |
+[dg^a] [dga] [f/=a/] [e/g/] |
+[f/a/] d z/ d/ e/ |
+[df^a] [dfa] [dga] |
+[f/a/] d z/ d/ f/ |
+[^cea] [cea] d/ c/ |
+[da] [da] [eac'] |
+[dfc'] f/ f/ [dg^a] |
+% Bar 40 (0:35)
+[d/a/] f/ z [f/a/] [d/a/] |
+a3/4 z9/4 |
+[d3/4g3/4^a3/4] z5/4 [g/a/] [d/a/] |
+^a3/4 z9/4 |
+[^c/e/] [ce] [G3/2d3/2] |
+[A3/2^c3/2f3/2] z/ f/ g/ |
+[dfa] [d3/4f3/4a3/4] z// [dfa] |
+[d/f/^a/] [d/f/=a/] z z |
+[ceg] [c3/4e3/4g3/4] z// [ceg] |
+[c/e/g/] [c/f/a/] z z |
+% Bar 50 (0:44)
+[dfa] [d3/4f3/4a3/4] z// [dfa] |
+[d/f/^a/] [d/f/=a/] z z |
+[^ceg] [c3/4f3/4] z// [Ae] |
+[F3/4A3/4d3/4] z5/4 d/ e/ |
+[A-d-f-] [A3/4d3/4f3/4] z// g/ a/ |
+[cg] [c3/4f3/4] z// [ce] |
+[Acf] [A3/4c3/4g3/4] z// [Aca] |
+[c3/4e3/4g3/4] z5/4 f/ g/ |
+[c3/4f3/4a3/4] z5/4 g/ f/ |
+[^ce] [c3/4f3/4] z// [ce] |
+% Bar 60 (0:53)
+[F3/4A3/4d3/4] z5/4 e/ c/ |
+[F3/4A3/4d3/4] z5/4 d/ e/ |
+[d3/4f3/4a3/4] z5/4 e/ f/ |
+[gc'] [f3/4c'3/4] z// [gc'] |
+[fa] [g3/4c'3/4] z// [fc'] |
+[d3/4f3/4^a3/4] z5/4 d/ e/ |
+[dfa] [d3/4g3/4a3/4] z// [da] |
+[d^a] [d3/4a3/4] z// [ga] |
+[f3/4a3/4] z5/4 g/ e/ |
+[d3/4a3/4] z5/4 e/ ^c/ |
+% Bar 70 (1:02)
+[d3/4f3/4a3/4] z9/4 |
+[d3/4g3/4^a3/4] z9/4 |
+[fac'] [f3/4a3/4c'3/4] z// [fac'] |
+[e/a/c'/] g/ z z |
+[d3/4g3/4^a3/4] z9/4 |
+[d3/4f3/4a3/4] z9/4 |
+[fa] [g3/4a3/4] z// [ea] |
+[d3/2f3/2a3/2] d/ e/ f/ |
+[d3/2f3/2a3/2] d/ e/ f/ |
+[d3/2f3/2^a3/2] d/ e/ f/ |
+% Bar 80 (1:11)
+[fac'] [f3/4a3/4c'3/4] z// [fc'] |
+[e/a/c'/] g/ z z |
+[d3/4g3/4^a3/4] z9/4 |
+[d3/4f3/4a3/4] z9/4 |
+[fa] [g3/4a3/4] z// [ea] |
+[d3/2f3/2a3/2] z3/2 |
+d3- |
+d- d// z7/4 |]

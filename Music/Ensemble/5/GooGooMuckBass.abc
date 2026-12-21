@@ -1,0 +1,127 @@
+X: 3
+T: Goo Goo Muck  v3.1 (2:58) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+C: The Cramps
+Z: Raymiond of Gladden
+M: 4/4
+Q: 142
+K: C maj
+L: 1/8
+
++p+ [E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+% Bar 10 (0:15)
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2A,2^C2E2A2] [E,2A,2C2E2A2] [D,2G,2B,2D2G2] [D,G,B,DG] [D,G,B,DG] |
+[E,A,^CEA] [E,A,CEA] [E,A,CEA] [D,2G,2B,2D2G2] [D,G,B,DG] [D,G,B,DG] [D,G,B,DG] |
+[E,2A,2^C2E2A2] [E,2A,2C2E2A2] [D,2G,2B,2D2G2] [D,G,B,DG] [D,G,B,DG] |
+[E,A,^CEA] [E,A,CEA] [E,A,CEA] [D,2G,2B,2D2G2] [D,G,B,DG] [D,G,B,DG] [D,G,B,DG] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+% Bar 20 (0:32)
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+z [^F,B,^D^FB] [F,B,DFB] [F,B,DFB] [F,2B,2D2F2B2] z2 |
+z [D,G,B,DG] [D,G,B,DG] [D,G,B,DG] [D,2G,2B,2D2G2] z2 |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+% Bar 30 (0:49)
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2A,2^C2E2A2] [E,2A,2C2E2A2] [D,2G,2B,2D2G2] [D,G,B,DG] [D,G,B,DG] |
+[E,A,^CEA] [E,A,CEA] [E,A,CEA] [D,2G,2B,2D2G2] [D,G,B,DG] [D,G,B,DG] [D,G,B,DG] |
+[E,2A,2^C2E2A2] [E,2A,2C2E2A2] [D,2G,2B,2D2G2] [D,G,B,DG] [D,G,B,DG] |
+[E,A,^CEA] [E,A,CEA] [E,A,CEA] [D,2G,2B,2D2G2] [D,G,B,DG] [D,G,B,DG] [D,G,B,DG] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+% Bar 40 (1:05)
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+z [^F,B,^D^FB] [F,B,DFB] [F,B,DFB] [F,2B,2D2F2B2] z2 |
+z [D,G,B,DG] [D,G,B,DG] [D,G,B,DG] [D,2G,2B,2D2G2] z2 |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2A,2^C2E2A2] [E,2A,2C2E2A2] [D,2G,2B,2D2G2] [D,G,B,DG] [D,G,B,DG] |
+% Bar 50 (1:22)
+[E,A,^CEA] [E,A,CEA] [E,A,CEA] [D,2G,2B,2D2G2] [D,G,B,DG] [D,G,B,DG] [D,G,B,DG] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+z [^F,B,^D^FB] [F,B,DFB] [F,B,DFB] [F,2B,2D2F2B2] z2 |
+% Bar 60 (1:39)
+z [D,G,B,DG] [D,G,B,DG] [D,G,B,DG] [D,2G,2B,2D2G2] z2 |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+% Bar 70 (1:56)
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2A,2^C2E2A2] [E,2A,2C2E2A2] [D,2G,2B,2D2G2] [D,G,B,DG] [D,G,B,DG] |
+[E,A,^CEA] [E,A,CEA] [E,A,CEA] [D,2G,2B,2D2G2] [D,G,B,DG] [D,G,B,DG] [D,G,B,DG] |
+[E,2A,2^C2E2A2] [E,2A,2C2E2A2] [D,2G,2B,2D2G2] [D,G,B,DG] [D,G,B,DG] |
+[E,A,^CEA] [E,A,CEA] [E,A,CEA] [D,2G,2B,2D2G2] [D,G,B,DG] [D,G,B,DG] [D,G,B,DG] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+[E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+% Bar 80 (2:13)
+[E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2^F2A2d2] [D,A,DFAd] [D,A,DFAd] [D,A,DFAd] |
+z2 [^F,B,^D^FB] [F,B,DFB] [F,B,DFB] [F,2B,2D2F2B2] z |
+z2 [D,G,B,DG] [D,G,B,DG] [D,G,B,DG] [D,2G,2B,2D2G2] z |
+z [E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2^F2A2d2] [D,A,DFAd] |
+[D,A,D^FAd] [E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[D,A,D^FAd] [E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2F2A2d2] [D,A,DFAd] |
+[D,A,D^FAd] +pp+ [E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[D,A,D^FAd] [E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2F2A2d2] [D,A,DFAd] |
+[D,A,D^FAd] [E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[D,A,D^FAd] [E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2F2A2d2] [D,A,DFAd] |
+% Bar 90 (2:30)
+[D,A,D^FAd] [E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[D,A,D^FAd] [E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2F2A2d2] [D,A,DFAd] |
+[D,A,D^FAd] [E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[D,A,D^FAd] [E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2F2A2d2] [D,A,DFAd] |
+[D,A,D^FAd] [E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[D,A,D^FAd] [E,2^G,2B,2E2] +ppp+ [E,2G,2B,2E2] [D,2A,2D2F2A2d2] [D,A,DFAd] |
+[D,A,D^FAd] [E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[D,A,D^FAd] [E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2F2A2d2] [D,A,DFAd] |
+[D,A,D^FAd] [E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[D,A,D^FAd] [E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2F2A2d2] [D,A,DFAd] |
+% Bar 100 (2:47)
+[D,A,D^FAd] [E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[D,A,D^FAd] [E,2^G,2B,2E2] [E,2G,2B,2E2] [D,2A,2D2F2A2d2] [D,A,DFAd] |
+[D,A,D^FAd] [E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,2A,2D2F2A2d2] [D,A,DFAd] [D,A,DFAd] |
+[D,A,D^FAd] [E,2^G,2B,2E2] [E,2G,2B,2E2] +pppp+ [D,2A,2D2F2A2d2] [D,A,DFAd] |
+[D,A,D^FAd] +ff+ [E,^G,B,E] [E,G,B,E] [E,G,B,E] [D,4-A,4-D4-F4-A4-d4-] |
+[D,8-A,8-D8-^F8-A8-d8-] |
+[D,4A,4D4^F4A4d4] z4 |]

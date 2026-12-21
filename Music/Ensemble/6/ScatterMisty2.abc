@@ -1,0 +1,162 @@
+%abc-2.1
+%%song-title       scatter
+%%song-duration    2:03
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 2
+T: Scatter (2:05) - Misty Mountain Harp 2
+%%part-name Misty Mountain Harp 2
+Z: Kaoss of Gladden
+M: 6/8
+Q: 190
+K: C maj
+
+%%Q: 189
++f+ z190/63 |
+%%Q: 190
+z2 z/ D/ |
+E/ A,/ A,/ B, A,/ |
+E/ A,/ A,/ A,/ B,/ D/ |
+E/ A,/ A,/ B, A,/ |
+D/ B,/ G,/ G,/ B,/ D/ |
+E/ A,/ A,/ B, A,/ |
+E/ A,/ A,/ B,/ A,/ E,/ |
+G,/ A,/ B,/ D/ G/ E/ |
+% Bar 10 (0:08)
+D/ B,/ G,/ A, D/ |
+E/ A,/ A,/ B, A,/ |
+E/ A,/ A,/ A,/ B,/ D/ |
+E/ A,/ A,/ B, A,/ |
+D/ B,/ G,/ G,/ B,/ D/ |
+E/ A,/ A,/ B, A,/ |
+E/ A,/ A,/ B,/ A,/ E,/ |
+G,/ A,/ B,/ D/ G/ E/ |
+D/ B,/ G,/ A, D/ |
+E/ A/ A/ E/ G/ G/ |
+% Bar 20 (0:18)
+D/ B,/ A,/ A,/ B,/ D/ |
+E/ A/ A/ E/ G/ G/ |
+D/ B,/ G,/ G,/ B,/ D/ |
+E/ A/ A/ G E/ |
+D/ B,/ A,/ A,/ G,/ E,/ |
+G,/ A,/ B,/ D/ G/ E/ |
+D/ B,/ G,/ A, D/ |
+E/ A/ A/ E/ G/ G/ |
+D/ B,/ A,/ A,/ B,/ D/ |
+E/ A/ A/ E/ G/ G/ |
+% Bar 30 (0:27)
+D/ B,/ G,/ G,/ B,/ D/ |
+E/ A/ A/ G E/ |
+D/ B,/ A,/ A,/ G,/ E,/ |
+G,/ A,/ B,/ D/ G/ E/ |
+D/ B,/ G,/ A,3/2 |
+A,/ G,/ E,/ B,/ G,/ E,/ |
+D/ C/ D/ B,/ G,/ D,/ |
+D/ G,/ E,/ E/ B,/ G,/ |
+E/ B,/ G,/ B,/ G,/ D,/ |
+A,/ G,/ E,/ B,/ G,/ E,/ |
+% Bar 40 (0:36)
+D/ C/ D/ B,/ G,/ D,/ |
+D/ G,/ E,/ E/ B,/ G,/ |
+E/ B,/ G,/ B,/ G,/ D,/ |
+A,/ G,/ E,/ B,/ G,/ E,/ |
+D/ C/ D/ B,/ G,/ D,/ |
+D/ G,/ E,/ E/ B,/ G,/ |
+E/ B,/ G,/ B,/ G,/ D,/ |
+A,/ G,/ E,/ B,/ G,/ E,/ |
+D/ C/ D/ B,/ G,/ D,/ |
+D/ G,/ E,/ E/ B,/ G,/ |
+% Bar 50 (0:46)
+E/ B,/ G,/ D/ B,/ G,/ |
+G/ E/ B,/ E/ B,/ G,/ |
+G/ D/ B,/ D/ B,/ G,/ |
+D/ B,/ G,/ E/ B,/ G,/ |
+D/ B,/ G,/ G/ B,/ G,/ |
+G/ E/ B,/ E/ B,/ G,/ |
+G/ D/ B,/ D/ B,/ G,/ |
+D/ G,/ E,/ E/ B,/ G,/ |
+D/ B,/ G,/ D/ B,/ G,/ |
+G/ E/ B,/ E/ B,/ G,/ |
+% Bar 60 (0:55)
+G/ D/ B,/ D/ B,/ G,/ |
+D/ B,/ G,/ E/ B,/ G,/ |
+D/ B,/ G,/ G/ B,/ G,/ |
+G/ E/ B,/ E/ B,/ G,/ |
+G/ D/ B,/ D/ B,/ G,/ |
+D/ G,/ E,/ E/ B,/ G,/ |
+G,/ B,/ G,/ D [A/a/] |
++ff+ [E/e/] [^C/^c/] [A,/A/] [B,/B/] [A,/A/] [^F,/^F/] |
+[A,/A/] [^F,/^F/] [E,/E/] [E,/E/] [F,/F/] [A,/A/] |
+[B,/B/] [D/d/] [^C/^c/] [B,/B/] [A,/A/] [B,/B/] |
+% Bar 70 (1:05)
+[^C/^c/] [B,/B/] [B,/B/] [B,B] [A/a/] |
+[E/e/] [^C/^c/] [A,/A/] [B,/B/] [A,/A/] [^F,/^F/] |
+[A,/A/] [^F,/^F/] [E,/E/] [E,/E/] [F,/F/] [A,/A/] |
+[B,/B/] [D/d/] [^C/^c/] [B,/B/] [A,/A/] [B,/B/] |
+[^C/^c/] [A,/A/] [A,/A/] [A,A] [A/a/] |
+[E/e/] [^C/^c/] [A,/A/] [B,/B/] [A,/A/] [^F,/^F/] |
+[A,/A/] [^F,/^F/] [E,/E/] [E,/E/] [F,/F/] [A,/A/] |
+[B,/B/] [D/d/] [^C/^c/] [B,/B/] [A,/A/] [B,/B/] |
+[^C/^c/] [B,/B/] [B,/B/] [B,B] [A/a/] |
+[E/e/] [^C/^c/] [A,/A/] [B,/B/] [A,/A/] [^F,/^F/] |
+% Bar 80 (1:14)
+[A,/A/] [^F,/^F/] [E,/E/] [E,/E/] [F,/F/] [A,/A/] |
+[B,/B/] [D/d/] [^C/^c/] [B,/B/] [A,/A/] [B,/B/] |
+[^C/^c/] [A,/A/] [A,/A/] [A,A] [A,/A/] |
+[A,/A/] [E/e/] [E/e/] [D/d/] [^F/^f/] [F/f/] |
+[^C/^c/] [E/e/] [E/e/] [E/e/] [C/c/] [A,/A/] |
+[^C/^c/] [D/d/] [E/e/] [E/e/] [A/a/] [^F/^f/] |
+[E/e/] [^C/^c/] [A,/A/] [B,B] [A,/A/] |
+[A,/A/] [E/e/] [E/e/] [D/d/] [^F/^f/] [F/f/] |
+[^C/^c/] [E/e/] [E/e/] [E/e/] [C/c/] [A,/A/] |
+[B,/B/] [D/d/] [^C/^c/] [B,/B/] [A,/A/] [B,/B/] |
+% Bar 90 (1:24)
+[^C/^c/] [A,/A/] [A,/A/] [A,A] [A,/A/] |
+[A,/A/] [E/e/] [E/e/] [D/d/] [^F/^f/] [F/f/] |
+[^C/^c/] [E/e/] [E/e/] [E/e/] [C/c/] [A,/A/] |
+[^C/^c/] [D/d/] [E/e/] [E/e/] [A/a/] [^F/^f/] |
+[E/e/] [^C/^c/] [A,/A/] [B,B] [A,/A/] |
+[A,/A/] [E/e/] [E/e/] [D/d/] [^F/^f/] [F/f/] |
+[^C/^c/] [E/e/] [E/e/] [E/e/] [C/c/] [A,/A/] |
+[B,/B/] [D/d/] [^C/^c/] [B,/B/] [A,/A/] [B,/B/] |
+[^C/^c/] [A,/A/] [A,/A/] [A,A] D/ |
++fff+ E/ A,/ A,/ B, A,/ |
+% Bar 100 (1:33)
+E/ A,/ A,/ A,/ B,/ D/ |
+E/ A,/ A,/ B, A,/ |
+D/ B,/ G,/ G,/ B,/ D/ |
+E/ A,/ A,/ B, A,/ |
+E/ A,/ A,/ B,/ A,/ E,/ |
+G,/ A,/ B,/ D/ G/ E/ |
+D/ B,/ G,/ A, D/ |
+E/ A,/ A,/ B, A,/ |
+E/ A,/ A,/ A,/ B,/ D/ |
+E/ A,/ A,/ B, A,/ |
+% Bar 110 (1:43)
+D/ B,/ G,/ G,/ B,/ D/ |
+E/ A,/ A,/ B, A,/ |
+E/ A,/ A,/ B,/ A,/ E,/ |
+G,/ A,/ B,/ D/ G/ E/ |
+D/ B,/ G,/ A, D/ |
+E/ A/ A/ E/ G/ G/ |
+D/ B,/ A,/ A,/ B,/ D/ |
+E/ A/ A/ E/ G/ G/ |
+D/ B,/ G,/ G,/ B,/ D/ |
+E/ A/ A/ G E/ |
+% Bar 120 (1:52)
+D/ B,/ A,/ A,/ G,/ E,/ |
+G,/ A,/ B,/ D/ G/ E/ |
+D/ B,/ G,/ A, D/ |
+E/ A/ A/ E/ G/ G/ |
+D/ B,/ A,/ A,/ B,/ D/ |
+E/ A/ A/ E/ G/ G/ |
+D/ B,/ G,/ G,/ B,/ D/ |
+E/ A/ A/ G E/ |
+D/ B,/ A,/ A,/ G,/ E,/ |
+G,/ A,/ B,/ D/ G/ E/ |
+% Bar 130 (2:02)
+D/ B,/ G,/ A,3/2- |
+A,3- |
+A,3/2 z3/2 |]
+

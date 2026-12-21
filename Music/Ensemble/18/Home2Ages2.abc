@@ -1,0 +1,240 @@
+X: 12
+T: Home_Multi11.abc [Lute of Ages 2] (3:58)
+%%part-name Lute of Ages 2
+C: Phillip Phillips
+Z: Arranged by Fin
+M: 2/4
+Q: 105
+K: C maj
+
++mp+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:10)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:21)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:33)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (0:44)
+z8 |
+z8 |
+z8 |
+z8 |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [cga] z2 |
+z4 z [cga] z [cga] |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+% Bar 50 (0:56)
+z4 z [cga] z2 |
+z4 z [cga] z [cga] |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [cga] z2 |
+z4 z [cga] z [cga] |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [cga] z2 |
+z4 z [cga] z [cga] |
+% Bar 60 (1:07)
+z4 z [Ace] z2 |
+z4 z [Ace] z [Ace] |
+z4 z [cga] z2 |
+z4 z [cga] z [cga] |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [egb] z2 |
+z4 z [dgb] z [dgb] |
+z2 [CGceg] z3 [B,GBdg] z |
+z2 [A,EAcea] z3 [DGBdg] z |
+% Bar 70 (1:18)
+z4 z [Ace] z2 |
+z4 z [Ace] z [Ace] |
+z4 z [Ace] z2 |
+z2 [CAcfg] z3 [EGceg] z |
+z2 [GBdg] z3 [GBdg] z |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z2 [C2-F2-c2-g2-a2-] [C2F2c2g2a2] [C2F2c2g2a2] |
+% Bar 80 (1:30)
+z2 [C2-F2-c2-g2-a2-] [C2F2c2g2a2] [C2F2c2g2a2] |
+z2 [C2-G2-c2-e2-g2-] [C2G2c2e2g2] [C2G2c2e2g2] |
+z2 [C2-G2-c2-e2-g2-] [C2G2c2e2g2] [C2G2c2e2g2] |
+z2 [A,2-E2-A2-c2-e2-] [A,2E2A2c2e2] [A,2E2A2c2e2] |
+z2 [A,2-E2-A2-c2-e2-] [A,2E2A2c2e2] [A,2E2A2c2e2] |
+z2 [G2-B2-d2-g2-b2-] [G2B2d2g2b2] [G2B2d2g2b2] |
+z2 [G2-B2-d2-g2-b2-] [G2B2d2g2b2] [G2B2d2g2b2] |
+z2 [C2-F2-c2-g2-a2-] [C2F2c2g2a2] [C2F2c2g2a2] |
+z2 [C2-F2-c2-g2-a2-] [C2F2c2g2a2] [C2F2c2g2a2] |
+z2 [C2-G2-c2-e2-g2-] [C2G2c2e2g2] [C2G2c2e2g2] |
+% Bar 90 (1:41)
+z2 [C2-G2-c2-e2-g2-] [C2G2c2e2g2] [C2G2c2e2g2] |
+z4 z [egb] z2 |
+z4 z [dgb] z [dgb] |
+z4 z [egb] z2 |
+z4 z [dgb] z [dgb] |
+z4 z [cga] z2 |
+z4 z [cga] z [cga] |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [Ace] z2 |
+% Bar 100 (1:53)
+z4 z [Ace] z [Ace] |
+z4 z [egb] z2 |
+z4 z [dgb] z [dgb] |
+z4 z [cga] z2 |
+z4 z [cga] z [cga] |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [egb] z2 |
+z4 z [dgb] z [dgb] |
+z4 z [eab] z2 |
+% Bar 110 (2:04)
+z4 z [dgb] z [dgb] |
+z4 z [cga] z2 |
+z4 z [cga] z [cga] |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [Ace] z2 |
+z4 z [Ace] z [Ace] |
+z4 z [egb] z2 |
+z4 z [dgb] z [dgb] |
+z4 z [cga] z2 |
+% Bar 120 (2:16)
+z4 z [cga] z [cga] |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [egb] z2 |
+z4 z [dgb] z [dgb] |
+z4 z [eab] z2 |
+z4 z [dgb] z [dgb] |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [cga] z2 |
+% Bar 130 (2:27)
+z4 z [cga] z [cga] |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [cga] z2 |
+z4 z [cga] z [cga] |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [cga] z2 |
+z4 z [cga] z [cga] |
+z4 z [ceg] z2 |
+% Bar 140 (2:38)
+z4 z [Gceg] z [Gceg] |
+z4 z [cga] z2 |
+z4 z [cga] z [cga] |
+z4 z [Ace] z2 |
+z4 z [Ace] z [Ace] |
+z4 z [cga] z2 |
+z4 z [cga] z [cga] |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [egb] z2 |
+% Bar 150 (2:50)
+z4 z [dgb] z [dgb] |
+z2 [CGceg] z3 [B,GBdg] z |
+z2 [A,EAcea] z3 [DGBdg] z |
+z4 z [Ace] z2 |
+z4 z [Ace] z [Ace] |
+z4 z [Ace] z2 |
+z2 [CAcfg] z3 [EGceg] z |
+z2 [GBdg] z3 [GBdg] z |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+% Bar 160 (3:01)
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [cga] z2 |
+z4 z [cga] z [cga] |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [Ace] z2 |
+z4 z [Ace] z [Ace] |
+z4 z [egb] z2 |
+z4 z [dgb] z [dgb] |
+% Bar 170 (3:13)
+z4 z [cga] z2 |
+z4 z [cga] z [cga] |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [egb] z2 |
+z4 z [dgb] z [dgb] |
+z4 z [eab] z2 |
+z4 z [dgb] z [dgb] |
+z4 z [cga] z2 |
+z4 z [cga] z [cga] |
+% Bar 180 (3:24)
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+z4 z [Ace] z2 |
+z4 z [Ace] z [Ace] |
+z4 z [egb] z2 |
+z4 z [dgb] z [dgb] |
+z4 z [cga] z2 |
+z4 z [cga] z [cga] |
+z4 z [ceg] z2 |
+z4 z [Gceg] z [Gceg] |
+% Bar 190 (3:36)
+z4 z [egb] z2 |
+z4 z [dgb] z [dgb] |
+z4 z [eab] z2 |
+z4 z [dgb] z [dgb] |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 200 (3:47)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 210 (3:58)
+z8 |]

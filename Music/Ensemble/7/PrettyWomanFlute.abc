@@ -1,0 +1,111 @@
+X: 51
+T: Pretty Woman (2:56) - Flute
+%%part-name Flute
+C: Roy Orbison
+Z: Linaric
+M: 4/4
+Q: 127
+K: C maj
+
++mp+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:17)
+z2 [A/^c/e/f/] z5/2 [A/c/e/] z5/2 |
+z2 [A/^c/^f/] z5/2 [A/c/f/] z5/2 |
+z2 [A/^c/e/] z5/2 +mf+ [A/c/e/] z5/2 |
+z2 +mp+ [A/^c/^f/] z5/2 [A/c/f/] z5/2 |
+z2 [A/d/^f/] z5/2 [A/d/f/] z5/2 |
+z2 [A/d/^f/] z7/2 +mf+ [B/e/^g/] z3/2 |
+z [B/e/^g/] z9/2 +mp+ [B/e/g/] z3/2 |
+z +mf+ [B/e/^g/] z9/2 [B/e/g/] z3/2 |
+z [B/e/^g/] z9/2 [B/e/g/] z3/2 |
+z [B/e/^g/] z13/2 |
+% Bar 20 (0:35)
+z8 |
+z8 |
+z8 |
+z6 +mp+ [A/^c/e/] z3/2 |
+z +mf+ [A/^c/e/] z9/2 +mp+ [A/c/^f/] z3/2 |
+z [A/^c/^f/] z9/2 [A/c/e/] z3/2 |
+z +mf+ [A/^c/e/] z9/2 +mp+ [A/c/^f/] z3/2 |
+z [A/^c/^f/] z9/2 [A/d/f/] z3/2 |
+z [A/d/^f/] z9/2 [A/d/f/] z3/2 |
+z2 [B/e/^g/] z5/2 +mf+ [B/e/g/] z5/2 |
+% Bar 30 (0:54)
+z2 [B/e/^g/] z5/2 [B/e/g/] z5/2 |
+z2 [B/e/^g/] z5/2 [B/e/g/] z5/2 |
+z2 +mp+ [B/e/^g/] z5/2 +mf+ [B/e/g/] z5/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z3/2 +p+ F/ A d A G/ z/ +mp+ G F/ z/ |
+z3/2 +p+ G/ +mp+ B d B +p+ A/ z/ A +mp+ G/ z/ |
+z G/ A/ +p+ c/ z/ +mp+ g f +mf+ e +p+ d c/ z/ |
+% Bar 40 (1:13)
+z +mp+ E/ +p+ G/ A/ z/ +mp+ e d c B A/ z/ |
+z A/ c/ d/ z/ a g f +mf+ e +mp+ d/ z/ |
+z3/2 +pp+ G/ +mp+ A d c B +p+ A +mp+ G/ z/ |
+z +p+ G/ +mp+ A/ +p+ c/ z/ +mp+ g f e d c/ z/ |
+z G/ +p+ A/ +mp+ c/ z/ g +mf+ f +mp+ e d c/ z/ |
+z A/ +p+ c/ +mp+ d +mf+ a +mp+ g f e d/ z/ |
+z3/2 G/ A d c B A G/ z/ |
+z G/ +p+ A/ +mp+ c/ z/ g f e d c/ z/ |
+z E/ G/ A/ z/ +mf+ e +mp+ d c B A/ z/ |
+z A/ +p+ c/ +mp+ d a +mf+ g +mp+ f +mf+ e d/ z/ |
+% Bar 50 (1:32)
+z3/2 +p+ G/ +mp+ A d c B A G/ z/ |
+z G/ +p+ A/ +mp+ c/ z/ +mf+ g +mp+ f e d c/ z/ |
+z2 +mf+ [A/^c/e/] z5/2 [A/c/e/] z5/2 |
+z2 +mp+ [A/^c/^f/] z5/2 [A/c/f/] z5/2 |
+z2 [A/d/f/] z5/2 [A/d/f/] z5/2 |
+z2 [^G/B/e/] z5/2 +mf+ [G/B/e/] z5/2 |
+z2 +mp+ [A/^c/e/] z5/2 +mf+ [A/c/e/] z5/2 |
+z2 +mp+ [A/^c/^f/] z5/2 [A/c/f/] z5/2 |
+z2 +mf+ [A/d/f/] z5/2 [A/d/f/] z5/2 |
+z8 |
+% Bar 60 (1:51)
+z8 |
+z8 |
+z8 |
+z2 +mp+ [A/^c/e/f/] z5/2 [A/c/e/] z5/2 |
+z2 [A/^c/^f/] z5/2 [A/c/f/] z5/2 |
+z2 [A/^c/e/] z5/2 +mf+ [A/c/e/] z5/2 |
+z2 +mp+ [A/^c/^f/] z5/2 [A/c/f/] z5/2 |
+z2 [A/d/^f/] z5/2 [A/d/f/] z5/2 |
+z2 [A/d/^f/] z7/2 [B/e/^g/-] g/ z |
+z [B/e/^g/] z9/2 [B/e/g/] z3/2 |
+% Bar 70 (2:10)
+z +mf+ [B/e/^g/] z9/2 +mp+ [B/e/g/] z3/2 |
+z +mf+ [B/e/^g/] z9/2 [B/e/g/] z3/2 |
+z [B/e/^g/] z9/2 +mp+ [B/e/g/] z3/2 |
+z [B/e/^g/] z9/2 [B/e/g/] z3/2 |
+z [B/e/^g/] z9/2 [B/e/g/] z3/2 |
+z +mf+ [B/e/^g/] z9/2 +mp+ [B/e/g/] z3/2 |
+z +mf+ [B/e/^g/] z9/2 [B/e/g/] z3/2 |
+z +mp+ [B/e/^g/] z9/2 [B/e/g/] z3/2 |
+z [B/e/^g/] z9/2 +mf+ [B/e/g/] z3/2 |
+z [B/e/^g/] z13/2 |
+% Bar 80 (2:29)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (2:48)
+z8 |
+z8 |
+z8 |
+z4 [e/a/] z/ [e/a/] z5/2 |]

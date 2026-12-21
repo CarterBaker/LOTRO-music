@@ -1,0 +1,150 @@
+X: 3
+T: My Name (ft. Swervy, Jeminn) (4:04) - Basic Theorbo
+%%part-name Basic Theorbo
+C: Hwang Sang Jun
+Z: Raymiond & Kaoss of Gladden
+M: 4/4
+Q: 126
+K: C maj
+
+z8 % +pp+ [B4^f4b4] [f4b4] |
+z8 % [^f4b4] [f4b4] |
+z8 % [G4d4g4] [d4g4] |
+z8 % [d4g4] [d4g4] |
+z8 % [D4A4d4] [A4d4] |
+z8 % [A4d4] [A4d4] |
+z8 % [A4e4a4] [e4a4] |
+z8 % [e4a4] [e4a4] |
+z8 % [B4^f4b4] [f4b4] |
+% Bar 10 (0:17)
+z8 % [^f4b4] [f4b4] |
+z8 % [G4d4g4] [d4g4] |
+z8 % [d4g4] [d4g4] |
+z8 % [D4A4d4] [A4d4] |
+z8 % [A4d4] [A4d4] |
+z8 % [A4e4a4] [e4a4] |
+z8 % [e2a2] A2 [e4a4] |
+z8 % [B4^f4b4] [f4b4] |
+z8 % [^f4b4] [f4b4] |
+z8 % [G4d4g4] [d4g4] |
+% Bar 20 (0:36)
+z8 % [d4g4] [d4g4] |
+z8 % [D4A4d4] [d4a4] |
+z8 % [d4a4] [d4a4] |
+z8 % z8 % [A4e4a4] [e4a4] |
+z8 % [e4a4] [e4a4] |
+z8 % [B4^f4b4] [f4b4] |
+z8 % [^f4b4] [f4b4] |
+z8 % [G4d4g4] [d4g4] |
+z8 % [d4g4] [d4g4] |
+z8 % [D4A4d4] [d4a4] |
+% Bar 30 (0:55)
+z8 % [d4a4] [d2a2] d2 |
+z8 % [A4e4a4] [e2a2] A2 |
+z8 % +p+ [e4a4] +mp+ [A,4A4] |
++mf+ [B,3B3] B [^f4b4] |
+[B,B] [B,B] [B,B] [B,B] [B,4B4] |
+[B,3B3] B [^f4b4] |
+[B,B] [B,B] [B,B] [B,B] [B,4B4] |
+[B,3B3] B [^f2b2] B2 |
+[B,B] [B,B] [B,B] [B,B] B2 B,2 |
+[G,3G3] G [d2g2] G2 |
+% Bar 40 (1:14)
+[G,G] [G,G] [G,G] [G,G] G2 G,2 |
+[B,3B3] B [^f2b2-] [B,2-B2-b2] |
+[B,B] [B,B] [B,2B2] B2 B,2 |
+[A,3A3] A e2 A2 |
+[A,3A3] A e2 A2 |
+[B,3B3] B [^f2b2-] [B,2-B2-b2] |
+[B,B] [B,B] [B,2B2] B2 B,2 |
+[G,3G3] [A,3A3] [B,2B2] |
+[B,2B2] [B,/B/] [B,B] [B,/B/] B2 B,2 |
+[G,3G3] G [d2g2] [G,G] [G,-G-] |
+% Bar 50 (1:33)
+[G,G] [G,G] [G,2G2] G2 G,2 |
+[B,4B4] B2 B,2 |
+[B,4B4] B2 B,2 |
+[G,3G3] G [d2g2] [G,G] [G,G-] |
+[G,G] [G,G] [G,2G2] G2 G,2 |
+[B,4B4] B2 B,2 |
+[B,4B4] B4 |
++pp+ [B4^f4b4] [f4b4] |
+[^f4b4] [f4b4] |
+[G4d4g4] [d4g4] |
+% Bar 60 (1:52)
+[d4g4] [d4g4] |
+[D4A4d4] [d4e4a4] |
+[d4e4a4] [d4a4] |
+[A4e4a4] [e4a4] |
+[e4a4] [e4a4] |
+[B4^f4b4] [f4b4] |
+[^f4b4] [f4b4] |
+[G4d4g4] [d4g4] |
+[d4g4] [d4g4] |
+[D4A4d4] [d2a2] d2 |
+% Bar 70 (2:11)
+[d4a4] [d2a2] d2 |
+[A4e4a4] [e2a2] A2 |
++p+ [e4a4] +mp+ [A,4A4] |
+[B,3B3] B [^f2b2] [B,2-B2-] |
+[B,B] [B,B] [B,2B2] [^f2b2] B2 |
+[G,3G3] G [d2g2] [G,2-G2-] |
+[G,G] [G,G] [G,2G2] [d2g2] G2 |
+[B,3B3] B [^f2b2] [B,2-B2-] |
+[B,B] [B,B] [B,2B2] [^f2b2] B2 |
+[G,3G3] G [d2g2] [G,2-G2-] |
+% Bar 80 (2:30)
+[G,G] [G,G] [G,2G2] [d2g2] G2 |
+[B,3B3] B [^f-b] f B2 |
+[^f-b] f2 B [f-b] f B2 |
+[G,3G3] G [d2g2] G2 |
+[d3g3] G [d2g2] G2 |
+[D,3D3] D [A2d2] D2 |
+[d3a3] A [d2a2] A2 |
+[A,3A3] A [e2a2] A2 |
+[e3a3] A [e2a2] A2 |
+[B,3B3] B [^f2b2] [B,2-B2-] |
+% Bar 90 (2:49)
+[B,B] [B,3B3] [^f2b2] B2 |
+[G,3G3] G [d2g2] [G,2-G2-] |
+[G,G] [G,3G3] [d2g2] G2 |
+[D,3D3] D [A2d2] D2 |
+[d2a2] A2 [d2a2] d2 |
+[A,3A3] A [e2a2] [A,2-A2-] |
+[A,A] [A,3A3] A2 A,2 |
+[B,B] [B,B] [^fb] B2 B [f2b2] |
+[B,B] [B,B] [^fb] B2 B [fb] B |
+[G,G] [G,G] [dg] G2 G [d2g2] |
+% Bar 100 (3:08)
+[G,G] [G,G] [dg] G2 G [dg] G |
+[B,B] [B,B] [^fb] B2 B [f2b2] |
+[B,B] [B,B] [^fb] B2 B [fb] B |
+[G,G] [G,G] [dg] G2 G [d2g2] |
+[G,G] [G,G] [dg] G2 G [d2g2] |
+[B,3B3] B [^f2b2] [B,2-B2-] |
+[B,B] [B,B] [B,2B2] [^f2b2] [A,2A2] |
+[G,3G3] G [d2g2] [G,2-G2-] |
+[G,G] [G,G] [G,2G2] [d2g2] G2 |
++pp+ [D,3D3] D [A2d2] D2 |
+% Bar 110 (3:27)
+[d2a2] A2 [d2a2] d2 |
+[A,3A3] A [e2a2] A2 |
+[^c2a2] e2 [e2a2] e2 |
+z8 % +pp+ [B4^f4b4] [f2b2] B2 |
+z8 % [^f4b4] [f2b2] B2 |
+z8 % [G4d4g4] [d2g2] G2 |
+z8 % [d4g4] [d2g2] G2 |
+z8 % [D4A4d4] [A2d2] D2 |
+z8 % [A4d4] [A2d2] D2 |
+z8 % [A4e4a4] [e2a2] A2 |
+% Bar 120 (3:46)
+z8 % [e4a4] [e2a2] A2 |
+z8 % [B4^f4b4] [f4b4] |
+z8 % [^f4b4] [f4b4] |
+z8 % [G4d4g4] [d4g4] |
+z8 % [d4g4] [d4g4] |
+z8 % [D4A4d4] [d4a4] |
+z8 % [d4a4] [d4a4] |
+z8 % [A4e4a4] [e4a4] |
+z8 % +ppp+ e4 A4 |
+z8 % +pppp+ [B,8^F8B8] |]

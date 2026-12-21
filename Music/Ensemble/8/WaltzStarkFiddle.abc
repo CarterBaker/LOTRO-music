@@ -1,0 +1,127 @@
+X: 141
+T: Waltz for Stark and Fern (1:49) - Basic Fiddle (6)
+%%part-name Basic Fiddle (6)
+%%made-for Basic Fiddle
+C: Evan Call (Frieren OST) (MIDI by Aragi Shota)
+Z: Raymiond of Sting
+M: 3/4
+Q: 173
+K: C maj
+L: 1/8
+
++mp+ z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 10 (0:09)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 20 (0:19)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 30 (0:30)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z2 D4 |
+[^D4^A4] A2 |
+^A2 =A3 G |
+[C6-A6-] |
+% Bar 40 (0:40)
+[C2A2] F3 A |
+[D6-c6-] |
+[D2c2] d7/2 c/ |
+[D6-d6] |
+D2 d3 ^d |
+[^D6f6] |
+f2 d2 ^A2 |
+[C6c6] |
+F2 A2 c2 |
+[^A3d3] z3 |
+% Bar 50 (0:50)
+[A3c3] z3 |
+[F6^A6] |
+z2 [^C3^A3] [=Cc] |
++mf+ [F5^c5] z |
+[F2^c2] [^D3=c3] ^c/ =c/ |
+[F6^A6] |
+z [F4^A4] [Ff] |
+[c4^g4] [^A2^f2] |
+[^A2^f2] [^G3=f3] [^F^d] |
+[^A6^f6] |
+% Bar 60 (1:01)
+z6 |
+[^A4^f4] [c2^g2] |
+[c2^g2] [^c3^a3] [=cg] |
+[^d6^f6] |
+[^c4f4] [=c2^d2] |
+[^c6-f6-] |
+[^c2f2] [^D2^d2] [^C2c2] |
+[C6c6] |
+z4 [^C3/2^A3/2] [^D/c/] |
+[F4^c4] [F2c2] |
+% Bar 70 (1:11)
+[F2^c2] [^D3=c3] [F/^c/] [D/=c/] |
+[^C6^A6] |
+[^C2F2] [F2^A2] [A2^c2] |
+[^d4^g4] [d2^f2] |
+[^d2^f2] [^c3=f3] [=cd] |
+[^d6^f6] |
+z2 [^d2^g2] [f2a2] |
+[^f6^a6] |
+[^g4c'4] [^f2^a2] |
+[f6^g6] |
+% Bar 80 (1:22)
+[^c4f4] [=c2^d2] |
+^c6- |
+^c6 |
+z6 |
+z6 |
+z2 C z C z |
+^c2 C z [C=c-] c |
+^A2 ^C z C z |
+z2 ^C z C z |
+z2 C z C z |
+% Bar 90 (1:32)
+^c2 C z [C^d-] d |
+f2 ^C z C z |
+z2 ^C z C z |
+z2 ^C z [C^c-] c |
+^c2 [^C=c-] c C ^A |
+^G2 C z C z |
+^c2 ^C z [=C^d-] d |
+^g2 ^C z C z |
+^g2 C z C z |
+^g2 ^C z C z |
+% Bar 100 (1:43)
+^C z3
+	%%Q: 135
+	z346/135 |
+[^C346/135-^g346/135] C173/45 z173/135 |
+[^D346/135^f346/135] F346/135 D346/135 |
+[^C346/45-^c346/45-] |
+[^C173/135^c173/135] z173/27 |]

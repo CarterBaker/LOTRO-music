@@ -1,0 +1,140 @@
+X: 17
+T: Blue Da-Ba-Dee (3:39) - Basic Bagpipe
+%%part-name Basic Bagpipe
+%%made-for Basic Bagpipe
+C: Eiffel65
+Z: Raymiond of Gladden
+M: 4/4
+Q: 129
+K: C maj
+L: 1/8
+
++p+ z8 |
+G,4 F,4 |
+^D,4 C,4 |
+G,4 F,4 |
+^D,4 C,4 |
+G,4 F,4 |
+^D,4 C,4 |
+G,4 F,3 ^D,- |
+^D,8 |
+% Bar 10 (0:16)
++pp+ [d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A8^d8g8] |
+z8 |
+z8 |
+% Bar 20 (0:35)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+% Bar 30 (0:53)
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+% Bar 40 (1:12)
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:31)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:49)
+z8 |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+% Bar 70 (2:08)
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+% Bar 80 (2:26)
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (2:45)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 100 (3:04)
+z8 |
+z8 |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+% Bar 110 (3:22)
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+[^A4^d4-g4-] [c4d4g4] |
+[d4g4^a4] [c4f4=a4] |
+z8 |
+z8 |]

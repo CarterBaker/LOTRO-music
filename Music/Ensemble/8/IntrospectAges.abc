@@ -1,0 +1,115 @@
+%abc-2.1
+%%song-title       Epica_-_Introspect
+%%song-duration    4:00
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v3.1.5
+%%export-timestamp 2024-03-23 16:25:39
+%%swing-rhythm true
+%%mix-timings true
+%%abc-version 2.1
+
+X: 1
+T: Epica_-_Introspect (4:00) - Lute of Ages
+%%part-name Lute of Ages
+%%made-for Lute of Ages
+Z: Turinthi of Gladden
+M: 4/4
+Q: 80
+K: C maj
+L: 1/8
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:27)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:57)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:27)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:57)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (2:27)
+z8 |
+[E,8B,8E8] |
+z4 E,/ B,/ E/ ^F/ G/ F/ B,/ E/ |
+^F/ G/ E/ B/ E,/ B,/ E/ F/ G/ F/ B,/ E/ F/ G/ E/ B/ |
+E,/ B,/ E/ ^F/ G/ F/ B,/ E/ F/ G/ E/ B/ E,/ B,/ E/ F/ |
+G/ ^F/ B,/ E/ F/ G/ E/ B/ +mf+ [E,/G/-e/-g/-] [B,/G/-e/-g/-] [E/G/-e/-g/-] [F/G/e/-g/-] [G/-e/-g/-] [F/G/e/g/] [B,/F/-e/-^f/-] [E/F/e/f/] |
+^F/ G/ E/ B/ [E,/E/-e/-] [B,/E/e/-] [E/-e/-] [E/-F/e/-] [E/-G/e/-] [E/F/e/] [B,//-E//b//-] [B,//b//-] [E//-F//b//-] [E//b//-] [F//-G//b//-] [F//b//-]
+	[G//-A//b//-] [G//b//-] [E//-B//b//-] [E//b//-] [B//-c//b//-] [B//b//] |
+[E,/d/-] [B,/d/-] [E/d/-] [^F/d/-] [G/c/d/-] [F/B/d/] [B,/A/-e/-^f/-] [E/A/-e/-f/-] [F/A/-e/-f/-] [G/A/e/-f/-] [E/G/e/-f/-] [F/B/e/f/] [E,/G/-e/-g/-]
+	[B,/G/-e/-g/-] [E/G/-e/-g/-] [F/G/e/g/] |
+G/ ^F/ [B,//-E//] B,// [E//-F//] E// [F//-G//] F// [G//-A//] G// [E//-B//] E// [B//-c//] B// [E,/d/-e/-g/-] [B,/d/-e/-g/-] [E/d/-e/-g/-] [F/d/e/-g/-]
+	[G/c/e/-g/-] [F/B/e/g/] [B,/A/-e/-a/-] [E/A/e/a/] |
+^F/ G/ [E/G/] [F/B/] [E,/E/-b/-] [B,/E/b/-] [E/-b/-] [E/-F/b/-] [E/-G/b/-] [E/F/b/] [B,/B/-b/-] [E/B/b/] [F/A/-e/-a/-] [G/A/e/a/] [E/B/e/-g/-] [B/e/g/] |
+% Bar 60 (2:57)
+[E,/e/-] [B,/e/-] [E/e/-] [^F/e/-] [G/e/-] [F/e/] [B,/e/-g/-] [E/e/g/-] [F/e/-^f/-g/-] [G/e/f/g/] [E/e/-f/g/-] [B/e/f/g/] [E,/e/-b/-] [B,/e/-b/-] [E/e/-b/-]
+	[F/e/b/] |
+G/ ^F/ [B,//-g//b//-] +mp+ [B,//e//b//-] +mf+ [E//-^f//b//-] +mp+ [E//g//b//] +mf+ [F//-e//-a//-b//] +mp+ [F//e//-g//a//] +mf+ [G//-e//-a//-] +mp+
+	[G//e//a//b//] +mf+ [E//-d//b//] +mp+ [E//b//-] +mf+ [B//-b//-c'//] +mp+ [B//d//b//] +mf+ [E,/e/-c'/-] [B,/e/-c'/-] [E/e/-c'/-] [F/e/-c'/-] [G/e/-c'/-]
+	[F/e/c'/] [B,/e/-g/-] [E/e/g/] |
+^F/ G/ [E/d/] [B/c'/] [E,/b/-] [B,/b/-] [E/b/] [F//-b//-] +mp+ [F//b//-c'//] +mf+ [G/a/b/-] [F/g/b/] [B,/e/-^f/-] [E/e/-f/-] [F/e/-f/-] [G/e/-f/-a/]
+	[E/e/-f/-b/] [B/e/f/g/] |
+[E,/e/-] [B,/e/-] [E/e/-] [^F/e/-] [G/e/-] [F/e/-] [B,/B/-e/-] [E/B/-e/-] [F/B/-e/-] [G/B/-e/-] [E/B/e/-] [B/e/] [E/-B/-e/-] [E/-B/-e/-^f/] +f+ [EBeg] |
+z/ B/ +mf+ G/ E/ B,/ G,/ E,/ z9/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (3:27)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (3:57)
+z8 |]

@@ -1,0 +1,127 @@
+%abc-2.1
+%%song-title       yewtree
+%%song-duration    3:01
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 4
+T: The Yew Tree (3:07) - Basic Flute
+%%part-name Basic Flute
+Z: Kaoss of Gladden
+M: 6/8
+Q: 100
+K: C maj
+
++fff+ z2 z/ E3/8 z/8 |
++ff+ E3/4 B// B3/8 z/8 B3/8 z/8 A3/8 z/8 A// B// |
+G3/8 z/8 +f+ ^F3/8 z/8 +ff+ D3/8 z/8 +fff+ E3/4 z// +ff+ E// +fff+ F// |
+G3/8 z/8 +ff+ ^F3/8 z/8 +f+ G3/8 z/8 +ff+ A3/8 z/8 G// A3/4 |
+B2- B// z// E// E// |
+E3/8 z/8 B// B3/4 B3/4 z// A// B// |
+G3/8 z/8 ^F3/8 z/8 +f+ D3/8 z/8 +ff+ E3/4 z// E// F// |
+G3/4 z// A// +f+ G// +fff+ ^F3/8 z/8 +ff+ E3/8 z/8 D3/8 z/8 |
++fff+ E2- E// z// +ff+ E// E// |
+% Bar 10 (0:16)
+A// B3/4 ^c3/8 z/8 d3/8 z/8 c3/8 z/8 A3/8 z/8 |
+B3/8 z/8 E/- E- E// z// E// E// |
+A3/4 z// A// +mf+ A// +ff+ A3/8 z/8 B3/8 z/8 A// +fff+ A//- |
+A2- A// z// +ff+ G// A// |
+B3/8 z/8 B3/8 z/8 +fff+ d// +ff+ B z// A// G// |
+A3/8 z/8 +fff+ A3/8 z/8 +ff+ ^F3/8 z/8 D/- D/- D3/8 z/8 |
+G3/8 z/8 +fff+ A3/4 +ff+ G// ^F3/8 z/8 E// D3/4 |
++fff+ E3/4 z// +ff+ B3/8 z/8 B// A3/4 +fff+ G3/8 z/8 |
+A3- |
+A3/4 z// +ff+ ^F// F// F3/8 z/8 +fff+ E// +ff+ D3/4 |
+% Bar 20 (0:34)
++fff+ E3- |
+E2- E// z// E3/8 z/8 |
++ff+ E3/4 B// B3/8 z/8 B3/8 z/8 A3/8 z/8 A// B// |
+G3/8 z/8 +f+ ^F3/8 z/8 +ff+ D3/8 z/8 +fff+ E3/4 z// +ff+ E// +fff+ F// |
+G3/8 z/8 +ff+ ^F3/8 z/8 +f+ G3/8 z/8 +ff+ A3/8 z/8 G// A3/4 |
++f+ B3/8 z/8 +fff+ E/- E/- E3/8 z5/8 +ff+ E// E// |
+E3/8 z/8 B// B3/4 B3/4 z// A// B// |
+G3/8 z/8 ^F3/8 z/8 +f+ D3/8 z/8 +ff+ E3/4 z// E// F// |
+G3/4 z// A// +f+ G// +fff+ ^F3/8 z/8 +ff+ E3/8 z/8 D3/8 z/8 |
+B3/8 z/8 E/- E/- E3/8 z5/8 E// E// |
+% Bar 30 (0:52)
+A// B3/4 ^c3/8 z/8 d3/8 z/8 c3/8 z/8 A3/8 z/8 |
+B3/8 z/8 E/- E- E// z// E// E// |
+A3/4 z// A// +mf+ A// +ff+ A3/8 z/8 B3/8 z/8 A// +fff+ A//- |
+A2- A// z// +ff+ G// A// |
+B3/8 z/8 B3/8 z/8 +fff+ d// +ff+ B z// A// G// |
+A3/8 z/8 +fff+ A3/8 z/8 +ff+ ^F3/8 z/8 D/- D/- D3/8 z/8 |
+G3/8 z/8 +f+ A3/4 +ff+ G// +f+ ^F3/8 z/8 E// +ff+ D3/4 |
++fff+ E3/4 z// +ff+ B3/8 z/8 B// A3/4 +fff+ G3/8 z/8 |
+A3- |
+A3/4 z// +ff+ ^F// F// F3/8 z/8 +fff+ E// +ff+ D3/4 |
+% Bar 40 (1:10)
++fff+ E3- |
+E2- E// z// E3/8 z/8 |
++ff+ E3/4 B// B3/8 z/8 B3/8 z/8 A3/8 z/8 A// B// |
+G3/8 z/8 +f+ ^F3/8 z/8 +ff+ D3/8 z/8 +fff+ E3/4 z// +ff+ E// +fff+ F// |
+G3/8 z/8 +ff+ ^F3/8 z/8 +f+ G3/8 z/8 +ff+ A3/8 z/8 G// A3/4 |
+B2- B// z// E// E// |
+E3/8 z/8 B// B3/4 B3/4 z// A// B// |
+G3/8 z/8 ^F3/8 z/8 +f+ D3/8 z/8 +ff+ E3/4 z// E// F// |
+G3/4 z// A// +f+ G// +fff+ ^F3/8 z/8 +ff+ E3/8 z/8 D3/8 z/8 |
++fff+ E2- E// z// +ff+ E// E// |
+% Bar 50 (1:28)
+A// B3/4 ^c3/8 z/8 d3/8 z/8 c3/8 z/8 A3/8 z/8 |
+B3/8 z/8 E/- E- E// z// E// E// |
+A3/4 z// A// +mf+ A// +ff+ A3/8 z/8 B3/8 z/8 A// +fff+ A//- |
+A2- A// z// +ff+ G// A// |
+B3/8 z/8 B3/8 z/8 +fff+ d// +ff+ B z// A// G// |
+A3/8 z/8 +fff+ A3/8 z/8 +ff+ ^F3/8 z/8 D/- D/- D3/8 z/8 |
+G3/8 z/8 +fff+ A3/4 +ff+ G// ^F3/8 z/8 E// D3/4 |
++fff+ E3/4 z// +ff+ B3/8 z/8 B// A3/4 +fff+ G3/8 z/8 |
+A3- |
+A3/4 z// +ff+ ^F// F// F3/8 z/8 +fff+ E// +ff+ D3/4 |
+% Bar 60 (1:46)
++fff+ E3- |
+E2- E// z// E3/8 z/8 |
++ff+ E3/4 B// B3/8 z/8 B3/8 z/8 A3/8 z/8 A// B// |
+G3/8 z/8 +f+ ^F3/8 z/8 +ff+ D3/8 z/8 +fff+ E3/4 z// +ff+ E// +fff+ F// |
+G3/8 z/8 +ff+ ^F3/8 z/8 +f+ G3/8 z/8 +ff+ A3/8 z/8 G// A3/4 |
+B2- B// z// E// E// |
+E3/8 z/8 B// B3/4 B3/4 z// A// B// |
+G3/8 z/8 ^F3/8 z/8 +f+ D3/8 z/8 +ff+ E3/4 z// E// F// |
+G3/4 z// A// +f+ G// +fff+ ^F3/8 z/8 +ff+ E3/8 z/8 D3/8 z/8 |
++fff+ E2- E// z// +ff+ E// E// |
+% Bar 70 (2:04)
+A// B3/4 ^c3/8 z/8 d3/8 z/8 c3/8 z/8 A3/8 z/8 |
+B3/8 z/8 E/- E- E// z// E// E// |
+A3/4 z// A// +mf+ A// +ff+ A3/8 z/8 B3/8 z/8 A// +fff+ A//- |
+A2- A// z// +ff+ G// A// |
+B3/8 z/8 B3/8 z/8 +fff+ d// +ff+ B z// A// G// |
+A3/8 z/8 +fff+ A3/8 z/8 +ff+ ^F3/8 z/8 D/- D/- D3/8 z/8 |
+G3/8 z/8 +fff+ A3/4 +ff+ G// ^F3/8 z/8 E// D3/4 |
++fff+ E3/4 z// +ff+ B3/8 z/8 B// A3/4 +fff+ G3/8 z/8 |
+A3- |
+A3/4 z// +ff+ ^F// F// F3/8 z/8 +fff+ E// +ff+ D3/4 |
+% Bar 80 (2:22)
++fff+ E3- |
+E2- E// z// E3/8 z/8 |
++ff+ e3/4 b// b3/8 z/8 b3/8 z/8 a3/8 z/8 a// b// |
+g3/8 z/8 +f+ ^f3/8 z/8 +ff+ d3/8 z/8 +fff+ e3/4 z// +ff+ e// +fff+ f// |
+g3/8 z/8 +ff+ ^f3/8 z/8 +f+ g3/8 z/8 +ff+ a3/8 z/8 g// a3/4 |
++f+ b3/8 z/8 +fff+ e/- e/- e3/8 z5/8 +ff+ e// e// |
+e3/8 z/8 b// b3/4 b3/4 z// a// b// |
+g3/8 z/8 ^f3/8 z/8 +f+ d3/8 z/8 +ff+ e3/4 z// e// f// |
+g3/4 z// a// +f+ g// +fff+ ^f3/8 z/8 +ff+ e3/8 z/8 d3/8 z/8 |
+b3/8 z/8 e/- e/- e3/8 z5/8 e// e// |
+% Bar 90 (2:40)
+%%Q: 90
+a5/18 b5/6 ^c5/12 z5/36 d5/12 z5/36 c5/12 z5/36 a5/12 z5/36 |
+b5/12 z5/36 e5/9- e10/9- e5/18 z5/18 e5/18 e5/18 |
+a5/6 z5/18 a5/18 +mf+ a5/18 +ff+ a5/12 z5/36 b5/12 z5/36 a5/18 +fff+ a5/18- |
+a20/9- a5/18 z5/18 +ff+ g5/18 a5/18 |
+b5/12 z5/36 b5/12 z5/36 +fff+ d5/18 +ff+ b10/9 z5/18 a5/18 g5/18 |
+a5/12 z5/36 +fff+ a5/12 z5/36 +ff+ ^f5/12 z5/36 d5/9- d5/9- d5/12 z5/36 |
+g5/12 z5/36 +f+ a5/6 +ff+ g5/18 +f+ ^f5/12 z5/36 e5/18 +ff+ d5/6 |
++fff+ e5/6 z5/18 +ff+ b5/12 z5/36 b5/18 a5/6 +fff+ g5/12 z5/36 |
+a10/3- |
+a5/6 z5/18 +ff+ ^f5/18 f5/18 f5/12 z5/36 +fff+ e5/18 +ff+ d5/6 |
+% Bar 100 (3:00)
++fff+ e10/3- |
+e20/9- e5/18 z5/6 |]
+

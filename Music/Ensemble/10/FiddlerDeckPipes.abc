@@ -1,0 +1,120 @@
+X: 41
+T: FiddleronDeck_Multi10 (3:02) - Bagpipe
+%%part-name Bagpipe
+C: Santiano
+Z: Arranged by Fin
+M: 4/4
+Q: 131
+K: C maj
+
+%%Q: 132
++pp+ z262/33 |
+[G,262/33-B,262/33-E262/33-] |
+%%Q: 130
+[G,524/65-B,524/65-E524/65-] |
+[G,524/65B,524/65E524/65] |
+%%Q: 131
+[^F,4A,4D4] [G,4B,4E4] |
+[G,8-B,8-E8-] |
+[G,8-B,8-E8-] |
+[G,8B,8E8] |
+[^F,4A,4D4] [G,4B,4E4] |
+% Bar 10 (0:16)
+[G,8B,8E8] |
+[^F,4A,4D4] [G,4B,4E4] |
+[C,4G,4C4E4] [G,4A,4B,4D4] |
++ppp+ [D,8^F,8A,8D8] |
++pp+ [G,8B,8E8] |
+[^F,4A,4D4] [G,4B,4E4] |
+[C,4G,4C4E4] [G,4A,4B,4D4] |
++ppp+ [D,8^F,8A,8D8] |
++pp+ [E,8G,8B,8E8] |
+[^F,8B,8D8] |
+% Bar 20 (0:34)
+[C,4E,4G,4C4] +ppp+ [D,4^F,4A,4D4] |
+[E,8G,8B,8E8] |
+[E,8G,8B,8E8] |
++pp+ [D,4^F,4A,4D4] +ppp+ [E,4G,4B,4E4] |
++pp+ [C,4E,4G,4C4] [D,4^F,4A,4D4] |
++ppp+ [E,8G,8B,8E8] |
++pp+ [C,4G,4C4E4] [G,4B,4D4] |
+[A,4C4E4] [E,4G,4B,4E4] |
+[A,4C4E4] [E,4G,4B,4E4] |
++ppp+ [D,4^F,4A,4D4] [E,4G,4B,4E4] |
+% Bar 30 (0:53)
++pp+ [C,4G,4C4E4] [G,4B,4D4] |
+[A,4C4E4] [E,4G,4B,4E4] |
+[A,4C4E4] [E,4G,4B,4E4] |
++ppp+ [D,4^F,4A,4D4] [E,4G,4B,4E4] |
++pp+ [C,8G,8C8E8] |
++ppp+ [D,8G,8A,8D8] |
+[D,^F,A,D] z z2 z4 |
++pp+ [G,8-B,8-E8-] |
+[G,8-B,8-E8-] |
+[G,8B,8E8] |
+% Bar 40 (1:11)
+[^F,4A,4D4] [G,4B,4E4] |
+[G,8B,8E8] |
+[^F,4A,4D4] [G,4B,4E4] |
+[C,4G,4C4E4] [G,4A,4B,4D4] |
++ppp+ [D,8^F,8A,8D8] |
++pp+ [G,8B,8E8] |
+[^F,4A,4D4] [G,4B,4E4] |
+[C,4G,4C4E4] [G,4A,4B,4D4] |
++ppp+ [D,8^F,8A,8D8] |
++pp+ [E,8G,8B,8E8] |
+% Bar 50 (1:29)
+[^F,8B,8D8] |
+[C,4E,4G,4C4] +ppp+ [D,4^F,4A,4D4] |
+[E,8G,8B,8E8] |
+[E,8G,8B,8E8] |
++pp+ [D,4^F,4A,4D4] +ppp+ [E,4G,4B,4E4] |
++pp+ [C,4E,4G,4C4] [D,4^F,4A,4D4] |
++ppp+ [E,8G,8B,8E8] |
++pp+ [C,4G,4C4E4] [G,4B,4D4] |
+[A,4C4E4] [E,4G,4B,4E4] |
+[A,4C4E4] [E,4G,4B,4E4] |
+% Bar 60 (1:48)
++ppp+ [D,4^F,4A,4D4] [E,4G,4B,4E4] |
++pp+ [C,4G,4C4E4] [G,4B,4D4] |
+[A,4C4E4] [E,4G,4B,4E4] |
+[A,4C4E4] [E,4G,4B,4E4] |
++ppp+ [D,4^F,4A,4D4] [E,4G,4B,4E4] |
++pp+ [C,8G,8C8E8] |
++ppp+ [D,4^F,4A,4D4] z4 |
++pp+ [E,8G,8B,8E8] |
++ppp+ [D,4^F,4A,4D4] [E,4G,4B,4E4] |
++pp+ [C,4G,4C4E4] [D,4^F,4A,4D4] |
+% Bar 70 (2:06)
++ppp+ [E,8G,8B,8E8] |
++pp+ [E,8G,8B,8E8] |
++ppp+ [D,4^F,4A,4D4] [E,4G,4B,4E4] |
++pp+ [C,4G,4C4E4] [D,4^F,4A,4D4] |
++ppp+ [E,8G,8B,8E8] |
+z8 |
+z8 |
+z8 |
+z8 |
++pp+ [C,4G,4C4E4] [G,4B,4D4] |
+% Bar 80 (2:24)
+[A,4C4E4] [E,4G,4B,4E4] |
+[A,4C4E4] [E,4G,4B,4E4] |
++ppp+ [D,4^F,4A,4D4] [E,4G,4B,4E4] |
++pp+ [C,8G,8C8E8] |
++ppp+ [D,8G,8A,8D8] |
++pp+ [C,4G,4C4E4] [G,4B,4D4] |
+[A,4C4E4] [E,4G,4B,4E4] |
+[A,4C4E4] [E,4G,4B,4E4] |
++ppp+ [D,4^F,4A,4D4] [E,4G,4B,4E4] |
++pp+ [C,4G,4C4E4] [G,4B,4D4] |
+% Bar 90 (2:43)
+[A,4C4E4] [E,4G,4B,4E4] |
+[A,4C4E4] [E,4G,4B,4E4] |
++ppp+ [D,4^F,4A,4D4] [E,4G,4B,4E4] |
++pp+ [C,8G,8C8E8] |
++ppp+ [D,8G,8A,8D8] |
+[D,^F,A,D] z z2 z4 |
++pp+ [G,8-B,8-E8-] |
+[G,8-B,8-E8-] |
+[G,8B,8E8] |
+[^F,4A,4D4] [G,2B,2E2] z2 |]

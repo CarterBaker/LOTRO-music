@@ -1,0 +1,77 @@
+X: 30
+T: Angel of the Morning (2:26) - Theorbo
+%%part-name Theorbo
+C: Juice Newton
+Z: Agii
+M: 4/4
+Q: 100
+K: C maj
+
++mp+ z8 |
+z8 |
+C2- C/ z/ +f+ C/ z/ +mf+ F3/2 z/ F- F// z3/4 |
++mp+ G2- G/ z/ +f+ G/ z/ +mf+ F3/2 z/ F- F// z3/4 |
++mp+ C2- C/ z/ +f+ C/ z/ F2- F/ z/ +mf+ F3/4 z// |
++mp+ G2- G/ z/ +f+ G/ z/ +mp+ F2- F/ z/ +f+ F/ z/ |
++mp+ C2- C/ z/ +f+ C/ z/ +mf+ F3/2 z/ F- F// z3/4 |
++f+ G2- G/ z/ +mf+ G3/4 z// F3/2 z/ F- F// z3/4 |
++mp+ C2- C/ z/ +f+ C/ z/ +mp+ F2- F/ z/ +f+ F/ z/ |
+% Bar 10 (0:21)
+G2- G/ z/ +mf+ G3/4 z// +mp+ F2- F/ z/ +f+ F/ z/ |
++mp+ D2- D/ z/ +f+ D/ z/ F2- F/ z/ +mf+ F3/4 z// |
+G2- G3/4 z// G/ z/ G2- G3/4 z// G3/4 z// |
++mp+ D2- D/ z/ +f+ D/ z/ F2- F/ z/ +mf+ F3/4 z// |
++mp+ G2- G/ z/ +f+ G/ z/ +mf+ F3/2 z/ F- F// z3/4 |
++f+ C2- C/ z/ +mf+ C3/4 z// F3/2 z/ F- F// z3/4 |
++f+ G2- G3/4 z// +mf+ G/ z/ G2- G3/4 z// G/ z/ |
++f+ C2- C/ z/ +mf+ C3/4 z// +mp+ F2- F/ z/ +f+ F/ z/ |
+G2- G3/4 z// +mf+ G/ z/ G2- G3/4 z// G/ z/ |
+C3/2 z/ C- C// z3/4 +f+ F2- F/ z/ +mf+ F3/4 z// |
+% Bar 20 (0:45)
++f+ G2- G3/4 z// +mf+ G/ z/ G2- G3/4 z// G/ z/ |
++f+ F2- F3/4 z// +mf+ F/ z/ F2- F3/4 z// F/ z/ |
++f+ C2- C/ z/ +mf+ C3/4 z// +mp+ F2- F/ z/ +f+ F/ z/ |
++mp+ G2- G/ z/ +f+ G/ z/ F2- F/ z/ +mf+ F3/4 z// |
++mp+ C2- C/ z/ +f+ C/ z/ +mp+ F2- F/ z/ +f+ F/ z/ |
++mf+ G3/2 z/ G- G// z3/4 +f+ F2- F/ z/ +mf+ F3/4 z// |
++mp+ C2- C/ z/ +f+ C/ z/ F2- F/ z/ +mf+ F3/4 z// |
++f+ G2- G/ z/ +mf+ G3/4 z// F3/2 z/ F- F// z3/4 |
++mp+ C2- C/ z/ +f+ C/ z/ +mp+ F2- F/ z/ +f+ F/ z/ |
+G2- G/ z/ +mf+ G3/4 z// +f+ F2- F/ z/ +mf+ F3/4 z// |
+% Bar 30 (1:09)
++f+ C2- C/ z/ +mf+ C3/4 z// +mp+ F2- F/ z/ +f+ F/ z/ |
++mp+ G2- G/ z/ +f+ G/ z/ +mp+ F2- F/ z/ +f+ F/ z/ |
+D2- D/ z/ +mf+ D3/4 z// +f+ F2- F/ z/ +mf+ F3/4 z// |
++f+ G2- G3/4 z// +mf+ G/ z/ +f+ G3 G3/4 z// |
++mp+ D2- D/ z/ +f+ D/ z/ +mf+ F3/2 z/ F- F// z3/4 |
++mp+ G2- G/ z/ +f+ G/ z/ +mf+ F3/2 z/ F- F// z3/4 |
+C3/2 z/ C- C// z3/4 F3/2 z/ F- F// z3/4 |
+G2- G3/4 z// G/ z/ G2- G3/4 z// G3/4 z// |
+C3/2 z/ C- C// z3/4 F3/2 z/ F- F// z3/4 |
++f+ G2- G3/4 z// +mf+ G/ z/ G2- G3/4 z// G/ z/ |
+% Bar 40 (1:33)
++f+ C2- C/ z/ +mf+ C3/4 z// +f+ F2- F/ z/ +mf+ F3/4 z// |
++f+ G2- G3/4 z// +mf+ G/ z/ +f+ G3 G3/4 z// |
++mf+ F2- F3/4 z// F/ z/ F2- F3/4 z// F3/4 z// |
++f+ F2- F3/4 z// +mf+ F/ z/ +mp+ F/ z/ +mf+ F3/2 z/ F3/4 z// |
+C2- C3/4 z// C/ z/ C2- C3/4 z// C3/4 z// |
++f+ C2- C3/4 z// +mf+ C/ z/ +f+ C3 C3/4 z// |
+F2- F3/4 z// +mf+ F/ z/ +f+ F3 E3/4 z// |
+F2- F3/4 z// +mf+ F/ z/ +f+ F3 A,3/4 z// |
+C2- C3/4 z// +mf+ C/ z/ +f+ C3 B,3/4 z// |
+C2- C3/4 z// +mf+ C/ z/ +f+ C3 E3/4 z// |
+% Bar 50 (1:57)
+F2- F3/4 z// +mf+ F/ z/ F2- F3/4 z// F/ z/ |
++f+ G2- G3/4 z// +mf+ G/ z/ G2- G3/4 z// G/ z/ |
++f+ C2- C/ z/ +mf+ C3/4 z// +mp+ F2- F/ z/ +f+ F/ z/ |
+G2- G3/4 z// +mf+ G/ z/ G2- G3/4 z// G/ z/ |
++f+ C2- C/ z/ +mf+ C3/4 z// +f+ F2- F/ z/ +mf+ F3/4 z// |
++f+ G2- G3/4 z// +mf+ G/ z/ G2- G3/4 z// G/ z/ |
++f+ C2- C/ z/ +mf+ C3/4 z// +f+ F2- F/ z/ +mf+ F3/4 z// |
++f+ G2- G3/4 z// +mf+ G/ z/ +mp+ G/ z/ +mf+ G3/2 z/ G3/4 z// |
+C3/2 z/ C- C// z3/4 +mp+ F2- F/ z/ +f+ F/ z/ |
++mf+ G2- G3/4 z// G/ z/ G2- G3/4 z// G3/4 z// |
+% Bar 60 (2:21)
+G2- G/ z/ G// z3/4 G// z3/4 G z G// z3/4 |
+G/ z/ +mp+ D/ z/ +mf+ E/ z3/2 G- G// z11/4 |
+z8 |]

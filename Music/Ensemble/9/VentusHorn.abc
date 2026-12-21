@@ -1,0 +1,16 @@
+X: 1
+T: Afer Ventus-horn (Enya)(2:58)
+Z: Transcribed by LotRO MIDI Player: http://lotro.acasylum.com/midi
+%  Original file: ventus.mid
+%  Transpose: -2
+L: 1/4
+Q: 120
+K: C
+
+z16 z16 z16 z4 G,13/8 z3/8 ^G,13/8 z3/8 ^C,13/8 z3/8 ^D,13/8 z3/8
+=G,13/8 z3/8 ^G,13/8 z3/8 ^C,13/8 z3/8 ^D,13/8 z16 z16 z16 z16 z16
+z16 z16 z16 z16 z67/8 [^D,4^A,4] [^G,4C4] [^C,4^G,4] [^A,4^D,4]
+[^D,4^A,4] [^G,4C4] [^C,4^G,4] [^A,4^D,4] [^D,4^A,4] [C4^G,4]
+[^C,4^G,4] [^A,4^D,4] z16 z16 z8 =G,2 ^G,2 ^C,2 ^D,2 =G,2 ^G,2 ^C,2
+^D,2 =G,2 ^G,2 ^C,2 ^D,2 =G,2 ^G,2 ^C,2 ^D,2 =G,2 ^G,2 ^C,2 ^D,2 =G,2
+^G,2 ^C,2 ^D,2 

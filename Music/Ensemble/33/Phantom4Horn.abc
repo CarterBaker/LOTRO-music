@@ -1,0 +1,156 @@
+%abc-2.1
+%%song-title       AndrewLloydWebber Phantom of the Opera
+%%song-duration    4:14
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 6
+T: Phantom of the Opera (4:15) - Basic Horn
+%%part-name Basic Horn
+Z: Kaoss of Gladden
+M: 4/4
+Q: 120
+K: C maj
+
++fff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 d- [^c//-d//] c3/4- [=c//-^c//] =c3/4- [B//-c//] B3/4- |
+[^A//-B//] A7/4- A3/4 z21/4 |
+z4 ^A3/4 z// B3/4 z// c3/4 z// ^c3/4 z// |
+d2- d3/4 z21/4 |
+% Bar 10 (0:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:38)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 d3/4 z// ^c3/4 z// =c3/4 z// B3/4 z// |
+^A4- A- A// z11/4 |
+% Bar 30 (0:58)
+^G3/4 z// ^A- A// z23/4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:38)
+z4 d3/4 z// ^c3/4 z// =c3/4 z// B3/4 z// |
+^A4- A- A// z11/4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 z3 ^D3/4 z// |
+% Bar 80 (2:38)
+F- F// z27/4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (2:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+F F F F F F F F |
+F F F F F F F F |
+^C C C C C C C C |
+% Bar 100 (3:18)
+^C C C C C D ^D E |
+F F F F F F F F |
+F F F F F E ^D =D |
+^C C C C C C C C |
+^C C C C C D ^D E |
+F F F ^D F F F F |
+F F F F F E ^D =D |
+^C C C B, C C C C |
+^C C C C C ^D F ^F |
+G G G F G G G G |
+% Bar 110 (3:38)
+G G G G G ^F =F E |
+^D D D ^C D D D D |
+^D D D D D E F ^F |
+G G G F G G G G |
+G G G G G ^F =F E |
+^D D D ^C D D D D |
+^D D D D D F G ^G |
+A A A G A A A A |
+A A A A A ^G =G ^F |
+F F F ^D F F F F |
+% Bar 120 (3:58)
+F F F F F ^F G ^G |
+A A A G A A A A |
+A A A A A ^G =G ^F |
+F F F ^D F F F F |
+F F F F F ^F G ^G |
+A A A G A A A A |
+A A A A A ^G =G ^F |
+A8- |
+%%Q: 125
+A96/25 z96/25 |]
+

@@ -1,0 +1,132 @@
+X: 8
+T: Jimi Hendrix_-_Purple Haze (Live) (3:40) - Basic Drum
+%%part-name Basic Drum
+%%made-for Basic Drum
+Z: Turinthi of Gladden
+M: 4/4
+Q: 120
+K: C maj
+L: 1/8
+
++ff+ z8 |
+z6 [E2c'2] |
+[D2A2^A2] [F,Ec'] [DA] [F,Ec'] [DA] [F,Ec'] [DA] |
+[F,Ec'] [D^A] [F,Ec'] [DA] [F,Ec'] [DA] [F,Ec'] [DA] |
+[F,Ec'] [D^A] [F,Ec'] [DA] [F,Ec'] [DA] [F,Ec'] [DA] |
+[F,Ec'] [D^A] [F,Ec'] [DA] [F,Ec'] [DA] [F,Ec'] [DA] |
+[F,DE^Ac'] [DA] [F,Ec'] [DA] [F,Ec'] [DA] [F,Ec'] [DA] |
+[F,DE^Ac'] [DA] [F,Ec'] [DA] [F,Ec'] [DA] [F,Ec'] [DA] |
+[F,DE^Ac'] [DA] [F,Ec'] [DA] [F,Ec'] [DA] [F,Ec'] [DA] |
+% Bar 10 (0:18)
+[F,DE^Ac'] [DA] [F,Ec'] [DA] [F,Ec'] [D/A/] [E/c'/] [^C,/E/c'/] [E/c'/] z |
+[D2A2^A2] +fff+ [F,Ec'] +ff+ [F,DA] [F,Ec'] [F,DA] [F,/E/c'/] [E/c'/] [F,DA] |
+[F,Ec'] [F,D^A] [F,/E/c'/] [E/c'/] [F,DA] F,/ [E/c'/] [F,Ec'] [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] |
+[DA^A] [F,DA] [F,Ec'] [F,DA] [F,Ec'] [F,DA] [F,/E/c'/] [E/c'/] [F,DA] |
+[F,Ec'] [F,D^A] [F,/E/c'/] [E/c'/] [F,DA] F,/ [E/c'/] [F,Ec'] [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] |
+[DA^A] [F,DA] [F,Ec'] [F,DA] [F,Ec'] [F,DA] [F,/E/c'/] [E/c'/] [F,DA] |
+[F,Ec'] [F,D^A] [F,/E/c'/] [E/c'/] [F,DA] F,/ [E/c'/] [F,Ec'] [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] |
+[DA^A] [F,DA] [F,Ec'] [F,DA] [F,Ec'] [F,DA] [F,/E/c'/] [E/c'/] [F,DA] |
+[F,Ec'] [F,D^A] [F,/E/c'/] [E/c'/] [F,DA] F,/ [E/c'/] [F,Ec'] [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] |
+[DA^A] [F,DA] [F,Ec'] [F,DA] [F,Ec'] [F,DA] [F,/E/c'/] [E/c'/] [F,DA] |
+% Bar 20 (0:38)
+[F,Ec'] [F,D^A] [F,/E/c'/] [E/c'/] [F,DA] F,/ [E/c'/] [F,Ec'] [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] |
+[E8c'8] |
+z2 [E2c'2] [F,Ec'] [F,D^A] [D2=A2^A2] |
+[F,D^A] [F,/E/c'/] [E/c'/] [D2=A2^A2] [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] [D2=A2^A2] |
+[DA^A] [F,DA] [F,Ec'] [F,DA] [F,Ec'] [F,DA] [F,/E/c'/] [E/c'/] [F,DA] |
+[F,Ec'] [F,D^A] [F,/E/c'/] [E/c'/] [F,DA] F,/ [E/c'/] [F,Ec'] [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] |
+[DA^A] [F,DA] [F,Ec'] [F,DA] [F,Ec'] [F,DA] [F,/E/c'/] [E/c'/] [F,DA] |
+[F,Ec'] [F,D^A] [F,/E/c'/] [E/c'/] [F,DA] F,/ [E/c'/] [F,Ec'] [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] |
+[DA^A] [F,DA] [F,Ec'] [F,DA] [F,Ec'] [F,DA] [F,/E/c'/] [E/c'/] [F,DA] |
+[F,Ec'] [F,D^A] [F,/E/c'/] [E/c'/] [F,DA] F,/ [E/c'/] [F,Ec'] [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] |
+% Bar 30 (0:58)
+[E8c'8] |
+z2 [E2c'2] [F,Ec'] [F,D^A] [D2=A2^A2] |
+[F,D^A] [F,/E/c'/] [E/c'/] [D2=A2^A2] [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] [D2=A2^A2] |
+[F,D^A] F, [F,Ec'] F, [F,DA] F, [F,Ec'] F, |
+[F,D^A] F, [F,Ec'] F, [F,DA] F, [F,Ec'] F, |
+[F,D^A] F, [F,Ec'] F, [F,DA] F, [F,Ec'] F, |
+[D2A2^A2] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] F,/ [E/c'/] |
+[F,/E/c'/] [E/c'/] [F,Ec'] [F,D^A] [F,/E/c'/] [E/c'/] [F,Ec'] F,/ [E/c'/] [F,/E/c'/] [E/c'/] [F,Ec'] |
+[F,D^A] [F,DA] [F,Ec'] F, [F,DA] [F,DA] [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] |
+[F,D^A] [F,DA] [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] F,/ [E/c'/] [F,/E/c'/] [E/c'/] F,/ [E/c'/] [F,/E/c'/] [E/c'/] |
+% Bar 40 (1:18)
+[F,D^A] [F,DA] [E=Ac'] F, [F,D^A] [F,DA] [E=Ac'] F, |
+[F,D^A] [F,/D/A/] +mf+ B,// +f+ B,// +ff+ [F,B,] [F,//B,//] +f+ B,// +ff+ B,/ F,/ +mf+ a// +f+ a// +ff+ [F,a] [F,//a//] +f+ a// +ff+ a/ [F,DA] |
+[DA^A] [F,DA] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] F,/ [E/c'/] |
+[D4/3A4/3^A4/3] [D4/3=A4/3^A4/3] [D4/3=A4/3^A4/3] [D2=A2^A2] [F,Ec'] [F,DA] |
+[F,D^A] [F,DA] [F,Ec'] F, [F,Ec'] F, [F,Ec'] F, |
+[F,Ec'] [F,D^A] [D4/3=A4/3^A4/3] [D4/3=A4/3^A4/3] [D4/3=A4/3^A4/3] [D=A^A] [DA] |
+[DA^A] [F,DA] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] F,/ [E/c'/] |
+[F,/E/c'/] [E/c'/] [F,Ec'] [F,D^A] F,/ [E/c'/] [F,/E/c'/] [E/c'/] [F,Ec'] [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] |
+[F,D^A] [F,DA] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] F, |
++fff+ [F,4/3B,4/3D4/3^A4/3] [F,4/3B,4/3D4/3A4/3] [F,4/3B,4/3D4/3A4/3] [F,4/3E4/3c'4/3] [F,4/3E4/3c'4/3] [F,4/3E4/3c'4/3] |
+% Bar 50 (1:38)
++ff+ [F,D^A] [F,DA] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] F,/ [E/c'/] |
+[F,/E/c'/] [E/c'/] [F,Ec'] [F,D^A] [F,/E/c'/] [E/c'/] [F,Ec'] +fff+ [F,/E/c'/] +mp+ [E/c'/] +ff+ [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] |
+[F,D^A] [F,DA] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] F,/ [E/c'/] |
+[F,/E/c'/] +mp+ [E/c'/] +ff+ [F,Ec'] [F,D^A] F,/ [E/c'/] [F,Ec'] [F,DA] [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] |
+[F,D^A] [F,DA] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] F,/ [E/c'/] |
+[F,/E/c'/] +mp+ [E/c'/] +ff+ [F,Ec'] [F,/D/^A/] [E/c'/] [F,Ec'] [F,4/3E4/3c'4/3] [F,4/3B,4/3] [F,4/3a4/3] |
+[F,D^A] [F,DA] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] F,/ [E/c'/] |
+[F,/E/c'/] [E/c'/] [F,Ec'] [F,/D/^A/] [E/c'/] [F,Ec'] [F,4/3E4/3c'4/3] [F,4/3B,4/3] [F,4/3a4/3] |
+[DA^A] [DA] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] [F,/E/c'/] [E/c'/] |
+[F,/E/c'/] [E/c'/] [F,D^A] [F,Ec'] [F,/E/c'/] [E/c'/] [^C,/B,/] B,/ B,/ B,/ a/ a/ ^C/ C/ |
+% Bar 60 (1:58)
+[DA^A] [DA] [F,Ec'] [DA] [F,Ec'] [DA] [^C,Ec'] [F,DA] |
+[F,Ec'] [D^A] [F,Ec'] [DA] [F,Ec'] [DA] [^C,Ec'] [F,DA] |
+[F,Ec'] [D^A] [F,Ec'] [DA] [F,Ec'] [DA] [^C,Ec'] [F,DA] |
+[F,Ec'] [D^A] [F,Ec'] [DA] [F,Ec'] [DA] [^C,Ec'] [F,DA] |
+[F,Ec'] [D^A] [F,Ec'] [DA] [F,Ec'] [DA] [^C,Ec'] [F,DA] |
+[F,Ec'] [D^A] [F,Ec'] [DA] [F,Ec'] [DA] [^C,Ec'] [F,DA] |
+[F,Ec'] [D^A] [F,Ec'] [DA] [F,Ec'] [DA] [^C,Ec'] [F,DA] |
+[F,Ec'] [D^A] [F,Ec'] [DA] [F,Ec'] [DA] [F,Ec'] [E/c'/] [E/c'/] |
+[DA^A] [F,DA] [F,Ec'] [F,/D/A/] [E/c'/] [F,Ec'] [F,DA] [F,Ec'] [F,DA] |
+[F,Ec'] [F,D^A] [F,Ec'] [F,DA] [F,/E/c'/] [E/c'/] [F,DA] [F,Ec'] [F,/E/c'/] [E/c'/] |
+% Bar 70 (2:18)
+[DA^A] [F,DA] [F,Ec'] F, [F,B,] [F,DA] [F,Ec'] [F,//E//c'//] [E//c'//] [E//c'//] B,// |
+[F,D^A] [F,DA] +fff+ [F,Ec'] +ff+ F,/ +fff+ [E/c'/] +ff+ [F,DA] +fff+ [F,/E/c'/] +mp+ [E/c'/] +ff+ [F,/E/c'/] [E/c'/] [F,Ec'] |
+[DA^A] [F,DA] [F,Ec'] [F,/D/A/] [E/c'/] [F,Ec'] [F,/D/A/] [E/c'/] [F,Ec'] [F,/D/A/] [E/c'/] |
+[F,Ec'] [F,/D/^A/] [E/c'/] [F,Ec'] [F,/D/A/] [E/c'/] [E=Ac'] [E/c'/] [E/c'/] [E/c'/] [E/c'/] [E/c'/] [E/c'/] |
+[E2c'2] z2 [E/c'/] [E/c'/] [Ec'] z2 |
+z2 [E2c'2] [F,Ec'] [F,D^A] [D2=A2^A2] |
+[F,D^A] [F,/E/c'/] [E/c'/] [D2=A2^A2] [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] [D2=A2^A2] |
+[D2A2^A2] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] F, |
+[F,D^A] [F,DA] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] F, |
+[F,D^A] [F,DA] [F,Ec'] F, [F,DA] [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] [E/c'/] [E/c'/] |
+% Bar 80 (2:38)
+[DA^A] [F,DA] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] F, |
++fff+ [F,4/3E4/3c'4/3] [F,4/3E4/3c'4/3] [F,4/3E4/3c'4/3] +ff+ [F,/D/^A/] [E/c'/] [F,/E/c'/] [E/c'/] [F,/E/c'/] +mp+ [E/c'/] +ff+ [F,DA] |
+[DA^A] [F,DA] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] F, |
+[F,Ec'] [F,D^A] [F,Ec'] F, [F,Ec'] [F,DA] [F,/E/c'/] [E/c'/] [F,/B,/] a/ |
+[DA^A] [F,DA] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] F, |
+[F,/E/c'/] [E/c'/] [F,/B,/] +mp+ [E/c'/] +ff+ [F,/B,/] B,/ [F,/a/] +mp+ [E/c'/] +ff+ [F,Ec'] [F,D^A] [F,Ec'] [F,DA] |
+[DA^A] [F,DA] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] F, |
++fff+ [F,Ec'] +ff+ [F,/E/c'/] [E/c'/] [F,/E/c'/] [E/c'/] [F,/B,/] B,/ [F,/D/^A/] +f+ [E//c'//] +ff+ [E//c'//] [F,Ec'] [F,/D/E/A/c'/] +f+ B,// +ff+ B,// [F,/B,/]
+	[D/A/] |
+[DA^A] [DA] [F,Ec'] F, [F,/D/A/] [E/c'/] F, [F,Ec'] [F,DA] |
+[F,D^A] [F,DA] [F,Ec'] F,/ [E/c'/] [F,4/3B,4/3D4/3A4/3] [F,4/3B,4/3D4/3A4/3] [F,4/3B,4/3D4/3A4/3] |
+% Bar 90 (2:58)
+[DA^A] [DA] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] F, |
+[D4/3A4/3^A4/3] [D4/3=A4/3^A4/3] [D4/3=A4/3^A4/3] [D2=A2^A2] F, [F,DA] |
+[DA^A] [DA] [F,Ec'] F, [F,4/3D4/3A4/3] [F,4/3D4/3A4/3] [F,4/3D4/3A4/3] |
+[F,D^A] F, [F,4/3D4/3A4/3] [F,4/3D4/3A4/3] [F,4/3D4/3A4/3] [F,Ec'] [F,DA] |
+[DA^A] [DA] [F,Ec'] F, [F,DA] [F,DA] [F,Ec'] F, |
++fff+ [F,Ec'] +ff+ [F,/E/c'/] [E/c'/] [F,Ec'] [F,/E/c'/] [E/c'/] [F,/D/^A/] [E/c'/] [F,/E/c'/] [E/c'/] [F,/B,/] B,/ [F,/a/] a/ |
+[DA^A] [DA] [F,Ec'] [DA] [F,Ec'] [DA] [^C,Ec'] [F,DA] |
+[F,Ec'] [D^A] [F,Ec'] [DA] [F,Ec'] [DA] [^C,Ec'] [F,DA] |
+[F,Ec'] [D^A] [F,Ec'] [DA] [F,Ec'] [DA] [^C,Ec'] [F,DA] |
+[F,Ec'] [D^A] [F,Ec'] [DA] [F,Ec'] [DA] [^C,Ec'] [F,DA] |
+% Bar 100 (3:18)
+[F,Ec'] [D^A] [F,Ec'] [DA] [F,Ec'] [DA] [^C,Ec'] [F,DA] |
+[F,Ec'] [D^A] [F,Ec'] [DA] [F,Ec'] [DA] [^C,Ec'] [F,DA] |
+[F,Ec'] [D^A] [F,Ec'] [DA] [F,Ec'] [DA] [^C,Ec'] [F,DA] |
+[D8A8^A8] |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 110 (3:38)
+z8 |]

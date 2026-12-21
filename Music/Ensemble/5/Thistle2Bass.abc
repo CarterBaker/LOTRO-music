@@ -1,0 +1,73 @@
+%abc-2.1
+%%song-title       A Gift Of A Thistle
+%%song-composer    Braveheart
+%%song-duration    2:02
+%%song-transcriber Trystan Laryssa
+%%abc-creator Maestro v3.1.5
+%%export-timestamp 2024-04-11 02:21:04
+%%swing-rhythm false
+%%mix-timings true
+%%abc-version 2.1
+
+X: 3
+T: A Gift Of A Thistle (2:05) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+C: Braveheart
+Z: Trystan Laryssa
+M: 4/4
+Q: 80
+K: C maj
+L: 1/8
+
+%%Q: 100
++mf+ z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+z32/5 |
+% Bar 10 (0:21)
+z32/5 |
+z32/5 |
+z32/5 |
+%%Q: 80
+z8 |
+z8 |
+z8 |
+F,7- F,/6 z/3 z/ |
+G,7- G,/6 z/3 z/ |
+A,8- |
+A,21/4 z7/4 z/ z/ |
+% Bar 20 (0:49)
+F,7- F,/6 z/3 z/ |
+G,7- G,/6 z/3 z/ |
+A,8- |
+A,21/4 z7/4 z/ z/ |
++f+ F,8 |
+G,8 |
+A,8 |
+F,8- |
+F,3- F,/6 z/3 z/ F,4- |
+F,7/2- F,/3 z/6 G,4- |
+% Bar 30 (1:19)
+G,7/2- G,/3 z/6 A,4- |
+A,8 |
+z2 z/ z3/2 F,4- |
+F,2- F,/3 z/6 z3/2 G,4- |
+G,2- G,/3 z/6 z3/2 A,4- |
+A,8 |
+z2 z/ z11/2 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:49)
+z8 |
+z8 |
+z8 |
+z8 |
++mf+ A,8 |]
+

@@ -1,0 +1,174 @@
+X: 151
+T: Storm (4:35) - Bardic Fiddle (7)
+%%part-name Bardic Fiddle (7)
+%%made-for Bardic Fiddle
+C: Talisk (MIDI by Valorye MacSiolesean)
+Z: Raymiond of Sting
+M: 4/4
+Q: 130
+K: C maj
+L: 1/8
+
+%%Q: 109
++mf+ A1040/109 |
+B1040/109 |
+d1040/109 |
+e1040/109 |
+A1040/109 |
+B1040/109 |
+^F1040/109- |
+^F520/109 ^G520/109 |
+A1040/109 |
+% Bar 10 (0:20)
+B1040/109 |
+^f1040/109 |
+^g1040/109 |
+^F780/109 A260/109 |
+^G520/109 B65/218 ^c975/218 |
+^c65/218 d2015/218- |
+d520/109
+	%%Q: 120
+	^g13/3 |
+D13/3 E13/3 |
+^C13/3 E13/3 |
+D13/3 E13/3 |
+% Bar 20 (0:42)
+^C13/3 ^F13/6 E13/6 |
+D13/3 E13/3 |
+^C13/3 E13/3 |
+D13/3 E13/3 |
+^C13/3 ^F13/6 E13/6 |
+D13/3 E13/3 |
+^C13/3 E13/3 |
+D13/3 E13/3 |
+^C13/3 ^F13/6 E13/6 |
+D13/3 E13/3 |
+% Bar 30 (1:02)
+^C13/3 E13/3 |
+D13/3 E13/3 |
+^C13/3 ^F13/6 E13/6 |
+%%Q: 130
+^F3 ^G3 A2- |
+A A3 A2 B2 |
+^F3 ^G3 E2- |
+E E3 A2 ^G2 |
+^F3 ^G3 A2- |
+A A3 A2 B2 |
+^F3 ^G3 E2- |
+% Bar 40 (1:21)
+E E3 A2 ^G2 |
+^f3 ^g3 a2- |
+a a3 g/3 a2/3- a ^g2 |
+^f3 ^g3 e2- |
+e e3 ^g/3 a2/3- a b2 |
+^f3 ^g3 a2- |
+a a3 g/3 a2/3- a ^g2 |
+^f3 ^g3 e2- |
+e e4 z ^c/3 ^F2/3- F |
+^F F F F F F ^c/3 F2/3- F |
+% Bar 50 (1:39)
+^F F F F F F ^C2 |
+^C C C C C C ^c/3 ^F2/3- F |
+^f3 ^g3 ^c/3 ^F2/3- F |
+^F F F F F F ^c/3 F2/3- F |
+^F F F F F F ^C2 |
+^C C C C C C ^c/3 ^F2/3- F |
+^c3 e3 ^F2- |
+^F2 ^G4 D2- |
+D2 ^C4 ^F2- |
+^F2 ^G4 F2- |
+% Bar 60 (1:57)
+^F2 F4 F2- |
+^F2 ^G4 D2- |
+D2 ^C4 ^F2- |
+^F2 ^G4 F2- |
+^F2 F4 D2- |
+D2 E3 ^F2 F |
+^F F F F F F D2- |
+D2 E3 B,2 B, |
+B, B, B, B, B, B, D2- |
+D2 E3 ^F2 F |
+% Bar 70 (2:16)
+^F F F F F F D2- |
+D2 E3 B,2 B, |
+B, B, B, B, B, B, ^c/3 ^F2/3- F |
+^F F F F F F ^c/3 F2/3- F |
+^F F F F F F ^C2 |
+^C C C C C C ^c/3 ^F2/3- F |
+^f3 ^g3 ^c/3 ^F2/3- F |
+^F F F F F F ^c/3 F2/3- F |
+^F F F F F F ^C2 |
+^C C C C C C ^c/3 ^F2/3- F |
+% Bar 80 (2:34)
+^c3 e3 ^F2- |
+^F2 ^G4 D2- |
+D2 ^C4 ^F2- |
+^F2 ^G4 F2- |
+^F2 F4 F2- |
+^F2 ^G4 D2- |
+D2 ^C4 ^F2- |
+^F2 ^G4 F2- |
+^F2 F4 d2- |
+d2 e3 ^f2 f |
+% Bar 90 (2:53)
+^f f f f f f d2- |
+d2 e3 B2 B |
+B B B B B B d2- |
+d2 e3 ^f2 f |
+^f f f f f f d2- |
+d2 e3 B2 B |
+B B B B B B ^C2- |
+^C2 +f+ C4 +mf+ C2- |
+^C A2 ^F2 A3- |
+A2 +f+ A4 +mf+ A2- |
+% Bar 100 (3:11)
+A A2 ^G2 ^F3- |
+^F2 +f+ F4 +mf+ F2- |
+^F E2 ^C2 E3- |
+E2 +f+ E4 +mf+ E2- |
+E2 +f+ E4 +mf+ ^C2- |
+^C2 +f+ C4 +mf+ C2- |
+^C A2 ^F2 A3- |
+A2 +f+ A4 +mf+ A2- |
+A A2 ^G2 ^F3- |
+^F2 +f+ F/ z7/2 +mf+ F2- |
+% Bar 110 (3:30)
+^F E2 ^C2 E3- |
+E2 +f+ E4 +mf+ E2- |
+E5 ^F3- |
+^F ^G4 D3- |
+D ^C4 ^F3- |
+^F ^G4 F3- |
+^F5 F3- |
+^F ^G4 D3- |
+D ^C4 ^F3- |
+^F ^G4 F3- |
+% Bar 120 (3:48)
+^F5 F3- |
+^F ^G4 D3- |
+D ^C4 ^F3- |
+^F ^G4 F3- |
+^F5 F3- |
+^F ^G4 D3- |
+D ^C4 ^F3- |
+^F/ e13/2 d- |
+d2 e3 d3- |
+d e3 ^f2/3 z/3 f f f |
+% Bar 130 (4:07)
+^f f f3/2 e3/2 d3- |
+d e3 B2 B B |
+B B ^f3/2 e3/2 d3- |
+d e3 ^f2/3 z/3 f f f |
+^f f f3/2 e3/2 d3- |
+d e3 B2 B B |
+B B ^f3/2 e3/2 d3- |
+d e3 ^f2/3 z/3 f f f |
+^f f f3/2 e3/2 d3- |
+d e3 B2 B B |
+% Bar 140 (4:25)
+B B ^f3/2 e3/2 d3- |
+d e3 ^f2/3 z/3 f f f |
+^f f f3/2 e3/2 d3- |
+d e2 ^g g2 g g- |
+^g g g2 a ^f2/3 z/3 z2 |
+z3 |]

@@ -1,0 +1,135 @@
+%abc-2.1
+%%song-title       Ten Years Gone
+%%song-composer    Led Zeppelin
+%%song-duration    5:45
+%%song-transcriber Converted by Kellinore of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 5
+T: Ten Years Gone (5:45) - Basic Clarinet
+%%part-name Basic Clarinet
+C: Led Zeppelin
+Z: Converted by Kellinore of Gladden
+M: 4/4
+Q: 72
+K: C maj
+
++mp+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:29)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (1:03)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:36)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (2:09)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2 z3/2 [A/d/] +mf+ [B3/2e3/2] z/ [A2d2] |
+% Bar 50 (2:43)
+[^F3/4B3/4-] B// +f+ [E3/4A3/4] z13/4 +mf+ E/ F7/4 z// +f+ F/- |
+^F/ E/ +mf+ D/ +f+ B,/ G,2- G,3/4 z// F +mf+ E/ D/ +f+ B, |
+D/ +mf+ E/ +f+ D- D3 z [^F/B/-] +mf+ [G//-B//] G// +f+ [D-B-] |
+[D3/4B3/4] z// ^F z +mf+ A,/ G,/ +f+ ^F,4 |
+[^F/-B/-] +mf+ [F//-A//-B//] [F//A//] +f+ [E/-A/-] +mf+ [E//F//-A//] F// [A,F] +f+ [F/B/] +mf+ A/ +f+ [E/-A/] [E//F//-] F// +ff+ [A,F] +f+ [F/B/] +ff+ A// z//
+	+f+ [E/A/] F/ |
++ff+ [E/A/] +f+ [^F//B//-] B// +ff+ F/ +f+ B/ G/ G,/ +ff+ [D-B-] [D3/2B3/2-] B/ +mf+ A// z// +f+ B/ d |
+^d/ e3/2 +ff+ e3/4 z// d// z// +f+ e3/4 z// e3/4 z// =d/ +ff+ e/ +f+ B/ d- |
+d4- d3/4 z3/4 +mf+ ^f/ +f+ g/ ^g/ a// z// b/- |
+b/ +mf+ a z/ +f+ d B/ ^f5/4 z9/4 +mf+ b- |
+b/ a- +f+ [g//-a//] g// +mf+ a3/4 z// +f+ g// z// a/ g B d/ e// z// d |
+% Bar 60 (3:16)
+^f- f// z// e/ d/ e3/2 z a +mf+ a/ +f+ f e/ |
+d2 +ff+ [A/-d/] +f+ [A//B//-e//-] [B//e//] [A3/4d3/4] z5/4 [^F/B/] A/ [F/A/-] [E//-A//] E// +mf+ ^C |
++f+ [^F//B//-] B// +ff+ A/ +f+ [E/A/-] +ff+ [F//-A//] F// +f+ [^CF] [F/B/] A/ +ff+ [F/A/-] +f+ [E//-A//] E// [CF] [F/-B/] [D/F/] [C/E/] F/ |
+[D/^F/] A/ [D/B/] A/ [C3/4G3/4-] G//- [GB-] B2 +mf+ B/ d/ +f+ e3/4 z// |
+e/ +mf+ ^f// z// +f+ g// z// ^g/ +ff+ a// z3/4 b// z3/4 +f+ d B a/- +mf+ [f/-a/-] [f//-a//] f// e/ |
++ff+ d- +f+ [d/a/-] a/- [^f//-a//] f// e/ d/- [d/-f/-] [df] z z2 |
+%%Q: 74
+z288/37 |
+z288/37 |
+z288/37 |
+z288/37 |
+% Bar 70 (3:49)
+z288/37 |
+z288/37 |
+z288/37 |
+%%Q: 72
++mf+ [^G-^c-] [G3/4c3/4] z// [^FB] [EA] +mp+ [^DG] [EA] +mf+ [B,/E/] [^G,/^C/] [B,-E-] |
+[B,/E/] [^C/E/] [C/^F/] +f+ [^D/^G/] +mf+ [C2-F2-] [C2-F2-] [C3/4F3/4] z// [F-B-] |
+[^F2B2] [E3/4A3/4] z// [D3/4F3/4] z// [^C3/4-E3/4] C// [D,/A,/] [E,/B,/] [A,/D/] [C/F/] [B,-E-] |
+[B,4-E4-] [B,2-E2-] [B,-E-] [B,3/4-E3/4] B,// |
+[^G2^c2] [^F3/4B3/4] z// [EA] [^DG] [EA] [B,/E/] [^G,/^C/] [B,-E-] |
+[B,E] [^C/^F/] [^D/^G/] [C2-F2-] [C3F3] [F-B-] |
+[^F-B-] [F/-B/] F// z// [EA] [D3/4F3/4-] F// [^CE] [D,/A,/] +f+ [E,/B,/] [A,/D/] +mf+ [C/F/] [B,E-] |
+% Bar 80 (4:22)
+E4 z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (4:56)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 +ff+ E,/ +fff+ F,/ A,// z// C, E,/ +ff+ F, |
++f+ E, z z2 z4 |
+z8 |
+z8 |
+z8 |
+% Bar 100 (5:29)
+z +fff+ E ^F A +ff+ c +fff+ B +ff+ A/ +fff+ B/ A- |
+A A E/ ^F/ A +ff+ [c3/4e3/4-] e// [Bd] [A/-^c/] [A/d/] +fff+ [A-c-] |
+[A4-^c4-] [A/c/] z3/2 +ff+ a/ a3/2 |
+^f2 a/ a3/2 =f2 a/ a3/2 |
+^f2 +mp+ ^c2- c4- |
+^c// z31/4 |]

@@ -1,0 +1,96 @@
+X: 10
+T: Carol Of The Bells (2:59) - Basic Bassoon
+%%part-name Basic Bassoon
+%%made-for Basic Bassoon
+C: Trans Siberian Orchestra
+Z: Leneriel of Gladden
+M: 4/4
+Q: 100
+K: C maj
+L: 1/8
+
+%%Q: 80
++ffff+ z10 |
+z10 |
+z10 |
+z10 |
+z10 |
+z10 |
+z10 |
+z10 |
+%%Q: 75
+z32/3 |
+% Bar 10 (0:27)
+%%Q: 80
+z10 |
+%%Q: 100
+[E8-B8-e8-] |
+[E8B8e8] |
+[E8-B8-e8-] |
+[E8-B8-e8-] |
+[E4B4e4] [E4-B4-e4-] |
+[E8-B8-e8-] |
+[E19/4-B19/4-e19/4-] [E13/4-B13/4-e13/4-] |
+[E4B4e4] [E4-B4-e4-] |
+[E8-B8-e8-] |
+% Bar 20 (0:51)
+[E19/4B19/4e19/4] [E13/4-B13/4-e13/4-] |
+[E8-B8-e8-] |
+[E11/2-B11/2-e11/2-] [E5/2B5/2e5/2] |
+E E/ E/ E/ ^F/ G G/ G/ A/ B/ c c/ c/ |
+d/ e/ e [E/e/] [E/e/] [Ee] B/ ^c/ ^d/ e/ ^f/ g/ a/3 ^a/3 b/3- |
+b// a3/4 g B/ ^c/ ^d/ e/ ^f/ g/ a/3 ^a/3 b/3 =a g |
+B/ ^c/ ^d/ e/ ^f/ g/ B/ c/ d/ e/ f/ g/ B/ c/ d/ e/ |
+^f/ g/ B/ ^c/ ^d/ e/ f/ g/ e4- |
+e8- |
+e19/4 e13/4- |
+% Bar 30 (1:15)
+e8- |
+e11/2 e5/2- |
+e8- |
+e25/4 e7/4- |
+e8- |
+e7 e- |
+e8- |
+e31/4 e//- |
+e8- |
+e8 |
+% Bar 40 (1:39)
+e8- |
+e8 |
+e8- |
+e8 |
++fff+ [EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] |
+[E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] |
+[E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] |
+[EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] |
+[E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] |
+[E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] |
+% Bar 50 (2:03)
+[EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] |
+[E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] |
+[E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/] [EBe-] [E/B/e/-] [E/B/e/-] [E/B/e/-] [E/B/e/-] |
+[Ee-] [E/e/-] [E/e/-] [E/e/-] [^F/e/-] [Ge-] [G/e/-] [G/e/-] [A/e/-] [B/e/-] [ce-] [c/e/-] [c/e/-] |
+[d/e/] e/ e [E/e/] [E/e/] [Ee-] [B/e/-] [^c/e/-] [^d/e/] e/- [e/-^f/] [e/-g/] [e/a/] +ffff+ [f/-b/-] |
+[^f//b//] [e3/4-a3/4] +fff+ [e-g] [B/e/-] [^c/e/-] [^d/e/] e/- [e/-f/] [e/-g/] [e/a/] +ffff+ [f/b/] [e-a] +fff+ [e-g] |
+e3- [e-g] [e/-^f/] [e/g/] e3- |
+e- [e5/2-b5/2] [e//-g//] [e//^f//] e3- [e-g-] |
+[e2-g2] [d3e3] e3- |
+[Ee-] [E/e/-] [E/e/-] [E/e/-] [^F/e/-] [Ge-] [G/e/-] [G/e/-] [A/e/-] [B/e/-] [ce-] [c/e/-] [c/e/-] |
+% Bar 60 (2:27)
+[d/e/] e/ e [E/e/] [E/e/] [Ee-] [B/e/-] [^c/e/-] [^d/e/] e/- [e/-^f/] [e/-g/] [e/a/] +ffff+ [f/b/] |
+[e-a] +fff+ [e-g] [B/e/-] [^c/e/-] [^d/e/] e/- [e/-^f/] [e/-g/] [e/a/] +ffff+ [f/b/] [ea] +fff+ g |
+B/ ^c/ ^d/ e/ ^f/ g/ B/ c/ d/ e/ f/ g/ B/ c/ d/ e/ |
+^f/ g/ B/ ^c/ ^d/ e/ f/ g/ e3 e- |
+e2 e3 e3 |
+e3 e3 e2- |
+e e3 b/3 a/3 g/3 ^f/3 e/3 d/3 c'/3 b/3 a/3 g/3 a/3 b/3 |
+c'/3 d/3 e/3 ^f/3 g/3 a/3 b/3 a/3 g/3 f/3 e/3 d/3 c'/3 b/3 a/3 g/3 a/3 b/3 c'/3 d/3 e/3 f/3 g/3 a/3 |
+b/3 a/3 g/3 ^f/3 e/3 d/3 c'/3 b/3 a/3 g/3 a/3 b/3 c'/3 d/3 e/3 f/3 g/3 a/3 b/3 a/3 g/3 f/3 e/3 d/3 |
+c'/3 b/3 a/3 g/3 a/3 b/3 c'/3 d/3 e/3 ^f/3 g/3 a/3
+	%%Q: 90
+	z40/9 |
+% Bar 70 (2:51)
+z80/9 |
+z80/9 |
+z80/9 |]

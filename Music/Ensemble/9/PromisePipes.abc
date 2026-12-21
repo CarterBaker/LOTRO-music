@@ -1,0 +1,53 @@
+X: 7
+T: Promise - Bagpipe
+C: Kohmi Hirose
+N: Adapted and Arranged in ABC format for LotRO by Dolory,Elendilmir server(US)
+%%part-name Bagpipe
+%%song-duration    4:48
+%%abc-creator Maestro v2.3.0
+%%abc-version 2.1
+M: 4/4
+Q: 31
+K: C maj
+
++mf+ z8 |
+z8 |
+z8 |
+z8 |
+z [c-c'-] [c2-c'2-] [c2c'2] [Ff] [c-c'-] |
+[cc'] [F-f-] [F2f2] [c3c'3] z |
+z8 |
+z8 |
+z +mp+ ^D- D +mf+ E- E G- G G |
+% Bar 10 (1:09)
+^G [^C-E-G-] [CEG] [B,-^D-^F-] [B,DF] +mp+ [^G,-^A,-D-] [G,A,D] z/ +mf+ [E,/-A,/-D/-] |
+[E,^A,^D] f/ c'/ f f c' f- f f |
+c' f- f f c' f- f f |
+c' f- f c'3/4 f// c' f f// g// ^g// ^a// c'/ ^d/ |
+c'/ g/ f- f f c' f- f f |
+c' z z2 z4 |
+z8 |
+z8 |
+z +mp+ ^D- D +mf+ E- E G- G G |
+^G [^C-E-G-] [CEG] [B,-^D-^F-] [B,DF] +mp+ [^G,-^A,-D-] [G,A,D] z/ +mf+ [E,/-A,/-D/-] |
+% Bar 20 (2:27)
+[E,^A,^D] f/ c'/ f f c' f- f f |
+c' f- f f c' f- f f |
+c' f- f c'3/4 f// c' f f// g// ^g// ^a// =g/ ^d/ |
+c/ g// ^d// f- f f c' f- f f |
+c' z z2 z4 |
+z8 |
+z8 |
+z4 z2 z3/2 [E,/-^A,/-^D/-] |
+[E,^A,^D] f/ c'/ f f c' f- f f |
+c' f- f f c' f- f f |
+% Bar 30 (3:44)
+c' f- f c'3/4 f// c' f f// g// ^g// ^a// c'/ ^d/ |
+c'/ g/ f- f f c' f- f f |
+c' f- f c'3/4 f// c' f f// g// ^g// ^a// c'/ ^d/ |
+c'/ g/ f- f f c' f- f f |
+c' f- f c'3/4 f// c' f f// g// ^g// ^a// =g/ ^d/ |
+c/ g// ^d// f- f f c' f- f f |
+c' f- f c'3/4 f// c' f f// g// ^g// ^a// =g/ ^d/ |
+c/ g// ^d// f- f f c' f- f f |
+c' z z2 z4 |]

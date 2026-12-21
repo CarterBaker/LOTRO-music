@@ -1,0 +1,160 @@
+X: 12
+T: Tea-House Moon (2:41) - Basic Harp 2
+%%part-name Basic Harp 2
+C: Enya
+Z: Raymiond of Gladden
+M: 3/4
+Q: 79
+K: C maj
+
++mp+ z6 |
+z6 |
+z6 |
+z6 |
+^A f ^a f3/4 z// a f// z3/4 |
++mf+ G +mp+ d g2 z2 |
+^A f +mf+ ^a3/4 z// +mp+ f a f// z3/4 |
++mf+ G d g3/2 z5/2 |
+^A +mp+ f +mf+ ^a3/4 z// +mp+ f a f// z3/4 |
+% Bar 10 (0:20)
++mf+ G d g3/2 z5/2 |
+^A +mp+ f +mf+ ^a +mp+ f +mf+ a +mp+ f// z3/4 |
++mf+ G +mp+ d +mf+ g- g// z11/4 |
++mp+ ^D ^A +mf+ ^d3/2 z/ F/ z3/2 |
+G +mp+ d +mf+ g- g// z11/4 |
+^D +mp+ ^A +mf+ ^d3/4 z5/4 F3/4 z5/4 |
+^A +mp+ f ^a f +mf+ a +mp+ f3/4 z// |
++mf+ ^A +mp+ f ^a f a +mf+ f// z3/4 |
+G +mp+ d +mf+ g3/2 z5/2 |
+^A +mp+ f +mf+ ^a3/4 z// +mp+ f +mf+ a +mp+ f// z3/4 |
+% Bar 20 (0:43)
++mf+ G +mp+ d +mf+ g3/2 z5/2 |
+^A +mp+ f ^a f +mf+ a +mp+ f// z3/4 |
++mf+ G +mp+ d +mf+ g- g// z11/4 |
+^A +mp+ f ^a f a f// z3/4 |
+G d +mf+ g- g// z11/4 |
++mp+ ^D ^A ^d z +mf+ F3/4 z5/4 |
+G d g z z2 |
+^D +mp+ ^A +mf+ ^d3/4 z5/4 +mp+ F3/4 z5/4 |
++mf+ ^A3/4 z// +mp+ f +mf+ ^a3/4 z// +mp+ f a f// z3/4 |
++mf+ ^D +mp+ ^A +mf+ ^d3/4 z5/4 F3/4 z5/4 |
+% Bar 30 (1:06)
+G +mp+ d g z z2 |
++mf+ ^D +mp+ ^A +mf+ ^d3/4 z5/4 F3/4 z5/4 |
++mp+ ^A f ^a f a f/ z/ |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 40 (1:28)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 50 (1:51)
+z6 |
+z6 |
+z6 |
++mf+ ^A +mp+ f ^a f a +mf+ f// z3/4 |
+G +mp+ d +mf+ g3/2 z5/2 |
+^A +mp+ f +mf+ ^a3/4 z// +mp+ f +mf+ a +mp+ f// z3/4 |
++mf+ G +mp+ d +mf+ g3/2 z5/2 |
+^A +mp+ f ^a f +mf+ a +mp+ f// z3/4 |
++mf+ G +mp+ d +mf+ g- g// z11/4 |
+^A +mp+ f ^a f a f// z3/4 |
+% Bar 60 (2:14)
+G d +mf+ g- g// z11/4 |
++mp+ ^D ^A ^d z +mf+ F3/4 z5/4 |
+G d g z z2 |
+^D +mp+ ^A +mf+ ^d3/4 z5/4 +mp+ F3/4 z5/4 |
++mf+ ^A3/4 z// +mp+ f +mf+ ^a3/4 z// +mp+ f a f// z3/4 |
++mf+ ^D +mp+ ^A +mf+ ^d3/4 z5/4 F3/4 z5/4 |
+G +mp+ d g z z2 |
++mf+ ^D//-
+	%%Q: 78
+	D79/312-
+	%%Q: 77
+	D79/308-
+	%%Q: 76
+	D79/304
+	%%Q: 75
+	+mp+ ^A79/150-
+	%%Q: 74
+	A79/296-
+	%%Q: 73
+	A79/292
+	%%Q: 72
+	+mf+ ^d79/288-
+	%%Q: 71
+	d79/142
+	%%Q: 70
+	z79/280
+	%%Q: 69
+	z79/276
+	%%Q: 68
+	z79/272
+	%%Q: 67
+	z79/268
+	%%Q: 66
+	z79/264 F79/264-
+	%%Q: 65
+	F79/260-
+	%%Q: 64
+	F79/256
+	%%Q: 63
+	z79/252
+	%%Q: 62
+	z79/124
+	%%Q: 61
+	z79/244
+	%%Q: 60
+	z79/240 |
+%%Q: 59
++mp+ ^A79/236-
+	%%Q: 58
+	A79/116-
+	%%Q: 57
+	A79/152-
+	%%Q: 56
+	A79/224-
+	%%Q: 55
+	A237/440-
+	%%Q: 54
+	A79/216-
+	%%Q: 53
+	A237/424-
+	%%Q: 52
+	A237/416-
+	%%Q: 51
+	A79/204-
+	%%Q: 50
+	A79/400 z79/200
+	%%Q: 49
+	z237/392
+	%%Q: 48
+	z79/192
+	%%Q: 47
+	z237/376
+	%%Q: 46
+	z79/184
+	%%Q: 45
+	z79/120
+	%%Q: 44
+	z237/352
+	%%Q: 43
+	z79/172
+	%%Q: 42
+	z79/112 |
+%%Q: 41
+z474/41 |
+% Bar 70 (2:40)
+z474/41 |]

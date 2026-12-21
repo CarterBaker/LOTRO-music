@@ -1,0 +1,117 @@
+%abc-2.1
+%%song-title       Sleepwalking
+%%song-composer    Lindsey Stirling
+%%song-duration    3:46
+%%song-transcriber Secada Buttons
+%%abc-creator Maestro v3.1.8
+%%export-timestamp 2024-03-09 17:14:11
+%%swing-rhythm false
+%%mix-timings true
+%%abc-version 2.1
+
+X: 9
+T: Sleepwalking (3:46) - Bardic Fiddle 1
+%%part-name Bardic Fiddle 1
+%%made-for Bardic Fiddle
+C: Lindsey Stirling
+Z: Secada Buttons
+M: 4/4
+Q: 89
+K: C maj
+L: 1/8
+
++fff+ z8 |
+z8 |
+z8 |
+z6 A ^G |
+^F2 F/ G// F// E ^C2 A, B, |
+^C C C/ D// C// B,/ z/ B,2 A ^G |
+^F2 F/ G// F// E ^C2 A, B, |
+^C C C E E2 E A, |
+^F ^C F ^G G A/ A3/2 C |
+% Bar 10 (0:24)
+A A A ^G G2 A G |
+^F2 F/ G// F// E ^C3 E |
+^C3/2 B,13/2 |
+^F,3/2 E,/ F,3/2 E,/ F,/ E,/ ^C, z E,/ z/ |
++f+ ^F,3/2 +fff+ E,/ z A,/ z/ ^G, A,/ B,/ A, G, |
+^F,3/2 E,/ F,3/2 E,/ F,/ E,/ ^C, z E,/ z/ |
++f+ ^F,3/2 +fff+ E,/ z A,/ z/ ^G, A,/ B,/ A, G, |
+B, ^C// B,// A,/ B, C// B,// A,/ B,/ C/ ^F,/ E,/ F, A, |
+^F,3/2 A,// z5/4 ^C// z3/4 B, C/ D/ C A, |
+B, ^C// B,// A,/ B, C// B,// A,/ B,/ C/ ^F,/ E,/ F, A, |
+% Bar 20 (0:51)
+B,3/2 A,// z5/4 ^C// z3/4 B, C/ D/ E C |
+^F/ A// z5/4 F E// [E//F//] E/ F/ E/ ^C3/2 A,/ C/ E/ |
+^F/ A/ ^c/ z/ B3/2 A/ B3/2 c/ A/ ^G/ F/ E/ |
+^F/ A// z5/4 F E// [E//F//] E/ F/ E/ ^C3/2 A,/ C/ E/ |
+^F/ A/ ^c/ z/ B3/2 A/ B c A ^G |
+^F ^C F ^G G A/ A3/2 C |
+A A A ^G G2 G/ A// [G//-B//] G |
+^F/ A// z5/4 F E// [E//F//] E/ F/ E/ ^C3/2 A,/ C/ E/ |
+^F/ A/ ^c/ z/ B3/2 A/ B3/2 c/ A/ ^G/ F/ E/ |
++f+ ^F2 +mf+ F2 F2 +ff+ A, +fff+ ^G,// z3/4 |
+% Bar 30 (1:18)
+^F,// z3/4 ^F/ E/ F/ z/ F,// z3/4 ^G/ A/ G/ z/ E B, |
+B,/3 ^C2/3 C C/ D// C// B,/ B,3/2 A,/ B,/ C/ D/ E/ ^F/ |
+z ^F/ E/ F/ z/ ^F,// z3/4 ^G/ A/ G/ z/ E B, |
+^C A, E C ^F ^G/ A/ B A |
+^F ^C F ^G G A/ A3/2 C |
+A A B ^c/ B3/2 c/ d/ c/ B/ A/ ^G/ |
+^F2 F/ G// F// E ^C3 E |
+^C3/2 B,13/2 |
+^F,3/2 E,/ F,3/2 E,/ F,/ E,/ ^C, z E,/ z/ |
++f+ ^F,3/2 +fff+ E,/ z A,/ z/ ^G, A,/ B,/ A, G, |
+% Bar 40 (1:45)
+^F,3/2 E,/ F,3/2 E,/ F,/ E,/ ^C, z E,/ z/ |
++f+ ^F,3/2 +fff+ E,/ z A,/ z/ ^G, A,/ B,/ A, G, |
+B, ^C// B,// A,/ B, C// B,// A,/ B,/ C/ ^F,/ E,/ F, A, |
+^F,3/2 A,// z5/4 ^C// z3/4 B, C/ D/ C A, |
+B, ^C// B,// A,/ B, C// B,// A,/ B,/ C/ ^F,/ E,/ F, A, |
+B,3/2 A,// z5/4 ^C// z3/4 B, C/ D/ E C |
+^F/ A// z5/4 F E// [E//F//] E/ F/ E/ ^C3/2 A,/ C/ E/ |
+^F/ A/ ^c/ z/ B3/2 A/ B3/2 c/ A/ ^G/ F/ E/ |
+^F/ A// z5/4 F E// [E//F//] E/ F/ E/ ^C3/2 A,/ C/ E/ |
+^F/ A/ ^c/ z/ B3/2 A/ B c A ^G |
+% Bar 50 (2:12)
+^F ^C F ^G G A/ A3/2 C |
+A A A A/ ^G/ G2 G/ A// [G//-B//] G |
+^F/ A// z5/4 F E// [E//F//] E/ F/ E/ ^C3/2 A,/ C/ E/ |
+^F/ A/ ^c/ z/ B3/2 A/ B3/2 c/ A/ ^G/ F/ E/ |
+^F8 |
+^G8 |
+B A ^G A ^F3 E |
+E ^F7- |
+^F3 ^C F C F ^G |
+B3 ^G E2 G2 |
+% Bar 60 (2:39)
+B A ^G A A G ^F E |
+^F4 ^G4 |
+^F, ^C// z3/4 F,3/2 E,/ F,/ E,/ ^C, z/ A,/ B,/ C,/ |
+^F, ^C// z3/4 B,3/2 A,/ B, C// z3/4 A, ^G,// z3/4 |
+^F, +ff+ ^c// z3/4 +fff+ F,3/2 E,/ F,/ E,/ ^C, z/ A,/ B,/ C,/ |
+^F, ^C// z3/4 B,3/2 A,/ A,// B,15/4- |
+B,2 z5 E// z3/4 |
+^F/ A// z5/4 F E// [E//F//] E/ F/ E/ ^C3/2 A,/ C/ E/ |
+^F/ A/ ^c/ z/ B3/2 A/ B3/2 c/ A/ ^G/ F/ E/ |
+^F/ A// z5/4 F E// [E//F//] E/ F/ E/ ^C3/2 A,/ C/ E/ |
+% Bar 70 (3:06)
+^F/ A/ ^c/ z/ B3/2 A/ B c A ^G |
+^F ^C F ^G G A/ A3/2 C |
+A A A A/ ^G/ G2 G/ A// [G//-B//] G |
+^F/ A// z5/4 F E// [E//F//] E/ F/ E/ ^C3/2 A,/ C/ E/ |
+^F/ A/ ^c/ z/ B3/2 A/ B3/2 c/ A/ ^G/ F/ E/ |
+^F2 F/ G// F// E ^C2 A, B, |
+^C C C/ D// C// B,/ z/ B,2 A ^G |
+^F2 F/ G// F// E ^C2 A, B, |
+^C C C E E2 E A, |
+^F ^C F ^G G A/ A3/2 C |
+% Bar 80 (3:33)
+A A A ^G G2 A G |
+^F/ A// z5/4 F E// [E//F//] E/ F/ E/ ^C3/2 A,/ C/ E/ |
+^F/ A/ ^c/ z/ B3/2 A/ B3/2 c/ A/ ^G/ F/ E/ |
++mf+ ^F2 +f+ F2 +mf+ F2 F2 |
+^F2 F2 F2 F2 |
+%%Q: 589
+z712/589 |]
+

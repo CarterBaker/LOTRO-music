@@ -1,0 +1,161 @@
+%abc-2.1
+%%song-title       Twas Pretty to Be in Balinderry
+%%song-composer    Barry Taylor
+%%song-duration    2:25
+%%song-transcriber Kellinore of Gladden
+%%abc-creator Maestro v4.1.3
+%%export-timestamp 2025-09-26 23:25:45
+%%swing-rhythm false
+%%mix-timings true
+%%organic             false
+%%organic-multi-stage false
+%%skip-silence-at-start true
+%%delete-minimal-notes false
+%%abc-version 2.1
+
+X: 1
+T: Twas Pretty to Be in Balinderry (2:25) - Lute of Ages
+%%part-name Lute of Ages
+%%made-for Lute of Ages
+C: Barry Taylor
+Z: Kellinore of Gladden
+M: 3/4
+Q: 151
+K: C maj
+L: 1/8
+
++mp+ [D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[C-c-a-] [C-Ec-a-] [C-Gca-] [C-cga-] [C-Ec-a-] [CGca] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[C-c-a-] [C-Ec-a-] [C-Gca-] [C-cga-] [C-Ec-a-] [CGca] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+% Bar 10 (0:11)
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-Ee-g-] [C-Ee-g-] [C-Ge-g-] [C-ce-g-] [C-EGe-g-] [CGeg] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+% Bar 20 (0:23)
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[C-c-a-] [C-Ec-a-] [C-Gca-] [C-cga-] [C-Ec-a-] [CGca] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+% Bar 30 (0:35)
+[C-c-a-] [C-Ec-a-] [C-Gca-] [C-cga-] [C-Ec-a-] [CGca] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-Ee-g-] [C-Ee-g-] [C-Ge-g-] [C-ce-g-] [C-EGe-g-] [CGeg] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+% Bar 40 (0:47)
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[C-G-c-a-] [C-EGc-a-] [C-Gca-] [C-cga-] [C-Ec-a-] [CGca] |
+[D-Ad-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+% Bar 50 (0:59)
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[C-G-c-a-] [C-EGc-a-] [C-Gca-] [C-cga-] [C-Ec-a-] [CGca] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-Ee-g-] [C-Ee-g-] [C-Ge-g-] [C-ce-g-] [C-EGe-g-] [CGeg] |
+% Bar 60 (1:11)
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+% Bar 70 (1:23)
+[C-G-c-a-] [C-EGc-a-] [C-Gca-] [C-cga-] [C-Ec-a-] [CGca] |
+[D-Ad-^f-a-] [D-Adf-a-] [D-dfa-] [D-dfa-] [D-A-a-] [DAda] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-c'-] [C-Ee-g-c'-] [C-Geg-c'-] [C-ceg-c'-] [C-Ec-g-c'-] [CGcgc'] |
+[C-G-c-e-a-] [C-EGc-e-a-] [C-Gce-a-] [C-ce-ga-] [C-Ec-e-a-] [CGcea] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-dfa-] [D-A-a-] [DAda] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-c'-] [C-Ee-g-c'-] [C-Geg-c'-] [C-ceg-c'-] [C-Ec-g-c'-] [CGcgc'] |
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-dfa-] [D-A-a-] [DAda] |
+% Bar 80 (1:35)
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-Ee-g-c'-] [C-Eeg-c'] [C-Ge-g-] [C-ceg] [C-EGg-] [CGg] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-dfa-] [D-A-a-] [DAda] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-dfa-] [D-A-a-] [DAda] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-c'-] [C-Eeg-c'] [C-Geg-] [C-ceg] [C-Ec-g-] [CGcg] |
+[C-e-g-a-] [C-Ee-g-a-] [C-Geg-a-] [C-cega] [C-Ec-g-] [CGcg] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-dfa-] [D-A-a-] [DAda] |
+% Bar 90 (1:47)
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-c'-] [C-Ee-g-c'-] [C-Geg-c'-] [C-ceg-c'-] [C-Ec-g-c'-] [CGcgc'] |
+[C-G-c-e-a-] [C-EGc-e-a-] [C-Gce-a-] [C-ce-ga-] [C-Ec-e-a-] [CGcea] |
+[D-Ad-^f-a-] [D-Adf-a-] [D-dfa-] [D-dfa-] [D-A-a-] [DAda] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-c'-] [C-Ee-g-c'-] [C-Geg-c'-] [C-ceg-c'-] [C-Ec-g-c'-] [CGcgc'] |
+[C-G-c-e-a-] [C-EGc-e-a-] [C-Gce-a-] [C-ce-ga-] [C-Ec-e-a-] [CGcea] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-dfa-] [D-A-a-] [DAda] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-c'-] [C-Ee-g-c'-] [C-Geg-c'-] [C-ceg-c'-] [C-Ec-g-c'-] [CGcgc'] |
+% Bar 100 (1:59)
+[D-d-^f-] [D-Adf-] [D-df] [D-df] [D-A-] [DAd] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-dfa-] [D-A-a-] [DAda] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-Ee-g-c'-] [C-Eeg-c'] [C-Ge-g-] [C-ceg] [C-EGg-] [CGg] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-dfa-] [D-A-a-] [DAda] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-dfa-] [D-A-a-] [DAda] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-c'-] [C-Eeg-c'] [C-Geg-] [C-ceg] [C-Ec-g-] [CGcg] |
+[C-e-g-a-] [C-Ee-g-a-] [C-Geg-a-] [C-cega] [C-Ec-g-] [CGcg] |
+[D-^f-a-] [D-Af-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+% Bar 110 (2:10)
+[C-e-g-] [C-Ee-g-] [C-Geg-] [C-ceg-] [C-Ec-g-] [CGcg] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-dfa-] [D-A-a-] [DAda] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-c'-] [C-Ee-g-c'-] [C-Geg-c'-] [C-ceg-c'-] [C-Ec-g-c'-] [CGcgc'] |
+[C-G-c-e-a-] [C-EGc-e-a-] [C-Gce-a-] [C-ce-ga-] [C-Ec-e-a-] [CGcea] |
+[D-Ad-^f-a-] [D-Adf-a-] [D-dfa-] [D-dfa-] [D-A-a-] [DAda] |
+[D-d-^f-a-] [D-Adf-a-] [D-dfa-] [D-fa-] [D-Ada-] [Dda] |
+[C-e-g-c'-] [C-Ee-g-c'-] [C-Geg-c'-] [C-ceg-c'-] [C-Ec-g-c'-] [CGcgc'] |
+[C-G-c-e-a-] [C-EGc-e-a-] [C-Gce-a-] [C-ce-ga-] [C-Ec-e-a-] [CGcea] |
+[D6-d6-^f6-a6-] |
+% Bar 120 (2:22)
+[D6-d6-^f6-a6-] |
+[D6d6^f6a6] |]
+
+

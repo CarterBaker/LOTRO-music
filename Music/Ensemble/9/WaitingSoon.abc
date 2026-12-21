@@ -1,0 +1,115 @@
+X: 7
+T: Ame Wo Matsu (Waiting for Rain) (4:52) - Basic Bassoon
+%%part-name Basic Bassoon
+%%made-for Basic Bassoon
+C: Minami (MIDI by kesmo)
+Z: Raymiond of Gladden
+M: 4/4
+Q: 75
+K: C maj
+L: 1/8
+
++mp+ ^D4 D4 |
+F4 F4 |
+D4 D4 |
+G4 G4 |
+^D4 D4 |
+F4 F4 |
+D4 D4 |
+G4 G4 |
++ff+ ^D4 D4 |
+% Bar 10 (0:28)
+D4 D4 |
+G4 G4 |
+F/ F/ F/ F/ F/ F/ F/ F/ F/ F/ F/ F/ F/ F/ F/ F/ |
++mf+ ^D4 F4 |
+G,4 D4 |
+^D4 F4 |
+G,4 D4 |
+^A, z A,/ F/ A, F,3/2 F,3/2 F,/ F,/ |
+G, G, z/ G,/ F/ G,/ D2 D D/ D/ |
+^D3/2 D D/ ^A/ D/ F F, F F/ F/ |
+% Bar 20 (1:00)
+G, G, z/ G,/ F/ G,/ D2 D D/ D/ |
+[^A,4^D4] F4 |
+G,4 D4 |
+^D4 F,4 |
+G2 ^D D// z// D// z// =D2 F F// z// F// z// |
+G2 G G// z// G// z// F2 D D// z// D// z// |
+^D2 D D// z// D// z// =D2 F F// z// F// z// |
+G2 G G// z// G// z// F2 D D// z// D// z// |
+^D2 D D// z// D// z// =D2 D D// z// D// z// |
+G4 F4 |
+% Bar 30 (1:32)
+^D3/2 D3/2 D =D2 F F// z// F// z// |
+G4 F4 |
++mp+ G3/2 F3/2 ^A,5 |
+G3/2 F3/2 ^D5 |
++mf+ ^A,8 |
+F8 |
+D8 |
+G,8 |
+^D3/2 D/ D6 |
+D8 |
+% Bar 40 (2:04)
++mp+ C3/2 C/ C z C4 |
+^A,3/2 A,/ A, z +mf+ C/ C/ z D/ D/ z |
+^D// z// D// z// D// z// D// z// D// z// D// z// D// z// D// z// D// z// D// z// D// z// D// z// D// z// D// z// D// z// D// z// |
+D// z// D// z// D// z// D// z// D// z// D// z// G,// z// G,// z// G,// z// G,// z// G,// z// G,// z// G,// z// G,// z// G,// z// G,// z// |
+C// z// C// z// C// z// C// z// C// z// C// z// C// z// C// z// D// z// D// z// +f+ D// z// D// z// D// z// D// z// D// z// D// z// |
+^D// z// D// z// D// z// D// z// D// z// D// z// D// z// D// z// F +ff+ F z2 |
++f+ ^D D/ ^A3/2 D// z// D// z// =D2 F F// z// F// z// |
+G2 G G// z// G// z// F2 D D// z// D// z// |
+G2 ^D D// z// D// z// F2 F F// z// F// z// |
+G2 G G// z// G// z// F2 D D// z// D// z// |
+% Bar 50 (2:36)
+^D2 D D// z// D// z// =D2 D D// z// D// z// |
+G4 F4 |
+^D3/2 D3/2 D =D2 F F// z// F// z// |
+G4 F4 |
++mp+ ^D8 |
+D8 |
+^D8 |
+^D4 z3/2 +f+ a/ ^a/- a/6 =a2/3 f/6- f/ |
+^d6 z/ ^A/ c/ =d/ |
+f4 g g/ ^a a/ d |
+% Bar 60 (3:08)
+c4 d4 |
+^d4 =d4 |
+^D4 +ff+ =D/ D/
+	%%Q: 72
+	z25/8 |
+z25/3 |
+%%Q: 75
++f+ ^D/ D/ D/ ^A/ A/ A/ D/ D/ F/ F/ F/ A/ A/ F/ F/ F/ |
+G/ G/ G/ ^A/ A/ A/ G/ G/ D/ D/ D/ G/ G/ G/ D/ D/ |
+^D/ D/ D/ ^A/ A/ A/ D/ D/ F/ F/ F/ A/ A/ F/ F/ F/ |
+G/ G/ G/ ^A/ A/ A/ G/ G/ D/ D/ D/ G/ G/ G/ D/ D/ |
+^D2 D D// z// D// z// =D2 D D// z// D// z// |
+G4 F4 |
+% Bar 70 (3:40)
+^D3/2 D3/2 D =D2 F F// z// F// z// |
+G4 F4 |
+^D2 D D// z// D/ F4 |
+G2 G G// z// G/ D2 D D// z// D/ |
+^D2 D D// z// D/ F2 F F// z// F/ |
+G2 G G// z// G/ D2 D D// z// D/ |
+^D/ D/ D/ D/ D/ D/ D/ D/ F/ F/ F/ F/ F/ F/ F/ F/ |
+G/ G/ G/ G/ G/ G/ G/ G/ D/ D/ D/ D/ D/ D/ D/ D/ |
+^D/ D/ D/ D/ D/ D/ D/ D/ F/ F/ F/ F/ F/ F/ F/ F/ |
+G/ G/ G/ G/ G/ G/ G/ G/ D/ D/ D/ D/ D/ D/ D/ D/ |
+% Bar 80 (4:12)
+G3/2 F3/2 ^D4 z |
+G3/2 F3/2 ^D4 z |
+g/ d/ g/ F d/ ^A2 z3 |
+g/ a/ ^a/ f a/ ^d4 z |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (4:44)
+z8 |
+z8 |
+z8 |]

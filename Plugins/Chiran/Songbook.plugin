@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<Plugin>
+	<Information>
+		<Name>Songbook</Name>
+		<Author>Chiran</Author>
+		<Version>0.93</Version>
+		<Image>Chiran/songbookicon.jpg</Image>
+	</Information>
+	<Package>Chiran.Songbook.Main</Package>
+</Plugin>

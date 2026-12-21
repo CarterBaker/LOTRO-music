@@ -1,0 +1,94 @@
+%abc-2.1
+%%song-title       Do You Hear What I Hear
+%%song-composer    Christmas
+%%song-duration    2:31
+%%song-transcriber Converted by Kellinore of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 8
+T: Do You Hear What I Hear (2:31) - Basic Drum
+%%part-name Basic Drum
+C: Christmas
+Z: Converted by Kellinore of Gladden
+M: 4/4
+Q: 110
+K: C maj
+
++ffff+ C,4- C,// z7/4 G,3/4 z5/4 |
+C,- C,3/4 z// G,- G,// z// G,// z// G,// z3/4 G,3/2 z/ G,/ z/ |
+C,4- C,// z7/4 G,3/4 z5/4 |
+C,- C,3/4 z// G,- G,// z// G,// z// G,// z3/4 G,3/2 z/ G,/ z/ |
+C,4- C,/ z3/2 G,3/4 z5/4 |
+C,3/2 z/ G, z/ G,// z// G,// z3/4 G, z G,// z3/4 |
+C,4- C,/ z3/2 G,3/4 z5/4 |
+C,3/2 z/ G, z/ G,// z// G,// z3/4 G, z G,// z3/4 |
+C,4- C,/ z3/2 G,3/4 z5/4 |
+% Bar 10 (0:19)
+C,3/2 z/ G, z/ G,// z// G,// z3/4 G, z G,// z3/4 |
+C,4- C,/ z3/2 G,3/4 z5/4 |
+C,3/2 z/ G, z/ G,// z// G,// z3/4 G, z G,// z3/4 |
+z8 |
+E,2 z E,// z3/4 E,2 z E,// z3/4 |
+F,2 z F,/ z/ G,- G,// z3/4 F,- F,// z3/4 |
+E,2- E,/ z/ E,/ z/ E,3/4 z13/4 |
+F,3/2 z/ E,- E,// z3/4 D,3/2 z/ G, z |
+C,4- C,3/2 z/ G,3/2 z/ |
+C,2 G,3/4 z3/4 G,// z// G,// z3/4 G,- G,// z3/4 G,// z3/4 |
+% Bar 20 (0:41)
+C,4- C,/ z3/2 G, z |
+C,- C,3/4 z// G,/ z G,// z// G,// z3/4 G,- G,// z3/4 G,// z3/4 |
+C,4- C,- C,// z3/4 G,3/2 z/ |
+C,3/2 z/ G, z/ G,// z// G,// z3/4 G,- G,// z3/4 G,/ z/ |
+C,4- C,3/4 z5/4 G,3/2 z/ |
+C,3/2 z/ G,3/4 z3/4 G,// z// G,// z3/4 G,- G,// z3/4 G,// z3/4 |
+C,4- C,/ z3/2 G,- G,// z3/4 |
+C,3/2 z/ G,3/4 z3/4 G,// z// G,// z3/4 G,- G,// z3/4 G,// z3/4 |
+z8 |
+E,2 z E,// z3/4 E,2 z E,// z3/4 |
+% Bar 30 (1:03)
+F,2 z F,/ z/ G,- G,// z3/4 F,- F,// z3/4 |
+E,2- E,/ z/ E,/ z/ E,3/4 z13/4 |
+F,3/2 z/ E,3/2 z/ D,- D,3/4 z// G,/ z3/2 |
+C,- C,3/4 z// G,3/2 z/ C3/2 z/ G,3/2 z/ |
+C,2 G, z/ G,// z// G,// z3/4 G,3/2 z/ G,/ z/ |
+C,- C,3/4 z// G,3/2 z/ C3/2 z/ G,3/2 z/ |
+C,- C,3/4 z// G, z/ G,// z// G,// z3/4 G,3/2 z/ G,/ z/ |
+C- C3/4 z// B,3/2 z/ A,3/2 z/ G,2- |
+G,6 z2 |
+C,- C,3/4 z// G,3/2 z/ C- C// z3/4 G,3/4 z5/4 |
+% Bar 40 (1:25)
+C,3/2 z/ G, z/ G,// z// G,// z3/4 G,- G,// z3/4 G,/ z/ |
+C3/2 z/ B,- B,// z3/4 A,3/2 z/ G,2- |
+G,4- G,3/2 z3/2 C,// z3/4 |
+z8 |
+E,2- E,// z3/4 E,// z3/4 E,2- E,// z3/4 E,// z3/4 |
+F,2- F,// z3/4 F,/ z/ G,2- G,// z3/4 F,// z3/4 |
+E,2- E,// z3/4 E,/ z/ E,3/4 z13/4 |
+F,- F,// z3/4 E,- E,// z3/4 D, z G,- G,// z3/4 |
+C,3/2 z/ G,3/2 z/ C3/2 z/ G,- G,// z3/4 |
+C,- C,3/4 z// G,/ z G,// z// G,// z3/4 G,- G,// z3/4 G,// z3/4 |
+% Bar 50 (1:46)
+[^C,-A-] [C,//A//-] A3/4- [^G,-A-] [G,//A//-] A3/4- [^C-A-] [C//A//-] A3/4- [G,/-A/] G,/- G,// z3/4 |
+^C,3/2 z/ ^G,3/4 z3/4 G,// z// G,// z3/4 G,- G,// z3/4 G,/ z/ |
+^C,3/2 z/ ^G,3/2 z/ ^C- C// z3/4 G, z |
+^C,3/2 z/ ^G,3/4 z3/4 G,// z// G,/ z/ G,- G,// z3/4 G,/ z/ |
+^C3/2 z/ =C- C// z3/4 ^A,3/2 z/ ^G,3/2 z/ |
+^C3/2 z/ =C- C// z3/4 ^A,3/2 z/ ^G,3/2 z/ |
+^C,2- [C,//^G,//-] G,3/4 z ^C- C3/4 z// G,- G,// z3/4 |
+^C,3/2 z/ ^G,/ z G,// z// G,/ z/ G,- G,// z3/4 G,/ z/ |
+^C3/2 z/ =C- C// z3/4 ^A,- A,// z3/4 ^G,- G,// z3/4 |
+^C- C3/4 z// =C- C// z3/4 ^A,- A,// z3/4 ^G,- G,// z3/4 |
+% Bar 60 (2:08)
+z8 |
+F,2 z F,/ z/ F,2 z F,// z3/4 |
+^F,2- F,// z3/4 F,3/4 z// ^G,- G,// z3/4 F,- F,// z3/4 |
+F,2- F,/ z/ F,/ z/ F, z z2 |
+^A,3/2 z/ ^G,3/2 z/ ^F, z =F,- F,// z3/4 |
+^D,- D,// z3/4 ^G,- G,// z3/4 B2- B3/2 z/ |
+[^C,3/2A3/2] z/ B3/4 z3/4 B/ [C,/A/] z/ B/ z/ [C,/A/] z/ B/ z/ |
+[^C,3/2A3/2] z/ B z/ B// z// [C,/A/] z/ B// z3/4 [C,//A//] z3/4 B/ z/ |
+[^C,/A/] z/ B/ z/ [C,/A/] z/ B/ z/ [C,/A/] z/ [C,/A/] z/ [C,//A//] z3/4 [C,//A//] z3/4 |
+[^C,/A/] z3/2 [C,2-A2-] [C,2-A2-] [C,-A-] [C,3/4A3/4] z// |
+% Bar 70 (2:30)
+[^C,//A//] z31/4 |]

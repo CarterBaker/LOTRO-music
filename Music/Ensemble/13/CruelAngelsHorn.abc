@@ -1,0 +1,151 @@
+X: 6
+T: A Cruel Angel's Thesis (MULTI) (4:00) - Basic Horn
+%%part-name Basic Horn
+C: Yoko Takahashi
+Z: Raymiond of Gladden
+M: 4/4
+Q: 128
+K: C maj
+
+%%Q: 80
++fff+ c16/5- [c4/5^d4/5-] d12/5 f12/5 d12/5 f6/5 z2/5 |
+f8/5 f6/5 z2/5 ^a8/5 ^g8/5 =g4/5 f8/5 g8/5 z12/5 |
+%%Q: 76
+g64/19 ^a64/19 c'48/19 f48/19 ^d32/19 |
+^a32/19 a32/19 g32/19 a32/19 a48/19 c'80/19- |
+c'128/19-
+	%%Q: 128
+	c'4 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:22)
+z2 ^d- [^A/d/] A3/2 z2 d |
+^d3/2 f3/2 ^A A z2 A |
+g3/2 ^g3/2 =g f3/2 ^d3/2 f |
+g3/2 ^g3/2 =g c z2 c/ d/ |
+^d3/2 d3/2 =d d3/2 z3/2 ^d/ f/ |
+^g3/2 =g3/2 f ^d3/2 z3/2 g |
+g3/2 f3/2 e f2 c2 |
+c3 d d2 z2 |
+z2 ^d z/ ^A z5/2 d |
+^d3/2 f3/2 ^A A z2 A |
+% Bar 20 (0:41)
+g3/2 ^g3/2 =g f3/2 ^d3/2 f |
+g3/2 ^g3/2 =g c3/2 z3/2 c/ d/ |
+^d3/2 d3/2 =d d3/2 z3/2 ^d/ f/ |
+^g3/2 =g3/2 f ^d3/2 z3/2 g |
+g3/2 f3/2 e f3/2 g3/2 ^g |
+g4 z4 |
+^d3/2 d z/ =d ^d3/2 d z/ =d |
+f3/2 f z/ ^d =d3/2 c z/ d |
+^d3/2 d z/ =d f3/2 d z/ c |
+^A2 z2 z4 |
+% Bar 30 (0:59)
+^d3/2 d z/ =d [c3/2^d3/2] [cd] z/ [^A=d] |
+[d3/2f3/2] [df] z/ [c^d] [^A3/2=d3/2] [c^d] z/ [=df] |
+[d3/2g3/2] [d^g] z/ [d=g] [d3/2f3/2] [c^d] z/ [=df] |
+[B4g4] z4 |
+c2 ^d2 f3/2 d3/2 f |
+f f/ z/ ^a ^g =g/ f g z3/2 |
+g2 ^a2 c'3/2 f3/2 ^d |
+d d/ z/ c d f/ ^d/ z/ d z3/2 |
+c2 ^d2 f3/2 d3/2 f |
+f/ z/ f/ z/ ^a ^g =g/ f/ z/ g z3/2 |
+% Bar 40 (1:18)
+g2 ^a2 c'3/2 f3/2 ^d |
+^a a/ z/ g a/ z/ a3/2 c'/ z2 |
+c2 ^d2 f3/2 d3/2 f |
+f/ z/ f/ z/ ^a ^g =g/ f g z3/2 |
+g2 ^a2 c'3/2 f3/2 ^d |
+^a a/ z/ g a/ z/ a3/2 c' z3/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:37)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:56)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:14)
+z2 ^d z/ ^A3/2 z2 d |
+^d3/2 f3/2 ^A A z2 A |
+g3/2 ^g3/2 =g f3/2 ^d3/2 f |
+g3/2 ^g3/2 =g c z2 c/ d/ |
+^d3/2 d3/2 =d d3/2 z3/2 ^d/ f/ |
+^g3/2 =g3/2 f ^d3/2 z3/2 g |
+g3/2 f3/2 e f2 c2 |
+c3 d d2 z2 |
+z2 ^d ^A/ A3/2 z2 d |
+^d3/2 f3/2 ^A A z2 A |
+% Bar 80 (2:33)
+g3/2 ^g3/2 =g f3/2 ^d3/2 f |
+g3/2 ^g3/2 =g c3/2 z3/2 c/ d/ |
+^d3/2 d3/2 =d d3/2 z3/2 ^d/ f/ |
+^g3/2 =g3/2 f ^d3/2 z3/2 g |
+g3/2 f3/2 e f3/2 g3/2 ^g |
+g4 z4 |
+^d3/2 d z/ =d ^d3/2 d z/ =d |
+f3/2 f z/ ^d =d3/2 c z/ d |
+^d3/2 d z/ =d f3/2 d z/ c |
+^A2 z2 z4 |
+% Bar 90 (2:52)
+^d3/2 d z/ =d [c3/2^d3/2] [cd] z/ [^A=d] |
+[d3/2f3/2] [df] z/ [c^d] [^A3/2=d3/2] [c^d] z/ [=df] |
+[d3/2g3/2] [d^g] z/ [d=g] [d3/2f3/2] [c^d] z/ [=df] |
+[B4g4] z4 |
+c2 ^d2 f3/2 d3/2 f |
+f f/ z/ ^a ^g =g/ f g z3/2 |
+g2 ^a2 c'3/2 f3/2 ^d |
+d d/ z/ c d f/ ^d/ z/ d z3/2 |
+c2 ^d2 f3/2 d3/2 f |
+f/ z/ f/ z/ ^a ^g =g/ f/ z/ g z3/2 |
+% Bar 100 (3:11)
+g2 ^a2 c'3/2 f3/2 ^d |
+^a a/ z/ g a/ z/ a3/2 c'/ z2 |
+c2 ^d2 f3/2 d3/2 f |
+f/ z/ f/ z/ ^a ^g =g/ f g z3/2 |
+g2 ^a2 c'3/2 f3/2 ^d |
+^a a/ z/ g a/ z/ a3/2 c' z3/2 |
+^d3/2 d z/ =d ^d3/2 d z/ =d |
+f3/2 f z/ ^d =d3/2 c z/ d |
+^d3/2 d z/ =d f3/2 d z/ c |
+^A2 z2 z4 |
+% Bar 110 (3:29)
+^d3/2 d z/ =d [c3/2^d3/2] [cd] z/ [^A=d] |
+[d3/2f3/2] [df] z/ [c^d] [^A3/2=d3/2] [c^d] z/ [=df] |
+[d3/2g3/2] [d^g] z/ [d=g] [d3/2f3/2] [c^d] z/ [=df] |
+[B4g4] z4 |
+c2 ^d2 f3/2 d3/2 f |
+f f/ z/ ^a ^g =g/ f g z3/2 |
+g2 ^a2 c'3/2 f3/2 ^d |
+d d/ z/ c d f/ ^d/ z/ d z3/2 |
+c2 ^d2 f3/2 d3/2 f |
+f/ z/ f/ z/ ^a ^g =g/ f/ z/ g z3/2 |
+% Bar 120 (3:48)
+g2 ^a2 c'3/2 f3/2 ^d |
+^a a/ z/ g a/ z/ a3/2 c'/ z2 |
+c2 ^d2 f3/2 d3/2 f |
+f/ z/ f/ z/ ^a ^g =g/ f g z3/2 |
+g2 ^a2 c'3/2 f3/2 ^d |
+^a a/ z/ g a/ z/ a3/2 c' z3/2 |
+z8 |]

@@ -1,0 +1,119 @@
+%abc-2.1
+%%song-title       Gerry Rafferty - Baker Street
+%%song-duration    3:03
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: Gerry Rafferty - Baker Street (3:03) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Kaoss of Gladden
+M: 4/4
+Q: 125
+K: C maj
+
++ff+ A,8- |
+A,8- |
+A,8 |
+z8 |
+G,8- |
+G,8 |
+D,8- |
+D,8 |
+A,8- |
+% Bar 10 (0:17)
+A,8- |
+A,8 |
+z8 |
+G,8- |
+G,8 |
+D,8- |
+D,8 |
+D,8 |
+A,8 |
+D,8 |
+% Bar 20 (0:36)
+A,8 |
+E,8 |
+G,8 |
+D,8- |
+D,8 |
+D,8 |
+A,8 |
+D,8 |
+A,8 |
+E,8 |
+% Bar 30 (0:55)
+G,8 |
+z8 |
+z8 |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+C3/2 z/ C z/ C z/ C z/ C z/ |
+E,3/2 z/ E, z/ E, z/ E, z/ E, z/ |
+G,3/2 z/ G, z/ G, z/ G, z/ G, z/ |
+% Bar 40 (1:14)
+G,3/2 z/ G, z/ G, z/ G, z/ G, z/ |
+A,3/2 z/ A, z/ A, z/ A, z/ A, z/ |
+A,3/2 z/ A, z/ A, z/ A, z/ A, z/ |
+A,3/2 z/ A, z/ A, z/ A, z/ A, z/ |
+A,3/2 z/ A, z/ A, z/ A, z/ A, z/ |
+E,3/2 z/ E, z/ E, z/ E, z/ E, z/ |
+G,3/2 z/ G, z/ G, z/ G, z/ G, z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+A,3/2 z/ A, z/ A, z/ A, z/ A, z/ |
+% Bar 50 (1:34)
+A,3/2 z/ A, z/ A, z/ A, z/ A, z/ |
+A,3/2 z/ A, z/ A, z/ A, z/ A, z/ |
+A,3/2 z/ A, z/ A, z/ A, z/ A, z/ |
+E,3/2 z/ E, z/ E, z/ E, z/ E, z/ |
+G,3/2 z/ G, z/ G, z/ G, z/ G, z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+A,3/2 z/ A, z/ A, z/ A, z/ A, z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+% Bar 60 (1:53)
+A,3/2 z/ A, z/ A, z/ A, z/ A, z/ |
+E,3/2 z/ E, z/ E, z/ E, z/ E, z/ |
+G,3/2 z/ G, z/ G, z/ G, z/ G, z/ |
+D,3/2 z/ D, z/ D, z/ D, z/ D, z/ |
+D,3/2 z/ D, z/ D, z/ D, z/ D, z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+A,3/2 z/ A, z/ A, z/ A, z/ A, z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+A,3/2 z/ A, z/ A, z/ A, z/ A, z/ |
+E,3/2 z/ E, z/ E, z/ E, z/ E, z/ |
+% Bar 70 (2:12)
+G,3/2 z/ G, z/ G, z/ G, z/ G, z/ |
+A,3/2 z/ A, z/ A, z/ A, z/ A, z/ |
+G, z z2 z4 |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+C3/2 z/ C z/ C z/ C z/ C z/ |
+E,3/2 z/ E, z/ E, z/ E, z/ E, z/ |
+G,3/2 z/ G, z/ G, z/ G, z/ G, z/ |
+% Bar 80 (2:31)
+G,3/2 z/ G, z/ G, z/ G, z/ G, z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+D3/2 z/ D z/ D z/ D z/ D z/ |
+C3/2 z/ C z/ C z/ C z/ C z/ |
+E,3/2 z/ E, z/ E, z/ E, z/ E, z/ |
+G,3/2 z/ G, z/ G, z/ G, z/ G, z/ |
+G,3/2 z/ G, z/ G, z/ G, z/ G, z/ |
++mf+ D3/2 z/ D z/ D z/ D z/ +mp+ D z/ |
+% Bar 90 (2:50)
+D3/2 z/ D z/ D z/ D z/ D z/ |
+D3/2 z/ +p+ D z/ D z/ D z/ D z/ |
+D3/2 z/ D z/ D z/ +pp+ D z/ D z/ |
+C3/2 z/ C z/ C z/ C z/ C z/ |
++ppp+ E,3/2 z/ E, z/ E, z/ E, z/ E, z/ |
+G,3/2 z/ +pppp+ G, z/ G, z/ G, z/ G, z/ |]
+

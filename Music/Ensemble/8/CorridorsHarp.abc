@@ -1,0 +1,114 @@
+X: 2
+T: Corridors of Time (2:54) - Basic Harp
+%%part-name Basic Harp
+%%made-for Basic Harp
+C: Chrono Trigger OST (MIDI by kesmo)
+Z: Raymiond of Gladden
+M: 4/4
+Q: 116
+K: C maj
+L: 1/8
+
++f+ D ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+D ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+D ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+E ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+D ^F B ^c ^f F B c |
+% Bar 10 (0:18)
+e ^F B ^c ^f F B c |
+^C ^F B ^c e F B c |
+^d ^F B ^c e F B c |
+D ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+^C ^F ^G ^c ^f F G c |
+^g ^F ^G ^c ^f F G c |
+D ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+^C ^F B ^c e F B c |
+% Bar 20 (0:39)
+^d ^F B ^c e F B c |
+D ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+^C ^F ^G ^c ^f F G c |
+^g ^F ^G ^c ^f F G c |
+D ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+E ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+^C ^F B ^c ^f F B c |
+% Bar 30 (0:59)
+e ^F B ^c ^f F B c |
+E ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+D ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+E ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+^C ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+[^F,-^C] [F,-^F] [F,-^G] [F,-^c] [F,-^f] [F,-F] [F,-G] [F,-c] |
+% Bar 40 (1:20)
+[^F,-^g] [F,-^F] [F,-^G] [F,-^c] [F,-^f] [F,-F] [F,-G] [F,//c//-] c3/4 |
+D ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+E ^F B ^c ^f F B c |
+[^F,-e] [F,-^F] [F,-B] [F,-^c] [F,11/4-^f11/4] F,3/4 z/ |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:41)
+z8 |
+z8 |
+z3 +mf+ ^C,5- |
+^C,7- C,/3 z2/3 |
+z3 ^c e3/2 c3/2 A |
++f+ D ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+^C ^F B ^c e F B c |
+^d ^F B ^c e F B c |
+D ^F B ^c ^f F B c |
+% Bar 60 (2:02)
+e ^F B ^c ^f F B c |
+^C ^F ^G ^c ^f F G c |
+^g ^F ^G ^c ^f F G c |
+D ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+E ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+^C ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+E ^F B ^c ^f F B c |
+% Bar 70 (2:22)
+e ^F B ^c ^f F B c |
+D ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+E ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+^C ^F B ^c ^f F B c |
+e ^F B ^c ^f F B c |
+[^F,-^C] [F,-^F] [F,-^G] [F,-^c] [F,-^f] [F,-F] [F,-G] [F,-c] |
+[^F,-^g] [F,-^F] [F,-^G] [F,-^c]
+	%%Q: 104
+	[F,29/26-^f29/26] [F,29/26-F29/26] [F,29/26-G29/26] [F,29/104c29/104-] c87/104 |
+%%Q: 100
+D29/25 ^F29/25 B29/25 ^c29/25
+	%%Q: 93
+	^f116/93 F116/93 B116/93 c116/93 |
+% Bar 80 (2:43)
+%%Q: 85
+e116/85 ^F116/85 B116/85 ^c116/85
+	%%Q: 75
+	^f116/75 F116/75 B116/75 c116/75 |
+%%Q: 64
+D29/16 ^F29/16
+	%%Q: 56
+	B29/14 ^c29/14 ^f29/14 F29/14 B29/14 c29/14 |
+^g29/14 ^F29/14
+	%%Q: 50
+	B58/25 ^c58/25 +mf+ [^F,29/100-F29/100-] [F,29/100-F29/100-A29/100-] [F,29/100-F29/100-A29/100-c29/100-] +f+ [F,203/25-F203/25A203/25c203/25^f203/25] F,29/100 |]

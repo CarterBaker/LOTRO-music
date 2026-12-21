@@ -1,0 +1,125 @@
+X: 72
+T: SoundofSilenceV4_Multi12 [Clarinet 2] (3:05)
+%%part-name Clarinet 2
+Z: Arranged by Fin
+M: 4/4
+Q: 105
+K: C maj
+
++fff+ z8 |
+z8 |
+z8 |
+z2 D/ D3/2 F F A A |
+G8 |
+z C C C E E G G |
+F8 |
+z F F F A A c c |
+d2 d c- c4 |
+% Bar 10 (0:20)
+z2 F F A A c c |
+d2 d c- c4 |
+z2 F F d d- d2- |
+d/ z3/2 d e f f- f2 |
+e d- d c- c4- |
+c3/2 z/ d c A4- |
+A z z3 F F F |
+c4- c3 E |
+F D- D2- D4 |
+z D D D F F A A |
+% Bar 20 (0:43)
+G8 |
+z2 C C E E G G |
+F8 |
+z2 F F A A c c |
+d2 d c- c4 |
+z F F F A A c c |
+d2 d c- c4- |
+c z F F d2 d d- |
+d2 d e f2 f f |
+e d- d c- c4 |
+% Bar 30 (1:06)
+z F d c A4- |
+A2 z3 F F F |
+c4- c3 E |
+F D- D2- D4 |
+z D D D F F A A |
+G8 |
+z C C C E E G G |
+F8 |
+z2 F F A A c c |
+d2 d c- c4- |
+% Bar 40 (1:29)
+c/ z3/2 F F A A c c |
+d2 d c- c4- |
+c/ z3/2 F F A c- c2 |
+d6 e2 |
+f f- f2 e d- d c- |
+c6 d c |
+A8 |
+z F F F c4- |
+c3 E F D- D2- |
+D4- D z D D |
+% Bar 50 (1:52)
+F F A A G4- |
+G6 C C |
+E E G G F4- |
+F4 z2 F F |
+A A c c d2 d c- |
+c4- c3/2 z/ F F |
+A A c c d2 d c- |
+c6 F F |
+d6 e2 |
+f f- f2 e2 d2 |
+% Bar 60 (2:14)
+c2 z2 z4 |
+z4 z3 E |
+F F- F2- F3 F |
+c4- c3 E |
+F D- D2- D4 |
+z2 D D F F A A |
+G8 |
+z2 C C E E G G |
+F8 |
+z2 F F A A c c |
+% Bar 70 (2:37)
+d2 d c- c4- |
+c2 F F A A c c |
+d2 d c- c2 z2 |
+z2 F F F2 A c |
+d2 d d d d e2 |
+f f f f e d- d c- |
+c z z3 F d c |
+A4 z3 D |
+F F- F3 z z F |
+%%Q: 99
+c35/66-
+	%%Q: 96
+	c35/64-
+	%%Q: 88
+	c105/176-
+	%%Q: 85
+	c21/34-
+	%%Q: 79
+	c315/79 z105/79 z105/79 E105/79 |
+% Bar 80 (3:01)
+%%Q: 105
+F//-
+	%%Q: 101
+	F105/404-
+	%%Q: 93
+	F35/62 D35/124-
+	%%Q: 86
+	D105/86-
+	%%Q: 81
+	D245/108-
+	%%Q: 77
+	D30/11-
+	%%Q: 75
+	D14/5- |
+D7/5 z7/5 z14/5 z28/5 |
+%%Q: 105
+z2
+	%%Q: 104
+	z105/104 z315/416
+	%%Q: 99
+	z595/132 |]

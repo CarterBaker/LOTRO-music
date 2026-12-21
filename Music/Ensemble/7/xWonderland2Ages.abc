@@ -1,0 +1,69 @@
+X: 11
+T: Winter Wonderland (1:46) - Lute of Ages
+%%part-name Lute of Ages
+Z: Raymiond of Gladden
+M: 4/4
+Q: 120
+K: C maj
+
++pp+ z8 |
+B,2 +p+ ^D2 ^F2 ^G2 |
+B,2 ^D2 ^F2 ^G2 |
+^F,2 ^A,2 ^C2 ^D2 |
+^F,2 +mp+ ^A,2 ^C2 +p+ ^D2 |
+^F,2 +mp+ ^A,2 ^C2 +p+ ^D2 |
+^F,2 +mp+ ^A,2 ^C2 +p+ ^D2 |
+^C2 +mp+ ^G,2 ^F,2 +p+ ^A,2 |
+B,2 ^G,2 ^F,2 +mp+ ^D,2 |
+% Bar 10 (0:18)
++p+ B,2 +mp+ ^D2 ^F2 +p+ ^G2 |
+B,2 +mp+ ^D2 +p+ ^F2 ^G2 |
+^F,2 ^A,2 +mp+ ^C2 +p+ ^D2 |
+^F,2 +mp+ ^A,2 ^C2 ^D2 |
++p+ ^F,2 +mp+ ^A,2 ^C2 ^D2 |
++p+ ^F2 +mp+ ^D2 ^C2 ^A,2 |
++p+ ^C2 +mp+ ^G,2 ^F,2 ^A,2 |
++p+ B,2 ^G,2 ^F,2 G,2 |
++pp+ ^D,2 G,2 +p+ ^A,2 D2 |
+^D2 +pp+ C2 +p+ ^A,2 +pp+ G,2 |
+% Bar 20 (0:38)
++p+ ^D,2 +pp+ G,2 +p+ ^A,2 D2 |
++pp+ ^D2 C2 +p+ ^A,2 +pp+ G,2 |
++p+ ^F,2 +pp+ ^A,2 +p+ ^C2 +pp+ F2 |
++p+ ^F2 ^D2 ^C2 ^A,2 |
+^G,2 ^D2 ^C2 ^G2 |
+^F2 E2 ^D2 +mp+ ^C2 |
++pp+ B,2 +p+ ^D2 ^F2 ^G2 |
+B,2 ^D2 ^F2 ^G2 |
+^F,2 ^A,2 ^C2 ^D2 |
+^F,2 +mp+ ^A,2 ^C2 +p+ ^D2 |
+% Bar 30 (0:58)
+^F,2 +mp+ ^A,2 ^C2 +p+ ^D2 |
+^F,2 +mp+ ^A,2 ^C2 +p+ ^D2 |
+^C2 +mp+ ^G,2 ^F,2 +p+ ^A,2 |
+B,2 ^G,2 ^F,2 +fff+ [^D,3/4-^C3/4] +f+ [D,//-=C//] D,//- +ff+ [D,3/4B,3/4-] |
+[^D,//-^A,//-B,//] [D,3/4-A,3/4-] [D,//-A,//] [D,3/4A,3/4] [G,-G-] [G,//-G//] +f+ [G,3/4G3/4-] +ff+ [A,//-C//-G//] [A,3/4-C3/4-] [A,//-C//] A,//- +f+ [A,/C/]
+	+p+ D//- +fff+ [D3/4-^G3/4] D/- [D/G/] |
++p+ ^D//- +ff+ [D3/4-G3/4-] [D//G//] +fff+ D3/4- +pp+ [C2D2-] +p+ [^A,2D2-] +pp+ [G,2D2-] |
++p+ [^D,//-^D//] +fff+ [D,-^A,] D,//- [D,/A,/-] +pp+ [G,//-A,//] +fff+ [G,-G] G,//- +ff+ [G,/G/-] [A,//-C//-G//] [A,3/4-C3/4-] [A,//-C//] A,//- +f+ [A,/C/]
+	+ffff+ [=D-^G] D/- +fff+ [D/G/] |
+[^D2G2-] +pp+ [C2G2-] +p+ [^A,2G2-] +pp+ [G,-G] G, |
++fff+ [^F,-^C-] [F,//-C//] F,//- [F,/C/] [^A,-^A-] [A,//-A//] A,//- +ff+ [A,/A/-] +p+ [C//-A//] +fff+ [C-^D] C//- [C/D/-] +pp+ [D//F//-] +fff+ [F-B] F//- [F/B/] |
++p+ ^F//- +fff+ [F3/4-^A3/4-] [F//A//] F3/4- +p+ [^D2F2-] [^C2F2-] [^A,7/4-F7/4] A,// |
+% Bar 40 (1:18)
++fff+ [^G,-^A] G,/- [G,/A/] +p+ ^D- D// +ff+ D3/4 +ffff+ [^C-^G] C//- +fff+ [C3/4G3/4] [CG-] G//- [C/G/-] G// |
++p+ ^F2- [E2F2-] [^D2F2-] +mp+ [^C-F-] [C3/4-F3/4] C// |
++pp+ C2 +p+ E2 G2 A2 |
+C2 E2 G2 A2 |
+G,2 B,2 D2 E2 |
+G,2 +mp+ B,2 D2 +p+ E2 |
+G,2 +mp+ B,2 D2 +p+ E2 |
+G,2 +mp+ B,2 D2 +p+ E2 |
+D2 +mp+ A,2 G,2 +p+ B,2 |
+C2 A,2 G,2 +mp+ E,2 |
+% Bar 50 (1:38)
++p+ G,2 +mp+ B,2 D2 +p+ E2 |
+G,2 +mp+ B,2 D2 +p+ E2 |
+D2 +mp+ A,2 G,2 +p+ B,2 |
++fff+ C8- |
+C4 z4 |]

@@ -1,0 +1,149 @@
+X: 11
+T: Take Me Home, Country Roads (2:59) - Lute of Ages 1
+%%part-name Lute of Ages 1
+C: John Denver
+Z: Linaric
+M: 4/4
+Q: 170
+K: C maj
+
++mf+ z8 |
+[A,EABe] +ppp+ [A^c] +p+ [EAce] +mf+ [Ac] +mp+ A +mf+ [EAc] +p+ [Ace] +pp+ [AB] |
++mp+ [A,EABe] +ppp+ [A^c] +mp+ [EAce] +p+ [Ac] A +mf+ [EAc] +pp+ [Ade] [Ad] |
++mf+ [A,EABe] +ppp+ [A^c] +p+ [EAce] +mf+ [Ac] +mp+ A +mf+ [EAc] +p+ [Ace] +pp+ [AB] |
++mp+ [A,EABe] +ppp+ [A^c] +mp+ [EAce] +p+ [Ac] A +mf+ [EAc] +pp+ [Ade] [Ad] |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E,2 +p+ [Ace] c |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E, +p+ E [Ace] c |
++mf+ ^F,2 +p+ [A^c^f] A ^C2 +mf+ [Acf] +p+ c |
+^F, ^c +mf+ [Ac^f] +p+ c ^C A +mf+ [Acf] +ppp+ [cf] |
+% Bar 10 (0:12)
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
++mf+ [E,2^G2] +p+ [GBe] [GB] +mf+ B, +p+ [Be] [GBe] +mf+ E |
+[D2A2d2^f2] +p+ [Adf] +mf+ [Adf] [^C^ce] +p+ A [B,Ace] A |
++mf+ [A,EABe] +ppp+ [A^c] +p+ [EAce] +mf+ [Ac] +mp+ A +mf+ [EAc] +p+ [Ace] +pp+ [AB] |
++mp+ [A,EABe] +ppp+ [A^c] +mp+ [EAce] +p+ [Ac] A +mf+ [EAc] +pp+ [Ade] [Ad] |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E,2 +p+ [Ace] c |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E, +p+ E [Ace] c |
++mf+ ^F,2 +p+ [A^c^f] A ^C2 +mf+ [Acf] +p+ c |
+^F, ^c +mf+ [Ac^f] +p+ c ^C A +mf+ [Acf] +ppp+ [cf] |
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
+% Bar 20 (0:26)
++mf+ [E,2^G2] +p+ [GBe] [GB] +mf+ B, +p+ [Be] [GBe] +mf+ E |
+[D2A2d2^f2] +p+ [Adf] +mf+ [Adf] [^C^ce] +p+ A [B,Ace] A |
++mp+ [A,EABe] +ppp+ [A^c] +mp+ [EAce] +p+ [Ac] A +mf+ [EAc] +f+ [Ade] +pp+ [Ad] |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E,2 +p+ [Ace] c |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E, +p+ E [Ace] c |
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
++mf+ [E,2^G2] +p+ [GBe] [GB] +mf+ B, +p+ [Be] [GBe] +mf+ E |
+^F,2 +p+ [A^c^f] A ^C2 +mf+ [Acf] +p+ c |
+^F, ^c +mf+ [Ac^f] +p+ c ^C [Ae] +mf+ [Acef] +ppp+ [cf] |
++mf+ [D2A2d2^f2] +p+ [A2d2f2] +mf+ A, +p+ e +mf+ [Ade] +p+ e |
+% Bar 30 (0:40)
+[De] ^f +mf+ [A2d2f2] +p+ A, [Ae] +mf+ [A2d2e2f2] |
+A, +p+ E [A^ce] [ce] +mf+ E,2 +p+ [Ace] c |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E, +p+ E [Ace] c |
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
++mf+ [E,2^G2] +p+ [GBe] [GB] +mf+ B, +p+ [Be] [GBe] +mf+ E |
+[D2A2d2^f2] +p+ [A2d2f2] +mf+ A, +p+ e +mf+ [Ade] +p+ e |
+e ^f +mf+ [A2d2f2] +p+ A, [Ae] +mf+ [A2d2e2f2] |
+[A,EABe] +ppp+ [A^c] +p+ [EAce] +mf+ [Ac] +mp+ A +mf+ [EAc] +p+ [Ace] +pp+ [AB] |
++mp+ [A,EABe] +ppp+ [A^c] +mp+ [EAce] +p+ [Ac] A +mf+ [EAc] +pp+ [Ade] [Ad] |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E,2 +p+ [Ace] c |
+% Bar 40 (0:55)
++mf+ A, +p+ E [A^ce] [ce] +mf+ E, +p+ E [Ace] c |
++mf+ ^F,2 +p+ [A^c^f] A ^C2 +mf+ [Acf] +p+ c |
+^F, ^c +mf+ [Ac^f] +p+ c ^C A +mf+ [Acf] +ppp+ [cf] |
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
++mf+ [E,2^G2] +p+ [GBe] [GB] +mf+ B, +p+ [Be] [GBe] +mf+ E |
+[D2A2d2^f2] +p+ [Adf] +mf+ [Adf] [^C^ce] +p+ A [B,Ace] A |
++mf+ [A,EABe] +ppp+ [A^c] +p+ [EAce] +mf+ [Ac] +mp+ A +mf+ [EAc] +p+ [Ace] +pp+ [AB] |
++mp+ [A,EABe] +ppp+ [A^c] +mp+ [EAce] +p+ [Ac] A +mf+ [EAc] +f+ [Ade] +pp+ [Ad] |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E,2 +p+ [Ace] c |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E, +p+ E [Ace] c |
+% Bar 50 (1:09)
++mf+ ^F,2 +p+ [A^c^f] A ^C2 +mf+ [Acf] +p+ c |
+^F, ^c +mf+ [Ac^f] +p+ c ^C A +mf+ [Acf] +ppp+ [cf] |
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
++mf+ [E,2^G2] +p+ [GBe] [GB] +mf+ B, +p+ [Be] [GBe] +mf+ E |
+[D2A2d2^f2] +p+ [Adf] +mf+ [Adf] [^C^ce] +p+ A [B,Ace] A |
++mp+ [A,EABe] +ppp+ [A^c] +mp+ [EAce] +p+ [Ac] A +mf+ [EAc] +f+ [Ade] +pp+ [Ad] |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E,2 +p+ [Ace] c |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E, +p+ E [Ace] c |
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
++mf+ [E,2^G2] +p+ [GBe] [GB] +mf+ B, +p+ [Be] [GBe] +mf+ E |
+% Bar 60 (1:23)
+^F,2 +p+ [A^c^f] A ^C2 +mf+ [Acf] +p+ c |
+^F, ^c +mf+ [Ac^f] +p+ c ^C [Ae] +mf+ [Acef] +ppp+ [cf] |
++mf+ [D2A2d2^f2] +p+ [A2d2f2] +mf+ A, +p+ e +mf+ [Ade] +p+ e |
+[De] ^f +mf+ [A2d2f2] +p+ A, [Ae] +mf+ [A2d2e2f2] |
+A, +p+ E [A^ce] [ce] +mf+ E,2 +p+ [Ace] c |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E, +p+ E [Ace] c |
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
++mf+ [E,2^G2] +p+ [GBe] [GB] +mf+ B, +p+ [Be] [GBe] +mf+ E |
+[D2A2d2^f2] +p+ [A2d2f2] +mf+ A, +p+ e +mf+ [Ade] +p+ e |
+e ^f +mf+ [A2d2f2] +p+ A, [Ae] +mf+ [A2d2e2f2] |
+% Bar 70 (1:37)
+[A,EABe] +ppp+ [A^c] +p+ [EAce] +mf+ [Ac] +mp+ A +mf+ [EAc] +p+ [Ace] +pp+ [AB] |
++mp+ [A,EABe] +ppp+ [A^c] +mp+ [EAce] +p+ [Ac] A +mf+ [EAc] +pp+ [Ade] [Ad] |
++mf+ ^F,2 +p+ [A^c^f] A ^C2 +mf+ [Acf] +p+ c |
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E,2 +p+ [Ace] c |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E, +p+ E [Ace] c |
+[De] ^f +mf+ [A2d2f2] +p+ A, [Ae] +mf+ [A2d2e2f2] |
+A, +p+ E [A^ce] [ce] +mf+ E,2 +p+ [Ace] c |
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
++mf+ [E,2^G2] +p+ [GBe] [GB] +mf+ B, +p+ [Be] [GBe] +mf+ E |
+% Bar 80 (1:51)
++p+ ^F, ^c +mf+ [Ac^f] +p+ c ^C [Ae] +mf+ [Acef] +ppp+ [cf] |
++mf+ G, +p+ D [GBdg] [Bd] +mf+ D, +p+ D [GBdg] B |
++mf+ [D2A2d2^f2] +p+ [Adf] +mf+ [Adf] [^C^ce] +p+ A [B,Ace] A |
++mf+ [A,EABe] +ppp+ [A^c] +p+ [EAce] +mf+ [Ac] +mp+ A +mf+ [EAc] +p+ [Ace] +pp+ [AB] |
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
++mf+ [E,2^G2] +p+ [GBe] [GB] +mf+ B, +p+ [Be] [GBe] +mf+ E |
+E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
+[E,8^G8B8e8] |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E,2 +p+ [Ace] c |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E, +p+ E [Ace] c |
+% Bar 90 (2:05)
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
++mf+ [E,2^G2] +p+ [GBe] [GB] +mf+ B, +p+ [Be] [GBe] +mf+ E |
+^F,2 +p+ [A^c^f] A ^C2 +mf+ [Acf] +p+ c |
+^F, ^c +mf+ [Ac^f] +p+ c ^C [Ae] +mf+ [Acef] +ppp+ [cf] |
++mf+ [D2A2d2^f2] +p+ [A2d2f2] +mf+ A, +p+ e +mf+ [Ade] +p+ e |
+[De] ^f +mf+ [A2d2f2] +p+ A, [Ae] +mf+ [A2d2e2f2] |
+A, +p+ E [A^ce] [ce] +mf+ E,2 +p+ [Ace] c |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E, +p+ E [Ace] c |
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
++mf+ [E,2^G2] +p+ [GBe] [GB] +mf+ B, +p+ [Be] [GBe] +mf+ E |
+% Bar 100 (2:19)
+[D2A2d2^f2] +p+ [A2d2f2] +mf+ A, +p+ e +mf+ [Ade] +p+ e |
+e ^f +mf+ [A2d2f2] +p+ A, [Ae] +mf+ [A2d2e2f2] |
+[A,EABe] +ppp+ [A^c] +p+ [EAce] +mf+ [Ac] +mp+ A +mf+ [EAc] +p+ [Ace] +pp+ [AB] |
++mp+ [A,EABe] +ppp+ [A^c] +mp+ [EAce] +p+ [Ac] A +mf+ [EAc] +pp+ [Ade] [Ad] |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E,2 +p+ [Ace] c |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E, +p+ E [Ace] c |
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
++mf+ [E,2^G2] +p+ [GBe] [GB] +mf+ B, +p+ [Be] [GBe] +mf+ E |
+^F,2 +p+ [A^c^f] A ^C2 +mf+ [Acf] +p+ c |
+^F, ^c +mf+ [Ac^f] +p+ c ^C [Ae] +mf+ [Acef] +ppp+ [cf] |
+% Bar 110 (2:33)
++mf+ [D2A2d2^f2] +p+ [A2d2f2] +mf+ A, +p+ e +mf+ [Ade] +p+ e |
+[De] ^f +mf+ [A2d2f2] +p+ A, [Ae] +mf+ [A2d2e2f2] |
+A, +p+ E [A^ce] [ce] +mf+ E,2 +p+ [Ace] c |
++mf+ A, +p+ E [A^ce] [ce] +mf+ E, +p+ E [Ace] c |
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
++mf+ [E,2^G2] +p+ [GBe] [GB] +mf+ B, +p+ [Be] [GBe] +mf+ E |
+[D2A2d2^f2] +p+ [A2d2f2] +mf+ A, +p+ e +mf+ [Ade] +p+ e |
+e ^f +mf+ [A2d2f2] +p+ A, [Ae] +mf+ [A2d2e2f2] |
+[A,EABe] +ppp+ [A^c] +p+ [EAce] +mf+ [Ac] +mp+ A +mf+ [EAc] +p+ [Ace] +pp+ [AB] |
++mp+ [A,EABe] +ppp+ [A^c] +mp+ [EAce] +p+ [Ac] A +mf+ [EAc] +pp+ [Ade] [Ad] |
+% Bar 120 (2:47)
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
++mf+ [E,2^G2] +p+ [GBe] [GB] +mf+ B, +p+ [Be] [GBe] +mf+ E |
+[A,EABe] +ppp+ [A^c] +p+ [EAce] +mf+ [Ac] +mp+ A +mf+ [EAc] +p+ [Ace] +pp+ [AB] |
++mp+ [A,EABe] +ppp+ [A^c] +mp+ [EAce] +p+ [Ac] A +mf+ [EAc] +pp+ [Ade] [Ad] |
++mf+ E,2 +p+ [^G2B2e2] B, [GB] +mf+ [GBe] +p+ [AB] |
++mf+ [E,2^G2] +p+ [GBe] [GB] +mf+ B, +p+ [Be] [GBe] +mf+ E |
++mp+ [A,EABe] +ppp+ [A^c] +mp+ [EAce] +p+ [Ac] A +mf+ [EAc] +pp+ [Ade] [Ad] |
++f+ [A2^c2e2] [^G2B2e2] [A2c2e2] z2 |
+z8 |]

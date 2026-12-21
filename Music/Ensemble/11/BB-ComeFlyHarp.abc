@@ -1,0 +1,145 @@
+X: 21
+T: ComeFlyWithMe_Multi11 (3:19) - Harp
+%%part-name Harp
+C: Frank Sinatra
+Z: Tolpo of Imladris
+M: 4/4
+Q: 132
+K: C maj
+
++pppp+ z8 |
+z8 |
+z8 |
+z8 |
+[^d^f] z +pp+ [d/f/-] f/ z +pppp+ [d/^g/-] g/ z +ppp+ [d/g/-] g/ z |
++pppp+ [^d/^a/] z3/2 +ppp+ [da] z +pppp+ [=d^g] z +pp+ [dg] z |
++pppp+ [^c/e/-] e/ z +pp+ [ce] z +pppp+ [=ce] z +ppp+ [ce] z |
++pppp+ [Be] z +ppp+ [Be] z +pppp+ [^A/e/-] e/ z +ppp+ [Ae] z |
++pppp+ [^d^f] z +ppp+ [df] z +pppp+ [d^g] z +ppp+ [dg] z |
+% Bar 10 (0:16)
++pppp+ [^d^a] z +ppp+ [da-] a/ z/ +pppp+ [^f=a] z +ppp+ [fa] z |
++pppp+ [e^g] z +ppp+ [eg] z +pppp+ [eg] z +ppp+ [eg] z |
++pppp+ [eb] z +ppp+ [eb] z +pppp+ [eb] z +ppp+ [eb] z |
++pppp+ [^d^f] z +ppp+ [df] z +pppp+ [d^g-] g/ z/ +ppp+ [dg] z |
++pppp+ [e^g] z +pp+ [eg] z +pppp+ [d^f] z +ppp+ [df] z |
++pppp+ [^dg] z +ppp+ [dg-] g/ z/ +pppp+ [c^g] z +ppp+ [cg] z |
++pppp+ [B^d] z +ppp+ [Bd] z +pppp+ [e^a] z +ppp+ [ea] z |
++pppp+ [^d^f] z +pp+ [d/f/-] f/ z +pppp+ [d/^g/-] g/ z +ppp+ [d/g/-] g/ z |
++pppp+ [d/g/] z3/2 +ppp+ [dg] z +pppp+ [gb] z +pp+ [gb] z |
++pppp+ [^c/e/-] e/ z +pp+ [ce] z +pppp+ [=ce] z +ppp+ [ce] z |
+% Bar 20 (0:34)
++pppp+ [Be] z +ppp+ [Be] z +pppp+ [^A/e/-] e/ z +ppp+ [Ae] z |
++pppp+ [^d^a] z +ppp+ [da] z +pppp+ [d^g] z +ppp+ [dg] z |
++pppp+ [e^g] z +ppp+ [eg-] g/ z/ +pppp+ [^fa] z +ppp+ [ca] z |
++pppp+ [e^g] z +ppp+ [eg] z +pppp+ [eg] z +ppp+ [eg] z |
++pppp+ [eb] z +ppp+ [eb] z +pppp+ [eb] z +ppp+ [eb] z |
++pppp+ [^d^f] z +ppp+ [df] z +pppp+ [d^g-] g/ z/ +ppp+ [dg] z |
++pppp+ [e^g] z +pp+ [eg] z +pppp+ [d^f] z +ppp+ [df] z |
++pppp+ [^d^f] z +ppp+ [df-] f/ z/ +pppp+ [d=f] z +ppp+ [^Ae] z |
++pppp+ [B^d] z/ +ppp+ [d/b/] z2 z4 |
+%%Q: 133
++pppp+ [d132/133g132/133] z132/133 +ppp+ [d132/133g132/133] z132/133 +pppp+ [d132/133g132/133] z132/133 +pp+ [d132/133g132/133] z132/133 |
+% Bar 30 (0:52)
++pppp+ [^d132/133g132/133] z132/133 +pp+ [d132/133g132/133] z132/133 +pppp+ [d132/133g132/133] z132/133 +ppp+ [d132/133g132/133] z132/133 |
++pppp+ [c132/133e132/133] z132/133 +ppp+ [c132/133e132/133] z132/133 +pppp+ [c132/133e132/133] z132/133 +ppp+ [c132/133e132/133] z132/133 |
++pppp+ [c132/133e132/133] z132/133 +ppp+ [c132/133e132/133] z132/133 +pppp+ [c132/133e132/133] z132/133 +ppp+ [c132/133e132/133] z132/133 |
+%%Q: 132
++pppp+ [c^f] z +pp+ [cf] z +pppp+ [cf] z +ppp+ [cf] z |
++pppp+ [c^f] z +ppp+ [cf] z +pppp+ [cf] z +ppp+ [cf] z |
++pppp+ [B^d] z +ppp+ [Bd] z +pppp+ [Bd] z +ppp+ [Bd] z |
+[B/g/] z11/2 [c3/2e3/2] z/ |
++pppp+ [Bd] z +pp+ [Bd] z +pppp+ [B^d] z +pp+ [Bd] z |
++pppp+ [Be] z +pp+ [Be] z +pppp+ [Be] z +ppp+ [Be] z |
++pppp+ [f^a] z +ppp+ [fa] z +pppp+ [^cf] z +pp+ [cf] z |
+% Bar 40 (1:10)
++pppp+ [^cf] z +ppp+ [cf] z +pppp+ [cf] z +ppp+ [e3/2g3/2] z/ |
++pppp+ [B^d] z +pp+ [Bd] z +pppp+ [d^g] z +pp+ [dg] z |
+%%Q: 131
++pppp+ [B132/131^d132/131] z132/131 +pp+ [B132/131-d132/131] B66/131 z66/131 +pppp+ [f132/131^g132/131] z132/131 +pp+ [f132/131g132/131] z132/131 |
+z1056/131 |
+z1056/131 |
++pppp+ [^d66/131^f66/131] z198/131 +pp+ [d132/131f132/131] z132/131 +pppp+ [d132/131f132/131] z132/131 +pp+ [d132/131f132/131] z132/131 |
+%%Q: 132
++pppp+ [df] z +ppp+ [df] z +pppp+ [df] z +ppp+ [df] z |
++pppp+ [^ce] z +ppp+ [ce] z +pppp+ [ce] z +ppp+ [ce] z |
+%%Q: 133
++pppp+ [^c132/133e132/133] z132/133 +ppp+ [c132/133e132/133] z132/133 +pppp+ [^A132/133e132/133] z132/133 +ppp+ [A132/133e132/133] z132/133 |
++pppp+ [B132/133^d132/133] z132/133 +ppp+ [B132/133d132/133] z132/133 +pppp+ [B132/133d132/133] z132/133 +ppp+ [B132/133d132/133] z132/133 |
+% Bar 50 (1:29)
++pppp+ [A132/133e132/133] z132/133 +pp+ [A132/133e132/133] z132/133 +pppp+ [A132/133^d132/133] z132/133 +pp+ [A132/133d132/133] z132/133 |
++pppp+ [^d132/133^g132/133] z132/133 +pp+ [d132/133g132/133] z132/133 +pppp+ [d132/133g132/133] z132/133 +ppp+ [d132/133g132/133] z132/133 |
++pppp+ [^c132/133g132/133] z132/133 +ppp+ [c132/133g132/133] z132/133 +pppp+ [c132/133g132/133] z132/133 +ppp+ [c132/133g132/133] z132/133 |
+%%Q: 132
++pppp+ [^d^f] z +pp+ [df] z +pppp+ [d3/2^g3/2] z/ +ppp+ [dg-] g/ z/ |
++pppp+ [d^f] z +ppp+ [d3/2f3/2] z/ +pppp+ [d^g] z +ppp+ [d^a] z |
++pppp+ [^d^f-] f/ z/ +ppp+ [df] z +pppp+ [^cf] z +ppp+ [cf-] f/ z/ |
++pppp+ [^ce] z +ppp+ [ce] z +pppp+ [=c3/2^d3/2] z/ +ppp+ [c-d] c/ z/ |
++pppp+ [fb] z +pp+ [fb] z +pppp+ [fb] z +ppp+ [fb] z |
++pppp+ [e-^g] e/ z/ +ppp+ [e-g] e/ z/ +pppp+ [e3/2^a3/2] z/ +ppp+ [ea-] a/ z/ |
++pppp+ [^db] z +pp+ [d^f] z +pppp+ [df] z +ppp+ [df] z |
+% Bar 60 (1:47)
++pppp+ [e^g] z +pp+ [e-g] e/ z/ +pppp+ [eg] z +ppp+ [df] z |
++pppp+ [^d^f] z +pp+ [df] z +pppp+ [df] z +ppp+ [df] z |
++pppp+ [Bg] z +ppp+ [Bg] z +pppp+ [Bg] z +ppp+ [Bg] z |
++pppp+ [^ce] z +ppp+ [ce] z +pppp+ [ce] z +ppp+ [ce] z |
++pppp+ [^ce] z +pp+ [=c^d] z +pppp+ [^ce] z +ppp+ [=df] z |
+%%Q: 133
++pppp+ [^d132/133^f132/133] z132/133 +pp+ [d132/133f132/133] z132/133 +pppp+ [d132/133f132/133] z132/133 +pp+ [d132/133f132/133] z132/133 |
++pppp+ [^c132/133e132/133] z132/133 +pp+ [c132/133e132/133] z132/133 +pppp+ [A132/133^d132/133] z132/133 +pp+ [A198/133d198/133] z66/133 |
++pppp+ [e132/133^g132/133] z132/133 +pp+ [e132/133g132/133] z132/133 +pppp+ [e132/133g132/133] z132/133 +pp+ [e132/133g132/133] z132/133 |
++pppp+ [^c132/133e132/133] z132/133 +pp+ [c132/133e132/133] z132/133 +pppp+ [c132/133e132/133] z132/133 +pp+ [c132/133e132/133] z132/133 |
++pppp+ [^d132/133^f132/133] z132/133 +pp+ [d132/133f132/133] z132/133 +pppp+ [d132/133f132/133] z132/133 +ppp+ [d132/133f132/133] z132/133 |
+% Bar 70 (2:05)
++pppp+ [d132/133^f132/133] z132/133 +pp+ [d132/133f132/133] z132/133 +pppp+ [d132/133f132/133] z132/133 +ppp+ [e132/133^g132/133] z132/133 |
+%%Q: 132
++pppp+ [^d^f] z +pp+ [df-] f/ z/ +pppp+ [e^g] z +ppp+ [eg] z/ +pp+ [d/f/] |
+z8 |
++pppp+ [dg] z +ppp+ [dg] z +pppp+ [dg] z +pp+ [dg] z |
++pppp+ [^dg] z +pp+ [dg] z +pppp+ [dg] z +ppp+ [dg] z |
++pppp+ [ce] z +ppp+ [ce] z +pppp+ [ce] z +ppp+ [ce] z |
++pppp+ [ce] z +ppp+ [ce] z +pppp+ [ce] z +ppp+ [ce] z |
++pppp+ [c^f] z +pp+ [cf] z +pppp+ [cf] z +ppp+ [cf] z |
++pppp+ [c^f] z +ppp+ [cf] z +pppp+ [cf] z +ppp+ [cf] z |
++pppp+ [Bd] z +ppp+ [Bd] z +pppp+ [Bd] z +ppp+ [Bd] z |
+% Bar 80 (2:23)
+[B/g/] z3/2 [B/g/] z3/2 [Bd] z [c3/2e3/2] z/ |
++pppp+ [Bd] z +pp+ [Bd] z +pppp+ [B^d] z +pp+ [Bd] z |
++pppp+ [Be] z +pp+ [Be] z +pppp+ [Bf] z +ppp+ [Be] z |
++pppp+ [f^a] z +ppp+ [fa] z +pppp+ [^cf] z +pp+ [cf] z |
++pppp+ [^cf] z +ppp+ [cf] z +pppp+ [cf] z +ppp+ [e3/2g3/2] z/ |
++pppp+ [B^d] z +pp+ [Bd] z +pppp+ [d^g] z +pp+ [dg] z |
++pppp+ [^G^d] z +pp+ [G-d] G/ z/ +pppp+ [f^g] z +pp+ [fg] z |
+z8 |
+z8 |
++pppp+ [^d/^f/] z3/2 +pp+ [df] z +pppp+ [df] z +pp+ [df] z |
+% Bar 90 (2:41)
++pppp+ [df] z +ppp+ [df] z +pppp+ [df] z +ppp+ [df] z |
++pppp+ [^ce] z +ppp+ [ce] z +pppp+ [ce] z [ce] z |
+[^ce] z +ppp+ [ce] z +pppp+ [^Ae] z +ppp+ [Ae] z |
++pppp+ [B^d] z +ppp+ [Bd] z +pppp+ [Bd] z +ppp+ [Bd] z |
++pppp+ [Ae] z +pp+ [Ae] z +pppp+ [A^d] z +pp+ [Ad] z |
++pppp+ [^d^g] z +pp+ [dg] z +pppp+ [dg] z +ppp+ [dg] z |
++pppp+ [^c^f] z +ppp+ [cf] z +pppp+ [cf] z +ppp+ [cf] z |
++pppp+ [^d^f] z +pp+ [df] z +pppp+ [^c3/2f3/2] z/ +ppp+ [cf-] f/ z/ |
++pppp+ [d^f] z +ppp+ [d3/2f3/2] z/ +pppp+ [df] z +ppp+ [df] z |
+[^d^f] z/ +pppp+ [d/f/] +ppp+ [df] z/ +pppp+ [d/f/] [^cf] z +ppp+ [cf-] f/ z/ |
+% Bar 100 (2:59)
++pppp+ [^c^f] z +ppp+ [cf] z +pppp+ [=c3/2^d3/2] z/ +ppp+ [c-d] c/ z/ |
++pppp+ [^d^g] z +pp+ [dg] z +pppp+ [dg] z +ppp+ [dg] z |
++pppp+ [^d^g] z +pp+ [dg] z +pppp+ [dg] z +ppp+ [dg] z |
++pppp+ [^d-^g] d/ z/ +ppp+ [d-g] d/ z/ +pppp+ [d3/2g3/2] z/ +ppp+ g3/2 z/ |
++pppp+ b z7 |
++ppp+ ^d/ z [d3/2^f3/2-] f/ +pppp+ f/- [=d/f/] z3/2 +ppp+ [df] z |
++pppp+ [B3/2^d3/2] z/ +ppp+ [Bd] z/ [e3/2^g3/2] z [e3/2g3/2] z/ |
++pppp+ [^Ad] z +ppp+ [Ad-] d/ z/ +pppp+ [Ad-] d/ z/ +ppp+ [Ad] z/ [^c/-^f/-] |
+[^c6^f6] +pppp+ B z |
+%%Q: 128
+z99/64
+	%%Q: 127
+	z330/127
+	%%Q: 125
+	z264/125
+	%%Q: 123
+	z88/41 |
+% Bar 110 (3:18)
+B44/41 z44/41 z88/41 z176/41 |]

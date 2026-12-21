@@ -1,0 +1,219 @@
+%abc-2.1
+%%song-title       The Cobbler
+%%song-duration    2:47
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: The Cobbler (2:47) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Kaoss of Gladden
+M: 3/4
+Q: 200
+K: C maj
+
++f+ z6 |
+z6 |
+C4- C/ z C/ |
+G,4 G,3/2 z/ |
+C6 |
+C6 |
+C6 |
+G,6 |
+C4- C3/2 z/ |
+% Bar 10 (0:08)
++mf+ C4- C z/ +ff+ C/ |
++f+ C6 |
+C6 |
+^A,4- A,3/2 z/ |
++ff+ ^A,4 +f+ A,2 |
+C6 |
+F,4- F,/ z F,/ |
+C6 |
+C6 |
+C6 |
+% Bar 20 (0:17)
+G,6 |
+C4- C3/2 z/ |
++mf+ C4- C z/ +ff+ C/ |
++f+ C6 |
+G,6 |
+C4- C3/2 z/ |
++ff+ C4 +f+ C2 |
+C4- C3/2 z/ |
++mf+ C4- C z/ +ff+ C/ |
++f+ ^A,4- A,3/2 z/ |
+% Bar 30 (0:26)
++mf+ ^A,4- A, z/ +ff+ A,/ |
++f+ C4 C3/2 z/ |
+F,4 F,3/2 z/ |
+C6 |
+C6 |
+C4- C/ z C/ |
+G,6 |
+C4- C3/2 z/ |
++ff+ C4 +f+ C2 |
+C6 |
+% Bar 40 (0:35)
+G,4 G,3/2 z/ |
+C4- C3/2 z/ |
++mf+ C4- C z/ +ff+ C/ |
++f+ C4- C3/2 z/ |
++mf+ C4- C z/ +ff+ C/ |
++f+ ^A,6 |
+^A,6 |
+C6 |
+F,6 |
+C6 |
+% Bar 50 (0:44)
+C6 |
+C6 |
+G,6 |
+C4- C3/2 z/ |
++ff+ C4 +f+ C2 |
+C6 |
+G,6 |
+C4- C3/2 z/ |
++mf+ C4- C z/ +ff+ C/ |
++f+ C6 |
+% Bar 60 (0:53)
+C6 |
+^A,4- A,3/2 z/ |
++ff+ ^A,4 +f+ A,2 |
+C6 |
+F,4- F,/ z F,/ |
+C4- C3/2 z/ |
++mf+ C4- C z/ +ff+ C/ |
++f+ C6 |
+G,6 |
+C4- C3/2 z/ |
+% Bar 70 (1:02)
++ff+ C4 +f+ C2 |
+C6 |
+G,6 |
+C4- C3/2 z/ |
++mf+ C4- C z/ +ff+ C/ |
++f+ C4- C3/2 z/ |
++ff+ C4 +f+ C2 |
+^A,6 |
+^A,6 |
+C6 |
+% Bar 80 (1:11)
+F,6 |
+C4- C3/2 z/ |
++mf+ C4- C z/ +ff+ C/ |
++f+ C6 |
+G,6 |
+C4- C3/2 z/ |
++ff+ C4 +f+ C2 |
+C6 |
+G,4 G,3/2 z/ |
+C4- C3/2 z/ |
+% Bar 90 (1:20)
++ff+ C4 +f+ C2 |
+C6 |
+C6 |
+^A,4- A,3/2 z/ |
++mf+ ^A,4- A, z/ +ff+ A,/ |
++f+ C6 |
+F,6 |
+C6 |
+C6 |
+C6 |
+% Bar 100 (1:29)
+G,6 |
+C6 |
+C4 C3/2 z/ |
+D4- D/ z D/ |
+A,4 A,3/2 z/ |
+D6 |
+D6 |
+D6 |
+A,6 |
+D4- D3/2 z/ |
+% Bar 110 (1:38)
++mf+ D4- D z/ +ff+ D/ |
++f+ D4- D3/2 z/ |
++ff+ D4 +f+ D2 |
+C6 |
+C6 |
+D6 |
+G,6 |
+D4- D3/2 z/ |
++mf+ D4- D z/ +ff+ D/ |
++f+ D6 |
+% Bar 120 (1:47)
+A,6 |
+D4- D3/2 z/ |
++ff+ D4 +f+ D2 |
+D6 |
+A,4 A,3/2 z/ |
+D4- D3/2 z/ |
++ff+ D4 +f+ D2 |
+D6 |
+D6 |
+C4- C3/2 z/ |
+% Bar 130 (1:56)
++mf+ C4- C z/ +ff+ C/ |
++f+ D6 |
+G,6 |
+D6 |
+D6 |
+D6 |
+A,6 |
+D6 |
+D4 D3/2 z/ |
+D6 |
+% Bar 140 (2:05)
+A,6 |
+D4- D3/2 z/ |
++mf+ D4- D z/ +ff+ D/ |
++f+ D4- D3/2 z/ |
++ff+ D4 +f+ D2 |
+C6 |
+C6 |
+D6 |
+G,6 |
+D4- D3/2 z/ |
+% Bar 150 (2:14)
++mf+ D4- D z/ +ff+ D/ |
++f+ D6 |
+A,6 |
+D4- D3/2 z/ |
++ff+ D4 +f+ D2 |
+D6 |
+A,4 A,3/2 z/ |
+D4- D3/2 z/ |
++ff+ D4 +f+ D2 |
+D6 |
+% Bar 160 (2:23)
+D6 |
+C4- C3/2 z/ |
++mf+ C4- C z/ +ff+ C/ |
++f+ D6 |
+G,6 |
+D6 |
+D6 |
+D6 |
+A,6 |
+D6 |
+% Bar 170 (2:32)
+D4 D3/2 z/ |
+D6 |
+A,4 A,3/2 z/ |
+D4- D3/2 z/ |
++ff+ D4 +f+ D2 |
+D6 |
+D6 |
+C4- C3/2 z/ |
++mf+ C4- C z/ +ff+ C/ |
++f+ D6 |
+% Bar 180 (2:41)
+G,6 |
+D6 |
+D6 |
+D6 |
+A,6 |
+D6 |
++mf+ D2 z2 z2 |]
+

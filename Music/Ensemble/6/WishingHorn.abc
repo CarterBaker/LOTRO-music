@@ -1,0 +1,115 @@
+%abc-2.1
+%%song-title       Wishing I was there
+%%song-duration    3:54
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 6
+T: Wishing I was there (3:54) - Basic Horn
+%%part-name Basic Horn
+Z: Kaoss & Ruin
+M: 4/4
+Q: 92
+K: C maj
+
++ffff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 z2 z/ c3/4 c3/4 |
+% Bar 10 (0:23)
+c- c// z7/4 A3/4 z// A A/ ^A3/4 =A3/4 c/ A/- |
+A// z// ^A3/4 z// A/ A3/4 z// A/ A3/4 z// =A/ c/ A/ z2 |
+^A/ =A3/4 z// ^A =A/ ^A =A/ ^A =A/ ^A =A- |
+A/ z// c7/4 z4 c/ c/ c/ |
+c- c// z7/4 ^A3/4 z// A/ A3/4 z// A3/4 z// =A z// c//- |
+c- c// z3/4 ^A/ =A ^A =A ^A =A z// c//- |
+c z ^A/ A A =A3/4 z// ^A =A c/- |
+c// z// F3/4 z// G5/4 F3/2 z11/4 d |
+d3/2 c/ ^A2 z3/2 A3/2 f |
+f3/2 d/ c2 z2 z3/2 [F/c/] |
+% Bar 20 (0:49)
+[Fc] [Fc] [Fc] [Fc] [Gd] [F/c/] [F2c2] z/ |
+[CA] [Fc] [Fc] [F/c/] [Gd] [F/c/] [Fc] [F3/2-c3/2] F/ |
+d3/2 c/ ^A2 z3/2 A3/2 f |
+f3/2 d/ c a- a- a3/4 z9/4 |
+[^Ag] [=Af] [^Ag] [=Af] [^A2g2] [A/f/] [A/^d/] [Af] |
+z3 [A/f/] [A/f/] [Af] [^Ag] [ca] [d^a] |
+[ca] [c-a-] [ca] z z [Af] [Af] [A/f/] [^A/-g/-] |
+[^Ag] [G-^d-] [Gd] z z [Af] [Af] [A/f/] [c/-^g/-] |
+[c3/4^g3/4] z// [^A/=g/] [^G2f2] z3/2 [=A/f/] [Af] [A/f/] [Af] |
+[ca] [^Ag] [=A2f2] [Af] [^Ag] [ca] [d^a] |
+% Bar 30 (1:15)
+[ca] [c-a-] [ca] z z [Af] [Af] [A/f/] [^A/-g/-] |
+[^Ag] [G-^d-] [Gd] z z2 [=Af] [Af] |
+[c/a/] [^Ag] [A7/4-g7/4] A// z/ [c/a/] [Ag] [A7/4-g7/4] A// z/ |
+[c/a/] [^A/g/-] g/ [A-g] [A/c/] [=A-f-] [Af] z z2 |
+z4 z3 A3/4 z// |
+c z3/2 A/ ^A/ =A3/4 ^A3/4 =A3/4 ^A3/4 =A c/- |
+c// z// G3/4 F3/4 z ^A/ A/ A A/ A5/4 z// A/ c/- |
+c/ G/ F3/4 z F5/4 f F/ F/ z/ F/ z// f/ F//- |
+F// F/ F/ G3/4 z3 [c/a/] [c3/4a3/4] z// [A//f//] z// [^A3/4g3/4] z// |
+[Af] z z [A/f/] [A/f/] [Af] [A/f/] [Af] [Af] [^A/-g/-] |
+% Bar 40 (1:41)
+[^A3/4g3/4] z5/4 [A/^d/] [Af] [c^g] [A=g] [Ag] [Ad] [A/-f/-] |
+[^A/f/] z f/ f/ f/ f/ ^g =g g z f/ |
+^g/ =g f/ g f- f// z11/4 d |
+d3/2 c/ ^A2 z3/2 A3/2 f |
+f3/2 d/ c2 z2 z3/2 [F/c/] |
+[Fc] [Fc] [Fc] [Fc] [Gd] [F/c/] [F2c2] z/ |
+[CA] [Fc] [Fc] [F/c/] [Gd] [F/c/] [Fc] [F3/2-c3/2] F/ |
+d3/2 c/ ^A2 z3/2 A3/2 f |
+f3/2 d/ c a- a- a3/4 z9/4 |
+[^Ag] [=Af] [^Ag] [=Af] [^A2g2] [A/f/] [A/^d/] [Af] |
+% Bar 50 (2:07)
+z3 [A/f/] [A/f/] [Af] [^Ag] [ca] [d^a] |
+[ca] [c-a-] [ca] z z [Af] [Af] [A/f/] [^A/-g/-] |
+[^Ag] [G-^d-] [Gd] z z [Af] [Af] [A/f/] [c/-^g/-] |
+[c3/4^g3/4] z// [^A/=g/] [^G2f2] z3/2 [=A/f/] [Af] [A/f/] [Af] |
+[ca] [^Ag] [=A2f2] [Af] [^Ag] [ca] [d^a] |
+[ca] [c-a-] [ca] z z [Af] [Af] [A/f/] [^A/-g/-] |
+[^Ag] [G-^d-] [Gd] z z2 [=Af] [Af] |
+[c/a/] [^Ag] [A7/4-g7/4] A// z/ [c/a/] [Ag] [A7/4-g7/4] A// z/ |
+[c/a/] [^A/g/-] g/ [A-g] [A/c/] [=A-f-] [Af] z z2 |
+[c/a/] [^Ag] [A7/4-g7/4] A// z/ [c/a/] [Ag] [A7/4-g7/4] A// z/ |
+% Bar 60 (2:33)
+[c/a/] [^A/g/-] g/ [A-g] [A/c/] [=A-f-] [Af] z z2 |
+[c/a/] [^Ag] [A7/4-g7/4] A// z/ [c/a/] [Ag] [A7/4-g7/4] A// z/ |
+[c/a/] [^A/g/-] g/ [Ag] [=Ac] [ca] [^Ag] [=Af] z3/2 |
+[c/a/] [^Ag] [A7/4-g7/4] A// z/ [c/a/] [Ag] [A7/4-g7/4] A// z/ |
+[c/a/] [^A/g/-] g/ [A-g] [A/c/] [=A-f-] [Af] z z2 |
+[c/a/] [^Ag] [A7/4-g7/4] A// z/ [c/a/] [Ag] [A7/4-g7/4] A// z/ |
+[c/a/] [^A/g/-] g/ [Ag] [=Ac] [ca] [^Ag] [=A3/2f3/2] z |
+z4 z/ f/ f f f/ g/- |
+g ^d- d z z f f f/ ^g/- |
+^g3/4 z// =g/ f2 z3/2 f/ f f/ f |
+% Bar 70 (3:00)
+a g f2 f g a ^a |
+[F-f-a] [F-f-a-] [F-f-a] [F-f-] [F-f] [F-f] [F-f] [F/-f/-] [F/f/g/-] |
+g ^d- d z z2 f f |
+a/ g g7/4 z3/4 a/ g g7/4 z3/4 |
+a/ g g c a g f5/4 z5/4 |
+[c/a/] [^Ag] [A7/4-g7/4] A// z/ [c/a/] [Ag] [A7/4-g7/4] A// z/ |
+[c/a/] [^A/g/-] g/ [A-g] [A/c/] [=A-f-] [Af] z z2 |
+[c/a/] [^Ag] [A7/4-g7/4] A// z/ [c/a/] [Ag] [A7/4-g7/4] A// z/ |
+[c/a/] [^A/g/-] g/ [Ag] [=Ac] [ca] [^Ag] [=A5/4f5/4] z5/4 |
+[c/a/] [^Ag] [A7/4-g7/4] A// z/ [c/a/] [Ag] [A7/4-g7/4] A// z/ |
+% Bar 80 (3:26)
+[c/a/] [^A/g/-] g/ [A-g] [A/c/] [=A-f-] [Af] z z2 |
+[c/a/] [^Ag] [A7/4-g7/4] A// z/ [c/a/] [Ag] [A7/4-g7/4] A// z/ |
+[c/a/] [^A/g/-] g/ [Ag] [=Ac] [ca] [^Ag] [=A2f2] z/ |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (3:52)
+[c/a/] [^A/g/-] g/ [Ag] [=Ac] [ca] [^Ag] [=Af] z3/2 |]
+

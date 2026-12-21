@@ -1,0 +1,42 @@
+% Information fields
+X:1 % Reference Number
+T:Jingle Jangle (Flute) % Song title
+C:Composer: Melawe of Vilya % Composer
+N:Remarks: % Notes
+Q:1/4=100 % Tempo
+M:4/4 % Meter
+L:1/4 % Default note length
+K:C % Key
+%ABC Tune Notation
+%Intro
+e/2 e/2 e/2 z/2 z2 | z4 | e/4 e/4 z/4 g/4 c/4 z/4 d/4 z/4 e/4 z/4 z/2 z |
+
+% Dashing through the snow,  in  a    one-horse  open   sleigh
+  G/2 e/2    d/2  c/2 G-G/2 G/4 G/4 | G/2 e/2   d/2 c/2   A2 |
+% O'er the fields we  go, laughing all the way
+  A/2  f/2  e/2   d/2 B2 | g/2 g/2 f/2 d/2 e2 |
+%Bells on bob tails ring, Making   spirits  bright, What
+  G/2 e/2 d/2 c/2    G2 | G/2 e/2  d/2 c/2    A-A/2 A/2 |
+% fun it  is  to laugh and  sing    A    sleighing song tonight
+  A/2 f/2 e/2 d/2 g/2 g/2  g/2-g/4 g/4 | a/2 g/2 f/2 d/2 c z |
+
+
+z2 e/2 e/2 e | z/2 g/2 z/2 d/2 e2 | f/2 f/2 f/2-f/4 f/4 f/2 e/2 e/2 e/4 e/4 | e/2 d/2 d/2 e/2 d g |
+e/2 e/2 e z2 | e c e2             | f/2 f/2 f/2-f/4 f/4 f/2 e/2 e/2 e/4 e/4 | g/2 g/2 f/2 d/2 c c/2-c/4 G/4|
+
+% day   or  two    a-go,   I   thought  I'd take  a   ride,  And
+  G/2  e/2  d/2  c/2 G-G/2 G/2 | G/2     e/2  d/2 c/2   A-A/2 A/2 |
+% soon Miss Fanny   Bright     was   sitting by  my  side,  The
+  A/2  f/2  e/2 d/2   B-B/2    B/2 | g/2 g/2 f/2 d/2 e-e/2  G/2  |
+% horse was lean and lank,    Mis-fortune  seemed his    lot,  We
+   G/2  e/2  d/2 c/2  G-G/2   G/2| G/2 e/2  d/2   c/2    A-A/2 A/2 |
+% got   into   a   drifted  bank,  and  then we  got  upsot
+  A/2 f/2 e/2 d/2 g/2 g/2  g/2-g/4 g/4 | a/2 g/2 f/2 d/2 c z |
+
+z2 e/2 e/2 e | z/2 g/2 z/2 d/2 e2 | f/2 f/2 f/2-f/4 f/4 f/2 e/2 e/2 e/4 e/4 | e/2 d/2 d/2 e/2 d g |
+e/2 e/2 e z2 | e c e2             | f/2 f/2 f/2-f/4 f/4 f/2 e/2 e/2 e/4 e/4 | g/2 g/2 f/2 d/2 c c |
+
+z2 e/2 e/2 e | z/2 g/2 z/2 d/2 e2 | f/2 f/2 f/2-f/4 f/4 f/2 e/2 e/2 e/4 e/4 | e/2 d/2 d/2 e/2 d g |
+e/2 e/2 e z2 | e c e2             | f/2 f/2 f/2-f/4 f/4 f/2 e/2 e/2 e/4 e/4 | g g a b | c'3 z |]
+
+%End of file

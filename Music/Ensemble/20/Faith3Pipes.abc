@@ -1,0 +1,118 @@
+X: 17
+T: Faith (2:41) - Basic Bagpipe
+%%part-name Basic Bagpipe
+%%made-for Basic Bagpipe
+C: ZERO_ (from OnlineSequencer.net)
+Z: Raymiond of Gladden
+M: 4/4
+Q: 145
+K: C maj
+L: 1/8
+
++mp+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[^D,-^A,-^F] [D,-A,-F] [D,-A,-F] [D,-A,-F] [D,-A,-^G] [D,-A,-F] [D,-A,-=F] [D,-A,-G] |
+% Bar 10 (0:14)
+[^D,-^A,-^F] [D,-A,-F] [D,-A,-F] [D,-A,-F] [D,-A,-^G] [D,-A,-F] [D,-A,-=F] [D,A,G] |
+[^C,15/2-^G,15/2-^C15/2] [C,/-G,/-C/] |
+[^C,3-^G,3-^A3] [C,3-G,3-^G3] [C,2G,2^F2] |
+[^F,-B,] [F,-B,] [F,-B,-] [F,-B,-^D] [F,-B,-D] [F,-B,-D] [F,-B,-^F] [F,-B,F] |
+[^F,-B,-B] [F,/-B,/] [F,-B,-B] [F,/-B,/] [F,-B,-B] [F,2-B,2-^A2] [F,2B,2A2] |
+[F,4-^A,4-^A4] [F,4A,4^G4] |
+^F4 =F4 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:31)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:47)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:04)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:21)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:37)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+^A ^D ^G A B A G A |
+^A ^D ^G A B A G A |
+^c ^C B C ^A C ^G C |
+^A ^C B C A C ^G C |
+^A ^D ^G A B A G A |
+% Bar 70 (1:54)
+^A ^D ^G A B2 A2 |
+^d ^A ^D A d/ A/ D/ A/ d/ A/ D/ A/ |
+^c ^G ^C G c/ G/ C/ G/ c/ G/ C/ G/ |
+^A ^D ^G A B A G A |
+^A ^D ^G A B A G A |
+^c ^C B C ^A C ^G C |
+^A ^C B C A C ^G C |
+^A ^D ^G A B A G A |
+^A ^D ^G A B2 A2 |
+^d ^A ^D A d/ A/ D/ A/ d/ A/ D/ A/ |
+% Bar 80 (2:10)
+^c ^G ^C G c/ G/ C/ G/ c/ G/ C/ G/ |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (2:27)
+^D ^F ^A ^d ^f4 |
+^D ^F ^A ^d ^f d2 f |
+^C F ^G ^c f4 |
+^C F ^G ^c f ^f2 =f |
+B, ^D ^F B ^d4 |
+B, ^D ^F B ^d B2 d |
+^A, D F ^A d4 |
+^a ^g ^f =f g ^f =f d |
+^d8 |]

@@ -1,0 +1,125 @@
+X: 21
+T: Spooks on Parade (2:24) - Harp
+%%part-name Harp
+Z: Forte Maestro
+M: 6/8
+Q: 106
+K: C maj
+
++mp+ z2 z/ G,/ |
+[C,/C/] z/ z/ [C,/C/] z/ +p+ G,/ |
++mp+ [C,/C/] z/ z/ [C,/C/] z/ +p+ G,/ |
++mp+ [C,/C/] z/ z/ +p+ [C,/C/] z/ [C,/C/] |
++mp+ G,/ z/ z/ G,/ z/ +p+ G,/ |
++mp+ [C,/C/] z/ z/ +p+ [C,/C/] z/ G,/ |
++mp+ [C,/C/] z/ z/ [C,/C/] z |
+[C,/C/] z/ z/ [C,/C/] z/ [C,/C/] |
+G,/ z/ +p+ G,/ +mp+ [C,/C/] z/ +p+ G,/ |
+% Bar 10 (0:15)
++mp+ [C,/C/] z/ z/ [C,/C/] z/ G,/ |
++mf+ [C,/C/] z/ z/ [C,/C/] z/ +mp+ G,/ |
++f+ [C,/C/] z/ z/ +mp+ [C,/C/] z/ +mf+ [C,/C/] |
++f+ G,/ z/ z/ +mf+ G,/ z/ G,/ |
++f+ [C,/C/] z/ z/ +mf+ [C,/C/] z/ G,/ |
++f+ [C,/C/] z/ z/ [C,/C/] z |
+[C,/C/] z/ z/ +mf+ [C,/C/] z/ [C,/C/] |
++f+ G,/ z/ +mf+ G,/ +ff+ [C,/C/] z/ [C,/C/] |
+[F,/F/] z/ z/ +f+ [F,/F/] z/ [F,/F/] |
++ff+ [C,/C/] z/ z/ +f+ [C,/C/] z/ +ff+ [C,/C/] |
+% Bar 20 (0:32)
+G,/ z/ z/ +f+ G,/ z/ G,/ |
++ff+ [C,/C/] z/ z/ [C,/C/] z/ [C,/C/] |
+[F,/F/] z/ z/ +f+ [F,/F/] z/ [F,/F/] |
++ff+ [C,/C/] z/ z/ +f+ [C,/C/] z/ +ff+ [C,/C/] |
+G,/ z/ z/ +f+ G,/ z/ G,/ |
++ff+ [C,/C/] z/ z/ [C,/C/] z/ +mp+ G,/ |
++mf+ [C,/C/] z/ z/ +mp+ [C,/C/] z/ G,/ |
++mf+ [C,/C/] z/ z/ +mp+ [C,/C/] z/ G,/ |
++mf+ [C,/C/] z/ z/ [C,/C/] z/ [C,/C/] |
++f+ G,/ z/ z/ +mf+ G,/ z/ +mp+ G,/ |
+% Bar 30 (0:49)
++mf+ [C,/C/] z/ z/ +mp+ [C,/C/] z/ G,/ |
++mf+ [C,/C/] z/ z/ [C,/C/] z/ +mp+ G,/ |
++mf+ [C,/C/] z/ z/ +mp+ [C,/C/] z/ +mf+ [C,/C/] |
+G,/ z/ G,/ +f+ [C,/C/] z/ +ff+ [C,/C/] |
+[F,/F/] z/ z/ +f+ [F,/F/] z/ [F,/F/] |
++ff+ [C,/C/] z/ z/ +f+ [C,/C/] z/ +ff+ [C,/C/] |
+G,/ z/ z/ +f+ G,/ z/ G,/ |
++ff+ [C,/C/] z/ z/ [C,/C/] z/ [C,/C/] |
+[F,/F/] z/ z/ +f+ [F,/F/] z/ [F,/F/] |
++ff+ [C,/C/] z/ z/ +f+ [C,/C/] z/ +ff+ [C,/C/] |
+% Bar 40 (1:06)
+G,/ z/ z/ +f+ G,/ z/ G,/ |
++ff+ [C,/C/] z/ z/ [C,/C/] z/ +mf+ G,/ |
++ff+ [C,/C/] z/ z/ +mf+ [C,/C/] z/ +f+ G,/ |
++ff+ [C,/C/] z/ z/ +mf+ [C,/C/] z/ G,/ |
++ff+ [C,/C/] z/ z/ +f+ [C,/C/] z/ [C,/C/] |
++ff+ G,/ z/ z/ +f+ G,/ z/ +mf+ G,/ |
++f+ [C,/C/] z/ z/ +mf+ [C,/C/] z/ G,/ |
++ff+ [C,/C/] z/ z/ +f+ [C,/C/] z/ +mf+ G,/ |
++ff+ [C,/C/] z/ z/ +mf+ [C,/C/] z/ +ff+ [C,/C/] |
+G,/ z/ +f+ G,/ +fff+ [C,/C/] z/ +ff+ G,/ |
+% Bar 50 (1:23)
+[C,/C/] z/ z/ [C,/C/] z/ G,/ |
++fff+ [C,/C/] z/ z/ +ff+ [C,/C/] z/ G,/ |
+[C,/C/] z/ z/ [C,/C/] z/ [C,/C/] |
+G,/ z/ z/ +f+ G,/ z/ +ff+ G,/ |
+[C,/C/] z/ z/ [C,/C/] z/ +f+ G,/ |
++ff+ [C,/C/] z/ z/ [C,/C/] z/ +f+ G,/ |
++ff+ [C,/C/] z/ z/ [C,/C/] z/ [C,/C/] |
+G,/ z/ +f+ G,/ +fff+ [C,/C/] z/ +ff+ [C,/C/] |
++fff+ [F,/F/] z/ z/ +ff+ [F,/F/] z/ [F,/F/] |
++fff+ [C,/C/] z/ z/ [C,/C/] z/ [C,/C/] |
+% Bar 60 (1:40)
++ff+ G,/ z/ z/ G,/ z/ G,/ |
++fff+ [C,/C/] z/ z/ [C,/C/] z/ +ff+ [C,/C/] |
++fff+ [F,/F/] z/ z/ [F,/F/] z/ +ff+ [F,/F/] |
++fff+ [C,/C/] z/ z/ [C,/C/] z/ +ff+ [C,/C/] |
+G,/ z/ z/ G,/ z/ G,/ |
++fff+ [C,/C/] z/ z/ +ff+ [C,/C/] z/ +f+ G,/ |
+C/ z/ z/ C/ z/ +mf+ G,/ |
++f+ C/ z/ z/ C/ z/ +mf+ G,/ |
++f+ C/ z/ z/ +mf+ C/ z/ C/ |
++f+ G,/ z/ z/ G,/ z/ +mf+ G,/ |
+% Bar 70 (1:57)
++f+ C/ z/ z/ C/ z/ +mf+ G,/ |
++f+ C/ z/ z/ C/ z/ +mf+ G,/ |
++f+ C/ z/ z/ C/ z/ +mf+ C/ |
++f+ G,/ z/ +mf+ G,/ +f+ C/ z/ C/ |
++ff+ F/ z/ z/ F/ z/ +f+ F/ |
++ff+ C/ z/ z/ +f+ C/ z/ C/ |
+G,/ z/ z/ G,/ z/ G,/ |
+C/ z/ z/ C/ z/ C/ |
++ff+ F/ z/ z/ +f+ F/ z/ F/ |
++ff+ C/ z/ z/ +f+ C/ z/ C/ |
+% Bar 80 (2:14)
+G,/ z/ z/ G,/ z/ +mf+ D3/8-
+	%%Q: 107
+	D53/428 |
++f+ F53/428-
+	%%Q: 106
+	F//-
+	%%Q: 105
+	F53/420
+	%%Q: 104
+	z159/416
+	%%Q: 103
+	z53/412
+	%%Q: 102
+	z53/136
+	%%Q: 101
+	z53/404
+	%%Q: 100
+	F,159/400-
+	%%Q: 99
+	F,53/396 z53/198
+	%%Q: 98
+	z53/392
+	%%Q: 97
+	z53/388
+	%%Q: 108
+	+fff+ [C,53/108C53/108] |
+[F,53/144F53/144] z53/48 [F,53/144F53/144-] F53/432 z53/108 [F,53/108F53/108] |
++ff+ [C,53/108C53/108] z53/108 z53/108 +fff+ [C,53/144C53/144] z265/432 +ff+ [C,53/108C53/108] |
+G,53/108 z53/108 z53/108 G,53/144 z265/432 G,53/108 |
++fff+ [C,53/108C53/108] z53/108 z53/108 [C,53/144C53/144] z53/48 |]

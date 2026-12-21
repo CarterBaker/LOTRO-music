@@ -1,0 +1,109 @@
+%abc-2.1
+%%song-title       Lazarus
+%%song-duration    4:00
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 5
+T: Lazarus (4:00) - Basic Clarinet
+%%part-name Basic Clarinet
+Z: Kaoss & Ruin
+M: 4/4
+Q: 84
+K: C maj
+
++ffff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 ^c B/ c e/ B |
+z4 z ^G- G G |
+A ^F z2 z4 |
+z8 |
+% Bar 10 (0:25)
+z3 ^c/ B/ c B/ c e/ B- |
+B z z3 ^G- G2 |
+A/ A2 z11/2 |
+z8 |
+z3 ^c/ B/ c B c e- |
+e B3/2 z5/2 ^G- G G/ A/ |
++fff+ E/ +ffff+ ^F2 z11/2 |
+z4 z ^F ^G2 |
+z4 ^c/ B/ A- A ^G- |
+^G z z G/ G/ G A E ^F |
+% Bar 20 (0:54)
+z8 |
+z4 z ^F E2 |
+z4 ^c B A ^G- |
+^G A/ z2 G/ G A E ^F |
+z8 |
+z8 |
+z4 ^c B/ c e/ B- |
+B/ A/ ^G z3 G G2 |
+A ^F F2 z4 |
+z8 |
+% Bar 30 (1:22)
+z2 z3/2 B/ ^c B/ c e/ z/ B/- |
+B/ A ^G z11/2 |
+A B/ ^F2 z9/2 |
+z4 z ^F ^G2 |
+z4 ^c/ B/ A- A ^G- |
+^G z z G/ G/ G A E ^F |
+z8 |
+z4 z ^F E2 |
+z4 ^c B A ^G- |
+^G A/ z2 G/ G A E ^F |
+% Bar 40 (1:51)
+z8 |
+z8 |
+z4 ^c/ B/ A- A ^G |
+z3 ^G/ G/ G A E ^F |
+z8 |
+z4 z ^F E2 |
+z4 ^c B A ^G- |
+^G G/ z2 G/ G A E ^F |
+z8 |
+z8 |
+% Bar 50 (2:20)
+z2 ^g ^f- f e- e d- |
+d ^c- c A- A B- B2 |
+^c d- d c- c A- A c |
+A/ ^G3/2 z2 z4 |
+z2 ^g ^f- f e- e d- |
+d ^c- c A- A B- B2 |
+^c d- d c- c A- A c |
+^c/ B3/2 z2 z4 |
+z8 |
+z8 |
+% Bar 60 (2:48)
+z8 |
+z8 |
+z2 ^c3 B A B- |
+B ^c- c B- B A- A2 |
+z2 E ^F A B ^c B |
+A/ ^G4 z7/2 |
+z4 ^c/ B/ A- A ^G |
+z3 ^G/ G/ G A E ^F |
+z8 |
+z4 z ^F E2 |
+% Bar 70 (3:17)
+z4 ^c B A ^G- |
+^G A/ z2 G/ G A E ^F |
+z8 |
+z8 |
+z4 ^c/ B/ A- A ^G |
+z3 ^G/ G/ G A E ^F |
+z8 |
+z4 z ^F E2 |
+z4 ^c B A ^G- |
+^G G/ z2 G/ G A E ^F |
+% Bar 80 (3:45)
+z8 |
+c3/2 B3/2 A- A4 |
+c3/2 B3/2 A- A z A ^G- |
+^G2 z E G3 A/ A/- |
+A8 |
+z8 |]
+

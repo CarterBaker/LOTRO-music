@@ -1,0 +1,116 @@
+%abc-2.1
+%%song-title       TimeAfterTime
+%%song-duration    4:12
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: TimeAfterTime (4:12) - Basic Theorbo
+%%part-name Basic Theorbo
+C: The Beloved
+Z: Kaoss & Ruin
+M: 4/4
+Q: 85
+K: C maj
+
++ff+ z8 |
+^A, A,3/2 A,/ F/ ^D/ A, A,3/2 A,/ F/ ^C/ |
+^D D3/2 D/ ^C/ D/ ^F F3/2 =F/ ^F/ D/ |
+^A, A,3/2 A,/ F/ ^D/ A, A,3/2 A,/ F/ ^C/ |
+^D D3/2 D/ ^C/ D/ ^F F3/2 =F/ ^F/ D/ |
+^A, A,3/2 A,/ F/ ^D/ A, A,3/2 A,/ F/ ^C/ |
+^D D3/2 D/ ^C/ D/ ^F F3/2 =F/ ^F/ D/ |
+^A, A,3/2 A,/ F/ ^D/ A, A,3/2 A,/ F/ ^C/ |
+^D D3/2 D/ ^C/ D/ ^F F3/2 =F/ ^F/ D/ |
+% Bar 10 (0:25)
+^A, A,3/2 A,/ F/ ^D/ A, A,3/2 A,/ F/ ^C/ |
+^D D3/2 D/ ^C/ D/ ^F F3/2 =F/ ^F/ D/ |
+^A, A,3/2 A,/ F/ ^D/ A, A,3/2 A,/ F/ ^C/ |
+^D D3/2 D/ ^C/ D/ ^F F3/2 =F/ ^F/ D/ |
+^A, A,3/2 A,/ F/ ^D/ A, A,3/2 A,/ F/ ^C/ |
+^D D3/2 D/ ^C/ D/ ^F F3/2 =F/ ^F/ D/ |
+^A, A,3/2 A,/ F/ ^D/ A, A,3/2 A,/ F/ ^C/ |
+^D D3/2 D/ ^C/ D/ ^F F3/2 =F/ ^F/ D/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+% Bar 20 (0:53)
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ F/ ^D/ A, A,3/2 A,/ F/ ^C/ |
+^D D3/2 D/ ^C/ D/ ^F F3/2 =F/ ^F/ D/ |
+^A, A,3/2 A,/ F/ ^D/ A, A,3/2 A,/ F/ ^C/ |
+^D D3/2 D/ ^C/ D/ ^F F3/2 =F/ ^F/ D/ |
+% Bar 30 (1:21)
+^A, A,3/2 A,/ F/ ^D/ A, A,3/2 A,/ F/ ^C/ |
+^D D3/2 D/ ^C/ D/ ^F F3/2 =F/ ^F/ D/ |
+^A, A,3/2 A,/ F/ ^D/ A, A,3/2 A,/ F/ ^C/ |
+^D D3/2 D/ ^C/ D/ ^F F3/2 =F/ ^F/ D/ |
+^A, A,3/2 A,/ F/ ^D/ A, A,3/2 A,/ F/ ^C/ |
+^D D3/2 D/ ^C/ D/ ^F F3/2 =F/ ^F/ D/ |
+^A, A,3/2 A,/ F/ ^D/ A, A,3/2 A,/ F/ ^C/ |
+^D D3/2 D/ ^C/ D/ ^F F3/2 =F/ ^F/ D/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+% Bar 40 (1:50)
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^C C3/2 C/ ^G,/ ^A,/ G, G,3/2 G,/ F,/ G,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ C/ G,/ |
+^C C3/2 C/ ^G,/ ^A,/ G, G,3/2 G,/ F,/ G,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ C/ G,/ |
+% Bar 50 (2:18)
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+% Bar 60 (2:46)
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+% Bar 70 (3:14)
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+% Bar 80 (3:43)
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+^A, A,3/2 A,/ ^G,/ A,/ ^C C3/2 A,/ C/ A,/ |
+^F, F,3/2 F,/ ^D,/ F,/ ^G, G,3/2 G,/ =F,/ G,/ |
+% Bar 90 (4:11)
+z8 |]
+

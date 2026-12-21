@@ -1,0 +1,115 @@
+X: 5
+T: Ame Wo Matsu (Waiting for Rain) (4:52) - Basic Clarinet
+%%part-name Basic Clarinet
+%%made-for Basic Clarinet
+C: Minami (MIDI by kesmo)
+Z: Raymiond of Gladden
+M: 4/4
+Q: 75
+K: C maj
+L: 1/8
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z A/ A/ A/ A/ A/ ^A9/2 |
+% Bar 10 (0:28)
+^A/ G/ g/ f3/2 =A/ ^A9/2 |
+A/ z/ A/ A/ A/ A/ A/ ^A5/2 z A |
+^d/ d/ =d/ d/ ^A/ A/ F/ F/ ^D/ D/ =D/ D/ ^D/ D/ F/ F/ |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (1:00)
+z8 |
+z8 |
+z8 |
+z5 ^A c d |
++ff+ c/ ^A// z// A// z// G F/ G/ d/ c/ A// z// A// z// A/ z/ A/ A// z// A// z// |
++fff+ A/ +ff+ G// z// +fff+ A/ +ff+ G// z// +fff+ A/ +ff+ G// z// A/ G// z// +fff+ A/ +ff+ G/ +fff+ ^A/ +ff+ F/ z/ G/ =A/ ^A/ |
++fff+ f +ff+ c// z// c ^A f3/4 z3/4 c// z// c A/ A// z// A// z// |
+A/ G// z// A/ G// z// A/ G// z// A A/ G/ A/ D ^D/ F/ d/ |
+c/ ^A// z// A/ z/ D/ ^D/ F/ d/ c/ A/ A// z// A// z// c/ A// z// c/ A// z// |
+c/ ^A// z// c/ A// z// c/ A// z// c/ A/ ^d3/4 =d5/4 z/ g f/ |
+% Bar 30 (1:32)
+d// c// ^A3/2 G/ G/ d/ c A/ A// z// A// z// =A/ ^A/ =A/ ^A/ |
+A/ G/ G2 g f z3 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (2:04)
+z8 |
+z7/2 ^A,/ ^A2 =A ^A |
++fff+ G// +ff+ F// F7/2 z/ c/ c/ ^A/ c/ A/ c/ A/ |
+c/ ^A/ c/ A/ c/ A/ c/ A/ f/ z/ d/ z/ c3/2 A/ |
++f+ c ^A G A c d +ff+ f d |
+f d f ^a =a/ z/ f g d |
++fff+ c/ +ff+ ^A// z// A// z// G F/ G/ d/ c A// z// A/ z/ A/ A// z// A// z// |
++fff+ A/ +ff+ G// z// +fff+ A/ +ff+ G// z// +fff+ A/ +ff+ G// z// A/ G// z// +fff+ A/ +ff+ G/ +fff+ ^A/ +ff+ F/ z/ G/ =A/ f/- |
+f3/4 z// c// z// c ^A/ A// z// f3/4 z3/4 c// z// c A/ A// z// A// z// |
+A/ G// z// A/ G// z// A/ G// z// A A/ G/ ^A/ z/ d/ c/ A/ c/- |
+% Bar 50 (2:36)
+c/ ^A// z// A d/ c/ A/ c A/ z d/ c/ A/ c/- |
+c/ ^A// z// A// z// A/ d d/ f3/4 z// A/ z/ A/ =A/ ^A/ =A/ F/ |
+G/ G/ F z/ D/ C/ D/ C/ ^A,/ z/ A,/ G/ F/ C |
+^A, z/ A,/ G F/ C D2 C A,/ |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (3:08)
++mp+ C4 D4 |
+^D4 =D4 |
+z5
+	%%Q: 72
+	+ff+ ^A,25/24 +fff+ C25/24 D25/24 |
+C25/24 ^A,25/24 C25/24 D125/24 |
+%%Q: 75
++ff+ c/ +f+ ^A// z// A/ G F/ G/ d/ c A// z// A/ z/ A/ A// z// A// z// |
++ff+ A/ +f+ G// z// +ff+ A/ +f+ G// z// +ff+ A/ +f+ G// z// A/ G// z// +ff+ A/ +f+ G/ +ff+ ^A/ +f+ F G/ =A/ f/- |
+f3/4 z// c// z// c ^A/ A// z// f/ z/ c/ d/ c A/ A// z// A// z// |
++ff+ A/ +f+ G// z// +ff+ A/ +f+ G// z// +ff+ A/ +f+ G// z// A/ G// z// +ff+ A/ +f+ G/ +ff+ ^A/ z/ +f+ d/ c/ A/ c/- |
+c/ ^A/ A4 z d/ c/ A |
+c/ ^A/ c/ ^d =d c/ A z f/ f/ ^d/ =d/ |
+% Bar 70 (3:40)
+c/ ^A/ z/ G A/ z/ A/ A/ F/ F/ C C/ C/ ^A,/ |
+A ^A g d c A A A/ z/ |
+^A F A c d/ z/ +ff+ f ^d =d- |
+d4 z3/2 ^A/ A/ A/ A// z// f/- |
+f/ z/ c/ c ^A/ z/ f/ z/ c c A/ A/ A/ |
++fff+ A/ +ff+ G/ +fff+ A/ +ff+ G/ +fff+ A/ +ff+ G/ +fff+ A/ +ff+ G/ A/ G/ ^A/ z/ d/ c/ A/ c/- |
+c/ ^A/ A/ z/ D/ F/ d/ c A/ A/ z/ d/ c/ A/ c/- |
+c/ ^A/ A// z// A/ d/ d/ d/ f A// z// A/ z/ f/ z/ c |
+^A2 A/ z/ F2 z/ c A/ c/ d/ |
+c/ ^A/ A2 z/ +fff+ f d c A/ d/ ^d/ |
+% Bar 80 (4:12)
+d4 z/ +ff+ ^A F/ A/ c/ d/ ^d/ |
+d c/ c ^A/ A z/ A/ A/ F/ A/ c/ d/ ^d/ |
+f c/ c ^A/ A z/ A/ A/ F/ A/ c/ d/ ^d/ |
+d c/ c ^A/ A z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (4:44)
+z8 |
+z8 |
+z8 |]

@@ -1,0 +1,194 @@
+%abc-2.1
+%%song-title       Emerson Lake and Palmer - Hoedown
+%%song-duration    5:00
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 6
+T: ELP - Hoedown (5:01) - Basic Horn
+%%part-name Basic Horn
+Z: Kaoss of Gladden
+M: 4/4
+Q: 130
+K: C maj
+
++mf+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[D,2D2] z2 z3 [D,/D/] z/ |
+[D,3/2D3/2] z13/2 |
+% Bar 10 (0:16)
+[D,3/2D3/2] z11/2 [D,D] |
+D/- [D,D-] D/ z2 z4 |
+[A4d4] [G2-c2-] [G3/2c3/2-] [A/-c/d/-] |
+[A2-d2-] [A3/2d3/2-] d/ [G2-c2-] [G3/2c3/2] [A/-d/-] |
+[A2-d2-] [A3/2d3/2-] d/ [G4c4] |
+[A4d4] [G2-c2-] [G3/2c3/2] z/ |
+[A/d/] z3/2 [A/d/] z/ [A/d/] z3/2 [Gd-] d/ z/ [A/d/] z/ |
+[A/d/] z3/2 [A/d/] z/ [A/d/] z3/2 [Gd-] d/ z/ [A/d/] z/ |
+[A/d/-] d/ z [A/d/] z/ [Ad] z [G3/2d3/2] z/ [A/d/] z/ |
+[Ad] z [A/d/] z/ [A/d/] z3/2 [G2d2] z |
+% Bar 20 (0:35)
+[A4d4] [G2-c2-] [G3/2c3/2] z/ |
+[A4d4] [G4c4] |
+[A4d4] [G4c4] |
+[A4d4] [G4c4] |
+z8 |
+z8 |
+z8 |
+z8 |
+[Gd-] d/ z/ [G/d/] z/ [Gd-] d/ z/ [G3/2d3/2] z/ [G/d/] z/ |
+[Gd] z [G/d/] z/ [Gd] z [Gd-] d/ z/ [G/d/] z/ |
+% Bar 30 (0:53)
+[G/d/-] d/ z [G/d/] z/ [Gd] z [Gd-] d/ z/ [G/d/] z/ |
+[Gd] z [G/d/] z/ [Gd] z [G2d2] z |
+[A4d4] [G7/2-c7/2-] [G/A/-c/] |
+[A2-d2-] [A3/2d3/2-] d/ [G7/2-c7/2-] [G/A/-c/] |
+[A4d4] [G4c4] |
+[A4d4] [G4c4] |
+[A4d4] [G2-c2-] [G3/2-c3/2] [G/A/-d/-] |
+[A4d4] [G4c4] |
+[A4d4] [G4c4-] |
+[A/-c/d/-] [A7/2d7/2] [G2c2] z2 |
+% Bar 40 (1:11)
+G,- [G,/G/-] G z/ C D2 E2 |
+G,- [G,/G/-] G z/ B, C2 E- [E/^F/-] F/ |
+G,3/2 G z/ B, C2 B, A, |
+G,2 ^F, E, F, G,- [G,/A,/] z3/2 |
+[Ae] z2 [EB] z [Gd] z [G/d/] z/ |
+[Ae] z2 [EB-] B/ z/ [E/B/] z/ [Ae] z |
+[Ae] z2 [EB] z [G3/2d3/2] z/ [G/d/] z/ |
+[Ae] z2 [EB] z/ E/- [E/B/] z/ [Ae] z |
+z8 |
+[E3/2B3/2] A3/2 z5 |
+% Bar 50 (1:30)
+[E3/2B3/2] A/- [DA] z5 |
+[E3/2B3/2] A3/2 z5 |
+A,2 G,2 A,2 G,2 |
+A,2 G,2 A,2 G,2 |
+A,2 G,2 A,2 G,2 |
+A,2 G,2 A,2 z2 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:48)
+z8 |
+z8 |
+z8 |
+z8 |
+[A4d4] [G4c4] |
+[A4-d4-] [Ad] z3 |
+[A4d4] [G7/2-c7/2-] [G/A/-c/] |
+[A6d6] z2 |
+[A2-d2-] [A3/2d3/2] z/ [A3d3] z |
+[A3d3] z [E3A3] z |
+% Bar 70 (2:07)
+[E2-A2-] [EA-] A/ z/ [E2-A2-] [E3/2A3/2] z/ |
+A/- [E3/2-A3/2-] [EA-] A/ z [E2A2-] A/ z |
+[A4d4] [G4c4] |
+[A4d4-] [G/-c/-d/] [G7/2c7/2] |
+[A4d4] [G4c4] |
+[A2-d2-] [A3/2d3/2-] d/ [G2-c2-] [G3/2-c3/2] [G/A/-] |
+[A4d4] [G7/2-c7/2-] [G/A/-c/] |
+[A4d4] [G4c4] |
+[A2-d2-] [A3/2d3/2-] d/ [G7/2-c7/2-] [G/A/-c/] |
+[A4-d4-] [A2-d2-] [A/d/] z3/2 |
+% Bar 80 (2:25)
+[A2-d2-] [A/d/] z3/2 [A3d3] z |
+[A4d4] z3/2 [A3/2d3/2] z |
+[A3d3] z [A3d3] z |
+[A2-d2-] [A/d/] z7/2 [A3/2d3/2] z/ |
+[A2d2] z2 z4 |
+[A3/2d3/2] z/ [G3/2d3/2] z/ [A3/2d3/2] z/ [G3/2d3/2-] d/ |
+z8 |
+[A3/2d3/2] z/ [G3/2d3/2] z/ [A3/2d3/2] z/ [G3/2d3/2-] d/ |
+z8 |
+[Ad] z [G3/2d3/2] z/ [A3/2d3/2] z/ [G3/2d3/2] z/ |
+% Bar 90 (2:44)
+z8 |
+[A3/2d3/2] z/ [G3/2d3/2] z/ [A3/2d3/2] z/ [G3/2d3/2] z/ |
+[A2-d2-] [A/d/-] [G3/2d3/2-] [A2d2-] [G3/2-d3/2-] [G/A/-d/-] |
+[A2d2-] [G2d2-] [A2d2-] [G2-d2-] |
+[G/A/-d/-] [A3/2d3/2-] [G2d2-] [A2d2-] [G3/2-d3/2-] [G/A/-d/] |
+[A2d2-] [G2d2-] [A2d2-] [G2d2-] |
+[A2d2-] [G2d2-] [A2d2-] [G2d2-] |
+[A2d2-] [G2d2-] [A2d2-] [G2d2] |
+[A2d2-] [G2-d2-] [G/A/-d/-] [A3/2d3/2-] [G2d2-] |
+[A2d2-] [G3/2-d3/2-] [G/A/-d/-] [A3d3] z |
+% Bar 100 (3:02)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 110 (3:21)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 120 (3:39)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 130 (3:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 140 (4:16)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[A4d4] [G4c4] |
+[A4d4] [G4c4] |
+% Bar 150 (4:35)
+[A4d4] [G7/2-c7/2-] [G/A/-c/] |
+[A4d4] [G2-c2-] [G/c/] z3/2 |
+[Gd] z [G/d/] z/ [G/d/] z3/2 [Gd] z [G/d/] z/ |
+[Gd] z [G/d/] z/ [Gd] z [Gd] z [G/d/] z/ |
+[G/-d/] G/ z [G/d/] z/ [Gd] z [Gd] z [G/d/] z/ |
+[Gd] z [G/d/] z/ [Gd] z [G3/2d3/2] z3/2 |
+[A4d4] [G4c4] |
+[A4d4] [G4c4] |
+[A4d4] [G4c4] |
+[A2-d2-] [A3/2d3/2] c/- [G2-c2-] [G/c/] z3/2 |
+% Bar 160 (4:53)
+[A/-d/] A/ z [Ad] z/ A/ d/ [A/d/] z/ [Ad] z [A/d/] |
+z/ [A/d/] z/ [A/d/] z/ [A/d/] z/ [A/d/] z3/2 [A/d/] z/ [A/d/] z/ [A/-d/-] |
+[A/d/] z3/2 ^f3/2 z9/2 |
+z/ [D/A/] z3/2 [DA] z [D2A2] z3/2 |]
+

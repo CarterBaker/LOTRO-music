@@ -1,0 +1,143 @@
+X: 201
+T: Knife to the Throat (1:59) - Basic Drum (6)
+%%part-name Basic Drum (6)
+%%made-for Basic Drum
+C: Evan Call (Frieren OST) (Aragi Shota)
+Z: Raymiond of Sting
+M: 3/4
+Q: 180
+K: C maj
+L: 1/8
+
++fff+ z3 [^D3F3^A3] |
+[^D3F3^A3-] +mp+ [A3-d3-] |
+[^A3d3] +fff+ [^D3F3A3] |
+[^D3F3^A3-] +mp+ [A3-d3-] |
+[^A3d3] +fff+ [^D3F3A3] |
+[^D3F3^A3-] +mp+ [A3-d3-] |
+[^A3d3] +fff+ [^D3F3A3] |
+[^D3F3^A3-] +mp+ [A3-d3-] |
+[^A3d3] +fff+ [^D3F3A3] |
+% Bar 10 (0:08)
+[^D3F3^A3-] +mp+ [A3-d3-] |
+[^A3d3] +fff+ [^D3F3A3] |
+[^D3F3^A3-] +mp+ [A3-d3-] |
+[^A3d3] +fff+ [^D3F3A3] |
+[^D3F3^A3-] +mp+ [A3-d3-] |
+[^A3d3] +fff+ [^D3F3A3] |
+[^D2F2^A2-] +mf+ [DFA] +fff+ [A2d2] [A-d-] |
+[^Ad] [A2d2] [^D3F3A3-] |
++mp+ [^A3d3] +fff+ [A3-d3-] |
+[^A3d3] [^D3F3A3] |
+% Bar 20 (0:18)
+[^D3F3^A3] [A3-d3-] |
+[^A3d3] [^D3-F3-A3-] |
+[^D3F3^A3] [A3-d3-] |
+[^A3d3] [^D3-F3-A3-] |
+[^D3F3^A3] [A3-d3-] |
+[^A3d3] [^D3F3A3-] |
++mp+ [^A3d3] +fff+ [A3-d3-] |
+[^A3d3] [^D3F3A3] |
+[^D3F3^A3] [A3-d3-] |
+[^A3d3] [^D3-F3-A3-] |
+% Bar 30 (0:28)
+[^D3F3^A3] [A3-d3-] |
+[^A3d3] [^D3-F3-A3-] |
+[^D3F3^A3] [A3-d3-] |
+[^A3d3] [^D3F3A3] |
+[^D2F2^A2-] +mf+ [DFA] +fff+ [D2F2A2-] +mf+ [D-F-A-] |
+[^DF^A] +fff+ [D2F2A2] [D3F3A3] |
+[^D2F2^A2-] +mf+ [DFA] +fff+ [D2F2A2-] +mf+ [D-F-A-] |
+[^DF^A] +fff+ [D2F2A2] [D3F3A3] |
+[^D2F2^A2-] +mf+ [DFA] +fff+ [D2F2A2-] +mf+ [D-F-A-] |
+[^DF^A] +fff+ [D2F2A2] [D3F3A3] |
+% Bar 40 (0:38)
+[^D2F2^A2-] +mf+ [DFA] +fff+ [D2F2A2-] +mf+ [D-F-A-] |
+[^DF^A] +fff+ [D2F2A2] [D3F3A3] |
+[^D2F2^A2-] +mf+ [DFA] +fff+ [D2F2A2-] +mf+ [D-F-A-] |
+[^DF^A] +fff+ [D2F2A2] [D3F3A3] |
+[^D2F2^A2-] +mf+ [DFA] +fff+ [D2F2A2-] +mf+ [D-F-A-] |
+[^DF^A] +fff+ [D2F2A2] [D3F3A3] |
+[^D2F2^A2-] +mf+ [DFA] +fff+ [D2F2A2-] +mf+ [D-F-A-] |
+[^DF^A] +fff+ [D2F2A2] [D3F3A3] |
+[^D2F2^A2-] +mf+ [DFA] +fff+ [D2F2A2-] +mf+ [D-F-A-] |
+[^DF^A] +fff+ [D2F2A2] [D2F2A2-] +mf+ [DFA-] |
+% Bar 50 (0:48)
+[^DF^A-] [DFA-] [DFA-] +mp+ [A3-d3-] |
+[^A3d3] +fff+ [^D3-F3-A3-] |
+[^DF^A] +ff+ [F2A2d2] +fff+ [D3F3A3] |
++ff+ [F^Ad] [F2A2d2] +fff+ [^D3-F3-A3-] |
+[^D5-F5-^A5] +f+ [D-F-A] |
+[^D-F-^A] +ff+ [D-F-A] [DFA] +fff+ [D3-F3-A3-] |
+[^DF^A] [FAd] [FAd] [D3-F3-A3-] |
+[^DF^A] [F2A2d2] [D3-F3-A3-] |
+[^D6-F6-^A6-] |
+[^D3F3^A3] [D3-F3-A3-] |
+% Bar 60 (0:58)
+[^DF^A] [F2A2d2] [D3F3A3] |
+[F^Ad] [F2A2d2] [^D3-F3-A3-] |
+[^D5-F5-^A5] +f+ [D-F-A] |
+[^D-F-^A] +ff+ [D-F-A] [DFA] +fff+ [D3-F3-A3-] |
+[^DF^A] [FAd] [FAd] [D3-F3-A3-] |
+[^DF^A] [F2A2d2] [D3-F3-A3-] |
+[^D5-F5-^A5] +f+ [D-F-A] |
+[^D-F-^A] +ff+ [D-F-A] [DFA] +fff+ [D2F2A2-] +mf+ [DFA-] |
+[^DF^A] +fff+ [G,2F2A2] [D2F2A2-] +mf+ [DFA-] |
+[^DF^A] +fff+ [G,FA-] +mf+ [DFA] +fff+ [D2F2-A2-] +mp+ [DF-A-] |
+% Bar 70 (1:08)
+[^DF-^A-] [G,F-A-] [DF-A-] [G,F-A-] [DF-A] +f+ [DF-A] |
+[^DF-^A] +ff+ [DF-A] [DFA] +fff+ [D2F2A2-] +mf+ [DFA-] |
+[^DF^A] +fff+ [G,FA-] +mf+ [DFA] +fff+ [G,F-A-] +mp+ [DFA-] +mf+ [DFA-] |
+[^DF^A] +fff+ [G,FA-] +mf+ [DFA] +fff+ [D2F2-A2-] +mp+ [DF-A-] |
+[^DF-^A-] [DF-A-] [DF-A-] [G,F-A-] [DF-A-] [DF-A-] |
+[^DF-^A-] [D/F/-A/-] [D/F/-A/-] [D/F/-A/-] [D/F/A/] +fff+ [D2F2A2-] +mf+ [DFA-] |
+[^DF^A] +fff+ [G,FA-] +mf+ [DFA] +fff+ [G,F-A-] +mp+ [DFA-] +mf+ [DFA-] |
+[^DF^A] +fff+ [G,FA-] +mf+ [DFA] +fff+ [DF-A-] +mp+ [DF-A-] [DF-A-] |
+[^DF-^A-] [DF-A-] [DF-A-] [G,/F/-A/-] [G,/F/-A/-] [DF-A] +f+ [DF-A] |
+[^DF-^A] +ff+ [DF-A] [DFA] +fff+ [D2F2A2-] +mf+ [DFA-] |
+% Bar 80 (1:18)
+[^DF^A] +fff+ [G,FA-] +mf+ [DFA] +fff+ [G,F-A-] +mp+ [DFA-] +mf+ [DFA-] |
+[^DF^A] +fff+ [G,FA-] +mf+ [D-FA] +fff+ [D2-F2A2] [D-F-A-] |
+[^D-F^A] [D2-F2A2] [D2-F2A2] [D-F-A-] |
+[^D-F^A] [D/-F/A/-] +mf+ [D/-F/A/-] [D/-F/A/-] [D/-F/A/] +fff+ [D3-F3-A3-] |
+[^D5-F5^A5] [D-F-A-] |
+[^D-F^A] [D2-F2A2] [D3F3-A3-] |
+[F6-^A6-] |
+[F3^A3] [^D3F3A3] |
+[^D3F3^A3-] +mp+ [A3-d3-] |
+[^A3d3] +fff+ [^D3F3A3] |
+% Bar 90 (1:28)
+[^D3F3^A3-] +mp+ [A3-d3-] |
+[^A3d3] +fff+ [^D3F3A3] |
+[^D3F3^A3-] +mp+ [A3-d3-] |
+[^A3d3] +fff+ [^D3F3A3] |
+[^D3F3^A3-] +mp+ [A3-d3-] |
+[^A3d3] +fff+ [^D3F3A3] |
+[^D3F3^A3-] +mp+ [A3-d3-] |
+[^A3d3] +fff+ [^D3F3A3] |
+[^D3F3^A3-] +mp+ [A3-d3-] |
+[^A3d3] +fff+ [^D3F3A3] |
+% Bar 100 (1:38)
+[^D3F3^A3-] +mp+ [A3-d3-] |
+[^A3d3] +fff+ [^D3F3A3] |
+[^D2F2^A2-] +mf+ [DFA] +fff+ [A2d2] [A-d-] |
+[^Ad] [A2d2] [G,2F2-A2-] +mp+ [^DFA] |
++fff+ [^DF-^A-] +mp+ [DF-A-] [DFA-] [A2-d2] [DA-] |
+[^D^A-] [DA-] [DA] +fff+ [G,2F2-A2-] +mp+ [DFA] |
++fff+ [^DF-^A-] +mp+ [DF-A-] [DFA-] [A-d] [DA-] [D-A-] |
+[^D^A-] [DA-] [DA] +fff+ [G,2F2-A2-] +mp+ [DFA] |
++fff+ [^DF-^A-] +mp+ [DF-A-] [DFA-] [A-d] [DA-] [DA-] |
+[^D^A-] [DA-] [DA] +fff+ [G,2F2-A2-] +mp+ [DFA] |
+% Bar 110 (1:48)
++fff+ [^DF-^A-] +mp+ [DF-A-] [DFA-] [A-d] [DA] +f+ [D/-A/] [D/A/] |
+[^D/-^A/] +ff+ [D/A/] [D/A/] [D/A/] [D/A/] [D/A/] +fff+ [G,2F2-A2-] +mp+ [DFA] |
++fff+ [^DF-^A-] +mp+ [DF-A-] [DFA-] [A2-d2] [DA-] |
+[^D^A-] [DA-] [DA] +fff+ [G,2F2-A2-] +mp+ [DFA] |
++fff+ [^DF-^A-] +mp+ [DF-A-] [DFA-] [A/-d/] [A/-d/] [A-d] [DA-] |
+[^D^A-] [DA-] [D-A] +fff+ [D2F2-A2-] +mp+ [DFA] |
++fff+ [^DF-^A-] +mp+ [DF-A-] [DFA-] [A-d] [DA-] [DA-] |
+[^D^A-] [DA-] [DA] +fff+ [D2F2A2-] +mf+ [DFA] |
++fff+ [^D2F2^A2-] A [A2d2] [A-d-] |
+[^Ad] A2 z3 |
+% Bar 120 (1:58)
+z6 |]

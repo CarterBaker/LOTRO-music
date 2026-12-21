@@ -1,0 +1,110 @@
+X: 3
+T: Micromidi (2:42) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+Z: k&r
+M: 4/4
+Q: 133
+K: C maj
+L: 1/8
+
++fff+ A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+% Bar 10 (0:16)
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+% Bar 20 (0:34)
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+% Bar 30 (0:52)
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A,2 z6 |
+z8 |
+A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+% Bar 40 (1:10)
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+% Bar 50 (1:28)
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+% Bar 60 (1:46)
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+% Bar 70 (2:04)
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+% Bar 80 (2:22)
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+A, z E,2 G,2 ^G,2 |
+A, z2 A, z A, C2 |
+A, z2 A, z A, G,2 |
+A, z2 A, z A, C2 |
+% Bar 90 (2:40)
+A, z E,2 G,2 ^G,2 |
+z8 |]

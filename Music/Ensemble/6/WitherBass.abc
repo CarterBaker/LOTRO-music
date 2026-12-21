@@ -1,0 +1,182 @@
+%abc-2.1
+%%song-title       03-dream_theater_2009-wither
+%%song-duration    5:16
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: Dream Theater - Wither (5:20) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Kaoss of Gladden
+M: 4/4
+Q: 115
+K: C maj
+
++f+ ^A,8 |
+^F,8 |
+^A,8 |
+^F,8 |
+^A,8 |
+^F,8 |
+^A,8 |
+^F,8 |
+^A,8 |
+% Bar 10 (0:18)
+^F,8 |
+^C8 |
+^G,8 |
+^A,8 |
+^F,8 |
+^A,8 |
+^F,8 |
+^A,8 |
+^F,8 |
+^C8 |
+% Bar 20 (0:39)
+^G,8 |
+^F, F, F, F, F, F, F, F, |
+^F, F, F, F, F, F, F, F, |
+^A, A, A, A, A, A, A, A, |
+^A, A, A, A, A, A, A, A, |
+^F, F, F, F, F, F, F, F, |
+^F, F, F, F, F, F, F, F, |
+F, F, F, F, F, F, F, F, |
+^G, G, G, G, G, G, G, G, |
+^C C C C C C C C |
+% Bar 30 (1:00)
+^G, G, G, G, G, G, G, G, |
+^A, A, A, A, A, A, A, A, |
+^F, F, F, F, F, F, F, F, |
+^C C C C C C C C |
+^G, G, G, G, G, G, G, G, |
+^A, A, A, A, A, A, A, A, |
+^F, F, F, F, F, F, F, F, |
+^C C C C C C C C |
+^G, G, G, G, G, G, G, G, |
+^F,8- |
+% Bar 40 (1:21)
+^F,8 |
+^A,8 |
+^F,8 |
+^A,8 |
+^F,8 |
+^A,8 |
+^F,8 |
+^C8 |
+^G,8 |
+^A,8 |
+% Bar 50 (1:42)
+^F,8 |
+^A,8 |
+^F,8 |
+^A,8 |
+^F,8 |
+^C8 |
+^G,8 |
+^F, F, F, F, F, F, F, F, |
+^F, F, F, F, F, F, F, F, |
+^A, A, A, A, A, A, A, A, |
+% Bar 60 (2:03)
+^A, A, A, A, A, A, A, A, |
+^F, F, F, F, F, F, F, F, |
+^F, F, F, F, F, F, F, F, |
+F, F, F, F, F, F, F, F, |
+^G, G, G, G, G, G, G, G, |
+^C C C C C C C C |
+^G, G, G, G, G, G, G, G, |
+^A, A, A, A, A, A, A, A, |
+^F, F, F, F, F, F, F, F, |
+^C C C C C C C C |
+% Bar 70 (2:23)
+^G, G, G, G, G, G, G, G, |
+^A, A, A, A, A, A, A, A, |
+^F, F, F, F, F, F, F, F, |
+^C C C C C C C C |
+^G, G, G, G, G, G, G, G, |
+^F,8- |
+^F,8 |
+^C C C C C C C C |
+^G, G, G, G, G, G, G, G, |
+^A, A, A, A, A, A, A, A, |
+% Bar 80 (2:44)
+^F, F, F, F, F, F, F, F, |
+^D, D, D, D, D, D, D, D, |
+^D, D, D, D, D, D, D, D, |
+^F, F, F, F, F, F, F, F, |
+^G, G, G, G, G, G, G, G, |
+^F, F, F, F, F, F, F, F, |
+^G, G, G, G, G, G, G, G, |
+^A, A, A, A, A, A, A, A, |
+^A, A, A, A, A, A, A, A, |
+^F, F, F, F, F, F, F, F, |
+% Bar 90 (3:05)
+^G, G, G, G, G, G, G, G, |
+^A, A, A, A, A, A, A, A, |
+^A, A, A, A, A, A, A, A, |
+^F, F, F, F, F, F, F, F, |
+^G, G, G, G, G, G, G, G, |
+^A, A, A, A, A, A, A, A, |
+^A, A, A, A, A, A, A, A, |
+^F, F, F, F, F, F, F, F, |
+F, F, F, F, F, F, F, F, |
+^A, A, A, A, A, A, A, A, |
+% Bar 100 (3:26)
+^A, A, A, A, A, A, A, A, |
+^F, F, F, F, F, F, F, F, |
+^G, G, G, G, G, G, G, G, |
+^C C C C =C C C C |
+^A, A, A, A, A, A, A, A, |
+^F, F, F, F, F, F, F, F, |
+F, F, F, F, F, F, F, F, |
+^G,8- |
+^G,8 |
+z8 |
+% Bar 110 (3:47)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+^C C C C C C C C |
+^G, G, G, G, G, G, G, G, |
+^A, A, A, A, A, A, A, A, |
+% Bar 120 (4:08)
+^F, F, F, F, F, F, F, F, |
+^C C C C C C C C |
+^G, G, G, G, G, G, G, G, |
+^A, A, A, A, A, A, A, A, |
+^F, F, F, F, F, F, F, F, |
+^C C C C C C C C |
+^G, G, G, G, G, G, G, G, |
+^A, A, A, A, A, A, A, A, |
+^F, F, F, F, F, F, F, F, |
+^C C C C C C C C |
+% Bar 130 (4:29)
+^G, G, G, G, G, G, G, G, |
+^A, A, A, A, A, A, A, A, |
+^F, F, F, F, F, F, F, F, |
+^C C C C C C C C |
+^G, G, G, G, G, G, G, G, |
+^F,8- |
+^F,8 |
+^C C C C C C C C |
+^G, G, G, G, G, G, G, G, |
+^A, A, A, A, A, A, A, A, |
+% Bar 140 (4:50)
+^F, F, F, F, F, F, F, F, |
+^D, D, D, D, D, D, D, D, |
+^D, D, D, D, D, D, D, D, |
+^F, F, F, F, F, F, F, F, |
+^G, G, G, G, G, G, G, G, |
+^A,8 |
+^F,8 |
+^A,8 |
+^F,8 |
+^A,8 |
+% Bar 150 (5:10)
+^F,8 |
+^A,8 |
+^F,8 |]
+

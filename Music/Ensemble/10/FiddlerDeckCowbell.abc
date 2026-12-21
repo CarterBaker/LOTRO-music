@@ -1,0 +1,120 @@
+X: 121
+T: FiddleronDeck_Multi10 (3:02) - Cowbell
+%%part-name Cowbell
+C: Santiano
+Z: Arranged by Fin
+M: 4/4
+Q: 131
+K: C maj
+
+%%Q: 132
++pp+ G,131/396 z655/396 G,131/396 z655/396 G,131/396 z655/396 G,131/396 z131/132 +p+ G,131/396 z131/396 |
++mp+ G,131/396 z3013/396 |
+%%Q: 130
+G,131/390 z917/130 +p+ G,131/390 z131/390 |
++mp+ G,131/390 z3013/390 |
+%%Q: 131
+G,/3 z11/3 G,2/3 z2/3 G,/3 z/3 G,/3 z +p+ G,/3 z/3 |
++mp+ G,/3 z5/3 G,2/3 z4/3 G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,2/3 z4/3 |
+G,/3 z5/3 G,2/3 z4/3 G,2/3 z2/3 G,/3 z/3 G,/3 z +pp+ G,/3 z/3 |
++mp+ G,2/3 z4/3 G,/3 z5/3 G,2/3 z2/3 G,2/3 G,/3 z5/3 |
+G,2/3 z4/3 G,/3 z5/3 G,2/3 z2/3 G,/3 z/3 G,/3 z5/3 |
+% Bar 10 (0:16)
++p+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +p+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 |
++mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 |
++mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 |
++mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 +p+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z/3 +pp+ G,/3 z/3 +p+ G,/3 z/3 |
+G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +p+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 |
++mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 |
++mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 |
++mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +pppp+ G,/3 z/3 +mp+ G,/3 z/3 +p+ G,/3 z/3 G,/3 z/3 |
+G,/3 z +pp+ G,/3 z/3 +mp+ G,2/3 z2/3 +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,2/3 z2/3 +pp+ G,/3 z/3 |
++mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 +p+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 |
+% Bar 20 (0:34)
++mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +pppp+ G,/3 z/3 +p+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 |
++mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,2/3 z2/3 +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z/3 +pp+ G,/3 z/3 +p+ G,/3 z/3 |
+G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 |
++p+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +p+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 |
++p+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 +p+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 |
++p+ G,/3 z/3 +ppp+ G,/3 z/3 +p+ G,/3 z/3 G,/3 z/3 G,/3 z/3 G,/3 z/3 +mp+ G,/3 z/3 +p+ G,/3 z/3 +pp+ G,/3 z/3 +mp+ G,/3 z/3 +p+ G,/3 z/3 +mp+ G,/3 z/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+% Bar 30 (0:53)
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z/3 +ppp+ G,/3 z/3 +p+ G,/3 z/3 +mp+ G,/3 z/3 +p+ G,/3 z/3 +pp+ G,/3 z/3 |
++mp+ G,/3 z23/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z G,/3 z/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,2/3 z2/3 G,2/3 G,/3 z +p+ G,/3 z/3 |
++mp+ G,2/3 z4/3 G,/3 z5/3 G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,/3 z5/3 |
+% Bar 40 (1:11)
+G,/3 z5/3 G,/3 z5/3 G,2/3 z2/3 G,/3 z/3 G,/3 z5/3 |
++p+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +p+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 |
++mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 |
++mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 |
++mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 +p+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z/3 +pp+ G,/3 z/3 +p+ G,/3 z/3 |
+G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +p+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 |
++mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 |
++mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 |
++mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +pppp+ G,/3 z/3 +mp+ G,/3 z/3 +p+ G,/3 z/3 G,/3 z/3 |
+G,/3 z +pp+ G,/3 z/3 +mp+ G,2/3 z2/3 +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,2/3 z2/3 +pp+ G,/3 z/3 |
+% Bar 50 (1:29)
++mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 +p+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 |
++mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +pppp+ G,/3 z/3 +p+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 |
++mp+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,2/3 z2/3 +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z/3 +pp+ G,/3 z/3 +p+ G,/3 z/3 |
+G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 |
++p+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 +p+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +pp+ G,/3 z/3 |
++p+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 +p+ G,/3 z +ppp+ G,/3 z/3 +mp+ G,/3 z +ppp+ G,/3 z/3 |
++p+ G,/3 z/3 +ppp+ G,/3 z/3 +p+ G,/3 z/3 G,/3 z/3 G,/3 z/3 G,/3 z/3 +mp+ G,/3 z/3 +p+ G,/3 z/3 +pp+ G,/3 z/3 +mp+ G,/3 z/3 +p+ G,/3 z/3 +mp+ G,/3 z/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+% Bar 60 (1:48)
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z/3 +ppp+ G,/3 z/3 +p+ G,/3 z/3 +mp+ G,/3 z/3 +p+ G,/3 z/3 +mp+ G,/3 z/3 G,/3 z11/3 |
+G,/3 z +p+ G,/3 z/3 +mp+ G,/3 z +p+ G,/3 z/3 +mp+ G,/3 z +p+ G,/3 z/3 +mp+ G,2/3 z2/3 +p+ G,/3 z/3 |
++mp+ G,/3 z +p+ G,/3 z/3 +mp+ G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,/3 z +p+ G,/3 z/3 |
++mp+ G,/3 z +p+ G,/3 z/3 +mp+ G,/3 z +p+ G,/3 z/3 +mp+ G,/3 z +p+ G,/3 z/3 +mp+ G,2/3 z2/3 +p+ G,/3 z/3 |
+% Bar 70 (2:06)
++mp+ G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,/3 z +p+ G,/3 z/3 |
++mp+ G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,2/3 z2/3 +p+ G,/3 z/3 |
++mp+ G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,2/3 z2/3 +p+ G,/3 z/3 |
++mp+ G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,2/3 z2/3 +p+ G,/3 z/3 |
++mp+ G,2/3 z2/3 +pp+ G,/3 z/3 +mp+ G,2/3 z2/3 +pp+ G,/3 z/3 +mp+ G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 +p+ G,/3 z5/3 +mp+ G,/3 z G,/3 z/3 +p+ G,/3 z5/3 |
++mp+ G,/3 z5/3 G,/3 z5/3 G,/3 z G,/3 z/3 G,/3 z5/3 |
+G,/3 z5/3 +p+ G,/3 z5/3 +mp+ G,/3 z G,/3 z/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z G,/3 z/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z G,/3 z/3 +p+ G,/3 z5/3 |
+% Bar 80 (2:24)
++mp+ G,/3 z5/3 +p+ G,/3 z5/3 +mp+ G,/3 z G,/3 z/3 +p+ G,/3 z5/3 |
++mp+ G,/3 z5/3 +p+ G,/3 z5/3 +mp+ G,/3 z G,/3 z/3 +p+ G,/3 z5/3 |
++mp+ G,/3 z5/3 G,/3 z5/3 G,/3 z G,/3 z/3 +p+ G,/3 z5/3 |
++mp+ G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z/3 +ppp+ G,/3 z/3 +pp+ G,/3 z/3 +mp+ G,/3 z/3 +pp+ G,/3 z/3 G,/3 z/3 +mp+ G,/3 z/3 +pp+ G,/3 z/3 +mp+ G,/3 z/3 G,/3 z/3 G,/3 z/3 G,/3 z/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+% Bar 90 (2:43)
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z/3 +ppp+ G,/3 z/3 +p+ G,/3 z/3 +mp+ G,/3 z/3 +p+ G,/3 z/3 +pp+ G,/3 z/3 |
++mp+ G,/3 z23/3 |
+G,/3 z5/3 G,/3 z5/3 G,/3 z G,/3 z/3 G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,2/3 z2/3 G,2/3 G,/3 z +p+ G,/3 z/3 |
++mp+ G,2/3 z4/3 G,/3 z5/3 G,2/3 z2/3 +p+ G,/3 z/3 +mp+ G,/3 z5/3 |
+G,/3 z5/3 G,/3 z5/3 G,2/3 z2/3 G,/3 z/3 G,/3 z5/3 |]

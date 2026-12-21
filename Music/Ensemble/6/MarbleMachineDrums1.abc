@@ -1,0 +1,188 @@
+X: 8
+T: Marble Machine (3:44) - Basic Drum 1
+%%part-name Basic Drum 1
+%%made-for Basic Drum
+C: Wintergatan (MIDI by Klaus Lightsbane)
+Z: Raymiond of Gladden
+M: 4/4
+Q: 147
+K: C maj
+L: 1/8
+
++ffff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2 E2 z2 E2 |
+% Bar 10 (0:14)
+z2 E2 z2 E2 |
+z2 E2 z2 E2 |
+z2 E2 z2 E2 |
+z2 E2 z2 E2 |
+z2 E2 z2 E2 |
+z4 E2 z2 |
+z E z2 E2 z2 |
+[^A2^g2-] [E2g2-] [A2g2-] [E2g2] |
+^A2 E- [EA] z A E2 |
+^A2 E2 A2 E2 |
+% Bar 20 (0:31)
+^A2 E2 z A E2 |
+^A2 E2 A2 E2 |
+^A2 E- [EA] z A E2 |
+^A2 A2 E2 z A |
+z E ^A z E A z2 |
+^A2 E2 A2 E2 |
+^A2 E- [EA] z A E2 |
+^A2 E2 A2 E2 |
+^A2 E2 z A E2 |
+^A2 E2 A2 E2 |
+% Bar 30 (0:47)
+^A A E- [EA] z A E2 |
+^A2 A2 E2 z A |
+z E ^A2 E- [EA] z2 |
+[^A2^g2-] [E2g2-] [A2g2-] [E2g2] |
+^A2 E- [EA] z A E2 |
+^A2 E2 A2 E2 |
+^A2 E2 z A E2 |
+^A2 E2 A2 E2 |
+^A2 E- [EA] z A E2 |
+^A2 A2 E2 z A |
+% Bar 40 (1:03)
+z E ^A z E A z2 |
+^A2 E2 A2 E2 |
+^A2 E- [EA] z A E2 |
+^A2 E2 A2 E2 |
+^A2 E2 z A E2 |
+^A2 E2 A2 E2 |
+^A A E- [EA] z A E2 |
+%%Q: 72
+z49/3 |
+z49/3 |
+z49/3 |
+% Bar 50 (1:25)
+z49/3 |
+z49/3 |
+z49/3 |
+z49/3 |
+z49/3 |
+z49/12
+	%%Q: 89
+	z588/89
+	%%Q: 12
+	z343/16
+	%%Q: 89
+	z147/356 |
+%%Q: 72
+z49/6
+	%%Q: 76
+	z147/19 |
+%%Q: 83
+z588/83
+	%%Q: 89
+	z588/89 |
+%%Q: 97
+z588/97
+	%%Q: 100
+	z147/25 |
+%%Q: 103
+z588/103
+	%%Q: 107
+	z588/107 |
+% Bar 60 (1:59)
+%%Q: 112
+z21/8 E21/8
+	%%Q: 113
+	z294/113 E294/113 |
+%%Q: 120
+z49/20 E49/20
+	%%Q: 126
+	z7/3 E7/3 |
+%%Q: 132
+z49/11
+	%%Q: 137
+	E294/137 z294/137 |
+%%Q: 142
+z147/142 E147/142 z147/71
+	%%Q: 145
+	E147/145 z441/145 |
+%%Q: 147
+^A2 E2 A2 E2 |
+^A2 E- [EA] z A E2 |
+^A2 E2 A2 E2 |
+^A2 E2 z A E2 |
+^A2 E2 A2 E2 |
+^A2 E- [EA] z A E2 |
+% Bar 70 (2:16)
+z4 E2 z2 |
+z E z2 E z3 |
+^g8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (2:32)
+z2 E2 z2 E2 |
+z2 E2 z2 E2 |
+z2 E2 z2 E2 |
+z2 E2 z2 E2 |
+z2 E2 z2 E2 |
+z2 E2 z2 E2 |
+%%Q: 142
+z588/71 |
+z588/71 |
+%%Q: 147
+[^A2^g2-] [E2g2-] [A2g2-] [E2g2] |
+^A2 E- [EA] z A E2 |
+% Bar 90 (2:49)
+^A2 E2 A2 E2 |
+^A2 E2 z A E2 |
+^A2 E2 A2 E2 |
+^A2 E- [EA] z A E2 |
+^A2 A2 E2 z A |
+z E ^A z E A z2 |
+^A2 E2 A2 E2 |
+^A2 E- [EA] z A E2 |
+^A2 E2 A2 E2 |
+^A2 E2 z A E2 |
+% Bar 100 (3:05)
+^A2 E2 A2 E2 |
+^A A E- [EA] z A E2 |
+^A2 A2 E2 z A |
+z E ^A2 E- [EA] z2 |
+[^A2^g2-] [E2g2-] [A2g2-] [E2g2] |
+^A2 E- [EA] z A E2 |
+^A2 E2 A2 E2 |
+^A2 E2 z A E2 |
+^A2 E2 A2 E2 |
+^A2 E- [EA] z A E2 |
+% Bar 110 (3:21)
+^A2 A2 E2 z A |
+z E ^A z E A z2 |
+^A2 E2 A2 E2 |
+%%Q: 139
+^A294/139 E147/139- [E147/139A147/139] z147/139 A147/139 E294/139 |
+%%Q: 127
+^A294/127 E294/127 A294/127 E294/127 |
+%%Q: 115
+^A294/115 E294/115 z147/115 A147/115 E294/115 |
+%%Q: 104
+^A147/52 E147/52 A147/52 E147/52 |
+%%Q: 100
+^A147/100 A147/100 E147/100- [E147/100A147/100] z147/100 A147/100 E147/50 |
+%%Q: 83
+^A294/83 A294/83 E294/83 z147/83 A147/83 |
+%%Q: 70
+z21/10 E21/10 ^A21/10-
+	%%Q: 60
+	A49/20 E49/20- [E49/20A49/20]
+	%%Q: 50
+	z147/25 |
+% Bar 120 (3:44)
+z588/25 |]

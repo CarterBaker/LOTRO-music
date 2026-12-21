@@ -1,0 +1,164 @@
+%abc-2.1
+%%song-title       My Last Resort
+%%song-duration    3:17
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 8
+T: My Last Resort (3:17) - Basic Drum
+%%part-name Basic Drum
+Z: Kaoss of Gladden
+M: 4/4
+Q: 92
+K: C maj
+
++fff+ z8 |
+z8 |
+z8 |
+[A//^A//] z7/4 ^F// z7/4 A// z7/4 F// z7/4 |
+^A// z7/4 ^F// z7/4 A// z// A// z5/4 A// z// A// z5/4 |
+^A// z// A// z5/4 ^F// z7/4 A// z// A// z5/4 F// z7/4 |
+^A// z// A// z5/4 ^F// z7/4 A// z// A// z5/4 A// z// A// z// F// z3/4 |
+^A// z// A// z5/4 ^F// z7/4 A// z// A// z5/4 F// z7/4 |
+^A// z// A// z5/4 ^F// z7/4 A// z// A// z5/4 A// z// A// z// F// z3/4 |
+% Bar 10 (0:23)
+[^C,//^A//] z// [C,//A//] z// +ff+ C,// z// +f+ C,// z// +fff+ [C,//^F//] z// +f+ C,// z// +fff+ C,// z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// C,//
+	z// +f+ C,// z// +fff+ [C,//F//] z// +mf+ C,// z// +ff+ C,// z// +f+ C,// z// |
++fff+ [^C,//^A//] z// [C,//A//] z// C,// z// +f+ C,// z// +fff+ [C,//^F//] z// +f+ C,// z// +fff+ C,// z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// C,//
+	z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// [C,//F//] z// +f+ C,// z// |
++fff+ [^C,//^A//] z// [C,//A//] z// +ff+ C,// z// +f+ C,// z// +fff+ [C,//^F//] z// +f+ C,// z// +fff+ C,// z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z//
+	+ff+ C,// z// +f+ C,// z// +fff+ [C,//F//] z// +mf+ C,// z// +fff+ C,// z// +mf+ C,// z// |
++fff+ [^C,//^A//] z// [C,//A//] z// +ff+ C,// z// +f+ C,// z// +fff+ [C,//^F//] z// +f+ C,// z// +fff+ C,// z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z//
+	+ff+ C,// z// +mf+ C,// z// +fff+ [C,//F//] z// [C,//A//] z// [C,//F//] z// +f+ C,// z// |
++fff+ [^C,//^A//] z// [C,//A//] z// C,// z// +f+ C,// z// +fff+ [C,//^F//] z// +mf+ C,// z// +fff+ C,// z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// C,//
+	z// +mf+ C,// z// +fff+ [C,//F//] z// +mf+ C,// z// +fff+ C,// z// +f+ C,// z// |
++fff+ [^C,//^A//] z// [C,//A//] z// C,// z// +mf+ C,// z// +fff+ [C,//^F//] z// +mf+ C,// z// +ff+ C,// z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// C,//
+	z// +mf+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// [C,//F//] z// +mf+ C,// z// |
++fff+ [^C,//^A//] z// [C,//A//] z// +ff+ C,// z// +mf+ C,// z// +fff+ [C,//^F//] z// +mf+ C,// z// +ff+ C,// z// +mf+ C,// z// +fff+ [C,//A//] z// [C,//A//] z//
+	C,// z// +mf+ C,// z// +fff+ [C,//F//] z// +mf+ C,// z// +fff+ C,// z// +mf+ C,// z// |
++fff+ [^C,//^A//] z// [C,//A//] z// C,// z// +mf+ C,// z// +fff+ [C,//^F//] z// +mf+ C,// z// +fff+ [C,//A//] z// +mf+ C,// z// +fff+ [F//A//] z// [F//A//] z//
+	[F//A//] z// [F//A//] z// [F//A//] z// [B,//A//] z// [B,//A//] z// [^C//A//] z// |
+%%Q: 184
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//=A//B//] z// ^A// z// [A//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//=A//B//] z// ^A// z// [A//B//] z// A// z// |
+% Bar 20 (0:46)
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [A//B//] z// A// z// |
+[^F//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [F//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [A//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//=A//B//] z// ^A// z// [A//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [A//B//] z// A// z// |
+[^F//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [B,//B//] z// A// z// |
+%%Q: 92
+[A//^A//] z// [^C,//A//] z// C,// z// +mf+ C,// z// +fff+ [C,//^F//] z// +f+ C,// z// +fff+ C,// z// +mf+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// C,// z//
+	+f+ C,// z// +fff+ [C,//F//] z// +mf+ C,// z// +fff+ C,// z// +mf+ C,// z// |
++fff+ [^C,//^A//] z// [C,//A//] z// C,// z// +mf+ C,// z// +fff+ [C,//^F//] z// +mf+ C,// z// +fff+ C,// z// +mf+ C,// z// +fff+ [C,//A//] z// [C,//A//] z//
+	+ff+ C,// z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// [C,//F//] z// +mf+ C,// z// |
++fff+ [A//^A//] z// [^C,//A//] z// C,// z// +mf+ C,// z// +fff+ [C,//^F//] z// +mf+ C,// z// +ff+ C,// z// +mf+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// +ff+
+	C,// z// +f+ C,// z// +fff+ [C,//F//] z// +mf+ C,// z// +ff+ C,// z// +mf+ C,// z// |
++fff+ [^C,//^A//] z// [C,//A//] z// C,// z// +mf+ C,// z// +fff+ [C,//^F//] z// +f+ C,// z// +fff+ C,// z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// C,//
+	z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// [C,//F//] z// +mf+ C,// z// |
+% Bar 30 (1:05)
++fff+ [A//^A//] z// [^C,//A//] z// C,// z// +f+ C,// z// +fff+ [C,//^F//] z// +mf+ C,// z// +fff+ C,// z// +mf+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// C,//
+	z// +f+ C,// z// +fff+ [C,//F//] z// +mf+ C,// z// +ff+ C,// z// +f+ C,// z// |
++fff+ [^C,//^A//] z// [C,//A//] z// C,// z// +mf+ C,// z// +fff+ [C,//^F//] z// +mf+ C,// z// +fff+ C,// z// +mf+ C,// z// +fff+ [C,//A//] z// [C,//A//] z//
+	C,// z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// [C,//F//] z// +f+ C,// z// |
++fff+ [A//^A//] z// [^C,//A//] z// C,// z// +mf+ C,// z// +fff+ [C,//^F//] z// +mf+ C,// z// +fff+ C,// z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// C,//
+	z// +mf+ C,// z// +fff+ [C,//F//] z// +mf+ C,// z// +fff+ C,// z// +mf+ C,// z// |
++fff+ [^C,//^A//] z// [C,//A//] z// +ff+ C,// z// +mf+ C,// z// +fff+ [C,//^F//] z// +f+ C,// z// +ff+ C,// z// +mf+ C,// z// +fff+ [C,//A//] z// [C,//A//] z//
+	C,// z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// [C,//F//] z// +f+ C,// z// |
++fff+ [A//^A//] z// [^C,//A//] z// C,// z// +f+ C,// z// +fff+ [C,//^F//] z// +f+ C,// z// +fff+ C,// z// +mf+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// C,//
+	z// +f+ C,// z// +fff+ [C,//F//] z// +f+ C,// z// +fff+ C,// z// +mf+ C,// z// |
++fff+ [^C,//^A//] z// [C,//A//] z// C,// z// +mf+ C,// z// +fff+ [C,//^F//] z// +mf+ C,// z// +fff+ [C,//A//] z// +mf+ C,// z// +fff+ [F//A//] z// [F//A//] z//
+	[F//A//] z// [F//A//] z// [F//A//] z// [B,//A//] z// [B,//A//] z// [^C//A//] z// |
+%%Q: 184
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [A//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [A//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//=A//B//] z// ^A// z// [A//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//=A//B//] z// ^A// z// [F//B//] z// A// z// |
+% Bar 40 (1:26)
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [A//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [A//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [A//B//] z// A// z// |
+[^F//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [G,//B//] z// [^C//A//] z// |
+%%Q: 92
+[A//^A//] z// +mf+ ^C,// z// +fff+ [C,//A//] z// +mf+ C,// z// +fff+ [C,//^F//] z// +f+ C,// z// +fff+ C,// z// +mf+ C,// z// +fff+ [C,//A//] z// +f+ C,// z//
+	+fff+ [C,//A//] z// +f+ C,// z// +fff+ [C,//F//] z// +f+ C,// z// +fff+ C,// z// +f+ C,// z// |
++fff+ [^C,//^A//] z// +f+ C,// z// +fff+ [C,//A//] z// +f+ C,// z// +fff+ [C,//^F//] z// +mf+ C,// z// +ff+ C,// z// +f+ C,// z// +fff+ [C,//A//] z// +f+ C,//
+	z// +fff+ [C,//A//] z// +f+ C,// z// +fff+ [C,//F//] z// +mf+ C,// z// +fff+ [C,//F//] z// +f+ C,// z// |
++fff+ [A//^A//] z// +mf+ ^C,// z// +fff+ [C,//A//] z// [C,//A//] z// [C,//^F//] z// +mf+ C,// z// +fff+ C,// z// +f+ C,// z// +fff+ [C,//A//] z// +mf+ C,// z//
+	+fff+ [C,//A//] z// +f+ C,// z// +fff+ [C,//F//] z// +mf+ C,// z// +fff+ [C,//A//] z// [C,//F//] z// |
+[^C,//^A//] z// [C,//A//] z// C,// z// +f+ C,// z// +fff+ [C,//^F//] z// +f+ C,// z// +fff+ C,// z// +mf+ C,// z// +fff+ [C,//A//] z// +f+ C,// z// +fff+
+	[C,//A//] z// +mf+ C,// z// +fff+ [C,//F//] z// +f+ C,// z// +fff+ [C,//A//] z// +mf+ C,// z// |
++fff+ [^F//A//] z// [^C,//^A//] z// [C,//A//] z// [C,//A//] z// [C,//F//] z// +mf+ C,// z// +fff+ [C,//A//] z// +mf+ C,// z// +fff+ [C,//A//] z// [C,//A//] z//
+	C,// z// +f+ C,// z// +fff+ [C,//F//] z// +f+ C,// z// +fff+ [C,//A//] z// +f+ C,// z// |
++fff+ [^C,//^A//] z// [C,//A//] z// C,// z// +f+ C,// z// +fff+ [C,//^F//] z// +f+ C,// z// +fff+ C,// z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// C,//
+	z// +f+ C,// z// +fff+ [C,//F//] z// +f+ C,// z// +fff+ [C,//A//] z// +f+ C,// z// |
+% Bar 50 (1:46)
++fff+ [^F//A//] z// [^C,//^A//] z// [C,//A//] z// [C,//A//] z// [C,//F//] z// +f+ C,// z// +fff+ [C,//A//] z// +mf+ C,// z// +fff+ [C,//A//] z// [C,//A//] z//
+	+ff+ C,// z// +f+ C,// z// +fff+ [C,//F//] z// +f+ C,// z// +fff+ [C,//A//] z// +mf+ C,// z// |
++fff+ [^C,//^A//] z// [C,//A//] z// C,// z// +mf+ C,// z// +fff+ [C,//^F//] z// +mf+ C,// z// +fff+ C,// z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// C,//
+	z// +mf+ C,// z// +fff+ [C,//F//] z// +mf+ C,// z// +fff+ [C,//F//] z// +mf+ C,// z// |
++fff+ [A//^A//] z7/4 ^F// z7/4 A// z7/4 F// z7/4 |
+^A// z7/4 ^F// z7/4 A// z// A// z5/4 A// z// A// z5/4 |
+[A//^A//] z7/4 ^F// z7/4 A// z7/4 F// z7/4 |
+^A// z7/4 ^F// z7/4 A// z// A// z5/4 A// z// A// z// F// z3/4 |
+[A//^A//] z// A// z5/4 ^F// z7/4 A// z// A// z5/4 F// z7/4 |
+^A// z// A// z5/4 ^F// z7/4 A// z// A// z5/4 A// z// A// z5/4 |
+[A//^A//] z// A// z5/4 ^F// z7/4 A// z// A// z5/4 F// z7/4 |
+^A// z// A// z5/4 ^F// z7/4 A// z// A// z5/4 A// z// A// z// F// z3/4 |
+% Bar 60 (2:13)
+[A//^A//] z// [^C,//A//] z// C,// z// +f+ C,// z// +fff+ [C,//^F//] z// +mf+ C,// z// +fff+ C,// z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z// C,// z//
+	+mf+ C,// z// +fff+ [C,//F//] z// +mf+ C,// z// +ff+ C,// z// +mf+ C,// z// |
++fff+ [^C,//^A//] z// [C,//A//] z// +ff+ C,// z// +f+ C,// z// +fff+ [C,//^F//] z// +mf+ C,// z// +fff+ C,// z// +mf+ C,// z// +fff+ [C,//A//] z// [C,//A//] z//
+	+ff+ C,// z// +mf+ C,// z// +fff+ [C,//F//] z// [C,//A//] z// C,// z// +f+ C,// z// |
++fff+ [^C,//A//^A//] z// [C,//A//] z// C,// z// +mf+ C,// z// +fff+ [C,//^F//] z// +f+ C,// z// +ff+ C,// z// +f+ C,// z// +fff+ [C,//A//] z// [C,//A//] z//
+	+ff+ C,// z// +f+ C,// z// +fff+ [C,//F//] z// +mf+ C,// z// +fff+ C,// z// +f+ C,// z// |
++fff+ [^C,//^A//] z// [C,//A//] z// +ff+ C,// z// +mf+ C,// z// +fff+ [C,//^F//] z// +mf+ C,// z// +fff+ [C,//A//] z// +mf+ C,// z// +fff+ [F//A//] z// [F//A//]
+	z// [F//A//] z// [F//A//] z// [F//A//] z// [B,//A//] z// [B,//A//] z// [^C//A//] z// |
+%%Q: 184
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//=A//B//] z// ^A// z// [A//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//=A//B//] z// ^A// z// [A//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [A//B//] z// A// z// |
+[^F//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [A//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//=A//B//] z// ^A// z// [A//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//=A//B//] z// ^A// z// [A//B//] z// A// z// |
+% Bar 70 (2:31)
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [A//B//] z// A// z// |
+[^F//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// F// z// [A//B//] z// B,// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//=A//B//] z// ^A// z// [A//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//=A//B//] z// ^A// z// [A//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [A//B//] z// A// z// |
+[^F//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [F//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//=A//B//] z// ^A// z// [A//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//=A//B//] z// ^A// z// [A//B//] z// A// z// |
+[^F//A//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [A//B//] z// A// z// |
+[^F//B//] z// ^A// z// [A//B//] z// A// z// [F//B//] z// A// z// [A//B//] z// A// z// |
+% Bar 80 (2:44)
+%%Q: 92
+[A//^A//] z// [G,//A//] z// +mf+ G,// z// +fff+ [G,//A//] z// [G,//^F//] z// +mp+ G,// z// +fff+ [G,//A//] z// +mp+ G,// z// +fff+ [G,//A//] z// [G,//A//] z//
+	+mf+ G,// z// +fff+ [G,//A//] z// [G,//F//] z// +p+ G,// z// +fff+ [G,//A//] z// +mp+ G,// z// |
++fff+ [G,//^A//] z// [G,//A//] z// +f+ G,// z// +fff+ [G,//A//] z// [G,//^F//] z// +mp+ G,// z// +fff+ [G,//A//] z// +mp+ G,// z// +fff+ [G,//A//] z// [G,//A//]
+	z// +mf+ G,// z// +fff+ [G,//A//] z// [G,//F//] z// +mp+ G,// z// +fff+ [G,//A//] z// +p+ G,// z// |
++fff+ [A//^A//] z// [G,//A//] z// +mf+ G,// z// +fff+ [G,//A//] z// [G,//^F//] z// +mp+ G,// z// +fff+ [G,//A//] z// +p+ G,// z// +fff+ [G,//A//] z// [G,//A//]
+	z// +f+ G,// z// +fff+ [G,//A//] z// [G,//F//] z// +mp+ G,// z// +fff+ [G,//A//] z// +mp+ G,// z// |
++fff+ [G,//^A//] z// [G,//A//] z// +f+ G,// z// +fff+ [G,//A//] z// [G,//^F//] z// +mp+ G,// z// +fff+ [G,//A//] z// +mp+ G,// z// +fff+ [G,//A//] z// [G,//A//]
+	z// +f+ G,// z// +fff+ [G,//A//] z// [G,//F//] z// +mp+ G,// z// +f+ [G,//B,//] z// +fff+ [G,//B,//] z// |
+[A//^A//] z// +mp+ G,// z// +fff+ [G,//A//] z// +mp+ G,// z// +fff+ [G,//^F//] z// +mp+ G,// z// +mf+ G,// z// +p+ G,// z// +fff+ [G,//A//] z// +mp+ G,// z//
+	+fff+ [G,//A//] z// +mp+ G,// z// +fff+ [G,//F//] z// +mp+ G,// z// +mf+ G,// z// +mp+ G,// z// |
++fff+ [B,//^C//] z// [B,//C//] z// [B,//C//] z// +ff+ [B,//C//] z// +fff+ [B,//C//] z// [B,//C//] z// [B,//C//] z// +ff+ [B,//C//] z// +fff+ [A//^A//] z// +mp+
+	G,// z// +fff+ [G,//A//] z// +mp+ G,// z// +fff+ [G,//^F//] +mf+ F// +fff+ [G,//F//] +mf+ F// +fff+ [G,//F//] +mf+ F// +fff+ [G,//F//] +mf+ F// |
++fff+ [A//^A//] z// +p+ G,// z// +fff+ [G,//A//] z// +mp+ G,// z// +fff+ [G,//^F//] z// +mp+ G,// z// +fff+ [G,//F//] z// [G,//F//] z// [=A//^A//] z// +mp+ G,//
+	z// +fff+ [G,//F//] F// [G,//F//] F// [=A//^A//] z// +mp+ G,// z// +fff+ [G,//F//] F// [G,//F//] F// |
+[A//^A//] z// +mp+ G,// z// +fff+ [G,//^F//] z// +ff+ [G,//B,//] z// +fff+ [G,//F//] z// [G,//F//] z// +f+ [G,//B,//] z// +ff+ [G,//B,//] z// +fff+ [=A//^A//]
+	z// +mp+ G,// z// +fff+ [G,//A//] z// +mp+ G,// z// +fff+ [G,//F//] z// +p+ G,// z// +f+ G,// z// +mp+ G,// z// |
++fff+ [A//^A//] z// +p+ G,// z// +fff+ [G,//A//] z// +mp+ G,// z// +fff+ [G,//^F//] z// +mp+ G,// z// +f+ G,// z// +mp+ G,// z// +fff+ [G,//A//] z// +mp+ G,//
+	z// +fff+ [G,//F//] z// [G,//F//] z// [G,//A//] z// +mp+ G,// z// +fff+ [G,//F//] z// [G,//F//] z// |
+[G,//^A//] z// +mp+ G,// z// +fff+ [G,//^F//] z// [G,//F//] z// [G,//A//] z// [G,//F//] z// +f+ [G,//B,//] z// +ff+ [G,//^C//] z// +fff+ [=A//^A//] z// +mp+
+	G,// z// +fff+ [G,//A//] z// +p+ G,// z// +fff+ [G,//F//] z// +mp+ G,// z// +f+ G,// z// +mp+ G,// z// |
+% Bar 90 (3:10)
++fff+ [G,//^A//] z// +mp+ G,// z// +fff+ [G,//A//] z// +mp+ G,// z// +fff+ [G,//^F//] z// +mp+ G,// z// +f+ G,// z// +mp+ G,// z// +fff+ [G,//A//] z// +p+ G,//
+	z// +fff+ [G,//F//] z// [G,//F//] z// +f+ [G,//F//] z// +fff+ [G,//F//] z// [G,//F//] z// [G,//F//] z// |
++f+ [G,//B,//] z// +mf+ [G,//B,//] z// +ff+ [G,//B,//] z// +mf+ [G,//B,//] z// [G,//^C//] z// +ff+ [G,//C//] z// +f+ [G,//C//] z// +fff+ [G,//C//] z//
+	[G,//^A//] z// +mp+ G,// z// +fff+ [G,//A//] z// +mp+ G,// z// +fff+ [G,//^F//] z// +mp+ G,// z// +fff+ [G,//A//] z// +mp+ G,// z// |
++fff+ [G,//^F//] z// [G,//^A//] z// [G,//F//] z// [G,//A//] z// [F//=A//^A//] z23/4 |]
+

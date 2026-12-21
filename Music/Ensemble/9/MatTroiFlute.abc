@@ -1,0 +1,221 @@
+X: 101
+T: Mat troi be con (4:14) - Basic Flute
+%%part-name Basic Flute
+%%made-for Basic Flute
+Z: k&r
+M: 4/4
+Q: 174
+K: C maj
+L: 1/8
+
++ffff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:12)
+z8 |
+z8 |
+z8 |
+z4 C/ ^C/ D E z |
+F4 G F E D |
+E4 D z C z |
+D4- D- [A,-D] A, z |
+z4 C2/3 ^C2/3 D2/3 E z |
+F4 G F E D |
+E4 D z C z |
+% Bar 20 (0:26)
+D8- |
+D/ ^C/ z z2 D,4 |
+A, z z2 A,2 G, A, |
+z4 D,2 E, z |
+F,4 [D,E,-] E, D,2 |
+C,4 E, z C, z |
+D,8- |
+D, z z6 |
+z8 |
+z8 |
+% Bar 30 (0:40)
+z4 D,4 |
+[^G,A,-] A,2 z A,2 =G, A,- |
+A,4 D,2 E,2 |
+F,4 [D,E,-] E, D,2 |
+C,4 [D,E,-] E,- E,2 |
+D,8- |
+D,4 z4 |
+z8 |
+z8 |
+z4 A,4 |
+% Bar 40 (0:53)
+[^CD-F-] [D-F-] [D2F2-] [EF-] F- [DF-] F |
+[C4E4-] [G,4E4] |
+C2- C2 C2- [C2D2] |
+^A,4- [F,2-A,2-] [F,-A,-] [F,^G,A,] |
++f+ A,2- +mf+ [A,2-D2] [A,2-E2] [A,2D2] |
+[A,2-A2-] [A,2A2] +ffff+ A,4 |
+[D4F4-] [E2F2-] [D2F2] |
+[C4E4-] [G,4E4] |
+C2- C2 C2- [C2D2] |
+^A,4- [A,2-D2-] [A,-D-] [G,A,D] |
+% Bar 50 (1:07)
++f+ A,2- +mf+ [A,2-D2] [A,2-E2] [A,2D2] |
+[A,2-A2-] [A,2A2] +ffff+ D,4 |
+A,2- A, z ^A, z =A, z |
+G,4 D,4- |
+[D,G,-] G,- G,2 G,2 A,2 |
+F,4 D,4 |
+F,2- F, z F,2 G,2 |
+E,8- |
+E,2 z2 D,2 C,2 |
+C,4 [D,E,-] E,- E,2 |
+% Bar 60 (1:21)
+D,8- |
+D, z z2 C2/3 ^C2/3 D2/3 E z |
+F4 G F E D |
+E4 D z C z |
+D4 A,2 z2 |
+z4 C/ ^C/ D E z |
+F4 G F E D |
+E4 D z C z |
+D8- |
+D z z2 D,4 |
+% Bar 70 (1:35)
+A,2- A, z A,2 G, A,- |
+A,2- A, z D,2 E, F,- |
+F,4 [D,E,-] E, D,2 |
+C,4 A,2 C,2 |
+D,8 |
+z8 |
+z8 |
+z8 |
+z4 D,4 |
+A,2- A, z A,2 G, A,- |
+% Bar 80 (1:48)
+A,4 D,2 E,2 |
+F,4 [D,E,-] E, D,2 |
+C,4 [D,E,-] E,- E,2 |
+D,8- |
+D,2 z6 |
+z8 |
+z8 |
+z4 G,/ ^G,/ A,2 z |
+[D4-F4-] [DE-F-] [EF-] [D2F2] |
+[C4E4-] [G,4E4] |
+% Bar 90 (2:02)
+C2- C2 C2- [C2D2] |
+^A,4- [F,2-A,2-] [F,-A,-] [F,G,A,] |
++mf+ A,2- [A,2-D2] [A,2-E2] [A,2D2] |
+[A,2-A2-] [A,2A2] +ffff+ A,4 |
+[D4F4-] [EF-] F- [DF-] F |
+[C4E4-] [G,4E4] |
+C2- C2 C2- [C2D2] |
+^A,4- [A,-CD-] [A,-D-] [A,2D2] |
++mf+ A,2- [A,2-D2] [A,2-E2] [A,2D2] |
+[A,4A4] +ffff+ D,4 |
+% Bar 100 (2:16)
+A,4 ^A, z =A, z |
+G,4 D,4 |
+G,2- G, z A,2 G,2 |
+F,4 D,4 |
+F,4 G,2 F, E,- |
+E,8- |
+E,2- E, z D,2 C, z |
+C,4 [D,E,-] E,- E,2 |
+D,8- |
+D,2 z2 D z E z |
+% Bar 110 (2:30)
+F4 G F E D |
+E4 D2 C z |
+D4 A,4 |
+z4 D z E z |
+F4 G F E D |
+E4 D z C z |
+D8- |
+D2 z6 |
+z8 |
+z8 |
+% Bar 120 (2:44)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 A,4 |
+% Bar 130 (2:57)
+[D4F4-] [E2F2-] [D2F2] |
+[C4E4-] [G,4E4] |
+C2- C2 C2- [C2D2] |
+^A,4- [F,2-A,2-] [F,-A,-] [F,G,A,] |
++mf+ A,2- [A,2-D2] [A,2-E2] [A,2D2] |
+[A,4A4] +ffff+ A,4 |
+[D4F4-] [E2F2-] [D2F2] |
+[C4E4-] [G,4E4] |
+C4 C2- [C2D2] |
+^A,4- [A,-CD-] [A,-D-] [A,2D2] |
+% Bar 140 (3:11)
++mf+ A,2- [A,2-D2] [A,2-E2] [A,2D2] |
+[A,2-A2-] [A,2A2] +ffff+ D,4 |
+A,4 ^A, z =A,2 |
+G,4 D,4 |
+G,2- G, z G,2 A,- [F,-A,] |
+F,4 D,4 |
+F,2- F, z F,2 G,2 |
+E,8- |
+E, z z2 D,2 C, z |
+C,4 [D,E,-] E,- E,2 |
+% Bar 150 (3:25)
+D,8- |
+D,2 z2 D,4- |
+[D,A,-] A,- A,2 ^A,2 =A,2 |
+G,4 D,4 |
+G,4 A,2 G, F,- |
+F,4 D,4 |
+F,2- F, z F,2 G, E,- |
+E,8- |
+E, z z2 D,2 C, z |
+C,4 E,4 |
+% Bar 160 (3:39)
+D,8- |
+D, z z2 C2/3 D4/3 E z |
+F4 G F E D |
+E4- [DE] z C z |
+[CD-] D- D2 A,2- A, z |
+z4 C/ ^C/ D E z |
+F4 G F E D |
+E4 D z C z |
+D8- |
+D2 z2 D z E z |
+% Bar 170 (3:53)
+F4 G F E D |
+E4 D z C z |
+D4- D A,3/2 ^G,/ z |
+z4 D z E z |
+F4 G F E D |
+E8- |
+E z z2 [DE] D C z |
+C6- C z |
+E8 |
+D8- |
+% Bar 180 (4:06)
+D8 |
+z8 |
+z4
+	%%Q: 167
+	z232/167
+	%%Q: 154
+	z29/11
+	%%Q: 141
+	z58/141 z232/141 |
+%%Q: 132
+z116/33
+	%%Q: 122
+	z348/61 |
+z696/61 |]

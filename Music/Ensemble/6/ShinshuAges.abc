@@ -1,0 +1,473 @@
+%abc-2.1
+%%song-title       Okamiden-Shinshu
+%%song-duration    3:13
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 1
+T: Okamiden-Shinshu (3:13) - Lute of Ages
+%%part-name Lute of Ages
+M: 1/4
+Q: 130
+K: C maj
+
++fff+ z4 |
+A,2 [EA^c] z |
+[E2A2^c2] A,2 |
+[EA^c] z [E2A2c2] |
+A,2 [E2A2^c2] |
+A,2 [^FB^d] z |
+[^F2B2^d2] A,2 |
+[^FBe] z [F2B2e2] |
+A,2 [^F2B2e2] |
+% Bar 10 (0:04)
+A,2 [EA^c] z |
+[E2A2^c2] A,2 |
+[EA^c] z [E2A2c2] |
+A,2 [E2A2^c2] |
+G,2 [EB^c] z |
+[E2B2^c2] G,2 |
+[EB^c] z [E2B2c2] |
+G,2 [E2B2^c2] |
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+% Bar 20 (0:08)
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+A,2 [^FB^d] z |
+[^F2B2^d2] A,2 |
+[^FB^f] z [F2B2f2] |
+A,2 [^F2B2^f2] |
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+% Bar 30 (0:13)
+^G,2 [^GBe] z |
+[^G2B2e2] ^G,2 |
+[^GBe] z [G2B2e2] |
+^G,2 [^G2B2e2] |
+C2 [Gce] z |
+[G2c2e2] C2 |
+[Gce] z [G2c2e2] |
+C2 [G2c2e2] |
+C2 [Ad^f] z |
+[A2d2^f2] C2 |
+% Bar 40 (0:17)
+[Ad^f] z [A2d2f2] |
+C2 [A2d2g2] |
+C2 [Gce] z |
+[G2c2e2] C2 |
+[Gce] z [G2c2e2] |
+C2 [G2c2e2] |
+^A,2 [Gde] z |
+[G2d2e2] ^A,2 |
+[Gde] z [G2d2e2] |
+^A,2 [G2d2e2] |
+% Bar 50 (0:22)
+^G,2 [c^dg] z |
+[c2^d2g2] ^G,2 |
+[c^dg] z [c2d2g2] |
+^G,2 [c2^d2g2] |
+^G,2 [c^dg] z |
+[c2^d2g2] ^G,2 |
+[c^dg] z [c2d2g2] |
+^G,2 [c2^d2g2] |
+^A,2 [^A^df] z |
+[^A2^d2f2] ^A,2 |
+% Bar 60 (0:27)
+[^A^df] z [A2d2f2] |
+^A,2 [^A2^d2f2] |
+^A,2 [^Adf] z |
+[^A2d2f2] ^A,2 |
+[^Adf] z [A2d2f2] |
+^A,2 [^A2d2f2] |
+D,2 [Acf] z |
+[A2c2f2] D,2 |
+[Acf] z [A2c2f2] |
+D,2 [A2c2f2] |
+% Bar 70 (0:31)
+D,2 [Acf] z |
+[A2c2f2] D,2 |
+[Acf] z [A2c2f2] |
+D,2 [A2c2f2] |
+E,2 [Bdg] z |
+[B2d2g2] E,2 |
+[Bdg] z [B2d2g2] |
+E,2 [B2d2g2] |
+E,2 [Bdg] z |
+[B2d2g2] E,2 |
+% Bar 80 (0:36)
+[Bdg] z [B2d2g2] |
+E,2 [B2d2g2] |
+F,2 [cea] z |
+[c2e2a2] F,2 |
+[cea] z [c2e2a2] |
+F,2 [c2e2a2] |
+F,2 [cea] z |
+[c2e2a2] F,2 |
+[cea] z [c2e2a2] |
+F,2 [c2e2a2] |
+% Bar 90 (0:41)
+G,2 [dgb] z |
+[d2g2b2] G,2 |
+[dgb] z [d2g2b2] |
+G,2 [d2g2b2] |
+G,2 [dgb] z |
+[d2g2b2] G,2 |
+[dgb] z [d2g2b2] |
+G,2 [d2g2b2] |
+B,2 [B,DGBd] z |
+[G2B2d2] B,2 |
+% Bar 100 (0:45)
+[GBd] z [G2B2d2] |
+[A,4-A4-c4-e4-] |
+[A,4-A4-c4-e4-] |
+[A,4-A4-c4-e4-] |
+[A,4-A4-c4-e4-] |
+[A,4A4c4e4] |
+A,2 [Ace] z |
+[A2c2e2] A,2 |
+[Ace] z [A2c2e2] |
+[G,4-G4-B4-d4-] |
+% Bar 110 (0:50)
+[G,4-G4-B4-d4-] |
+[G,4-G4-B4-d4-] |
+[G,4-G4-B4-d4-] |
+[G,4G4B4d4] |
+^G,2 [^GBd] z |
+[^G2B2d2] ^G,2 |
+[^GBd] z [G2B2d2] |
+[A,4-A4-c4-e4-] |
+[A,4-A4-c4-e4-] |
+[A,4-A4-c4-e4-] |
+% Bar 120 (0:54)
+[A,4-A4-c4-e4-] |
+[A,4A4c4e4] |
+D,2 [Ad] z |
+[A2d2] D,2 |
+[Ad] z [A2d2] |
+[G,4-G4-B4-d4-] |
+[G,4-G4-B4-d4-] |
+[G,4-G4-B4-d4-] |
+[G,4-G4-B4-d4-] |
+[G,4G4B4d4] |
+% Bar 130 (0:59)
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+G,2 [GBe] z |
+[G2B2e2] G,2 |
+% Bar 140 (1:04)
+[GBe] z [G2B2e2] |
+G,2 [G2B2e2] |
+G,2 [GBe] z |
+[G2B2e2] G,2 |
+[GBe] z [G2B2e2] |
+G,2 [G2B2e2] |
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+% Bar 150 (1:08)
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+G,2 [GBe] z |
+[G2B2e2] G,2 |
+[GBe] z [G2B2e2] |
+G,2 [G2B2e2] |
+G,2 [GBe] z |
+[G2B2e2] G,2 |
+% Bar 160 (1:13)
+[GBe] z [G2B2e2] |
+G,2 [A,2G2B2e2] |
+^A,2 [F^Ad] z |
+[F2^A2d2] ^A,2 |
+[F^Ad] z [F2A2d2] |
+^A,2 [F2^A2d2] |
+^A,2 [F^Ad] z |
+[F2^A2d2] ^A,2 |
+[F^Ad] z [F2A2d2] |
+^A,2 [F2^A2d2] |
+% Bar 170 (1:17)
+^G,2 [^Gcf] z |
+[^G2c2f2] ^G,2 |
+[^Gcf] z [G2c2f2] |
+^G,2 [^G2c2f2] |
+^G,2 [^Gcf] z |
+[^G2c2f2] ^G,2 |
+[^Gcf] z [G2c2f2] |
+^G,2 [^G2c2f2] |
+^A,2 [F^Ad] z |
+[F2^A2d2] ^A,2 |
+% Bar 180 (1:22)
+[F^Ad] z [F2A2d2] |
+^A,2 [F2^A2d2] |
+^A,2 [F^Ad] z |
+[F2^A2d2] ^A,2 |
+[F^Ad] z [F2A2d2] |
+^A,2 [F2^A2d2] |
+^G,2 [^Gcf] z |
+[^G2c2f2] ^G,2 |
+[^Gcf] z [G2c2f2] |
+^G,2 [^G2c2f2] |
+% Bar 190 (1:27)
+^G,2 [^Gcf] z |
+[^G2c2f2] ^G,2 |
+[^Gcf] z [G2c2f2] |
+^G,2 [^G2c2f2] |
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+% Bar 200 (1:31)
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+G,2 [GBe] z |
+[G2B2e2] G,2 |
+[GBe] z [G2B2e2] |
+G,2 [G2B2e2] |
+G,2 [GBe] z |
+[G2B2e2] G,2 |
+[GBe] z [G2B2e2] |
+G,2 [G2B2e2] |
+% Bar 210 (1:36)
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+G,2 [GBe] z |
+[G2B2e2] G,2 |
+% Bar 220 (1:41)
+[GBe] z [G2B2e2] |
+G,2 [G2B2e2] |
+G,2 [GBe] z |
+[G2B2e2] G,2 |
+[GBe] z [G2B2e2] |
+G,2 [G2B2e2] |
+C2 [Gce] z |
+[G2c2e2] C2 |
+[Gce] z [G2c2e2] |
+C2 [G2c2e2] |
+% Bar 230 (1:45)
+C2 [Ad^f] z |
+[A2d2^f2] C2 |
+[Ad^f] z [A2d2f2] |
+C2 [A2d2g2] |
+C2 [Gce] z |
+[G2c2e2] C2 |
+[Gce] z [G2c2e2] |
+C2 [G2c2e2] |
+^A,2 [Gde] z |
+[G2d2e2] ^A,2 |
+% Bar 240 (1:50)
+[Gde] z [G2d2e2] |
+^A,2 [G2d2e2] |
+^G,2 [c^dg] z |
+[c2^d2g2] ^G,2 |
+[c^dg] z [c2d2g2] |
+^G,2 [c2^d2g2] |
+^G,2 [c^dg] z |
+[c2^d2g2] ^G,2 |
+[c^dg] z [c2d2g2] |
+^G,2 [c2^d2g2] |
+% Bar 250 (1:54)
+^A,2 [^A^df] z |
+[^A2^d2f2] ^A,2 |
+[^A^df] z [A2d2f2] |
+^A,2 [^A2^d2f2] |
+^A,2 [^Adf] z |
+[^A2d2f2] ^A,2 |
+[^Adf] z [A2d2f2] |
+^A,2 [^A2d2f2] |
+D,2 [Acf] z |
+[A2c2f2] D,2 |
+% Bar 260 (1:59)
+[Acf] z [A2c2f2] |
+D,2 [A2c2f2] |
+D,2 [Acf] z |
+[A2c2f2] D,2 |
+[Acf] z [A2c2f2] |
+D,2 [A2c2f2] |
+E,2 [Bdg] z |
+[B2d2g2] E,2 |
+[Bdg] z [B2d2g2] |
+E,2 [B2d2g2] |
+% Bar 270 (2:04)
+E,2 [Bdg] z |
+[B2d2g2] E,2 |
+[Bdg] z [B2d2g2] |
+E,2 [B2d2g2] |
+F,2 [cea] z |
+[c2e2a2] F,2 |
+[cea] z [c2e2a2] |
+F,2 [c2e2a2] |
+F,2 [cea] z |
+[c2e2a2] F,2 |
+% Bar 280 (2:08)
+[cea] z [c2e2a2] |
+F,2 [c2e2a2] |
+G,2 [dgb] z |
+[d2g2b2] G,2 |
+[dgb] z [d2g2b2] |
+G,2 [d2g2b2] |
+G,2 [dgb] z |
+[d2g2b2] G,2 |
+[dgb] z [d2g2b2] |
+G,2 [d2g2b2] |
+% Bar 290 (2:13)
+B,2 [B,DGBd] z |
+[G2B2d2] B,2 |
+[GBd] z [G2B2d2] |
+[A,4-A4-c4-e4-] |
+[A,4-A4-c4-e4-] |
+[A,4-A4-c4-e4-] |
+[A,4-A4-c4-e4-] |
+[A,4A4c4e4] |
+A,2 [Ace] z |
+[A2c2e2] A,2 |
+% Bar 300 (2:17)
+[Ace] z [A2c2e2] |
+[G,4-G4-B4-d4-] |
+[G,4-G4-B4-d4-] |
+[G,4-G4-B4-d4-] |
+[G,4-G4-B4-d4-] |
+[G,4G4B4d4] |
+^G,2 [^GBd] z |
+[^G2B2d2] ^G,2 |
+[^GBd] z [G2B2d2] |
+[A,4-A4-c4-e4-] |
+% Bar 310 (2:22)
+[A,4-A4-c4-e4-] |
+[A,4-A4-c4-e4-] |
+[A,4-A4-c4-e4-] |
+[A,4A4c4e4] |
+D,2 [Ad] z |
+[A2d2] D,2 |
+[Ad] z [A2d2] |
+[G,4-G4-B4-d4-] |
+[G,4-G4-B4-d4-] |
+[G,4-G4-B4-d4-] |
+% Bar 320 (2:27)
+[G,4-G4-B4-d4-] |
+[G,4G4B4d4] |
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+% Bar 330 (2:31)
+G,2 [GBe] z |
+[G2B2e2] G,2 |
+[GBe] z [G2B2e2] |
+G,2 [G2B2e2] |
+G,2 [GBe] z |
+[G2B2e2] G,2 |
+[GBe] z [G2B2e2] |
+G,2 [G2B2e2] |
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+% Bar 340 (2:36)
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+G,2 [GBe] z |
+[G2B2e2] G,2 |
+[GBe] z [G2B2e2] |
+G,2 [G2B2e2] |
+% Bar 350 (2:41)
+G,2 [GBe] z |
+[G2B2e2] G,2 |
+[GBe] z [G2B2e2] |
+G,2 [A,2G2B2e2] |
+^A,2 [F^Ad] z |
+[F2^A2d2] ^A,2 |
+[F^Ad] z [F2A2d2] |
+^A,2 [F2^A2d2] |
+^A,2 [F^Ad] z |
+[F2^A2d2] ^A,2 |
+% Bar 360 (2:45)
+[F^Ad] z [F2A2d2] |
+^A,2 [F2^A2d2] |
+^G,2 [^Gcf] z |
+[^G2c2f2] ^G,2 |
+[^Gcf] z [G2c2f2] |
+^G,2 [^G2c2f2] |
+^G,2 [^Gcf] z |
+[^G2c2f2] ^G,2 |
+[^Gcf] z [G2c2f2] |
+^G,2 [^G2c2f2] |
+% Bar 370 (2:50)
+^A,2 [F^Ad] z |
+[F2^A2d2] ^A,2 |
+[F^Ad] z [F2A2d2] |
+^A,2 [F2^A2d2] |
+^A,2 [F^Ad] z |
+[F2^A2d2] ^A,2 |
+[F^Ad] z [F2A2d2] |
+^A,2 [F2^A2d2] |
+^G,2 [^Gcf] z |
+[^G2c2f2] ^G,2 |
+% Bar 380 (2:54)
+[^Gcf] z [G2c2f2] |
+^G,2 [^G2c2f2] |
+^G,2 [^Gcf] z |
+[^G2c2f2] ^G,2 |
+[^Gcf] z [G2c2f2] |
+^G,2 [^G2c2f2] |
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+% Bar 390 (2:59)
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+G,2 [GBe] z |
+[G2B2e2] G,2 |
+[GBe] z [G2B2e2] |
+G,2 [G2B2e2] |
+G,2 [GBe] z |
+[G2B2e2] G,2 |
+% Bar 400 (3:04)
+[GBe] z [G2B2e2] |
+G,2 [G2B2e2] |
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+A,2 [A^ce] z |
+[A2^c2e2] A,2 |
+[A^ce] z [A2c2e2] |
+A,2 [A2^c2e2] |
+% Bar 410 (3:08)
+G,2 [GBe] z |
+[G2B2e2] G,2 |
+[GBe] z [G2B2e2] |
+G,2 [G2B2e2] |
+G,2 [GBe] z |
+[G2B2e2] G,2 |
+[GBe] z [G2B2e2] |
+G,2 [G2B2e2] |
+z4 |]
+

@@ -1,0 +1,127 @@
+X: 2
+T: Flashdance (What A Feeling) (3:33) - Basic Harp 1
+%%part-name Basic Harp 1
+C: Irene Cara
+Z: Faninreth of Gladden
+M: 4/4
+Q: 126
+K: C maj
+
+%%Q: 96
++ff+ z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+% Bar 10 (0:22)
+z21/2 |
+z21/2 |
+z21/2 |
+z21/2 |
+z21/8 ^A,21/16 D21/16 F21/16 D21/16 A,21/8 |
+z21/8 A,21/16 C21/16 F21/16 C21/16 A,21/8 |
+z21/8 C21/16 ^D21/16 G21/16 D21/16 C21/8 |
+z21/8 ^A,21/16 D21/16 G21/16 D21/16 A,21/8 |
+z21/8 ^A,21/16 ^D21/16 G21/16 D21/16 A,21/8 |
+z21/8 ^A,21/16 D21/16 F21/16 D21/16 A,21/16 z21/16 |
+% Bar 20 (0:47)
+%%Q: 126
+z2 [^D2^G2c2] [DGc] [D=G^A] [DGA] [DGA] |
+z [^D^Gc] [D2-G2-c2-] [D4G4c4] |
+z2 [^D2G2^A2] [DGA] [DGA] z [DGA] |
+z [FAc] [F2A2c2] [^DG^A] [F=Ac] [F2A2c2] |
+z2 ^A, D F D A,2 |
+z2 A, C F C A,2 |
+z2 C ^D G D C2 |
+z2 ^A, D G D A,2 |
+z2 ^A, ^D G D A,2 |
+z2 ^A, D F D A,2 |
+% Bar 30 (1:06)
+z2 ^D2 G, ^G, D2 |
+F F F2 F F z2 |
+z2 [D2G2^A2] [DGA] [CF=A] [CFA] [CFA] |
+z [^A,^DG] [A,2D2G2] z [CFA] z [=D-G-^A-] |
+[D2G2^A2] [D2G2A2] [DGA] [CF=A] [CFA] [CFA] |
+z [^A,^DG] [A,2D2G2] z [CFA] z [=D-F-^A-] |
+[D3F3^A3] [^D5G5A5] |
+[D3F3^A3] [^D5G5A5] |
+[^A,2C2F2] [A,2-C2-F2-] [A,2C2F2] [A,2C2F2] |
+[A,2C2F2] [A,2C2F2] z [CFA] z [D-G-^A-] |
+% Bar 40 (1:25)
+[D2G2^A2] [D2G2A2] [DGA] [CF=A] [CFA] [CFA] |
+z [^A,^DG] [A,2D2G2] z [CFA] z [=D-G-^A-] |
+[D2G2^A2] [D2G2A2] [DGA] [CF=A] [CFA] [CFA] |
+z [^A,^DG] [A,2D2G2] z [CFA] z [=D-F-^A-] |
+[D3F3^A3] [^D5G5A5] |
+[D3F3^A3] [^D5G5A5] |
+[^A,2C2F2] [A,2C2F2] z [A,3C3F3] |
+[A,2C2F2] [A,2C2F2] [A,2C2F2] [A,2C2F2] |
+z2 +f+ [^A,2D2F2] [A,2D2F2] [A,2F2] |
+z A,- [A,2C2F2] [A,2C2F2] [A,CG] ^D- |
+% Bar 50 (1:44)
+^D C- [C2D2G2] [C2D2G2] F =D- |
+D G, [^A,D] G, z C A, G- |
+G ^A,- [A,2^D2G2] [A,DG] F G F- |
+F F,- [F,2^A,2] [F,A,D] ^D =D C- |
+C2- [C2^D2^G2] [^A,D=G] [CD^G] [C2D2G2] |
+z2 [G,2^A,2^D2] [G,A,D] [=A,CF] [A,2C2F2] |
+z2 +ff+ ^A, D F D A,2 |
+z2 A, C F C A,2 |
+z2 C ^D G D C2 |
+z2 ^A, D G D A,2 |
+% Bar 60 (2:03)
+z2 ^A, ^D G D A,2 |
+z2 ^A, D F D A,2 |
+z2 ^D2 F, ^G, D2 |
+F F F2 F F z2 |
+z2 [D2G2^A2] [DGA] [CF=A] [CFA] [CFA] |
+z [^A,^DG] [A,2D2G2] z [CFA] z [=D-G-^A-] |
+[D2G2^A2] [D2G2A2] [DGA] [CF=A] [CFA] [CFA] |
+z [^A,^DG] [A,2D2G2] z [CFA] z [=D-F-^A-] |
+[D3F3^A3] [^D5G5A5] |
+[D3F3^A3] [^D5G5A5] |
+% Bar 70 (2:22)
+[^A,2C2F2] [A,3C3F3] [A,3C3F3] |
+[A,2C2F2] [A,2C2F2] z [CFA] z [D-G-^A-] |
+[D2G2^A2] [D2G2A2] [DGA] [CF=A] [CFA] [CFA] |
+z [^A,^DG] [A,2D2G2] z [CFA] z [=D-G-^A-] |
+[D2G2^A2] [D2G2A2] [DGA] [CF=A] [CFA] [CFA] |
+z [^A,^DG] [A,2D2G2] z [CFA] z [=D-F-^A-] |
+[D3F3^A3] [^D5G5A5] |
+[D3F3^A3] [^D5G5A5] |
+[^A,2C2F2] [A,2C2F2] z [A,3C3F3] |
+[A,2C2F2] [A,2C2F2] [A,2C2F2] [A,2C2F2] |
+% Bar 80 (2:41)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[dg^a] [dga] z3 [cf=a] [cfa] z |
+[^A^dg] [Adg] [Adg] z2 [cfa] [cfa] z |
+% Bar 90 (3:00)
+[dg^a] [dga] z3 [cf=a] [cfa] z |
+[^A^dg] [Adg] [Adg] z2 [cfa] [cfa] z |
+[DF] ^A, D [^D5G5] |
+[DF] ^A, [DF] [^D5G5] |
+[^A,2C2F2] [A,2C2F2] z [A,3C3F3] |
+[A,2C2F2] [A,2C2F2] [A,CF] [A,CF] [CFA] [D-G-^A-] |
+[D2G2^A2] [DGA] [DGA] [DGA] [CF=A] [CFA] [C-F-A-] |
+[CFA] [^A,^DG] [A,2D2G2] z [CFA] z [=D-G-^A-] |
+[D2G2^A2] [DGA] [DGA] [DGA] [CF=A] [CFA] [C-F-A-] |
+[CFA] [^A,^DG] [A,2D2G2] z [CFA] z [=D-G-^A-] |
+% Bar 100 (3:19)
+[D2G2^A2] [DGA] [DGA] [DGA] [CF=A] [CFA] [C-F-A-] |
+[CFA] [^A,^DG] [A,2D2G2] z [CFA] z [=D-G-^A-] |
+[D2G2^A2] [DGA] [DGA] [DGA] [CF=A] [CFA] [C-F-A-] |
+[CFA] [^A,^DG] [A,2D2G2] z [CFA] z [=DG^A] |
+[DG^A] z [D2G2A2] z D F G |
+z F G [D5-F5-^A5-] |
+[D4F4^A4] [DFA] z3 |]

@@ -1,0 +1,94 @@
+%abc-2.1
+%%song-title       Sabaton_-_Ruina Imperii
+%%song-duration    3:16
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v3.1.5
+%%export-timestamp 2024-03-20 18:05:36
+%%swing-rhythm true
+%%mix-timings true
+%%abc-version 2.1
+
+X: 9
+T: Sabaton_-_Ruina Imperii (3:16) - Bardic Fiddle
+%%part-name Bardic Fiddle
+%%made-for Bardic Fiddle
+Z: Turinthi of Gladden
+M: 4/4
+Q: 82
+K: C maj
+L: 1/8
+
++mp+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:26)
+z8 |
+[^F,/-B,/-] [F,//B,//] z// z5/2 [F,/B,/] [F,/-B,/-] [F,//B,//] z// z2 [^C,F,] |
+[^F,/B,/] [F,/-B,/-] [F,//B,//] z// z5/2 [E,2B,2] [D,A,D] [E,/A,/] [E,/A,/] |
+[^F,/-B,/-] [F,//B,//] z// z5/2 [F,/B,/] [F,/-B,/-] [F,//B,//] z// z2 [^C,F,] |
+[^F,/B,/] [F,/-B,/-] [F,//B,//] z// z5/2 [E,2B,2] [D,A,D] [E,A,] |
+[^F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [^C,F,] |
+[^F,B,] [F,B,] [F,B,] [E,B,] [E,B,] [E,B,E] [D,A,] [E,A,] |
+[^F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [^C,F,] |
+[^F,B,] [F,B,] [F,B,] [E,B,] [E,B,] [E,B,E] [D,A,] [E,A,] |
+[^F,4B,4] z4 |
+% Bar 20 (0:55)
+z8 |
+[^F,B,] [F,B,] [C,G,] [C,G,C] [F,B,] [F,B,] [E,A,] [E,A,] |
+[^F,B,] [F,B,] [C,G,] [C,G,C] [F,B,] [F,B,] [E,2A,2] |
+[^F,4B,4] z4 |
+z8 |
+[^F,B,] [F,B,] [C,G,] [C,G,C] [F,B,] [F,B,] [E,A,] [E,A,] |
+[^F,B,] [F,B,] [C,G,] [C,G,C] [F,B,] [F,B,] [E,2A,2] |
+[^C,6^F,6] [E,B,] [C,F,] |
+[D,3/2G,3/2] [E,/A,/] [D,G,] [^C,2^F,2] [E,B,] [C,2F,2] |
+[^C,6^F,6] [C,F,] [C,F,] |
+% Bar 30 (1:24)
+[D,G,] [D,G,] [D,G,] [D,G,] [E,A,] [E,A,] [E,A,] [E,A,] |
+[^F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [^C,F,] |
+[^F,B,] [F,B,] [F,B,] [E,B,] [E,B,] [E,B,E] [D,A,] [E,A,] |
+[^F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [^C,F,] |
+[^F,B,] [F,B,] [F,B,] [E,B,] [E,B,] [E,B,E] [D,A,] [E,A,] |
+[^F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [^C,F,] |
+[^F,B,] [F,B,] [F,B,] [E,B,] [E,B,] [E,B,E] [D,A,] [E,A,] |
+[^F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [^C,F,] |
+[^F,B,] [F,B,] [F,B,] [E,B,] [E,B,] [E,B,E] [D,A,] [E,A,] |
+[^C,^F,] [=C,G,C] [^C,F,] [E,A,] [F,B,] z3 |
+% Bar 40 (1:54)
+[^F,4B,4] z4 |
+z8 |
+[^F,B,] [F,B,] [C,G,] [C,G,C] [F,B,] [F,B,] [E,A,] [E,A,] |
+[^F,B,] [F,B,] [C,G,] [C,G,C] [F,B,] [F,B,] [E,2A,2] |
+[^F,4B,4] z4 |
+z8 |
+[^F,B,] [F,B,] [C,G,] [C,G,C] [F,B,] [F,B,] [E,A,] [E,A,] |
+[^F,B,] [F,B,] [C,G,] [C,G,C] [F,B,] [F,B,] [E,2A,2] |
+[^C,6^F,6] [E,B,] [C,F,] |
+[D,3/2G,3/2] [E,/A,/] [D,G,] [^C,2^F,2] [E,B,] [C,2F,2] |
+% Bar 50 (2:23)
+[^C,6^F,6] [C,F,] [C,F,] |
+[D,G,] [D,G,] [D,G,] [D,G,] [E,A,] [E,A,] [E,A,] [E,A,] |
+[^F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [^C,F,] |
+[^F,B,] [F,B,] [F,B,] [E,B,] [E,B,] [E,B,E] [D,A,] [E,A,] |
+[^F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [^C,F,] |
+[^F,B,] [F,B,] [F,B,] [E,B,] [E,B,] [E,B,E] [D,A,] [E,A,] |
+[^F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [^C,F,] |
+[^F,B,] [F,B,] [F,B,] [E,B,] [E,B,] [E,B,E] [D,A,] [E,A,] |
+[^F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [^C,F,] |
+[^F,B,] [F,B,] [F,B,] [E,B,] [E,B,] [E,B,E] [D,A,] [E,A,] |
+% Bar 60 (2:52)
+[^F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [^C,F,] |
+[^F,B,] [F,B,] [F,B,] [E,B,] [E,B,] [E,B,E] [D,A,] [E,A,] |
+[^F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [^C,F,] |
+[^F,B,] [F,B,] [F,B,] [E,B,] [E,B,] [E,B,E] [D,A,] [E,A,] |
+[^F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [^C,F,] |
+[^F,B,] [F,B,] [F,B,] [E,B,] [E,B,] [E,B,E] [D,A,] [E,A,] |
+[^F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [F,B,] [^C,F,] |
+[^F,B,] [F,B,] [F,B,] [E,B,] [E,B,] z3 |
+z8 |]

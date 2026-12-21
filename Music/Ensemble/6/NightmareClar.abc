@@ -1,0 +1,236 @@
+X: 71
+T: Nightmare Before Christmas (2:40) - Clarinet
+%%part-name Clarinet
+C: Danny Elfman
+Z: Forte Maestro
+M: 2/4
+Q: 81
+K: C maj
+
+%%Q: 40
++mp+ z81/5 |
+z81/5 |
+z81/40
+	%%Q: 81
+	z7 |
+z8 |
+z8 |
+[Fd] [^Af] z2 D [^A,DF] z2 |
+d [df] g [da] ^a [^c=a] z2 |
+^C [A,CE] z2 ^c [ce] f [cg] |
+a [df] z2 D [^A,DF] z2 |
+% Bar 10 (0:16)
+d [df] g [da] ^a [f=a] z2 |
+[df] [fa] z2 [df] [fa] f [eg] |
+e d3/2 z/ [d/f/a/] z9/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:31)
+z8 |
+z8 |
+z4 [CE] [EG] z2 |
+z4 E [EG] A [EB] |
+c [^DB] z2 z4 |
+^D [D^F] [EG] [FA] B [EG] z2 |
+z4 E [EG] A [EB] |
+c [E-B] [E-G] [EB] G [E-B] [E-G] [EB] |
+G [E-B] [E-G] [EB] G [^F3/2B3/2] z3/2 |
+[DGB] [E3/2G3/2c3/2] z11/2 |
+% Bar 30 (0:46)
+z8 |
+[CE] [EG] z2 z4 |
+[CE] [EG] A [EB] c [^DB] z2 |
+z4 ^D [D^F] [EG] [FA] |
+B [EG] z2 z4 |
+E [EG] A [EB] c [EB] G [EB] |
+G [EB] G [EB] G [EB] G [EB] |
+G [^FB] G [FB] G [EB] G [EB] |
+G [EB] G [EB] G z3 |
+z4 z c3- |
+% Bar 40 (1:01)
+c G2 E2 C3- |
+C2- C/ z3/2 C [Ec] [DB] [CA] |
+[DB] [Ec] [DB] [CA] [Ec] [GB] [^FA] [EG] |
+[^FA] [G2B2] z E [Ec] [DB] [CA] |
+[DB] [Ec] [DB] [CA] [Ec] [GB] [^FA] [EG] |
+[^FA] [G2B2] z E [^Ad] [=Ac] [G^A] |
+[Ac] [^Ad] [=Ac] [G^A] d [F^c] [^D=c] [^CA] |
+[^Dc] [F2^c2] z E
+	%%Q: 80
+	[E81/160-c81/160-]
+	%%Q: 79
+	[E81/158-c81/158]
+	%%Q: 77
+	[E81/154-B81/154-]
+	%%Q: 75
+	[E27/50-B27/50]
+	%%Q: 73
+	[E81/146-A81/146-]
+	%%Q: 72
+	[E9/16-A9/16] |
+%%Q: 70
+[E81/140-B81/140-]
+	%%Q: 68
+	[E81/136-B81/136]
+	%%Q: 67
+	[E81/134-^c81/134-]
+	%%Q: 65
+	[E81/130-c81/130]
+	%%Q: 63
+	[E9/14B9/14-]
+	%%Q: 61
+	B81/122
+	%%Q: 32
+	z81/128 c81/64
+	%%Q: 58
+	z81/232
+	%%Q: 57
+	z27/76 ^d27/76-
+	%%Q: 56
+	d81/224-
+	%%Q: 55
+	d81/220
+	%%Q: 54
+	z3/8
+	%%Q: 30
+	[^G81/40-e81/40] G27/40- [G81/40-d81/40] G27/20- [G27/20-c27/20-] |
+[^G27/40^c27/40] z27/40 e81/40 z27/40 ^d27/20- d27/5- d27/20-
+	%%Q: 81
+	d/- [^F/=c/d/-] d/ [=F/^c/] z3/2 |
+% Bar 50 (1:18)
+z [^C/F/] z/ [F/^G/] z5/2 [C/F/] z/ [F/G/] z/ ^A/ z/ |
+[F/c/] z/ ^c/ z/ [E/=c/] z5/2 [C/E/] z/ [E/G/] z3/2 |
+z [C/E/] z/ [E/G/] z/ [F/^G/] z/ [=G/^A/] z/ c/ z/ [F/^G/] z3/2 |
+z [^C/F/] z/ [F/^G/] z5/2 [C/F/] z/ [F/G/] z/ ^A/ z/ |
+[F/c/] z/ ^c/ z/ =c/ z/ ^G/ z/ c/ z/ G/ z/ c/ z/ G/ z/ |
+c/ z/ ^G/ z/ c/ z/ G/ z/ c/ z/ G/ z/ c z |
+z [^D/^F/c/] z/ [=F^G^c] z5 |
+z8 |
+z [^C/F/] z/ [F/^G/] z5/2 [C/F/] z/ [F/G/] z3/2 |
+z [^C/F/] z/ [F/^G/] z/ ^A/ z/ [F/c/] z/ ^c/ z/ [E/=c/] z3/2 |
+% Bar 60 (1:33)
+z [C/E/] z/ [E/G/] z5/2 [C/E/] z/ [E/G/] z/ [F/^G/] z/ |
+[G/^A/] z/ c/ z/ [F/^G/] z5/2 [^C/F/] z/ [F/G/] z3/2 |
+z [^C/F/] z/ [F/^G/] z/ ^A/ z/ [F/c/] z/ ^c/ z/ [=C/-=c/] C/- [C/-G/] C/- |
+[C/c/] z/ ^G/ z/ [^C/-c/] C/- [C/-G/] C/- [C/c/] z/ G/ z/ [D/-c/] D/- [D/-G/] D/- |
+[D/c/] z/ ^G/ z/ [E/-c/] E/- [E/-G/] E/- [E/c/] z/ G/ z/ [F/-c/] F/- [F/-G/] F/- |
+[F/c/] z/ ^G/ z/ [^D/-^F/-c/] [D/-F/-] [D/-F/-G/] [D/-F/-] [D/F/c/] z/ G/ z/ [E/-=G/-^c/] [E/-G/-] [E/-G/-^A/] [E/-G/-] |
+[E/G/^c/] z/ ^A/ z/ [E/G/c/] z/ =c/ z/ ^c/ z/ ^d/ z/ [F/-^G/-f/] [F/-G/-] [F/-G/-d/] [F/-G/-] |
+[F/^G/^c/] z/ ^d/ z/ [F/-A/-f/] [F/-A/-] [F/-A/-d/] [F/-A/-] [F/A/c/] z/ d/ z/ [F/-^A/-f/] [F/-A/-] [F/-A/-d/] [F/-A/-] |
+[F/^A/^c/] z/ ^d/ z/ [=A2c2f2] z [^F/=c/] z/ [^G/^c/] z/ =F/ z/ |
+^G/ z/ F/ z/ G/ z/ F/ z/ G/ z/ F/ z/ G/ z/ F/ z/ |
+% Bar 70 (1:48)
+^G/ z/ F/ z/ G/ z/ F/ z/ G/ z/ f/ z5/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2 z3/2
+	%%Q: 74
+	z81/148
+	%%Q: 72
+	z9/16
+	%%Q: 70
+	z81/140
+	%%Q: 69
+	z27/46
+	%%Q: 67
+	z81/134
+	%%Q: 65
+	z81/130
+	%%Q: 64
+	z81/128
+	%%Q: 62
+	z81/124
+	%%Q: 60
+	z27/40 |
+%%Q: 58
+z243/232
+	%%Q: 57
+	z27/76
+	%%Q: 56
+	z81/224
+	%%Q: 55
+	z81/220
+	%%Q: 81
+	z/
+	%%Q: 79
+	z81/158
+	%%Q: 50
+	z243/200
+	%%Q: 49
+	z81/196
+	%%Q: 48
+	z27/64
+	%%Q: 47
+	z81/188
+	%%Q: 46
+	z81/92
+	%%Q: 45
+	z9/20
+	%%Q: 44
+	z81/176
+	%%Q: 43
+	z81/172
+	%%Q: 42
+	z27/28
+	%%Q: 41
+	z81/164
+	%%Q: 40
+	z81/160
+	%%Q: 39
+	z27/52
+	%%Q: 38
+	z81/76
+	%%Q: 37
+	z81/148
+	%%Q: 36
+	z9/16
+	%%Q: 35
+	z81/140
+	%%Q: 34
+	z81/136 |
+z81/136
+	%%Q: 33
+	z27/44
+	%%Q: 81
+	z [^F/c/] z/ [=F^G^c] z G/ z/ F/ z/ G/ z/ F/ |
+% Bar 80 (2:04)
+z/ ^G/ z/ F/ z/ G/ z/ F/ z/ G/ z/ F/ z/ G/ z/ F/ |
+z/ ^G/ z/ ^A/ z/ [F/^c/] z/ [^D/=c/] z/ [^C/A/] z/ [D/c/] z/ [F/^c/] z/ [D/=c/] |
+z/ [^C/^A/] z/ [F/^c/] z/ [^G/=c/] z/ [=G/A/] z/ [F/^G/] z/ [=G/A/] z/ [^G3/2-c3/2-] |
+[^G/c/] z ^A/ z/ [F/^c/] z/ [^D/=c/] z/ [^C/A/] z/ [D/c/] z/ [F/^c/] z/ [D/=c/] |
+z/ [^C/^A/] z/ [F/^c/] z/ [^G/=c/] z/ [=G/A/] z/ [F/^G/] z/ [=G/A/] z/ [^G3/2-c3/2-] |
+[^G/c/] z ^c/ z/ [B/^d/] z/ [^A/c/] z/ [G/B/] z/ [A/c/] z/ [B/d/] z/ [A/c/] |
+z/ [^G/B/] z/ ^d/ z/ [^F/=d/] z/ [E/-^c/] E/ [D/-B/] D/ [E/-c/] E/ [F3/2-d3/2-] |
+[^F/d/] z ^c/ z/ [=F/-d/] F/- [F/-=c/] F/- [F/-^A/] F/- [F/-c/] F/- [F/-d/] F/ c/ |
+z/ d/ z/ e/
+	%%Q: 33
+	z27/44 [A81/44-f81/44] A27/44- [A81/44-e81/44] A27/22- [A81/44d81/44] z27/44 f81/44 z27/44
+	%%Q: 20
+	z81/160 [^c891/160-e891/160-] |
+[^c81/80e81/80] z81/16
+	%%Q: 81
+	z/ c [^F2A2d2] z [DF] [F-A-] |
+% Bar 90 (2:22)
+[^FA] z [DF] [FA] B [F^c] d [=F-c-] |
+[F^c] z [^CF] [F2^G2] z [CF] [FG] |
+[^FA] [^GB] ^c [F2A2] z [DF] [F-A-] |
+[^FA] z [DF] [FA] B [F^c] d [F-c] |
+[^F-A] [F-^c] [F-A] [F-c] [F/A/-] A/ c A [F-c] |
+[^F-A] [F^c] A [^G-c] [G-A] [Gc] A [F-c] |
+[^F-A] [F^c] A [G-c] [G-A] [Gc] A [=F^Gd] |
+^c B c d c d e [Ad^f] |
+e [Ad] e [^A^c^f] e [Ad] e [Bdf] |
+e [Bd] e [^A3/2d3/2^f3/2] z5/2 [D-F-=A-] |
+% Bar 100 (2:36)
+[D/F/A/] [d/f/a/] [d3/2f3/2a3/2] z/ [D3/2F3/2^A3/2] [d/f/^a/] [d3/2f3/2a3/2] z/ [D-F-^G-B-] |
+[D/F/^G/B/] [d/f/^g/b/] [d7/2f7/2g7/2b7/2] z5/2 [^c-e-a-] |
+[^c/e/a/] z/ [A,3/2^C3/2E3/2A3/2] z11/2 |]

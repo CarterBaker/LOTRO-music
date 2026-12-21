@@ -1,0 +1,218 @@
+%abc-2.1
+%%song-title       UnderAVioletMoon
+%%song-duration    4:21
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: UnderAVioletMoon (4:21) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Kaoss of Gladden
+M: 4/4
+Q: 170
+K: C maj
+
++f+ z6 G, ^A, |
+C8- |
+C8- |
+C8- |
+C6 G ^A |
+c8- |
+c8- |
+c8- |
+c6 G, ^A, |
+% Bar 10 (0:12)
+C8 |
+^A,8 |
+C8 |
+^A,8 |
+C8 |
+^A,4 G,4 |
+^G,4 ^A,4 |
+C8- |
+C8 |
+c8- |
+% Bar 20 (0:26)
+c6 G, ^A, |
+C8 |
+^A,8 |
+C8 |
+^A,8 |
+C8 |
+^A,4 G,4 |
+^G,4 ^A,4 |
+C8- |
+C8 |
+% Bar 30 (0:40)
+c8- |
+c6 G,2 |
+C8 |
+F,4 ^A,4 |
+^A,8 |
+C8 |
+^G,4 =G,4 |
+F,4 C4 |
+C4 G,4 |
+C8- |
+% Bar 40 (0:55)
+C6 G ^A |
+c8- |
+c6 G, ^A, |
+C8 |
+^A,8 |
+C8 |
+^A,8 |
+C8 |
+^A,4 G,4 |
+^G,4 ^A,4 |
+% Bar 50 (1:09)
+C8- |
+C6 G, ^A, |
+C8 |
+^A,8 |
+C8 |
+^A,8 |
+C8 |
+^A,4 G,4 |
+^G,4 ^A,4 |
+C8- |
+% Bar 60 (1:23)
+C6 G2 |
+c8- |
+c8 |
+C3 C C3 C |
+F,3 F, ^A,4 |
+^A,3 A, A,3 A, |
+C3 C C3 C |
+^G,3 G, =G,3 G, |
+F,3 F, C3 C |
+C3 C G,3 G, |
+% Bar 70 (1:37)
+C3 C C4 |
+C3 C C3 C |
+F,3 F, ^A,4 |
+^A,3 A, A,3 A, |
+C3 C C3 C |
+^G,3 G, =G,3 G, |
+F,3 F, C3 C |
+C3 C G,3 G, |
+C3 C C4 |
+^D3 D D3 D |
+% Bar 80 (1:51)
+^A,3 A, A,3 A, |
+C3 C C3 C |
+^A,3 A, G,3 G, |
+^D3 D D3 D |
+^A,3 A, A,3 A, |
+C3 C ^A,3 A, |
+C3 C C4 |
+F,3 F, F,3 F, |
+^D3 D D3 D |
+^A,3 A, G,3 G, |
+% Bar 90 (2:05)
+C3 C C4 |
+F,3 F, F,3 F, |
+^D3 D D3 D |
+^A,3 A, G,3 G, |
+C3 C C2 G, ^A, |
+C8 |
+C6 G2 |
+c8 |
+c6 G, ^A, |
+C8 |
+% Bar 100 (2:19)
+^A,8 |
+C8 |
+^A,8 |
+C8 |
+^A,4 G,4 |
+^G,4 ^A,4 |
+C8- |
+C6 G, ^A, |
+C8 |
+^A,8 |
+% Bar 110 (2:33)
+C8 |
+^A,8 |
+C8 |
+^A,4 G,4 |
+^G,4 ^A,4 |
+C8- |
+C6 G2 |
+c8- |
+c8 |
+C3 C C3 C |
+% Bar 120 (2:47)
+F,3 F, ^A,4 |
+^A,3 A, A,3 A, |
+C3 C C3 C |
+^G,3 G, =G,3 G, |
+F,3 F, C3 C |
+C3 C G,3 G, |
+C3 C C4 |
+C3 C C3 C |
+F,3 F, ^A,4 |
+^A,3 A, A,3 A, |
+% Bar 130 (3:02)
+C3 C C3 C |
+^G,3 G, =G,3 G, |
+F,3 F, C3 C |
+C3 C G,3 G, |
+C3 C C4 |
+C3 C C3 C |
+F,3 F, C4 |
+^A,3 A, A,3 A, |
+C3 C C3 C |
+^G,3 G, =G,3 G, |
+% Bar 140 (3:16)
+F,3 F, C3 C |
+C3 C G,3 G, |
+C3 C C4 |
+C3 C C3 C |
+F,3 F, ^A,4 |
+^A,3 A, A,3 A, |
+C3 C C3 C |
+^G,3 G, =G,3 G, |
+F,3 F, C3 C |
+C3 C G,3 G, |
+% Bar 150 (3:30)
+C3 C C4 |
+C3 C C3 C |
+F,3 F, ^A,4 |
+^A,3 A, A,3 A, |
+C3 C C3 C |
+^G,3 G, =G,3 G, |
+F,3 F, C3 C |
+C3 C G,3 G, |
+C3 C C3 C |
+C3 C C3 C |
+% Bar 160 (3:44)
+F,3 F, ^A,4 |
+^A,3 A, A,3 A, |
+C3 C C3 C |
+^G,3 G, =G,3 G, |
+F,3 F, C3 C |
+C3 C G,3 G, |
+C3 C C3 C |
+C3 C C3 C |
+F,3 F, ^A,4 |
+^A,3 A, A,3 A, |
+% Bar 170 (3:58)
+C3 C C3 C |
+^G,3 G, =G,3 G, |
+F,3 F, C3 C |
+C3 C G,3 G, |
+C3 C C3 C |
+C3 C C3 C |
+F,3 F, ^A,4 |
+^A,3 A, A,3 A, |
+C3 C C3 C |
+^G,3 G, =G,3 G, |
+% Bar 180 (4:12)
+F,3 F, C3 C |
+C3 C G,3 G, |
+F3 F ^D4 |
+^G,3 G, =G,3 G, |
+C3 C C3 C |
+C2 G,2 C2 z2 |]
+

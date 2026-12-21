@@ -1,0 +1,135 @@
+X: 1
+T: Any Way You Want It (3:20) - Drums
+%%part-name Drums
+C: Journey
+Z: Linaric
+M: 4/4
+Q: 137
+K: C maj
+
++ff+ ^D2 D2 +f+ D2 D- +fff+ [DEc] |
+B2 z2 z2 [Ec] [Ec] |
+B2 z2 z3 [Ec] |
+B2 z2 z3 [EA] |
+G z2 ^A A, ^d A- [=A^Ad] |
+G E E- [E^A] z3/2 +ff+ A,/ +fff+ A, [Ac] |
++ff+ ^C, +fff+ [C,^A] [C,E] +f+ C, +ff+ [C,A] +fff+ [C,A] [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [=A^A] |
+% Bar 10 (0:15)
++f+ G +ff+ [^C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [=A^A] |
++ff+ G [^C,^A] +fff+ [C,E] +ff+ C, +fff+ [=A^A-] [EA] E [=A^A] |
++ff+ G [^C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [=A^A] |
++f+ G +ff+ [^C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [Ac] |
+% Bar 20 (0:33)
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [=A^A] |
++f+ G +ff+ [^C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [=A^A] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [GA] |
++ff+ G +fff+ [G^A] [EG] +ff+ G [GA] +fff+ [GA] [EG] [GA] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [=A^A] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA] +ff+ [GA] +fff+ [EG] [=A^A] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [GA] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [GA] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA] +ff+ [GA] +fff+ [EG] [=A^A] |
+% Bar 30 (0:50)
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] [EA] E [Ac] |
++ff+ ^C, +fff+ [C,^A] [C,E] +f+ C, +ff+ [C,A-] +f+ [C,A] +fff+ [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [=A^A] |
++f+ G +ff+ [^C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A] +ff+ [C,A] +fff+ [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [=A^A] |
++ff+ G [^C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A] +ff+ [C,A] +fff+ [C,E] [=A^A] |
++ff+ G [^C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [Ac] |
+% Bar 40 (1:08)
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [=A^A] |
++f+ G +ff+ [^C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A] +ff+ [C,A] +fff+ [C,E] [=A^A] |
++f+ G +ff+ [^C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [Ac] |
++f+ ^C, +ff+ [C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A-] +ff+ [C,A] +fff+ [C,E] [=A^A] |
++f+ G +ff+ [^C,^A] +fff+ [C,E] +ff+ C, +fff+ [C,A] +ff+ [C,A] +fff+ [C,E] [=A^A] |
++ff+ G +fff+ [G^A] [EG] +ff+ G +fff+ [GA-] +f+ [GA] +fff+ [EG] [GA] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [GA] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [=A^A] |
+% Bar 50 (1:25)
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA] +ff+ [GA] +fff+ [EG] [=A^A] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [=A^A] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [=A^A] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +f+ [GA] +fff+ [EG] [=A^A] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [G/A/-] [E/A/-] [E/A/-] [E/A/] E/ E/ [=A^A] |
++ff+ G +fff+ [G^A] [EG] +ff+ G +fff+ [GA-] +f+ [GA] +fff+ [EG] [GA] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [GA] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA] +ff+ [GA] +fff+ [EG] [=A^A] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA] +ff+ [GA] +fff+ [EG] [=A^A] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [=A^A] |
+% Bar 60 (1:43)
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [=A^A] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA] +ff+ [GA] +fff+ [EG] [=A^A] |
++f+ G +ff+ [G^A] +fff+ [EG] [GA] z2 E [=A^A] |
+c- +ff+ [^A/-c/] A/ +fff+ [E3/2-c3/2] E/ [A3/2-c3/2] A/ [E-c-] [E/-A/-c/] [E/A/] |
+c- +ff+ [^A/-c/] A/ +fff+ [E3/2-c3/2] E/ [A3/2-c3/2] A/ [E-c-] [E/-A/-c/] [E/A/] |
+c- +ff+ [^A/-c/] A/ +fff+ [E3/2-c3/2] E/ [A3/2-c3/2] A/ [Ec] [Ac] |
+B [^Ac] [EB] [Ac] B [Ac] [EB] [=A^A] |
+c- +ff+ [^A/-c/] A/ +fff+ [E3/2-c3/2] E/ [A3/2-c3/2] A/ [E-c-] [E/-A/-c/] [E/A/] |
+c- +ff+ [^A/-c/] A/ +fff+ [E3/2-c3/2] E/ [A3/2-c3/2] A/ [E-c-] [E/-A/-c/] [E/A/] |
+c- +ff+ [^A/-c/] A/ +fff+ [E3/2-c3/2] E/ [A3/2-c3/2] A/ [EG] [=A^A] |
+% Bar 70 (2:00)
+G [A^A] [EG] [=A^A] G [=A^A] E [=A^A] |
++ff+ G [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [GA] |
++ff+ G [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [GA] |
++ff+ G [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [=A^A] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ [GA] +fff+ [GA] [=A^A] [=A^A] [=A^A] |
++ff+ G [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [GA] |
++ff+ G [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [GA] |
++ff+ G [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [=A^A] |
++f+ G +ff+ [A^A] +fff+ [EG] +ff+ [=A^A] +f+ G +fff+ [=A^A] E [=A^A] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [=A^A] |
+% Bar 80 (2:18)
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [GA] |
++ff+ G [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [=A^A] |
++f+ G +ff+ [G^A] +fff+ [EG] [GA] +ff+ [GA] +fff+ [=A^A] [EG] [=A^A] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [GA] |
++ff+ G [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [GA] |
++ff+ G [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [E/A/-] [E/A/] +fff+ E/ E/ [=A^A] |
++f+ G +ff+ [A^A] +fff+ [EG] +ff+ [=A^A] +f+ G +fff+ [=A^A] E [=A^A] |
++ff+ G +fff+ [G^A] [EG] +ff+ G +fff+ [GA-] +f+ [GA] +fff+ [EG] [GA] |
+G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [GA] |
++ff+ G [G^A] +fff+ [EG] +ff+ G +fff+ [GA] +ff+ [GA] +fff+ [EG] [=A^A] |
+% Bar 90 (2:35)
++f+ G +ff+ [G^A] +fff+ [EG] [GA] [GA] +ff+ [GA] +fff+ [EG] [=A^A] |
++f+ G +fff+ [G^A] [EG] +ff+ G +fff+ [GA-] +f+ [GA] +fff+ [EG] [GA] |
++ff+ G [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [GA] |
++ff+ G [G^A] +fff+ [EG] +ff+ G +fff+ [GA] +ff+ [GA] +fff+ [EG] [=A^A] |
++f+ G +ff+ [A^A] +fff+ E [=A^A] +f+ G +ff+ [=A^A] +fff+ E [=A^A] |
++f+ G +fff+ [G^A] [EG] +ff+ G +fff+ [GA-] +f+ [GA] +fff+ [EG] [GA] |
++ff+ G [G^A] +fff+ [EG] +ff+ G +fff+ [GA-] +ff+ [GA] +fff+ [EG] [GA] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G +fff+ [GA] +ff+ [GA] +fff+ [EG] [=A^A] |
++f+ G +ff+ [G^A] +fff+ [EG] +ff+ G E/ +fff+ E/ E/ E/ [=A^A] [=A^A] |
++f+ G +fff+ [G^A] [E=A] +ff+ G +fff+ [G^A-] +f+ [GA] +fff+ [EG] [GA] |
+% Bar 100 (2:53)
++ff+ G [G^A] +fff+ [E=A] +ff+ G +fff+ [G^A-] +ff+ [GA] +fff+ [EG] [GA] |
++ff+ G [G^A] +fff+ [E=A] +ff+ G +fff+ [G^A] +ff+ [GA] +fff+ [EG] [=A^A] |
+B [^Ac] [EB] [Ac] B [Ac] [EB] [=A^A] |
++f+ G +fff+ [G^A] [E=A] +ff+ G +fff+ [G^A-] +f+ [GA] +fff+ [E=A] [G^A] |
++ff+ G [G^A] +fff+ [E=A] +ff+ G +fff+ [G^A-] +ff+ [GA] +fff+ [E=A] [G^A] |
++ff+ G [G^A] +fff+ [E=A] +ff+ G +fff+ [G^A-] +ff+ [GA] +fff+ [E=A] [G^A] |
++ff+ G [G^A] +fff+ [E=A] [G^A] +f+ G +ff+ [GA] +fff+ [E=A] [A^A] |
++f+ G +fff+ [G^A] [E=A] +ff+ G +fff+ [G^A-] +f+ [GA] +fff+ [E=A] [G^A] |
++ff+ G [G^A] +fff+ [E=A] +ff+ G +fff+ [G^A-] +ff+ [GA] +fff+ [E=A] [G^A] |
++ff+ G [G^A] +fff+ [E=A] +ff+ G +fff+ [G^A-] +ff+ [GA] +fff+ [E=A] [G^A] |
+% Bar 110 (3:10)
++ff+ G [G^A] +fff+ [E=A] +ff+ [G^A] +f+ G +ff+ [GA] +fff+ [E=A] [A^A] |
++f+ G +fff+ [G^A] [E=A] +ff+ G [G^A-] +f+ [GA] +fff+ [E=A] +ff+ [G^A] |
++f+ G +ff+ [G^A] [E=A] +f+ G [G^A-] [GA] +ff+ [E=A] +f+ [G^A] |
++mf+ G +f+ [G^A] [E=A] +mf+ G [G^A-] [GA] [E=A] +mp+ [G^A] |
+G [G^A] [E=A] [G^A] +p+ G [GA] [E=A] [A^A] |
+z8 |]

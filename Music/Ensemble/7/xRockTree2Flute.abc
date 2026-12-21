@@ -1,0 +1,85 @@
+X: 51
+T: RockinaroundTree_Multi7 [Flute] (2:00)
+%%part-name Flute
+Z: Arranged by Fin
+M: 4/4
+Q: 140
+K: C maj
+
++fff+ z8 |
+z8 |
+G/ z/ +ff+ G/ z/ +fff+ G z A z +ff+ A3/2 z/ |
++fff+ G3/2 z/ G z/ A2 z/ G/ z +f+ G/ |
++ff+ B3/2 z/ A z +fff+ F3/2 z/ D/ z +ff+ B,/- |
+B,2 z2 z4 |
+A z/ +f+ A/ A z +ff+ B2 B z |
++f+ A3/2 z/ A z/ +fff+ B5/2 A/ z +f+ A/ |
++fff+ G3/2 z/ ^G z +f+ A z +ff+ F z |
+% Bar 10 (0:15)
+E6 z2 |
+G z/ G/ +fff+ G3/2 z/ +f+ A z A z |
++fff+ G3/2 z/ +ff+ G/ z/ A3 +fff+ G/ z/ +mf+ G/ z/ |
++ff+ B z A z +f+ F z +ff+ D/ z/ +f+ B,- |
+B,2 z2 z4 |
++ff+ A z/ A/ +f+ A3/2 z/ +ff+ B z +f+ B z |
++fff+ A z +f+ A z/ +ff+ B5/2 +f+ A/ z A/ |
++fff+ G3/2 z/ ^G z +f+ A z B,3/2 z/ |
++ff+ C6 z2 |
+A2 +fff+ ^G3/2 z/ +f+ A3/2 z/ +fff+ G3/2 z/ |
+% Bar 20 (0:32)
++f+ A3/2 z/ +mf+ C3/2 z/ +ff+ F z +f+ A3/2 z/ |
++ff+ B2 G3/2 z/ +f+ E3/2 z/ G3/2 z/ |
++fff+ B4- B2- B3/2 z/ |
++f+ c3/2 z/ B3/2 z/ +ff+ c3/2 z/ +f+ B3/2 z/ |
++ff+ c3/2 z/ A3/2 z/ +fff+ B3/2 z/ c3/2 z/ |
+D/ z3 +mp+ c/ +mf+ B z +f+ A z |
+G3/2 z/ +ff+ A3/2 z/ +f+ B- [A/-B/] A/ +ff+ G z |
++fff+ G z/ +ff+ G/ +f+ G3/2 z/ A3/2 z/ +ff+ A3/2 z/ |
+G3/2 z/ +fff+ G +ff+ A3 G/ z/ +f+ G/ z/ |
++ff+ B3/2 z/ +f+ A3/2 z/ F3/2 z/ D/ z +ff+ B,/- |
+% Bar 30 (0:49)
+B,2- B,/ z11/2 |
++fff+ A z/ +mf+ A/ +f+ A3/2 z/ +ff+ B z +f+ B z |
++fff+ A3/2 z/ +ff+ A z/ B2 z/ +f+ A/ z A/ |
++fff+ G3/2 z/ ^G3/2 z/ +f+ A3/2 z/ +mf+ B,3/2 z/ |
++ff+ C6 z2 |
+G z/ G/ G z A z +f+ A z |
++fff+ G z +ff+ G/ z/ +fff+ A3 +ff+ G/ z +f+ G/ |
+B3/2 z/ A3/2 z/ F3/2 z/ +fff+ D/ z/ +f+ B,- |
+B,2- B,/ z11/2 |
++ff+ A +f+ A/ z/ A3/2 z/ +ff+ B3/2 z/ +f+ B z |
+% Bar 40 (1:06)
++ff+ A z A/ z/ B3 +f+ A/ z A/ |
++fff+ G3/2 z/ +ff+ ^G3/2 z/ A3/2 z/ F z |
+E6 z2 |
+G z/ G/ G3/2 z/ +f+ A3/2 z/ A3/2 z/ |
++ff+ G3/2 z/ G z/ A2 z/ G/ z +f+ G/ |
++ff+ B3/2 z/ A3/2 z/ F3/2 z/ D B,- |
+B,3 z5 |
++fff+ A z/ +ff+ A/ +f+ A3/2 z/ +ff+ B z B z |
+A z +f+ A/ z/ +fff+ B3 +ff+ A/ z/ +mf+ A/ z/ |
++fff+ G3/2 z/ ^G3/2 z/ +f+ A3/2 z/ +ff+ B,3/2 z/ |
+% Bar 50 (1:23)
++fff+ C6 z2 |
++f+ A3/2 z/ +fff+ ^G3/2 z/ +f+ A3/2 z/ +fff+ G3/2 z/ |
++f+ A3/2 z/ +mf+ C3/2 z/ +f+ F3/2 z/ +mf+ A3/2 z/ |
++f+ B3/2 z/ +ff+ G3/2 z/ +f+ E3/2 z/ +ff+ G3/2 z/ |
++f+ B4- B2- B3/2 z/ |
++fff+ c3/2 z/ +f+ B3/2 z/ +ff+ c3/2 z/ +f+ B3/2 z/ |
+c3/2 z/ A3/2 z/ B3/2 z/ +ff+ c3/2 z/ |
++fff+ D/ z5/2 +mf+ c/ z/ B3/2 z/ +f+ A3/2 z/ |
++ff+ G3/2 z/ +f+ A3/2 z/ B A G3/2 z/ |
++mf+ G/ z +f+ G/ G3/2 z/ A3/2 z/ A3/2 z/ |
+% Bar 60 (1:41)
++mf+ G3/2 z/ G +f+ A3 +ff+ G/ z/ +mf+ G/ z/ |
++ff+ B3/2 z/ +mf+ A3/2 z/ +f+ F3/2 z/ D/ z/ B,- |
+B,6 z2 |
++ff+ A z/ +f+ A/ +ff+ A3/2 z/ B3/2 z/ +f+ B3/2 z/ |
+A3/2 z/ +ff+ A +fff+ B3 +f+ A/ z +mf+ A/ |
++fff+ G3/2 z5/2 ^G3/2 z5/2 |
++ff+ A2 z2 B2 z2 |
++f+ D3/2 z/ c2- c4- |
+c8- |
+c4- c/ z3 +mf+ c/ |
+% Bar 70 (1:58)
++ff+ [E4-G4-c4-] [E2G2c2-] c/ z3/2 |]

@@ -1,0 +1,92 @@
+X: 4
+T: Jingle Bells - Flute
+C: James Pierpont
+N: Adapted and Arranged in ABC format for LotRO by Dolory,Elendilmir server(US)
+%%part-name Flute
+%%song-duration    2:40
+%%abc-creator Maestro v2.3.0
+%%abc-version 2.1
+M: 4/4
+Q: 109
+K: C maj
+
++mf+ z8 |
+z4 z3 A/ z/ |
+A ^f e d A2- A/ z/ A/ z/ |
+A ^f e d B2- B/ z/ B/ z/ |
+B g- [^f/-g/] f/ e ^c2 z a |
+b a g e ^f3 A/ z/ |
+A ^f e d A2- A/ z/ A/ z/ |
+A ^f e d B2- B/ z/ B/ z/ |
+B g ^f e a/ z/ a3/2 z/ a |
+% Bar 10 (0:19)
+b a g e d2- d3/2 z/ |
+[d/^f/] z/ [d/f/] z/ [d3/2f3/2] z/ [d/f/] z/ [d/f/] z/ [d3/2f3/2] z/ |
+[d^f] a d3/2 e/ [d3f3] z |
+[d/g/] z/ [d/g/] z/ [dg] z/ [d/g/] [d/g/] z/ [d/^f/] z/ [d/f/] z/ [d/f/] z/ |
+[d/^f/] z/ [d/e/] z/ e/ z/ d/ z/ [^ce-] e [c3/2a3/2-] a/ |
+[d/^f/] z/ [d/f/] z/ [d3/2f3/2] z/ [d/f/] z/ [d/f/] z/ [d3/2f3/2] z/ |
+[d^f] a d3/2 e/ [d2-f2-] [d3/2f3/2] z/ |
+[e/g/] z/ [e/g/] z/ [eg] z/ [e/g/] [e/-g/] e/ [d/^f/] z/ [d/f/] z/ [d/f/] z/ |
+[^c/a/] z/ [c/a/] z/ [c/g/] z/ [c/e/] z/ d2- d/ z/ A/ z/ |
+A ^f e d A2- A/ z/ A/ z/ |
+% Bar 20 (0:41)
+A ^f e d B2- B/ z/ B/ z/ |
+B g ^f e ^c2- c/ z/ a |
+b a g e ^f3 A/ z/ |
+A ^f e d A2- A/ z/ A/ z/ |
+A ^f e d B2- B/ z/ B/ z/ |
+B g ^f e [^c/a/] z/ [c/a/] z/ [c/a/] z/ [c-a] |
+[^c-b] [c-a] [cg] e d2- d3/2 z/ |
+[d/^f/] z/ [d/f/] z/ [d3/2f3/2] z/ [d/f/] z/ [d/f/] z/ [d3/2f3/2] z/ |
+[d^f] a d3/2 e/ f3 z |
+[d/-g/] d/- [d/-g/] d/- [d-g] d/ [d/-g/] [d/g/] z/ [d/^f/] z/ [d/f/] z/ f/ [d/f/] |
+% Bar 30 (1:03)
+[d/^f/] z/ [d/e/] z/ [d/e/-] e/ d/ z/ [^c3/2e3/2-] e/ [c3/2a3/2-] a/ |
+[d/^f/] z/ [d/f/] z/ [d3/2f3/2] z/ [d/f/] z/ [d/f/] z/ [d3/2f3/2] z/ |
+[d^f] a d3/2 e/ [d2-f2-] [d3/2f3/2] z/ |
+[e/g/] z/ [e/g/] z/ [eg] z/ [e/g/] [e/g/] z/ [d/^f/] z/ [d/f/] z/ [d/f/] z/ |
+[^c/a/] z/ [c/a/] z/ [c/g/] z/ [c/e/] z/ d2- [d^d-] d- |
+^d2 z2 z3 ^A/ z/ |
+z4 z3 ^A/ z/ |
+^A g f ^d A3 A/ z/ |
+^A g f ^d c3 c/ z/ |
+c ^g- [=g/-^g/] =g/ f d2 z ^a |
+% Bar 40 (1:25)
+c' ^a ^g f =g2- g- [^A/g/] z/ |
+^A g f ^d A3 A/ z/ |
+^A g f ^d c3 c/ z/ |
+c ^g =g f ^a/ z/ a3/2 z/ a |
+c' ^a ^g f ^d4 |
+[^d/g/] z/ [d/g/] z/ [d3/2g3/2] z/ [d/g/] z/ [d/g/] z/ [d3/2g3/2] z/ |
+[^dg] ^a d3/2 f/ [d3g3] z |
+[^d/^g/] z/ [d/g/] z/ [dg] z/ [d/g/] [d/g/] z/ [d/=g/] z/ [d/g/] z/ [d/g/] z/ |
+[^d/g/] z/ [d/f/] z/ f/ z/ d/ z/ [=df-] f [d3/2^a3/2-] a/ |
+[^d/g/] z/ [d/g/] z/ [d3/2g3/2] z/ [d/g/] z/ [d/g/] z/ [d3/2g3/2] z/ |
+% Bar 50 (1:47)
+[^dg] ^a d3/2 f/ [d2-g2-] [d3/2g3/2] z/ |
+[f/^g/] z/ [f/g/] z/ [fg] z/ [f/g/] [f/-g/] f/ [^d/=g/] z/ [d/g/] z/ [d/g/] z/ |
+[d/^a/] z/ [d/a/] z/ [d/^g/] z/ [d/f/] z/ ^d2- d/ z/ ^A/ z/ |
+^A g f ^d A2- A/ z/ A/ z/ |
+^A g f ^d c2- c/ z/ c/ z/ |
+c ^g =g f d2- d/ z/ ^a |
+c' ^a ^g f =g3 ^A/ z/ |
+^A g f ^d A2- A/ z/ A/ z/ |
+^A g f ^d c2- c/ z/ c/ z/ |
+c ^g =g f [d/^a/] z/ [d/a/] z/ [d/a/] z/ [d-a] |
+% Bar 60 (2:09)
+[d-c'] [d-^a] [d^g] f ^d2- d3/2 z/ |
+[^d/g/] z/ [d/g/] z/ [d3/2g3/2] z/ [d/g/] z/ [d/g/] z/ [d3/2g3/2] z/ |
+[^dg] ^a d3/2 f/ g3 z |
+[^d/-^g/] d/- [d/-g/] d/- [d-g] d/ [d/-g/] [d/g/] z/ [d/=g/] z/ [d/g/] z/ g/ [d/g/] |
+[^d/g/] z/ [d/f/] z/ [d/f/-] f/ d/ z/ [=d3/2f3/2-] f/ [d3/2^a3/2-] a/ |
+[^d/g/] z/ [d/g/] z/ [d3/2g3/2] z/ [d/g/] z/ [d/g/] z/ [d3/2g3/2] z/ |
+[^dg] ^a d3/2 f/ [d2-g2-] [d3/2g3/2] z/ |
+[f/^g/] z/ [f/g/] z/ [fg] z/ [f/g/] [f/g/] z/ [^d/=g/] z/ [d/g/] z/ [d/g/] z/ |
+[d/^a/] z/ [d/a/] z/ [d/^g/] z/ [d/f/] z/ ^d5/2- [^A,/d/] C/ D/ |
+[F/-f/^g/] F/- [F/-f/g/] F/- [F-fg] F/- [F/f/g/] [^D/-f/g/] D/- [D/-^d/=g/] D/- [D/-d/g/] D/- [D/-d/g/] D/ |
+% Bar 70 (2:31)
+[^A,4^A4^a4] [A,4A4a4] |
+[C4^G4^g4] [D4G4f4] |
+[^D/G/^d/-] d/ [D/G/d/-] d/ [DG=d] c [D/G/^A/-] A/ [D/G/^G/-] G/ [D=G] F |
+[^D/G/] z7/2 [D/G/] z7/2 |]

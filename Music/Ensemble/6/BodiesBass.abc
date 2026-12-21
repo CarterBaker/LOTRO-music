@@ -1,0 +1,122 @@
+%abc-2.1
+%%song-title       Bodies
+%%song-duration    4:05
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: Bodies (4:05) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Kaoss & Ruin
+M: 4/4
+Q: 95
+K: C maj
+
++fff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:22)
+z8 |
+z2 ^F3/4 [D//E//] B,// ^F,// z/ F,/ z F,/ F/ z/ E,/ z/ |
+^F,3/4 z5/4 ^F3/4 [D//E//] B,// F,// z/ F,/ z F,/ F/ z/ E,/ z/ |
+^F,3/4 z5/4 ^F3/4 [D//E//] B,// F,// z/ F,/ z F,/ F/ z/ E,/ z/ |
+^F,3/4 z5/4 ^F3/4 [D//E//] B,// F,// z/ F,/ z F,/ F/ z/ E,/ z/ |
+B,3/4 z5/4 B,3/4 [G,//A,//] E,// B,// z/ B,/ z B,/ B/ z/ A,/ z/ |
+B,3/4 z5/4 B,3/4 [G,//A,//] E,// B,// z/ B,/ z B,/ B/ z/ A,/ z/ |
+B,3/4 z5/4 B,3/4 [G,//A,//] E,// B,// z/ B,/ z B,/ B/ z/ A,/ z/ |
+^F,3/4 z5/4 ^F3/4 [D//E//] B,// F,// z/ F,/ z F,/ F/ z/ E,/ z/ |
+^F,3/4 z5/4 ^F3/4 [D//E//] B,// F,// z/ F,/ z F,/ F/ z/ E,/ z/ |
+% Bar 20 (0:48)
+^F,3/4 z5/4 ^F3/4 [D//E//] B,// F,// z/ F,/ z F,/ F/ z/ E,/ z/ |
+^F,3/4 z5/4 ^F3/4 [D//E//] B,// F,// z/ F,/ z F,/ F/ z/ E,/ z/ |
+B,3/4 z5/4 B,3/4 [G,//A,//] E,// B,// z/ B,/ z B,/ B/ z/ A,/ z/ |
+B,3/4 z5/4 B,3/4 [G,//A,//] E,// B,// z/ B,/ z B,/ B/ z/ A,/ z/ |
+B,3/4 z5/4 B,3/4 [G,//A,//] E,// B,// z/ B,/ z B,/ B/ z/ A,/ z/ |
+^F,8 |
+E,8 |
+A,8 |
+B,4 z4 |
+^C,2- C,// z3/4 C,3/4 z// C,2 z E,- |
+% Bar 30 (1:13)
+E, E, z2 E,3 E, |
+B,2- B,/ z/ B,- B,2 z ^F,- |
+^F,2- F,3/2 z/ F,3/2 F, z/ E, |
+^C,2- C,// z3/4 C,3/4 z// C,2 z E,- |
+E, E, z2 E,3 E, |
+B,2- B,/ z/ B,- B,2 z ^F,- |
+^F,2 ^F3/4 [D//E//] B,// F,// z/ F,3/4 z// F,3/4 z// F,3/4 z// F,3/4 z// |
+z2 ^F3/4 [D//E//] B,// ^F,// E// F,// F,/ z/ E,/ z/ F,/ z/ E,/ z/ |
+z2 ^F3/4 [D//E//] B,// ^F,// E// F,// F,/ z/ E,/ z/ F,/ z3/2 |
++ff+ ^F,2 +fff+ ^F3/4 [D//E//] B,// F,// z/ F,/ z F,/ F/ z/ E,/ z/ |
+% Bar 40 (1:38)
+^F,3/4 z5/4 ^F3/4 [D//E//] B,// F,// z/ F,/ z F,/ F/ z/ E,/ z/ |
+^F,3/4 z5/4 ^F3/4 [D//E//] B,// F,// z/ F,/ z F,/ F/ z/ E,/ z/ |
+^F,3/4 z5/4 ^F3/4 [D//E//] B,// F,// z/ F,/ z F,/ F/ z/ E,/ z/ |
+B,3/4 z5/4 B,3/4 [G,//A,//] E,// B,// z/ B,/ z B,/ B/ z/ A,/ z/ |
+B,3/4 z5/4 B,3/4 [G,//A,//] E,// B,// z/ B,/ z B,/ B/ z/ A,/ z/ |
+B,3/4 z5/4 B,3/4 [G,//A,//] E,// B,// z/ B,/ z B,/ B/ z/ A,/ z/ |
+^F,8 |
+E,8 |
+A,8 |
+B,4 z4 |
+% Bar 50 (2:03)
+^C,2- C,// z3/4 C,3/4 z// C,2 z E,- |
+E, E, z2 E,3 E, |
+B,2- B,/ z/ B,- B,2 z ^F,- |
+^F,2- F,3/2 z/ F,3/2 F, z/ E, |
+^C,2- C,// z3/4 C,3/4 z// C,2 z E,- |
+E, E, z2 E,3 E, |
+B,2- B,/ z/ B,- B,2 z ^F,- |
+^F,2 ^F3/4 [D//E//] B,// F,// z/ F,3/4 z// F,3/4 z// F,3/4 z// F,3/4 z// |
++f+ ^F,3/4 z13/4 F,/ z F,/ ^F/ z/ E,/ z/ |
+^F,3/4 z13/4 F,/ z F,/ ^F/ z/ E,/ z/ |
+% Bar 60 (2:29)
+^F,3/4 z13/4 F,/ z F,/ ^F/ z/ E,/ z/ |
+^F,3/4 z13/4 F,/ z F,/ ^F/ z/ E,/ z/ |
+^F,3/4 z13/4 F,/ z F,/ ^F/ z/ E,/ z/ |
+^F,3/4 z13/4 F,/ z F,/ ^F/ z/ E,/ z/ |
+^F,3/4 z13/4 F,/ z F,/ ^F/ z/ E,/ z/ |
+^F,3/4 z13/4 F,/ z F,/ ^F/ z/ E,/ z/ |
++fff+ ^F,3/4 z5/4 ^F3/4 [D//E//] B,// F,// z/ F,/ z F,/ F/ z/ E,/ z/ |
+^F,3/4 z5/4 ^F3/4 [D//E//] B,// F,// z/ F,/ z F,/ F/ z/ E,/ z/ |
+A,3/4 z5/4 A3/4 [F//G//] D// A,// z/ A,/ z A,/ A/ z/ B,/ z/ |
+z B,/ z/ B3/4 [G//A//] E// B,// z/ B,/ z/ B,/ z/ B,/ z/ B,/ z/ |
+% Bar 70 (2:54)
+^F,3/4 z5/4 ^F3/4 [D//E//] B,// F,// z/ F,/ z F,/ F/ z/ E,/ z/ |
+^F,3/4 z5/4 ^F3/4 [D//E//] B,// F,// z/ F,/ z F,/ F/ z/ E,/ z/ |
+A,3/4 z5/4 A3/4 [F//G//] D// A,// z/ A,/ z A,/ A/ z/ B,/ z/ |
+z B,/ z/ B3/4 [G//A//] E// B,// z/ B,/ z/ B,/ z/ B,/ z/ B,/ z/ |
+^F,2- F,// z3/4 F,3/4 z// F,2 z A,- |
+A, A, z2 A,3 A, |
+E2- E/ z/ E- E2 z B,- |
+B,2- B,3/2 z/ B,3/2 B, z/ A, |
+^F,2- F,// z3/4 F,3/4 z// F,2 z A,- |
+A, A, z2 A,3 A, |
+% Bar 80 (3:19)
+E2- E/ z/ E- E2 z B,- |
+B,2 B3/4 [G//A//] E// B,// z/ B,/ z/ B,/ z/ B,/ z/ B,/ z/ |
+^F,2- F,// z3/4 F,3/4 z// F,2 z A,- |
+A, A, z2 A,3 A, |
+E2- E/ z/ E- E2 z B,- |
+B,2- B,3/2 z/ B,3/2 B, z/ A, |
+^F,2- F,// z3/4 F,3/4 z// F,2 z A,- |
+A, A, z2 A,3 A, |
+E2- E/ z/ E- E2 z B,- |
+B,2 B3/4 [G//A//] E// B,// z/ B,/ z/ B,/ z/ B,/ z/ B,/ z/ |
+% Bar 90 (3:44)
+^F, F,/ z5/2 F, E,/ F,3/2 A,- |
+A, A,/ z5/2 B,2 B, B,/ z/ |
+^F, F,/ z5/2 F, E,/ F,3/2 A,- |
+A, A,/ z5/2 B,2 B, B,/ z/ |
+^F, F,/ z5/2 F, E,/ F,3/2 A,- |
+A, A,/ z5/2 B,2 B, B,/ z/ |
+^F, F,/ z5/2 F, E,/ F,3/2 A,- |
+A, A,/ z5/2 B,2 B, B,/ z/ |]
+

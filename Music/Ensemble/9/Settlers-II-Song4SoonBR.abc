@@ -1,0 +1,102 @@
+X: 6
+T: Settlers2Theme4 (2:47) - Brusque Bassoon
+%%part-name Brusque Bassoon
+%%made-for Brusque Bassoon
+Z: A Rock and a Hard Place
+M: 4/4
+Q: 120
+K: C maj
+L: 1/8
+
++ff+ z3/4 ^F/ z/ F/ ^G3/4 A/ z/ +f+ B/ +ff+ ^c/ d9/4 +fff+ c/ z// |
+z// +ff+ A3/4 z/ ^c2 +fff+ =c3/4 z/ +ff+ ^G/ z/ B5/4 +fff+ A/ z/ |
+^F/ z/ A/ z3/4 +ff+ F/ z/ F/ ^G/ A3/4 z/ +f+ B/ +ff+ ^c/ d3/2- |
+d3/4 +fff+ ^c/ z/ +ff+ ^f/ z3/4 =f d/ z/ B/ z3/4 d/ z/ c3/4- |
+^c7/2 ^F3/4 z/ F/ ^G/ A/ z3/4 +f+ A/ +ff+ G/ |
+^G9/4 +fff+ ^c/ z/ +ff+ A/ z/ A9/4 +fff+ A/ z/ +ff+ G/- |
+^G// z/ G +fff+ B/ z3/4 G/ z/ F/ z/ +ff+ ^F/ z3/4 F/ G/ A/ z// |
+z// +f+ A3/4 z/ +ff+ ^G2 +fff+ A3/4 z/ +ff+ B/ z/ f5/4 ^c/ z/ |
+B/ ^c/ f/ z3/4 ^f17/4 +fff+ f c/- |
+% Bar 10 (0:18)
+^c// z/ c/ z/ ^f/ z3/4 ^g c/ z/ [c/g/] z3/4 g/ z/ a3/4- |
+a// ^c3/4 z/ c/ z/ a/ z/ b5/4 ^g/ z/ [c/^f/] z3/4 =f/ z/ |
+^f +ff+ ^c/ z3/4 c/ z/ +fff+ f/ z/ ^g5/4 c/ z/ [c/g/] z/ g/- |
+^g// z/ a ^c5/4 b +ff+ a g5/4 +fff+ b a3/4- |
+a// ^g5/4 [^c2^f2] [g5/4c'5/4] [=fg] ^f9/4- |
+^f z5/4 +mf+ f/ ^a/ ^c/ a/ f3/4 c/ a/ c/ f/ a/ c/- |
+^c// ^a/ ^f/ c/ a/ f3/4 ^g/ c'/ ^d/ c'/ g/ d3/4 c'/ d/ g/ c'//- |
+c'// ^d3/4 c'/ ^g/ d/ c'/ g/ A3/4 ^c/ e/ c/ a/ e3/4 c/ e/ |
+A/ ^c/ e/ c3/4 a/ e/ c/ e/ ^G3/4 =c/ ^d/ c/ ^g/ d/ c/- |
+c// ^d/ ^G/ c/ d/ c3/4 ^g/ d/ c/ e/ a/ ^c3/4 e/ c/ a/ e//- |
+% Bar 20 (0:38)
+e// ^c3/4 e/ a/ c/ e/ c/ a3/4 e/ c/ e/ b/ ^d3/4 ^f/ d/ |
+b/ ^f/ ^d/ f3/4 b/ d/ f/ d/ b3/4 f/ d/ b/ A/ ^c/ e/- |
+e// ^c/ a/ e/ c/ e3/4 A/ c/ e/ c/ a/ e3/4 c/ ^g/ B/ ^d//- |
+^d// ^f3/4 d/ b/ f/ d/ f/ B3/4 d/ f/ d/ b/ f3/4 d/ f/ |
+a/ ^c/ e/ c3/4 a/ e/ c/ e/ a3/4 c/ e/ c/ a/ e/ c/- |
+^c// e/ b/ ^d/ ^f/ d3/4 b/ f/ d/ f/ b/ d3/4 f/ d/ b/ f//- |
+^f// ^d3/4 b/ a/ ^c/ e/ c/ a3/4 e/ c/ e/ a/ c3/4 e/ c/ |
+a/ e/ ^c/ ^g3/4 b/ ^d/ ^f/ d/ b3/4 f/ d/ f/ b/ d/ f/- |
+^f// ^d/ b/ f/ d/ b3/4 f/ ^c/ ^a/ c/ f/ c3/4 a/ c/ f/ c//- |
+^c// ^a3/4 c/ ^f/ c/ a/ c/ f3/4 a/ c/ a/ f/ c3/4 a/ c/ |
+% Bar 30 (0:58)
+^f/ ^a/ ^c/ a3/4 f/ c/ a/ f/ ^g3/4 c'/ ^d/ c'/ g/ d/ c'/- |
+c'// ^d/ ^g/ c'/ d/ c'3/4 g/ d/ c'/ g/ A/ ^c3/4 e/ c/ a/ e//- |
+e// ^c3/4 e/ A/ c/ e/ c/ a3/4 e/ c/ e/ ^G/ =c3/4 ^d/ c/ |
+^g/ ^d/ c/ d3/4 ^G/ c/ d/ c/ g3/4 d/ c/ e/ a/ ^c/ e/- |
+e// ^c/ a/ e/ c/ e3/4 a/ c/ e/ c/ a/ e3/4 c/ e/ b/ ^d//- |
+^d// ^f3/4 d/ b/ f/ d/ f/ b3/4 d/ f/ d/ b/ f3/4 d/ b/ |
+A/ ^c/ e/ c3/4 a/ e/ c/ e/ A3/4 c/ e/ c/ a/ e/ c/- |
+^c// ^g/ B/ ^d/ ^f/ d3/4 b/ f/ d/ f/ B/ d3/4 f/ d/ b/ f//- |
+^f// ^d3/4 f/ a/ ^c/ e/ c/ a3/4 e/ c/ e/ a/ c3/4 e/ c/ |
+a/ e/ ^c/ e3/4 b/ ^d/ ^f/ d/ b3/4 f/ d/ f/ b/ d/ f/- |
+% Bar 40 (1:18)
+^f// ^d/ b/ f/ d/ b3/4 a/ ^c/ e/ c/ a/ e3/4 c/ e/ a/ c//- |
+^c// e3/4 c/ a/ e/ c/ ^g/ b3/4 ^d/ ^f/ d/ b/ f3/4 d/ f/ |
+b/ ^d/ ^f/ d3/4 b/ f/ d/ b/ f3/4 ^c/ ^a/ c/ f/ c/ a/- |
+^a// ^c/ ^f/ c/ a/ c3/4 f/ c/ a/ c/ +f+ [c/f/-] f3/4 +mf+ [c/f/-] f/ +f+ [c/f/-] f//- |
+^f// [^c3/4f3/4-] f/ [c/f/] z/ [^d-f] [d9/4g9/4] d9/4 |
+z9/4 [^d/g/] z/ [d/g/] z/ [d3/4g3/4] z/ [d/g/] z/ [d/g/] z/ [d/-g/-] |
+[^d3/4-g3/4] [d9/4^g9/4] d2 z9/4 [^c/g/] z// |
+z// [^c3/4^g3/4] z/ [c/g/] z/ +ff+ [c/g/] z/ [c3/4g3/4] z/ [c/g/] z/ [c5/4-g5/4] +f+ [ca] |
+[^c9/4^f9/4] z2 +mf+ [c3/4f3/4] z/ +f+ [c/f/] z/ [c/f/] z/ [c/-f/-] |
+[^c//^f//] z/ [c/f/] z/ [c/f/] z3/4 [c-f] [c^g] [c9/4e9/4] z3/4 |
+% Bar 50 (1:38)
+z// +mf+ [^c3/4e3/4] z/ +f+ [c/e/] z/ [c/e/] z/ [c3/4e3/4] z/ [c/e/] z/ [c5/4-e5/4] [c^f] |
+[B9/4^d9/4] z [B-d] [B5/4-e5/4] [B-d] B3/2- |
+B8- |
+B7/2 +mf+ [^C9/2^c9/2] |
+z8 |
+z8 |
+z8 |
+z ^C/ ^D3/4 F23/4- |
+F3 ^D/ z/ ^C/ z/ =C/ z3/4 ^A,7/4- |
+^A,5/2 +f+ [^C,/^C/] [^D,/^D/] [F,9/2-F9/2-] |
+% Bar 60 (1:58)
+[F,13/4F13/4] [F,/F/] z/ [^D,5/4^D5/4] [^C,/^C/] z/ [=C,/=C/] z/ [^C,/-^C/-] |
+[^C,//^C//] z15/4 [C,/C/] [^D,/^D/] [F,3-F3-] |
+[F,19/4F19/4] [F,/F/] z/ [^D,5/4^D5/4] [^C,/^C/] z/ |
+[C,C] ^A,9/2- [^C,/A,/-^C/] [^D,/A,/-^D/] [F,3/2-A,3/2-F3/2-] |
+[F,25/4^A,25/4-F25/4] [F,/A,/-F/] A,/- [^D,3/4-A,3/4-^D3/4-] |
+[^D,//^A,//-^D//] [^C,3/4A,3/4^C3/4] z/ [=C,/=C/] z/ =A, ^A,9/2- |
+^A,17/4 +mf+ A,15/4- |
+^A,8- |
+^A,23/4 F,9/4- |
+F,8- |
+% Bar 70 (2:18)
+F,29/4 ^A,3/4- |
+^A,8- |
+^A,8- |
+^A,3/4 F,29/4- |
+F,8- |
+F,19/4 z13/4 |
+z8 |
+z7/2 ^A,9/2- |
+^A,8- |
+^A,5 ^G,3- |
+% Bar 80 (2:38)
+^G,8- |
+^G,13/2 [^C,3/2-^C3/2-] |
+[^C,8-^C8-] |
+[^C,8^C8] |
+^c13/2 z3/2 |]

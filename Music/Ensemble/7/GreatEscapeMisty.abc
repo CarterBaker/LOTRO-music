@@ -1,0 +1,124 @@
+X: 2
+T: the great escape (6:07) - Misty Mountain Harp
+%%part-name Misty Mountain Harp
+%%made-for Misty Mountain Harp
+Z: K&R
+M: 4/4
+Q: 65
+K: C maj
+L: 1/8
+
+%%Q: 120
++ffff+ z13/72
+	%%Q: 63
+	z1495/189 |
+%%Q: 65
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:33)
+z4 e3/2 f5/2 |
+[G-ce] [G-c-] [G2-c2g2c'2] [G-ce] [G-c-] [G2c2g2c'2] |
+[E-A-^f] [E-A-c] [E2-A2-a2c'2] [E-A-f] [E-A-c] [E2A2c2f2] |
+[G,D-G-] [G,-D-G-] [G,2D2G2d2b2] [e2b2] [d2b2] |
+[E2-B2-d2-] [E2-B2-d2-e2] [E2-B2-d2-^f2] [E2B2d2e2] |
+[G2-c2-] [G2-c2g2c'2] [G2c2e2] [g2c'2] |
+z2 e2 ^f2 f e |
+[G,D-G-] [G,-D-G-] [G,2D2G2d2b2] [d2e2] [d2b2] |
+[d4f4] [gc'] [gb] [d2f2] |
+[G2-c2-] [G2-c2g2c'2] [G2c2e2] [e2g2] |
+% Bar 20 (1:10)
+[e2^f2] [a2c'2] [e2f2] f e |
+[G2d2] [d2b2] [eb] [db] [d2b2] |
+d8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:47)
+z8 |
+[egb] e/ b/ e/ b/ [e3/2a3/2] c' e/ b/ e/ d/ [e/b/] |
+[egb] e/ b/ e/ b/ [e3/2a3/2] c' e/ b/ e/ c'/ [e/b/] |
+[egb] e/ b/ e/ b/ [e3/2a3/2] c' e/ b/ e/ d/ [e/b/] |
+[eab] e/ [eab] e/ [ega] a/ c' e/ b/ e/ d/ +fff+ e/ |
++ffff+ [egb] e/ b/ e/ b/ [e3/2a3/2] c' e/ b/ e/ d/ [e/b/] |
+[egb] e/ b/ e/ b/ [e3/2a3/2] c' e/ b/ e/ c'/ [e/b/] |
+[egb] e/ b/ e/ b/ [e3/2a3/2] c' e/ b/ e/ d/ [e/b/] |
+[eab] e/ [eab] e/ [ega] a/ c' e/ b/ e/ d/ +fff+ e/ |
++ffff+ [egb] e/ b/ e/ b/ [e3/2a3/2] c' e/ b/ e/ d/ [e/b/] |
+% Bar 40 (2:24)
+[egb] e/ b/ e/ b/ [e3/2a3/2] c' e/ b/ e/ c'/ [e/b/] |
+[egb] e/ b/ e/ b/ [e3/2a3/2] c' e/ b/ e/ d/ [e/b/] |
+[eab] e/ [eab] e/ [ega] a/ [a/c'/-] c'/ e/ b/ e/ d/ b/ |
+[egb] e/ b/ e/ b/ [e3/2a3/2] c' e/ b/ e/ d/ +fff+ [e/b/] |
+[egb] e/ b/ e/ b/ [e3/2a3/2] c' e/ +ff+ b/ e/ d/ [e/b/] |
+[egb] e/ b/ e/ b/ [e3/2a3/2] c' +f+ e/ b/ e/ d/ [e/b/] |
+[eab] e/ [eab] e/ [ega] +mf+ a/ [a/c'/-] c'/ e/ b/ e/ d/ b/ |
++fff+ [e3g3b3] [d5^f5a5] |
+[e3g3b3] [^c5^f5a5] |
+[e3g3c'3] [d5^f5a5] |
+% Bar 50 (3:00)
+[e3/2a3/2] [e3/2a3/2] [d5g5b5] |
+[e3g3b3] [d-^f-a] +ff+ [d/-f/-a/] [d-f-a] [d5/2f5/2a5/2] |
++fff+ [e3g3b3] [d/^f/] [d/f/] [d4f4a4] |
+[e3g3b3] [d3^f3a3] z2 |
+[^c3e3a3] [B3d3g3] z2 |
+[e3g3b3] [d5^f5a5] |
+[e3g3b3] [d5^f5a5] |
+[e3g3b3] [d3^f3a3] z2 |
+[^c3e3a3] [B3d3g3] z2 |
+z8 |
+% Bar 60 (3:37)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+e/ d/ g/ d/ e/ d/ e/ f/ e/ d/ g/ d/ e/ g/ f/ +ffff+ d/ |
+[cg-c'-] [c/g/c'/] [g-b-] [c/g/b/] [c3/2g3/2] [e-f-] +fff+ [c/-e/f/] +ffff+ [c/g/-] [c/g/] d/ e/ |
+% Bar 70 (4:14)
+[cg-c'-] [c/g/c'/] [gb-] [c/b/] [c3/2g3/2] [e-f-] +fff+ [c/-e/f/] +ffff+ [c/g/] c/ d/ e/ |
+[e-a-c'-] [c/e/a/c'/] [ab-] [c/b/] [e3/2g3/2] [e-f-] +fff+ [c/-e/f/] +ffff+ [c/g/] e/ f/ g/ |
+[e-a-c'-] [c/e/a/c'/] [ab-] [c/b/] [e3/2g3/2] [e-f-] +fff+ [c/-e/f/] +ffff+ [c/g/] e/ f/ g/ |
+[cg-c'-] [c/g/c'/] [gb-] [c/b/] [c3/2g3/2] [e-f-] +fff+ [c/-e/f/] +ffff+ [c/g/] c/ d/ e/ |
+[cg-c'-] [c/g/c'/] [gb-] [c/b/] [c3/2g3/2] [e-f-] +fff+ [c/-e/f/] +ffff+ [c/g/] c/ d/ e/ |
+[e-a-c'-] [c/e/a/c'/] [ab-] [c/b/] [e3/2g3/2] [e-f-] +fff+ [c/-e/f/] +ffff+ [c/g/] e/ f/ g/ |
+[e-a-c'-] [c/e/a/c'/] [ab-] [c/b/] [e3/2g3/2] [e-f-] +fff+ [c/-e/f/] +ffff+ [c/g/] e/ f/ g/ |
+[f-a-c'-] [c/f/a/c'/] [ab] c/ [c3/2f3/2g3/2] [cf-] [c/f/] g/ e/ f/ g/ |
+[d-a-c'-] [A/d/a/c'/] [ab] A/ [d3/2f3/2g3/2] [c-f-] [A/-c/f/] [A/g/] e/ f/ g/ |
+[d-g-c'-] +fff+ [G/d/g/c'/] +ffff+ [d-g-b-] +fff+ [G/d/g/b/] +ffff+ [d3/2g3/2c'3/2] [d3/2g3/2b3/2] [d5/6g5/6c'5/6] z/6 [d5/6-g5/6b5/6] d/6 |
+% Bar 80 (4:51)
+[d-g-c'-] +fff+ [G/d/g/c'/] +ffff+ [d-g-b-] +fff+ [G/d/g/b/] +ffff+ [d3/2g3/2c'3/2] [d3/2g3/2b3/2] [d5/6g5/6a5/6c'5/6] z/6 [d5/6-g5/6b5/6] d/6 |
+[cg-c'-] [c/g/c'/] [gb-] [c/b/] [c3/2g3/2] [e-f-] +fff+ [c/-e/f/] +ffff+ [c/g/] c/ d/ e/ |
+[cg-c'-] [c/g/c'/] [gb-] [c/b/] [c3/2g3/2] [e-f-] +fff+ [c/-e/f/] +ffff+ [c/g/] c/ d/ e/ |
+[e-a-c'-] [c/e/a/c'/] [ab-] [c/b/] [e3/2g3/2] [e-f-] +fff+ [c/-e/f/] +ffff+ [c/g/] e/ f/ g/ |
+[e-a-c'-] [c/e/a/c'/] [ab-] [c/b/] [e3/2g3/2] [e-f-] +fff+ [c/-e/f/] +ffff+ [c/g/] e/ f/ g/ |
+[cg-c'-] [c/g/c'/] [gb-] [c/b/] [c3/2g3/2] [e-f-] +fff+ [c/-e/f/] +ffff+ [c/g/] c/ d/ e/ |
+[cg-c'-] [c/g/c'/] [gb-] [c/b/] [c3/2g3/2] [e-f-] +fff+ [c/-e/f/] +ffff+ [c/g/] c/ d/ e/ |
+[e-a-c'-] [c/e/a/c'/] [ab-] [c/b/] [e3/2g3/2] [e-f-] +fff+ [c/-e/f/] +ffff+ [c/g/] e/ f/ g/ |
+[e-a-c'-] [c/e/a/c'/] [ab-] [c/b/] [e3/2g3/2] [e-f-] +fff+ [c/-e/f/] +ffff+ [c/g/] e/ f/ g/ |
+[f-a-c'-] [c/f/a/c'/] [ab] c/ [c3/2f3/2g3/2] [cf-] [c/f/] g/ e/ f/ g/ |
+% Bar 90 (5:28)
+[d-a-c'-] [A/d/a/c'/] [ab] A/ [d3/2f3/2g3/2] [c-f-] [A/-c/f/] [A/g/] e/ f/ g/ |
+[d-g-c'-] +ff+ [G/d/g/c'/] +ffff+ [d-g-b-] +ff+ [G/d/g/b/] +ffff+ [d3/2g3/2c'3/2] [d3/2g3/2b3/2] [d5/6g5/6c'5/6] z/6 [d5/6-g5/6b5/6] d/6 |
+[d-g-c'-] +ff+ [G/d/g/c'/] +ffff+ [d-g-b-] +ff+ [G/d/g/b/] +ffff+ [d3/2g3/2c'3/2] [d3/2g3/2b3/2] [d5/6g5/6c'5/6] z/6 [d5/6-g5/6b5/6] d/6 |
+[c6e6g6c'6] z2 |
+z8 |
+z8 |
+z8 |
+z4 +ff+ c/ z/6 d/ z/6 e/ z/6 g/ z/6 c/ z/6 d/ z/6 |
+e/ z/6 g/ z/6 c/ z/6 d/ z/6 e/ z/6 g/ z/6 d/ z/6 e/ z/6 g/ z/6 c/ z/6 d/ z/6 e/ z/6 |
+g/ z/6 d/ z/6 e/ z/6 +f+ g/ z/6 c/ z/6 d/ z/6 e/ z/6 g/ z/6 d/ z/6 +mf+ e/ z/6 g/ z5/6 |
+% Bar 100 (6:05)
+z8 |]

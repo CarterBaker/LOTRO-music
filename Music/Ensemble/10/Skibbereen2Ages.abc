@@ -1,0 +1,107 @@
+%abc-2.1
+%%song-title       Skibbereen
+%%song-composer    Barry Taylor
+%%song-duration    2:57
+%%song-transcriber Kellinore of Gladden
+%%abc-creator Maestro v4.1.3
+%%export-timestamp 2025-09-26 22:32:51
+%%swing-rhythm false
+%%mix-timings true
+%%organic             false
+%%organic-multi-stage false
+%%skip-silence-at-start true
+%%delete-minimal-notes false
+%%abc-version 2.1
+
+X: 1
+T: Skibbereen (2:57) - Lute of Ages
+%%part-name Lute of Ages
+%%made-for Lute of Ages
+C: Barry Taylor
+Z: Kellinore of Gladden
+M: 4/4
+Q: 97
+K: C maj
+L: 1/8
+
++mp+ ^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+B,- [B,-^F] [B,-B] [B,-F] [B,-d-] [B,-Bd-] [B,-Fd-] [B,Bd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+B,- [B,-^F] [B,-B] [B,-F] [B,-D-d-] [B,-D-Bd-] [B,-D-Fd-] [B,DBd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+D- [D-^F] [D-A] [D-F] [D-d-] [D-Ad-] [D-Fd-] [DAd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc] [Cc] |
+[^C-^F] [C-F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+% Bar 10 (0:23)
+[^C-F] [C-F] [C-B] [C-F] [C-^c-] [C-Bc-] [C-Fc-] [CBc] |
+D- [D-^F] [D-A] [D-F] [D-d-] [D-Ad-] [D-Fd-] [DAd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc] [Cc] |
+[^C-^F] [C-F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+[^C-F] [C-F] [C-B] [C-F] [C-^c-] [C-Bc-] [C-Fc-] [CBc] |
+[B,-D-] [B,-D-^F] [B,-D-B] [B,D-F] [D-d-] [D-Bd-] [D-Fd-] [DBd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc] [Cc] |
+B,- [B,-^F] [B,-B] [B,-F] [B,-D-d-] [B,-D-Bd-] [B,-D-Fd-] [B,DBd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+% Bar 20 (0:48)
+B,- [B,-^F] [B,-B] [B,-F] [B,-d-] [B,-Bd-] [B,-Fd-] [B,Bd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+B,- [B,-^F] [B,-B] [B,-F] [B,-D-d-] [B,-D-Bd-] [B,-D-Fd-] [B,DBd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+D- [D-^F] [D-A] [D-F] [D-d-] [D-Ad-] [D-Fd-] [DAd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc] [Cc] |
+[^C-^F] [C-F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+[^C-F] [C-F] [C-B] [C-F] [C-^c-] [C-Bc-] [C-Fc-] [CBc] |
+D- [D-^F] [D-A] [D-F] [D-d-] [D-Ad-] [D-Fd-] [DAd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc] [Cc] |
+% Bar 30 (1:12)
+[^C-^F] [C-F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+[^C-F] [C-F] [C-B] [C-F] [C-^c-] [C-Bc-] [C-Fc-] [CBc] |
+[B,-D-] [B,-D-^F] [B,-D-B] [B,D-F] [D-d-] [D-Bd-] [D-Fd-] [DBd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc] [Cc] |
+B,- [B,-^F] [B,-B] [B,-F] [B,-D-d-] [B,-D-Bd-] [B,-D-Fd-] [B,DBd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac] +f+ [C-Fc-] +mp+ [CAc] |
++f+ [B,-b-] +mp+ [B,-^Fb-] [B,-Bb] +f+ [B,-Fa] [B,-d-b-] +mp+ [B,-Bd-b] +f+ [B,-F^c-d-] +mp+ [B,Bcd] |
++f+ [^C-^f-] +mp+ [C-^Ff] +f+ [C-Ae-] +mp+ [C-Fe] +f+ [C-^c-] +mp+ [C-Ac-] +f+ [C-Fc-a-] +mp+ [CAca] |
++f+ [B,-b-] +mp+ [B,-^Fb] +f+ [B,-Ba-] +mp+ [B,-Fa] +f+ [B,-D-d-^f-] +mp+ [B,-D-Bd-f] +f+ [B,-D-Fd-e-] +mp+ [B,DBde] |
+% Bar 40 (1:37)
++f+ [^C-^f-] +mp+ [C-^Ff-] [C-Af-] [C-Ff-] [C-^c-f-] [C-Acf] +f+ [C-Fc-] +mp+ [CAc] |
++f+ [D-^f-] +mp+ [D-^Ff-] [D-Af] +f+ [D-F^g] [D-d-a-] +mp+ [D-Ad-a] +f+ [D-Fd-g-] +mp+ [DAdg] |
++f+ [^C-^f] [C-^F^c-] +mp+ [C-Ac-] [C-Fc] +f+ [C-c-e-] +mp+ [C-Ac-e] +f+ [C-Fcd-] +mp+ [Ccd] |
++f+ [^C-^F^c-] +mp+ [C-Fc] +f+ [C-Ab-] +mp+ [C-Fb] +f+ [C-c-a-] +mp+ [C-Ac-a] +f+ [C-Fc-b-] +mp+ [CAcb] |
++f+ [^C-F^c-] +mp+ [C-Fc-] [C-Bc-] [C-Fc] [C-c-] [C-Bc] +f+ [C-Fc-] +mp+ [CBc] |
++f+ [D-^f-] +mp+ [D-^Ff-] [D-Af] +f+ [D-F^g] [D-d-a-] +mp+ [D-Ad-a-] [D-Fd-a] +f+ [DAdg] |
+[^C-^f] [C-^F^c-] +mp+ [C-Ac-] [C-Fc] +f+ [C-c-e-] +mp+ [C-Ac-e] +f+ [C-Fcf-] +mp+ [Ccf] |
++f+ [^C-^F^c-] +mp+ [C-Fc-] [C-Ac] +f+ [C-Fb] [C-c-a-] +mp+ [C-Ac-a] +f+ [C-Fc-b-] +mp+ [CAcb] |
++f+ [^C-F^c-] +mp+ [C-Fc-] [C-Bc-] [C-Fc] [C-c-] [C-Bc] +f+ [C-Fc-] +mp+ [CBc] |
++f+ [B,-D-b-] +mp+ [B,-D-^Fb-] [B,-D-Bb] +f+ [B,D-Fa] [D-d-b-] +mp+ [D-Bd-b] +f+ [D-F^c-d-] +mp+ [DBcd] |
+% Bar 50 (2:02)
++f+ [^C-^f-] +mp+ [C-^Ff] +f+ [C-Ae-] +mp+ [C-Fe] +f+ [C-^c-] +mp+ [C-Ac-] +f+ [C-Fca-] +mp+ [Cca] |
++f+ [B,-b-] +mp+ [B,-^Fb] +f+ [B,-Ba-] +mp+ [B,-Fa] +f+ [B,-D-d-^f-] +mp+ [B,-D-Bd-f] +f+ [B,-D-Fd-e-] +mp+ [B,DBde] |
++f+ [^C-^f-] +mp+ [C-^Ff-] [C-Af-] [C-Ff-] [C-^c-f-] [C-Ac-f] [C-Fc-] [CAc] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+B,- [B,-^F] [B,-B] [B,-F] [B,-d-] [B,-Bd-] [B,-Fd-] [B,Bd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+B,- [B,-^F] [B,-B] [B,-F] [B,-D-d-] [B,-D-Bd-] [B,-D-Fd-] [B,DBd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+D- [D-^F] [D-A] [D-F] [D-d-] [D-Ad-] [D-Fd-] [DAd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc] [Cc] |
+% Bar 60 (2:26)
+[^C-^F] [C-F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+[^C-F] [C-F] [C-B] [C-F] [C-^c-] [C-Bc-] [C-Fc-] [CBc] |
+D- [D-^F] [D-A] [D-F] [D-d-] [D-Ad-] [D-Fd-] [DAd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc] [Cc] |
+[^C-^F] [C-F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+[^C-F] [C-F] [C-B] [C-F] [C-^c-] [C-Bc-] [C-Fc-] [CBc] |
+[B,-D-] [B,-D-^F] [B,-D-B] [B,D-F] [D-d-] [D-Bd-] [D-Fd-] [DBd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc] [Cc] |
+B,- [B,-^F] [B,-B] [B,-F] [B,-D-d-] [B,-D-Bd-] [B,-D-Fd-] [B,DBd] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+% Bar 70 (2:51)
+^C- [C-^F] [C-A] [C-F] [C-^c-] [C-Ac-] [C-Fc-] [CAc] |
+^C- [C-^F] [C-A] [C-F] [C-^c-] [CAc-] [Cc-] [F/-c/-] [C//F//c//-] [F//A//c//] |
+[^C4^F4A4^c4^f4] |]
+
+

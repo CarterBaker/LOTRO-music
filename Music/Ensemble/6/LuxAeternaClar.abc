@@ -1,0 +1,129 @@
+X: 5
+T: Metallica_-_Lux Æterna (3:17) - Basic Clarinet
+%%part-name Basic Clarinet
+Z: Turinthi of Gladden
+M: 4/4
+Q: 131
+K: C maj
+
+%%Q: 120
++fff+ z131/15 |
+z131/15 |
+z131/15 |
+z131/15 |
+%%Q: 131
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:17)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z E D C E3/2 D3/2 z |
+z E D C E3/2 D3/2 z |
+% Bar 20 (0:35)
+z E D C E3/2 D3/2 D |
+E3/2 D3/2 C/ D/ [C/D/-] D3/2 z2 |
+z E D C E3/2 D3/2 z |
+z G G G E3/2 D3/2 z |
+z E D C E3/2 D3/2 D |
+E3/2 D3/2 C D2 z2 |
+z A, A, A, C3/2 D3/2 z |
+z B, B, B, D3/2 E3/2 z |
+z6 E E |
+G3/2 ^G2 A9/2- |
+% Bar 30 (0:53)
+A6 [E/-^G/] E/ E |
+G3/2 ^G13/2 |
+A6 [^D/F/] E3/2 |
+D/ z15/2 |
+z8 |
+z8 |
+z8 |
+z E D C E3/2 D3/2 z |
+z E D C E3/2 D3/2 z |
+z E D C E3/2 D3/2 D |
+% Bar 40 (1:12)
+E3/2 D3/2 C D/ ^C/ [B,/-D/] B,/ [A,/-=C/] A,3/2 |
+z E D C E3/2 D3/2 z |
+z G G G E3/2 D3/2 z |
+z E D C E3/2 D3/2 D |
+E3/2 D3/2 C D2 z2 |
+z A, A, A, C3/2 D3/2 z |
+z B, B, B, D3/2 E3/2 z |
+z6 E E |
+G3/2 ^G3/2 A5- |
+A4 ^G/ z3/2 E E |
+% Bar 50 (1:30)
+G3/2 ^G2 A9/2- |
+A6 [F/^G/] E/ ^D/ [=D/F/] |
+z8 |
+z8 |
+z8 |
+^D3/2 ^F3/2 ^G3/2 A3 z/ |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:48)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:07)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (2:25)
+z8 |
+z8 |
+z E D C E3/2 D3/2 z |
+z E D C E3/2 D3/2 z |
+z E D C E3/2 D3/2 D |
+E3/2 D3/2 C D/ ^C [=C/-D/] C z |
+z E D C E3/2 D3/2 z |
+z G G G G3/2 A3/2 z |
+z E D C E3/2 D3/2 D |
+E3/2 D3/2 C D2 z2 |
+% Bar 90 (2:43)
+z A, A, A, C3/2 D3/2 z |
+z B, B, B, D3/2 E5/2- |
+E8- |
+E4 z2 E E |
+G3/2 ^G3/2 A5- |
+A4 ^G/ z3/2 E E |
+G3/2 ^G2 A9/2- |
+A6 [^D/^G/] E3/2 |
+D/ z15/2 |
+z8 |
+% Bar 100 (3:02)
+z8 |
+%%Q: 75
+z1048/75 |
+%%Q: 131
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2 A A z4 |]

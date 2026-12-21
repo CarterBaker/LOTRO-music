@@ -1,0 +1,134 @@
+%abc-2.1
+%%song-title       Ten Years Gone
+%%song-composer    Led Zeppelin
+%%song-duration    5:45
+%%song-transcriber Converted by Kellinore of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: Ten Years Gone (5:45) - Basic Theorbo
+%%part-name Basic Theorbo
+C: Led Zeppelin
+Z: Converted by Kellinore of Gladden
+M: 4/4
+Q: 72
+K: C maj
+
++pppp+ z8 |
+z8 |
+a// z15/4 +mp+ A, A, +mf+ ^G,/ +mp+ A,/ F,- |
+F,8 |
++pppp+ [A,//a//] z15/4 +mp+ A, A, ^G,/ A,/ +p+ F,- |
+F,8 |
++pppp+ a// z15/4 +mp+ A, A, ^G,/ A,/ F,- |
+F,8 |
+A,3 +p+ A,3/4 z// ^F2 F2 |
+% Bar 10 (0:29)
++mp+ E E/ z/ E// z// +p+ E/ E +mp+ D +p+ D/ +mp+ D/ D3/2 D/ |
+C4 E,/ +mf+ F,/ A,/ C +mp+ D/ +mf+ F |
++mp+ E3/4 z// A,/ z/ A,/ A,/ +mf+ A,3/4 z5/4 A,3/4 z// +mp+ A,/ +mf+ A,// z// A, |
+z A,3/4 z// A,/ +mp+ A,/ +mf+ A, z +mp+ A,3/4 z// ^C/ E// z// A3/4 z// |
+z +mf+ A,/ z/ A,3/4 z// +mp+ A,3/4 z3/4 +mf+ E/ A,3/4 z// A,/ A,/ A,3/4 z// |
+z A,3/4 z// A,/ A,// z// A, z A,3/4 z// +mp+ C/ +mf+ E// z// A- |
+A3/4 z// A,/ z/ A, +mp+ A,/ +mf+ A,/ z A,3/4 z// ^F,/ F,/ A,3/4 z// |
+z A,3/4 z// A,/ A,/ +mp+ A, z A,3/4 z// +mf+ ^C/ +mp+ E// z// +mf+ A- |
+A3/4 z// A,// z3/4 A,// z// A,// z// +mp+ A,3/4 z5/4 +mf+ A,3/4 z// A,/ A,/ +mp+ A, |
+z +mf+ A,3/4 z// +mp+ A,/ +mf+ A,/ +mp+ A, z A,3/4 z// ^C/ E/ +mf+ A- |
+% Bar 20 (1:03)
++pp+ [A,3/4-A3/4] A,5/4- A,- A,3/4 z// +mf+ A, +mp+ A, ^G,/ A,/ F,- |
+F,8 |
++pppp+ a// z15/4 +mf+ A, +mp+ A, +mf+ ^G,/ +mp+ A,/ F,- |
+F,8 |
++pppp+ [A,//a//] z15/4 +mf+ A, A, ^G,/ +mp+ A,/ F,- |
+F,8 |
++pppp+ a// z15/4 +mf+ A, +mp+ A, +mf+ ^G,/ A,/ +mp+ F,- |
+F,8 |
++mf+ A,3 +mp+ A,3/4 z// ^F2 +p+ F2 |
++mp+ E E/ E/ E/ E/ +p+ E +mf+ D +p+ D/ +mp+ D/ D3/2 D/ |
+% Bar 30 (1:36)
++mf+ C4 +mp+ E,/ +mf+ F,/ +f+ A,/ C +mf+ D/ F |
+E3/4 z// A,/ z/ A,/ +mp+ A,/ +mf+ A,3/4 z5/4 A,3/4 z// A,/ A,// z// A, |
+z A,3/4 z// A,/ A,/ A, z +mp+ A,3/4 z// +mf+ ^C/ +mp+ E// z// +mf+ A3/4 z// |
+z +f+ A,/ z/ +mf+ A,3/4 z// A,3/4 z3/4 E/ +f+ A,3/4 z// +mf+ A,/ A,/ A,3/4 z// |
+z +f+ A,3/4 z// +mf+ A,/ A,// z// A, z +f+ A,3/4 z// +mf+ C/ +f+ E// z// A- |
+A3/4 z// A,/ z/ A, +mf+ A,/ A,/ z A,3/4 z// ^F,/ F,/ +f+ A,3/4 z// |
+z A,3/4 z// +mf+ A,/ A,/ A, z +mp+ A,3/4 z// +mf+ ^C/ +mp+ E// z// +f+ A- |
+A3/4 z// +mf+ A,// z3/4 A,// z// A,// z// A,3/4 z5/4 A,3/4 z// A,/ A,/ A, |
+z A,3/4 z// A,/ A,/ A, z A,3/4 z// ^C/ E/ +f+ A- |
+A3/4 z13/4 +mf+ A, +mp+ A, ^G,/ A,/ F,- |
+% Bar 40 (2:09)
+F,8 |
++pppp+ a// z15/4 +mf+ A, +mp+ A, +mf+ ^G,/ +mp+ A,/ F,- |
+F,8 |
++pppp+ [A,//a//] z15/4 +mf+ A, A, ^G,/ +mp+ A,/ F,- |
+F,8 |
++pppp+ a// z15/4 +mf+ A, +mp+ A, +mf+ ^G,/ A,/ +mp+ F,- |
+F,8 |
++mf+ A,3 +mp+ A,3/4 z// +p+ ^F2 F2 |
++mp+ E E/ E/ E/ E/ +p+ E +mf+ D +p+ D/ +mp+ D/ D3/2 D/ |
++mf+ C4 z4 |
+% Bar 50 (2:43)
+D3 D3/2 D/ D- D D/ D/ |
++mp+ G3/2 +mf+ D/ G, G- G3/4 z// G,3/4 z// G, D/ +f+ ^D/ |
++mf+ E- E// z// E// z// +f+ E +mf+ E/ E/ z C3/4 z// +mp+ E +mf+ G,- |
+G, z +mp+ D3/4 z// +mf+ D- D2 +mp+ D/ D/ +mf+ D/ D/ |
++mp+ D3 z z +mf+ D// z// D/ D E/ ^F/ |
+G3/2 +f+ D/ +mf+ D/ D/ G- G +mp+ G/ +mf+ G/ z/ D/ G,// z// B,// z// |
+E3/2 E// z// E/ E/ +mp+ E/ +mf+ E/ z/ +p+ D// z// +mf+ B, ^D3/2 z/ |
+D2 D- D// z// D/ D3/2 +mp+ D/ +mf+ D A,/ +mp+ E/ |
++mf+ D3 D- D D A,/ B,/ D |
+G,3/2 +mp+ D/ +mf+ D// z// +p+ D// z// +mp+ G- G3/4 z// G3/2 +p+ B,// z// +mf+ B,// z// D// z// |
+% Bar 60 (3:16)
++mp+ E3/4 z// +mf+ E/ +mp+ E/ E +mf+ B,/ +mp+ E +pp+ E// z// +mf+ E- E D- |
+D D- D D +mp+ D4 |
++mf+ D +mp+ D D D- D z +mf+ D// z3/4 E/ ^F/ |
+G3/2 D/ D +p+ D// z// +mf+ G,3/2 G, z/ D/ B,// z// D/ |
+E E/ +mp+ E/ +mf+ E3/4 z// E/ E/ z/ +mp+ E// z// +mf+ B, +mp+ E D- |
+D +mf+ D- D D +mp+ D +mf+ G,/ A,/ A,/ B,/ +mp+ B,/ +mf+ A,/ |
+%%Q: 74
++fff+ A,18/37 G,9/37 z9/37 +ff+ G,18/37 +fff+ G,18/37 G,54/37 G,36/37 G18/37 z36/37 G9/37 z27/37 d36/37- |
+d144/37- d18/37 z18/37 G,18/37 A,18/37 A,18/37 B,18/37 B,18/37 A,18/37 |
+A,18/37 G,18/37 G,18/37 G,18/37 G,54/37 G,36/37 G18/37 G36/37 G36/37 d36/37- |
+d144/37- d18/37 z18/37 G,18/37 z18/37 A,9/37 z9/37 B,18/37 +ff+ B,18/37 +fff+ A,18/37 |
+% Bar 70 (3:49)
++ff+ A,18/37 +fff+ G,18/37 z18/37 G,9/37 z9/37 G,54/37 G,36/37 G36/37 G,18/37 G27/37 z9/37 d36/37- |
+d36/37- [D36/37-d36/37-] [D36/37d36/37-] d36/37- d18/37 z18/37 G,18/37 z18/37 A,9/37 z9/37 B,18/37 B,18/37 A,18/37 |
+A,18/37 z18/37 G,9/37 z9/37 G,18/37 G,54/37 G,36/37 G,36/37 G,18/37 G,36/37 A,36/37 |
+%%Q: 72
++f+ A, A- A +mf+ A, +f+ E/ +mf+ A/ A/ A/ E/ +f+ A,/ D- |
+D3 +mf+ D A D- D z |
+z3 G// z// +f+ G// z// +mf+ d d/ +f+ d/ G/ D/ +mf+ C- |
+C C/ C/ C3 C/ C/ C +mp+ G,3/4 z// |
++mf+ A,2 A,2 E2 +f+ A +mf+ D- |
+D2 +f+ D +mf+ B +f+ A +mf+ D D G- |
+G3 G/ +f+ G// z// d +mf+ G// z// +f+ D// z// G +mf+ C- |
+% Bar 80 (4:22)
+C4 +ff+ E,/ F,/ A,// z// C3/4 z// +f+ D/ F3/4 z// |
+E A,/ z/ A,// z// A,// z// A, z/ +mf+ E/ +f+ A,3/4 z// +ff+ A,/ +f+ F,/ A, |
+z A,3/4 z// A, A,/ A,/ z +mf+ A,3/4 z// ^C/ E/ +ff+ A- |
+A3/4 z// +f+ A,/ z/ A,// z// A,// z// A,3/4 z5/4 A, A/ E/ A, |
+z A,3/4 z// A,/ A,/ A, z A,3/4 z// +mf+ ^C/ E// z// +f+ A- |
+A3/4 z13/4 +mp+ A, A, ^G,/ A,/ +p+ F,- |
+F,8 |
++pppp+ a// z15/4 +mp+ A, A, ^G,/ A,/ F,- |
+F,8 |
++pppp+ [A,//a//] z15/4 +mp+ A, A, ^G,/ A,/ +p+ F,- |
+% Bar 90 (4:56)
+F,8 |
++pppp+ a// z15/4 +mp+ A, A, ^G,/ A,/ F,- |
+F,8 |
+A,3 +p+ A,3/4 z// ^F2 F2 |
++mp+ E E/ E/ E/ +p+ E/ E +mp+ D +p+ D/ +mp+ D/ D3/2 +p+ D/ |
++mp+ C4 E,/ +mf+ F,/ A,/ C +mp+ D/ +mf+ F |
++f+ E A,// z3/4 A,// z// +ff+ A,// z// +f+ A,3/4 z5/4 A,3/4 z// A,/ A,/ +mf+ A, |
+z +f+ A,3/4 z// A,/ A,/ A, z A,3/4 z// ^C/ E/ +ff+ A- |
+A3/4 z// +f+ A,/ z/ E// z// +ff+ A,// z// +mf+ A,3/4 z5/4 +f+ A,3/4 z// F,/ F,/ A,3/4 z// |
+z A,3/4 z// E/ A,/ A, z A,3/4 z// ^C/ E/ +ff+ A- |
+% Bar 100 (5:29)
+A3/4 z// +f+ A,// z3/4 A,// z// A,// z// A,3/4 z5/4 A,3/4 z// +ff+ A,/ z/ +f+ A,3/4 z// |
+z/ +ff+ E/ +f+ A,3/4 z// A, A,/ A,/ z A,3/4 z// ^C/ +mf+ E/ +ff+ A- |
+A3/4 z// A,/ z/ +f+ A,// z// A,// z// A,3/4 z5/4 A,3/4 z// +ff+ A,/ +f+ A,/ A, |
+z A,3/4 z// A,/ A,/ A, z A,3/4 z// ^C/ +mf+ E// z// +ff+ [A,-A-] |
+[A,3/4-A3/4] A,13/4- A,3 z |
+z8 |]

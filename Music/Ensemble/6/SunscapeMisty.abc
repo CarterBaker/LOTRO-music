@@ -1,0 +1,95 @@
+%abc-2.1
+%%song-title       Ozric Tentacles - Sunscape
+%%song-duration    1:21
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 2
+T: Ozric Tentacles - Sunscape (1:21) - Misty Mountain Harp
+%%part-name Misty Mountain Harp
+Z: Kaoss of Gladden
+M: 3/4
+Q: 159
+K: C maj
+
++f+ z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 10 (0:10)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+D3 E3 |
+G3 A3 |
+% Bar 20 (0:21)
+d6 |
++ff+ G6 |
+D3 E3 |
+G3 +f+ A3 |
+d6 |
++ff+ G6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 30 (0:32)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 40 (0:44)
+z6 |
+z4 z d/ +fff+ e/ |
+f +ff+ e d +fff+ f +ff+ e +fff+ d |
+g +ff+ f e +fff+ g f e |
+a +ff+ g f +fff+ a +ff+ g f |
+e g f e d +mf+ c |
++fff+ f +ff+ e +fff+ d f +ff+ e d |
++fff+ g +ff+ f e +fff+ g +ff+ f +fff+ e |
+a +ff+ g +fff+ f a +ff+ g f- |
+f/ +fff+ g/ c' +ff+ b +fff+ a5/2 +ff+ d/ |
+% Bar 50 (0:55)
++fff+ e/ f +ff+ e d/ f e d |
++fff+ g +ff+ f +fff+ e g +ff+ f +fff+ e |
+a g +ff+ f +fff+ a +ff+ g f |
+e g f e d c |
++fff+ f +ff+ e d +fff+ f +ff+ e +fff+ d |
+g +ff+ f +fff+ e g +mf+ f +ff+ e |
++fff+ a +ff+ g +mp+ f +fff+ a +ff+ g +fff+ f |
++ff+ g c' +fff+ b a3- |
+[a/c'/-] c'/ +ff+ b a c' +mf+ b +ff+ a |
+d +mf+ c' +ff+ b +fff+ d +ff+ c' b |
+% Bar 60 (1:06)
++fff+ a +mf+ g +ff+ f a +mf+ g f |
++ff+ e g f +mf+ e +ff+ d c |
+f e d f e d |
+g +mf+ f +ff+ e g f e |
++fff+ a +mf+ g +ff+ f +fff+ a +ff+ g f |
+g +fff+ c' +ff+ b +fff+ a3 |
+f +ff+ e d +fff+ f +ff+ e d |
+c' b +fff+ a c' +ff+ b +fff+ a |
+f e d f +ff+ e +fff+ d |
++ff+ c' b +fff+ a +ff+ g +fff+ a b |
+% Bar 70 (1:18)
++ff+ d6- |
+d2 +fff+ e z f2 |
++ff+ e/ f/ +fff+ e d2- d2- |
+d3 z3 |]
+

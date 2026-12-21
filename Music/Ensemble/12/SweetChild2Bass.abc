@@ -1,0 +1,218 @@
+%abc-2.1
+%%song-title       Sweet Child O' Mine
+%%song-composer    Guns 'N' Roses
+%%song-duration    5:32
+%%song-transcriber Trystan Laryssa
+%%abc-creator Maestro v3.1.0
+%%export-timestamp 2024-01-31 03:19:25
+%%swing-rhythm false
+%%mix-timings true
+%%abc-version 2.1
+
+X: 3
+T: Sweet Child
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+C: Guns 'N' Roses
+Z: Trystan Laryssa
+M: 4/4
+Q: 128
+K: C maj
+L: 1/8
+
++mf+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z7 ^G2/3 z/3 |
+^c2- c2/3 z/3 +mp+ f2 +mf+ c +mp+ f ^f |
+% Bar 10 (0:16)
+^g- g2/3 z/3 ^a +mf+ g +mp+ ^f =f +mf+ ^c ^C |
+B2- B2/3 z/3 +mp+ ^f3- f2/3 z/3 +mf+ B |
++mp+ e ^d B e- e2/3 z/3 d +mf+ B ^C |
+^F5 z2 +mp+ ^c |
+^f5 z2 ^c |
+^f =f ^c ^f- f2/3 z/3 =f c2- |
+^c z11/2 +mf+ ^C/ =C |
++mp+ ^C2- C/3 z2/3 C C2- C/3 z2/3 C |
+^C2- C/3 z2/3 +mf+ C F +mp+ ^G +p+ F2/3 z/3 +mf+ ^G,2/3 z/3 |
+B,2- B,/3 z2/3 B, B,2- B,/3 z2/3 B, |
+% Bar 20 (0:35)
+B,2- B,/3 z2/3 B, E ^D ^C ^A,2/3 z/3 |
+^F,2- F,/3 z2/3 F, F,2- F,/3 z2/3 F,2/3 z/3 |
+^F,2/3 z/3 ^D,2/3 z/3 E +mp+ F ^F +mf+ ^G, B, C2/3 z/3 |
+^C- C2/3 z/3 ^G,2/3 z/3 C +mp+ C5/2 z/ +mf+ C2/3 z/3 |
+^D +mp+ ^G +mf+ ^G, ^C +mp+ ^F- F2/3 z/3 =F- F2/3 z/3 |
++mf+ ^C2 z C C2- C2/3 z/3 C |
+^C2 z C C- C2/3 z/3 ^G, ^A, |
+B,2 z B, B,- B,2/3 z/3 ^G, B, |
+B, B, ^G, B, B,- B,2/3 z/3 ^A, G, |
+^F,2 z F, F,- F,2/3 z/3 ^D, F, |
+% Bar 30 (0:54)
+^F,2 z F, F, +mp+ ^F +mf+ ^G, G, |
+^C- C2/3 z/3 ^G, C C2 z C |
+^C +mp+ ^c +mf+ ^G, C +mp+ ^F- F2/3 z/3 =F- F2/3 z/3 |
++mf+ ^C2 z C C2- C2/3 z/3 C |
+^C2 z C C- C2/3 z/3 ^G, ^A, |
+B,2 z B, B,- B,2/3 z/3 ^G, B, |
+B, ^D, D, D, E, E, F, F, |
+^F,- F,2/3 z/3 ^D, F, F,- F,2/3 z/3 D, F, |
+^F,- F,2/3 z/3 ^D, F, F, D, B, C |
+^C2 z C C- C2/3 z/3 ^G, +mp+ B/ c/ |
+% Bar 40 (1:13)
+^c c/ c/ c c/ c/ c +mf+ ^D, +mp+ E3/2 ^D/ |
++mf+ ^G,2 z G,- G,2/3 z/3 G, G, ^A, |
+B,2 z B,2- B,2/3 z/3 B, ^G, |
+^C2 z C C2 z C |
+^C2 z C +mp+ ^G ^F =F +mf+ C |
+^G,2 z G,2- G,2/3 z/3 G, ^A, |
+B,2 z B,2- B,2/3 z/3 B, B,/ C/ |
+^C2 z C C2- C2/3 z/3 +mp+ B/ c/ |
+^c c c c c +mf+ ^D, ^D3/2 =D/ |
+^C2 z C C2- C2/3 z/3 C |
+% Bar 50 (1:31)
+^C2 z C C +mp+ ^c +mf+ C ^G, |
+B,2 z B, B,2 z B, |
+B, +mp+ B3/2 z/ +mf+ ^G, B, +mp+ B3/2 z/ +mf+ G, |
+^F,- F,2/3 z/3 ^D, F, F,- F,2/3 z/3 D, F, |
+^F, ^D, =F, ^G, B, G, C +mp+ ^G |
++mf+ ^C- C2/3 z/3 ^G, C C2 z C |
+^C +mp+ ^c3/2 z/ +mf+ C +mp+ ^F- F2/3 z/3 =F- F2/3 z/3 |
++mf+ ^C2 z C C2- C2/3 z/3 C |
+^C2 z C C- C2/3 z/3 ^G, ^A, |
+B,2 z B, B,- B,2/3 z/3 ^G, B, |
+% Bar 60 (1:50)
+B, B, ^G, B, B,- B,2/3 z/3 ^A, G, |
+^F,2 z F, F,- F,2/3 z/3 ^D, F, |
+^F,2 z F, F, +mp+ ^F +mf+ ^G, G, |
+^C- C2/3 z/3 ^G, C C2 z C |
+^C +mp+ ^c +mf+ ^G, C +mp+ ^F- F2/3 z/3 =F- F2/3 z/3 |
++mf+ ^C2 z C C2- C2/3 z/3 C |
+^C2 z C C- C2/3 z/3 ^G, ^A, |
+B,2 z B, B,- B,2/3 z/3 ^G, B, |
+B, ^D, D, D, E, E, F, F, |
+^F,- F,2/3 z/3 ^D, F, F,- F,2/3 z/3 D, F, |
+% Bar 70 (2:09)
+^F,- F,2/3 z/3 ^D, F, F, D, B, C |
+^C2 z C C- C2/3 z/3 ^G, +mp+ B/ c/ |
+^c c/ c/ c c/ c/ c +mf+ ^D, +mp+ E3/2 ^D/ |
++mf+ ^G,2 z G,- G,2/3 z/3 G, G, ^A, |
+B,2 z B,2- B,2/3 z/3 B, ^G, |
+^C2 z C C2 z C |
+^C2 z C +mp+ ^G ^F =F +mf+ C |
+^G,2 z G,2- G,2/3 z/3 G, ^A, |
+B,2 z B,2- B,2/3 z/3 B, B,/ C/ |
+^C2 z C C2- C2/3 z/3 +mp+ B/ c/ |
+% Bar 80 (2:28)
+^c c c c c +mf+ ^D, ^D3/2 =D/ |
+^C2 z C C2- C2/3 z/3 C |
+^C2 z C C +mp+ ^c +mf+ C ^G, |
+B,2 z B, B,2 z B, |
+B, ^D D D +mp+ E E F +mf+ ^D, |
+^F,- F,2/3 z/3 ^D, F, F,- F,2/3 z/3 D, F, |
+^F, ^D, +mp+ E F ^F +mf+ ^G, B, C |
+^C- C2/3 z/3 ^G, C C2 z C |
++mp+ ^D ^G +mf+ ^G, ^C +mp+ ^F- F2/3 z/3 +mf+ =F- F2/3 z/3 |
+^C- C2/3 z/3 ^G, C C2 z C |
+% Bar 90 (2:46)
+^C5/2 z/ C C- C2/3 z/3 ^G, ^A, |
+B,- B,2/3 z/3 ^G, B, B,- B,2/3 z/3 G, B, |
+B,- B,2/3 z/3 ^G, B, B, ^A, G, G, |
+^F,- F,2/3 z/3 ^D, F, F,- F,2/3 z/3 D, F, |
+^F, ^D, +mp+ E F ^F +mf+ ^G, B, C |
+^C- C2/3 z/3 ^G, C C2 z C |
+^G, +mp+ ^c/ c/ c c/ c/ c c c +mf+ ^D, |
+^G,5/2 z/ G,2- G,2/3 z/3 G, ^A, |
+B,5/2 z/ B,2- B,2/3 z/3 B, ^G, |
+^C5/2 z/ C C2- C2/3 z/3 C |
+% Bar 100 (3:05)
+^C +mp+ ^c c c +mf+ ^G ^F =F C |
+^G,5/2 z/ G,2- G,2/3 z/3 G, ^A, |
+B,5/2 z/ B,2- B,2/3 z/3 B, B,/ C/ |
+^C5/2 z/ C C2- C2/3 z/3 C |
+^C ^D, F, D, ^F, D, G, D, |
+^G,5/2 z/ G,2- G,2/3 z/3 G, ^A, |
+B,5/2 z/ B,2- B,2/3 z/3 B, ^G,/ G,/ |
+^C5/2 z/ C C2- C2/3 z/3 C |
+^C +mp+ ^c +mf+ C C +mp+ c +mf+ C +mp+ c +mf+ ^G, |
+^G,5/2 z/ G,2- G,2/3 z/3 G, ^A, |
+% Bar 110 (3:24)
+B,5/2 z/ B,- B,2/3 z/3 B, B, ^G, |
+^C C C C C C C C |
+^C C C C C ^G, D- D2/3 z/3 |
+^D,- D,2/3 z/3 ^D D2- D2/3 z/3 D, D, |
+B,- B,2/3 z/3 B, +mp+ B3- B2/3 z/3 +mf+ ^G, |
+^A,- A,2/3 z/3 A, +mp+ ^A3- A2/3 z/3 +mf+ ^D, |
+^G,- G,2/3 z/3 G, ^G- G2/3 z/3 ^D, ^F, =F, |
+^D,- D,2/3 z/3 ^D D2- D2/3 z/3 D, D, |
+B,- B,2/3 z/3 B, +mp+ B3- B2/3 z/3 +mf+ ^G, |
+^A,- A,2/3 z/3 A, +mp+ ^A3- A2/3 z/3 +mf+ ^D, |
+% Bar 120 (3:43)
+^G,- G,2/3 z/3 G, ^G- G2/3 z/3 ^D, ^F, =F, |
+^D,- D,2/3 z/3 ^D D2- D2/3 z/3 D, D, |
+B,- B,2/3 z/3 B, +mp+ B3- B2/3 z/3 +mf+ ^G, |
+^A,- A,2/3 z/3 A, +mp+ ^A3- A2/3 z/3 +mf+ ^D, |
+^G,- G,2/3 z/3 G, ^G- G2/3 z/3 ^D, ^F, =F, |
+^D,- D,2/3 z/3 ^D D2- D2/3 z/3 D, D, |
+B,- B,2/3 z/3 B, +mp+ B3- B2/3 z/3 +mf+ ^G, |
+^A,- A,2/3 z/3 A, +mp+ ^A3- A2/3 z/3 +mf+ ^D, |
+^G,- G,2/3 z/3 G, G, G, G, G, ^F/ G/ |
++mp+ ^G G G G G ^F +mf+ ^D ^C |
+% Bar 130 (4:01)
+^D,- D,2/3 z/3 D, ^D- D2/3 z/3 D, D, F, |
+^F,- F,2/3 z/3 F, ^F- F2/3 z/3 F, F, ^D, |
+^G,- G,2/3 z/3 ^D, G,- G,2/3 z/3 G, G, D, |
+B, B, B, B, ^C- C2/3 z/3 ^F,- F,2/3 z/3 |
+^D,- D,2/3 z/3 D, ^D- D2/3 z/3 D, D, F, |
+^F,- F,2/3 z/3 F, ^F- F2/3 z/3 F, F, ^D, |
+^G,- G,2/3 z/3 ^D, G,- G,2/3 z/3 G, G, D, |
+B, B, B, B, ^C- C2/3 z/3 ^F,- F,2/3 z/3 |
+^D,- D,2/3 z/3 D, ^D- D2/3 z/3 D, D, F, |
+^F,- F,2/3 z/3 F, ^F- F2/3 z/3 F, F, ^D, |
+% Bar 140 (4:20)
+^G,- G,2/3 z/3 ^D, G,- G,2/3 z/3 G, G, D, |
+B, B, B, B, ^C- C2/3 z/3 ^F,- F,2/3 z/3 |
+^D,- D,2/3 z/3 D, ^D- D2/3 z/3 D, D, F, |
+^F,- F,2/3 z/3 F, ^F- F2/3 z/3 F, F, ^D, |
+^G,- G,2/3 z/3 ^D, G,- G,2/3 z/3 G, G, D, |
+B, B, B, B, ^C- C2/3 z/3 ^F,- F,2/3 z/3 |
+^D, z2 D, z3 F, |
+^F, z2 F, z4 |
+^G, z2 G, z4 |
+z B, B, B, ^C- C2/3 z/3 ^F,- F,2/3 z/3 |
+% Bar 150 (4:39)
+^D, z2 D, z3 F, |
+^F, z2 F, z4 |
+^G, z2 G, z4 |
+z B, B, B, ^C- C2/3 z/3 ^F,- F,2/3 z/3 |
+^D, z2 D, z3 F, |
+^F, z2 F, z4 |
+^G, z2 G, z4 |
+B, B, B, B, ^C- C2/3 z/3 ^F, F, |
+^D,- D,2/3 z/3 D, D, D, D, D, F, |
+^F,- F,2/3 z/3 F, F, F, F, F, ^D, |
+% Bar 160 (4:58)
+^G, G, G, G, G, G, ^D, D, |
++mp+ ^d- d2/3 z/3 d- d2/3 z/3 d +mf+ ^C ^G, ^F, |
+^D,5/2 z/ ^D- D2/3 z/3 D, D, F, |
+^F,- F,2/3 z/3 F, +mp+ ^F2- F2/3 z/3 +mf+ F, ^D, |
+^G,- G,2/3 z/3 ^D, G,- G,2/3 z/3 G, G, D, |
+B, B, B, B, ^C- C2/3 z/3 ^F,- F,2/3 z/3 |
+^D,- D,2/3 z/3 D, ^D- D2/3 z/3 D, D, F,/ F,/ |
+^F,- F,2/3 z/3 F, +mp+ ^F- F2/3 z/3 +mf+ ^D, D, D, |
+^G,- G,2/3 z/3 ^D, G,- G,2/3 z/3 G, G, D, |
+B, B, B, B, ^C- C2/3 z/3 ^F,- F,2/3 z/3 |
+% Bar 170 (5:16)
+^D,- D,2/3 z/3 D, +mp+ ^d- d2/3 z/3 +mf+ D, D, F,/ F,/ |
+^F,- F,2/3 z/3 F, +mp+ ^F- F2/3 z/3 F F +mf+ ^D, |
+^G,- G,2/3 z/3 ^D, G,- G,2/3 z/3 G, G, D, |
+^D- D/3 ^C4/3 ^A,/3- A, =A,- A,/3 ^G,4/3 ^F,/3- F, |
+^D,- D,2/3 z/3 D,/ D,/ ^D- D2/3 z/3 D, D, F, |
+^F,- F,2/3 z/3 F, +mp+ ^F- F2/3 z/3 ^A +mf+ F, ^D, |
+^G,7- G,/3 z2/3 |
+B,3- B,2/3 z/3 ^C3- C2/3 z/3 |
+^D,8 |]
+

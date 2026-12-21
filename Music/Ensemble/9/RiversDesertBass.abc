@@ -1,0 +1,192 @@
+X: 3
+T: P5 Rivers in the Desert (5:10) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Vratik
+M: 4/4
+Q: 130
+K: C maj
+
++f+ G,2- G,/ G, z7/2 C, |
+G,2- G,/ G, z3/2 ^A,2 C, |
+G,2- G,/ G, z9/2 |
+G,2- G,/ G, z3/2 ^A,2 C, |
+G,2- G,/ G, z7/2 C, |
+G,2- G,/ G, z3/2 ^A,2 C, |
+G,2- G,/ G, z9/2 |
+G,2- G,/ G, z3/2 ^A,2 C, |
+G,2- G,/ G, z7/2 C, |
+% Bar 10 (0:16)
+G,2- G,/ z/ G,/ z3/2 ^A,2 C, |
+G,2- G,/ G, z9/2 |
+G,2- G,/ G, z3/2 ^A,2 C, |
+G,2- G,/ G, z7/2 C, |
+G,2- G,/ G, z3/2 ^A,2 C, |
+G,2- G,/ G, z9/2 |
+G,2- G,/ G, z3/2 ^A,2 C, |
+[C,/G,/-] G,3/2- G,/ z/ G,/ z7/2 C, |
+G,2- G,/ z/ G,/ z3/2 ^A,2 C, |
+G,2- G,/ z/ G,/ z9/2 |
+% Bar 20 (0:35)
+G,2- G,/ z/ G,/ z3/2 ^A,2 C, |
+G,2- G,/ z/ G,/ z7/2 C, |
+G,2- G,/ z/ G,/ z3/2 ^A,2 C, |
+G,2- G,/ z/ G,/ z9/2 |
+G,2- G,/ z/ G,/ z9/2 |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 G,- |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+% Bar 30 (0:53)
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 z |
+[C,/G,/-] G,3/2- G,/ z/ G,/ z7/2 C, |
+G,2- G,/ z/ G,/ z3/2 ^A,2 C, |
+G,2- G,/ z/ G,/ z9/2 |
+G,2- G,/ z/ G,/ z3/2 ^A,2 C, |
+[C,/G,/-] G,3/2- G,/ z/ G,/ z7/2 C, |
+G,2- G,/ z/ G,/ z3/2 ^A,2 C, |
+G,2- G,/ z/ G,/ z9/2 |
+% Bar 40 (1:11)
+G,2- G,/ z/ G,/ z3/2 ^A,2 C, |
+[C,/G,/-] G,3/2- G,/ z/ G,/ z7/2 C, |
+G,2- G,/ z/ G,/ z3/2 ^A,2 C, |
+G,2- G,/ z/ G,/ z9/2 |
+G,2- G,/ z/ G,/ z3/2 ^A,2 C, |
+G3 z2 G/ z3/2 F- |
+F2 z F/ z3/2 F3 |
+G3 z2 G/ z3/2 F- |
+F2 z F/ z9/2 |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+% Bar 50 (1:30)
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 D,- |
+D,2 D,/ z/ D,/ z/ D,/ z/ D,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 G,- |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 z |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+% Bar 60 (1:48)
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 D,- |
+D,2 D,/ z/ D,/ z/ D,/ z/ D,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 G,- |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 z |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 G,- |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+% Bar 70 (2:07)
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 z |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 G,- |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+% Bar 80 (2:25)
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 z |
+[C,/G,/-] G,3/2- G,/ z/ G,/ z7/2 C, |
+G,2- G,/ z/ G,/ z3/2 ^A,2 C, |
+G,2- G,/ z/ G,/ z9/2 |
+G,2- G,/ z/ G,/ z3/2 ^A,2 C, |
+[C,/G,/-] G,3/2- G,/ z/ G,/ z7/2 C, |
+G,2- G,/ z/ G,/ z3/2 ^A,2 C, |
+G,2- G,/ z/ G,/ z9/2 |
+G,2- G,/ z/ G,/ z3/2 ^A,2 C, |
+[C,/G,/-] G,3/2- G,/ z/ G,/ z7/2 C, |
+% Bar 90 (2:44)
+G,2- G,/ z/ G,/ z3/2 ^A,2 C, |
+G,2- G,/ z/ G,/ z9/2 |
+G,2- G,/ z/ G,/ z3/2 ^A,2 C, |
+G3 z2 G/ z3/2 F- |
+F2 z F/ z3/2 F3 |
+G3 z2 G/ z3/2 F- |
+F2 z F/ z9/2 |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+% Bar 100 (3:02)
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 D,- |
+D,2 D,/ z/ D,/ z/ D,/ z/ D,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 G,- |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 z |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 D,- |
+D,2 D,/ z/ D,/ z/ D,/ z/ D,2 E,- |
+% Bar 110 (3:21)
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 G,- |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 z |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 G,- |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+% Bar 120 (3:39)
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 z |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 130 (3:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+% Bar 140 (4:16)
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 D,- |
+D,2 D,/ z/ D,/ z/ D,/ z/ D,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 G,- |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 z |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 D,- |
+D,2 D,/ z/ D,/ z/ D,/ z/ D,2 E,- |
+% Bar 150 (4:35)
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 G,- |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 z |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 G,- |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+% Bar 160 (4:53)
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 z |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 G,- |
+G,2 G,/ z/ G,/ z/ G,/ z/ G,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 E,- |
+E,2 E,/ z/ E,/ z/ E,/ z/ E,2 F,- |
+F,2 F,/ z/ F,/ z/ F,/ z/ F,2 z |]

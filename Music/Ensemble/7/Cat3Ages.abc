@@ -1,0 +1,108 @@
+X: 11
+T: Catcraddle_Multi7 [Lute of Ages] (3:51)
+%%part-name Lute of Ages
+Z: Arranged by Fin
+M: 4/4
+Q: 78
+K: C maj
+
++fff+ ^d ^a a +f+ d/ +ff+ a/ c'/ +fff+ a/ +ff+ ^g/ +f+ d/ +ff+ g +mf+ ^A/ d/ |
++fff+ f +mf+ ^A/ +fff+ ^d f +mf+ A/ +fff+ ^c/ +ff+ A/ f/ A/ d2- |
+^d2 +fff+ d/ +ff+ ^c/ ^a/ +f+ =a/ +fff+ ^g/ z/ ^f/ z/ d3/2 z/ |
++ff+ [^G/^c/] z/ [=c/f/] z/ [^A2-^d2-] [A-d-] [A3/4-d3/4] A// z2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:27)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2 +fff+ ^d ^a a +f+ d/ +ff+ a/ c'/ +fff+ a/ +ff+ ^g/ +f+ d/ |
++ff+ ^g +mf+ ^A/ ^d/ +fff+ f +mf+ A/ +fff+ d f +mf+ A/ +fff+ ^c/ +ff+ A/ f/ A/ |
+^d4 z4 |
+% Bar 20 (0:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:29)
+z8 |
+z8 |
++fff+ ^d ^a a +f+ d/ +ff+ a/ c'/ +fff+ a/ +ff+ ^g/ +f+ d/ +ff+ g +mf+ ^A/ d/ |
++fff+ f +mf+ ^A/ +fff+ ^d f +mf+ A/ +fff+ ^c/ +ff+ A/ f/ A/ d2- |
+^d6 z2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (2:00)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z6 +fff+ [^D,2-^A,2-^D2-] |
+[^D,2^A,2^D2] [B,2-^F2-B2-] [B,2F2B2] [^C2^G2^c2] |
+[^A,2F2^A2] [^D,2-A,2-^D2-] [D,4-A,4-D4-] |
+[^D,2^A,2^D2] [B,2-^F2-B2-] [B,2F2B2] [^C2^G2^c2] |
+[^A,2F2^A2] [^D,2-A,2-^D2-A2-^d2-] [D,4-A,4-D4-A4-d4-] |
+% Bar 50 (2:30)
+[^D,8-^A,8-^D8-^A8-^d8-] |
+[^D,^A,^D^A^d] z z2 z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (3:01)
+z8 |
+z8 |
+z2 [^D,2^A,2^D2] [D,2A,2D2] [D,2A,2D2] |
+[^D,2^A,2^D2] [D^A^d] D/ D/ [DAd] D/ D/ [^C^G^c] C/ [C/-A/-c/-^f/-] |
+[^C/^A/^c/^f/] [C^Gc=f] [C/A/c/^f/] [^Fcf] F/ F/ [Fcf] F/ +ff+ F/ +fff+ [G^d^g] G/ [G/-c/-d/-g/] |
+[^G/-^c/^d/] [G/=c/-d/-^g/-] [c/d/g/] ^A/ [^DAd] D/ D/ [DAd] D/ D/ [^CG^c] C/ [C/-A/-c/-^f/-] |
+[^C/^A/^c/^f/] [C^Gc=f] [C/A/c/^f/] [^F2c2f2] [=F2c2=f2] [^D2-A2-^d2-] |
+[^D2^A2^d2] [^F2^c2^f2] [=F2c2=f2] [D2-A2-d2-] |
+[^D2^A2^d2] [D-^GAd] [D-G-A-d-] [D-GAd] [DGAd] [DAd] D/ D/ |
+[^D^A^d] D/ D/ [^C^G^c] C/ [CAc^f] [CGc=f] [C/A/c/^f/] [^Fcf] F/ F/ |
+% Bar 70 (3:32)
+[^F^c^f] F/ +ff+ F/ +fff+ [^G^d^g] G/ [G/-c/-d/-g/] [G/-c/d/] [G/=c/-d/-g/-] [c/d/g/] ^A/ [^DAd] D/ D/ |
+[^D^A^d] D/ D/ [^C^G^c] C/ [CAc^f] [CGc=f] [C/A/c/^f/] [^F2c2f2] |
+[F2^c2f2] [^D2-^A2-^d2-] [D2A2d2] [^F2c2^f2] |
+[F2^c2f2] [^D2-^A2-^d2-] [D4-A4-d4-] |
+[^D2^A2^d2] d ^a/- +mf+ [d/-a/] +fff+ [da-] a/- +mp+ [d/-a/] +ff+ [d/c'/] +fff+ a/ +ff+ ^g/ +f+ d/ |
++ff+ ^g3/2 z// +mp+ [^A//^d//] +fff+ f +mp+ A/ +fff+ d f +mf+ A/ +fff+ ^c/ +f+ A/ +ff+ f |
+%%Q: 77
+[^A78/77-^d78/77-]
+	%%Q: 76
+	[A39/38-d39/38-]
+	%%Q: 75
+	[A39/50-d39/50-]
+	%%Q: 74
+	[A39/74-d39/74-]
+	%%Q: 73
+	[A39/73-d39/73-]
+	%%Q: 72
+	[A13/24-d13/24-]
+	%%Q: 71
+	[A39/142d39/142-]
+	%%Q: 70
+	d39/140-
+	%%Q: 47
+	d39/94 z78/47 z156/47 |]

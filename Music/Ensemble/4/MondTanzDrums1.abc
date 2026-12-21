@@ -1,0 +1,111 @@
+X: 8
+T: Mond Tanz (2:44) - Basic Drum 1
+%%part-name Basic Drum 1
+C: Blackmore's Night
+Z: Raymiond of Gladden
+M: 4/4
+Q: 130
+K: C maj
+
++fff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:16)
+z8 |
+z8 |
+z4
+	%%Q: 156
+	z10/3 |
+z20/3 |
+z5
+	%%Q: 90
+	z26/9 |
+z104/9 |
+z104/9 |
+%%Q: 130
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:36)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+% Bar 30 (0:54)
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+% Bar 40 (1:13)
+^A2 ^d2 ^A,4 |
+^A,4 A,4 |
+^A,4 ^A3/2 ^d/ A, d |
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A,2 A,2 |
+% Bar 50 (1:31)
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+% Bar 60 (1:50)
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A3/2 d/ A, d |
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A A A,2 |
+% Bar 70 (2:08)
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A3/2 ^d/ A, d |
+^A A ^A,2 A A A,2 |
+^A A ^A,2 A A A,2 |
+^A A ^A,2 A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+% Bar 80 (2:26)
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A3/2 ^d/ ^A, d A A A,2 |
+^A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+^A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ |
+^A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,2 |
+z8 |]

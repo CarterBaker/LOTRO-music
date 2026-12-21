@@ -1,0 +1,200 @@
+X: 3
+T: Alpenglow (4:41) - Basic Theorbo
+%%part-name Basic Theorbo
+C: Nightwish
+Z: Turinthi of Gladden
+M: 4/4
+Q: 148
+K: C maj
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+G,8 |
+% Bar 10 (0:14)
+G,8 |
+G,8 |
+^A,4 F,4 |
+G,8 |
+^D,4 F,4 |
+z8 |
+z8 |
++ff+ G, G, [G,G] [G,A] [G,^A-] [G,A] G, G, |
+[^D,^D] [D,F] [D,G-] [D,G] [F,^A] [F,=A] [F,^A] [F,=A] |
+G, G, [G,G] [G,A] [G,^A] [G,=A] [G,^A] [G,c] |
+% Bar 20 (0:30)
+^A, A, A, A, F, F, F, F, |
+G, G, [G,G] [G,A] [G,^A-] [G,A] G, G, |
+[^D,^D] [D,F] [D,G-] [D,G] [F,^A] [F,=A] [F,^A] [F,=A] |
+G, G, G, G, G, G, G, G, |
+G, G, G, G, G, G, G, G, |
+G, G, [G,G] [G,A] [G,^A-] [G,A] G, G, |
+[^D,^D] [D,F] [D,G-] [D,G] [F,^A] [F,=A] [F,^A] [F,=A] |
+G, G, [G,G] [G,A] [G,^A] [G,=A] [G,^A] [G,c] |
+^A, A, A, A, F, F, F, F, |
+G, G, [G,G] [G,A] [G,^A-] [G,A] G, G, |
+% Bar 30 (0:47)
+[^D,^D] [D,F] [D,G-] [D,G] [F,^A] [F,=A] [F,^A] [F,=A] |
+G, G, G, G, G, G, G, G, |
+G, G, G, G, G, G, B, B, |
++f+ E, E, E, E, E, E, E, E, |
+^F, F, F, F, F, F, F, F, |
+E, E, E, E, E, E, E, E, |
+E, E, E, E, E, E, E, E, |
+E, E, E, E, E, E, E, E, |
+^F, F, F, F, F, F, F, F, |
+E, E, E, E, E, E, E, E, |
+% Bar 40 (1:03)
+E, E, E, E, E, E, E, E, |
+E, E, E, E, F, F, F, F, |
+^F, F, F, F, G, G, G, G, |
+E, E, E, E, F, F, F, F, |
+^F, F, F, F, G, G, G, G, |
+E, E, E, E, F, F, F, F, |
+^F, F, F, F, G, G, G, G, |
+E,3 E, C B, A, D, |
+D,8 |
+D,4 G,2 ^F,2 |
+% Bar 50 (1:19)
+E, E, E, E, E, E, E, E, |
+B, B, B, B, B, B, B, B, |
+E, E, E, E, E, E, E, E, |
+B, B, B, B, B, B, B, B, |
+E, E, E, E, E, E, E, +mf+ E, |
++f+ B, B, B, B, B, B, B, B, |
+D D D D D D D D |
+D D D D G,2 ^F,2 |
+E, E, E, E, E, E, E, E, |
+B, B, B, B, B, B, B, B, |
+% Bar 60 (1:35)
+E, z E, G, C2 C2 |
+D,2 D,2 E,2 E,2 |
+G, G, G, G, G, G, G, G, |
+D, D, D, D, D, D, D, D, |
+A, A, A, A, A, A, A, A, |
+G,2 G,2 D,2 D,2 |
++ff+ G, G, [G,G] [G,A] [G,^A-] [G,A] G, G, |
+[^D,^D] [D,F] [D,G-] [D,G] [F,^A] [F,=A] [F,^A] [F,=A] |
+G, G, [G,G] [G,A] [G,^A] [G,=A] [G,^A] [G,c] |
+^A, A, A, A, F, F, F, F, |
+% Bar 70 (1:51)
+G, G, [G,G] [G,A] [G,^A-] [G,A] G, G, |
+[^D,^D] [D,F] [D,G-] [D,G] [F,^A] [F,=A] [F,^A] [F,=A] |
+G, G, G, G, G, G, G, G, |
+G, G, G, G, G, G, B,3/2 z/ |
++f+ E, E, E, E, E, E, E, E, |
+^F, F, F, F, F, F, F, F, |
+E, E, E, E, E, E, E, E, |
+E, E, E, E, E, E, E, E, |
+E, E, E, E, E, E, E, E, |
+^F, F, F, F, F, F, F, F, |
+% Bar 80 (2:08)
+E, E, E, E, E, E, E, E, |
+E, E, E, E, E, E, E, E, |
+E, E, E, E, F, F, F, F, |
+^F, F, F, F, G, G, G, G, |
+E, E, E, E, F, F, F, F, |
+^F, F, F, F, G, G, G, G, |
+E, E, E, E, F, F, F, F, |
+^F, F, F, F, G, G, G, G, |
+E,3 E, C B, A, D, |
+D,8 |
+% Bar 90 (2:24)
+D,4 G,2 ^F,2 |
+E, E, E, E, E, E, E, E, |
+B, B, B, B, B, B, B, B, |
+E, E, E, E, E, E, E, E, |
+B, B, B, B, B, B, B, B, |
+E, E, E, E, E, E, E, +mf+ E, |
++f+ B, B, B, B, B, B, B, B, |
+D D D D D D D D |
+D D D D G,2 ^F,2 |
+E, E, E, E, E, E, E, E, |
+% Bar 100 (2:40)
+B, B, B, B, B, B, B, B, |
+E, z E, G, C2 C2 |
+D,2 D,2 E,2 E,2 |
+G, G, G, G, G, G, G, G, |
+D, D, D, D, D, D, D, D, |
+A, A, A, A, A, A, A, A, |
+G,2 G,2 D,2 D,2 |
+E, E, E, E, E, E, E, E, |
+B, B, B, B, B, B, B, B, |
+E, E, E, E, E, E, E, E, |
+% Bar 110 (2:56)
+B, B, B, B, B, B, B, B, |
+E, E, E, E, E, E, E, E, |
+B, B, B, B, B, B, B, B, |
+D, D, D, D, D, D, D, D, |
+D, D,3 G,2 ^F,2 |
+E, E, E, E, E, E, E, E, |
+B, B, B, B, B, B, B, B, |
+E, z E, G, C,2 C,2 |
+D,2 D,2 E,2 E,2 |
+G, G, G, G, G, G, G, G, |
+% Bar 120 (3:12)
+D, D, D, D, D, D, D, D, |
+A, A, A, A, A, A, A, A, |
+G,2 G,2 D,2 D,2 |
+E,8 |
++mf+ E,8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 130 (3:29)
+z8 |
++f+ E, z E, z E, z E, z |
++mf+ C, z C, z C, z C, z |
++f+ E, z E, z E, z E, z |
++mf+ G, z G, z D, z D, z |
++f+ E, z E, z E, z E, z |
++mf+ C, z C, z C, z C, z |
+E,8 |
++f+ E,4 z4 |
+z8 |
+% Bar 140 (3:45)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 G,2 ^F,2 |
+E,3 E,4 E, |
+B,3 B,4 B, |
+E, G, G, E, E,2 E,2 |
+% Bar 150 (4:01)
+F,2 F,2 G,2 G,2 |
+^A, A, A, A, A, A, A, A, |
+F, F, F, F, F, F, F, F, |
+C C C C C C C C |
+^A,2 A,2 F,2 F,2 |
+F,4 ^A,2 =A,2 |
+G, G, G, G, G, G, G, G, |
+D D D D D D D D |
+G, G, G, G, G, G, G, G, |
+D D D D D D D D |
+% Bar 160 (4:17)
+G, G, G, G, G, G, G, G, |
+D D D D D D D D |
+F F F F F F F F |
+F F F F ^A,2 =A,2 |
+G, G, G, G, G, G, G, G, |
+D D D D D D D D |
+G, z G, ^A, ^D,2 D,2 |
+F,2 F,2 G,2 G,2 |
+^A, A, A, A, A, A, A, A, |
+F, F, F, F, F, F, F, F, |
+% Bar 170 (4:34)
+C C C C C C C C |
+^A, A, A, A, F, F, F, F, |
+z2 G,2 z2 G,2 |
+z2 G,2 z2 G,2 |
+G,2 z2 z4 |]

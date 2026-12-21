@@ -1,0 +1,159 @@
+X: 2
+T: Victory (v4.1) (4:32) - Basic Harp
+%%part-name Basic Harp
+C: Two Steps From Hell
+Z: Raymiond of Gladden
+M: 4/4
+Q: 120
+K: C maj
+
++mf+ d4- d2- d3/2 z/ |
+d4- d2- d3/2 z/ |
+c4- c2- c3/2 z/ |
+c4- c2- c3/2 z/ |
+G4- G2- G3/2 z/ |
+G4- G2- G3/2 z/ |
+^A4- A2- A3/2 z/ |
+^A4- A2- A3/2 z/ |
+d2- d- d3/4 z// d2- d- d3/4 z// |
+% Bar 10 (0:18)
+d2- d- d3/4 z// d2- d- d3/4 z// |
+f2- f- f3/4 z// f2- f- f3/4 z// |
+f2- f- f3/4 z// f2- f- f3/4 z// |
+c2- c- c3/4 z// c2- c- c3/4 z// |
+c2- c- c3/4 z// c2- c- c3/4 z// |
+[A2-a2-] [A-a-] [A3/4a3/4] z// [A2-a2-] [A-a-] [A3/4a3/4] z// |
+[A2-a2-] [A-a-] [A3/4a3/4] z// +f+ [A2-a2-] [A-a-] [A3/4a3/4] z// |
++ff+ ^A,2- A,- A,3/4 z// A,2- A,- A,3/4 z// |
+^A,2 A,2 [C,C] [C,C] [C,C] [C,C] |
+[D,2-D2-] [D,-D-] [D,3/4D3/4] z// [D,2-D2-] [D,-D-] [D,3/4D3/4] z// |
+% Bar 20 (0:38)
+[D,2D2] [D,2D2] [F,F] [F,F] [F,F] [F,F] |
+^A,2- A,- A,3/4 z// A,2- A,- A,3/4 z// |
+^A,2 A,2 [C,C] [C,C] [C,C] [C,C] |
+[D,2-D2-] [D,-D-] [D,3/4D3/4] z// [D,2-D2-] [D,-D-] [D,3/4D3/4] z// |
+[F,2F2] [F,2F2] [F,F] [F,F] [F,F] [F,F] |
+[^A,2-F2-^A2-] [A,-F-A-] [A,3/4F3/4A3/4] z// [A,2-F2-A2-] [A,-F-A-] [A,3/4F3/4A3/4] z// |
+[^A,2F2^A2] [A,2F2A2] [CGc] [CGc] [CGc] [CGc] |
+[D2-A2-d2-] [D-A-d-] [D3/4A3/4d3/4] z// [D2-A2-d2-] [D-A-d-] [D3/4A3/4d3/4] z// |
+[F2c2f2] [F2c2f2] [Fcf] [Fcf] [Fcf] [Fcf] |
+[^A,2-F2-^A2-] [A,-F-A-] [A,3/4F3/4A3/4] z// [A,2-F2-A2-] [A,-F-A-] [A,3/4F3/4A3/4] z// |
+% Bar 30 (0:58)
+[G,2D2G2] [G,2D2G2] [G,DG] [G,DG] [G,DG] [G,DG] |
+[A,2-E2-A2-] [A,-E-A-] [A,3/4E3/4A3/4] z// [A,EA] [A,EA] [A,EA] [A,EA] |
+[A,EA] [A,EA] [A,EA] [A,EA] [A,EA] [A,EA] [A,EA] [A,EA] |
+[D,2-D2-] [D,3/4D3/4] z// [D,D] [D,D] [D,D] [D,D] [E,E] |
+[F,2-F2-] [F,3/4F3/4] z// [F,F] [F,F] [F,F] [F,F] [F,F] |
+[C,2-C2-] [C,3/4C3/4] z// [C,C] [C,C] [C,C] [^A,^A] [=A,=A] |
+[G,2-G2-] [G,3/4G3/4] z// [G,G] [G,G] [G,G] [F,F] [E,E] |
+[D,2-D2-] [D,3/4D3/4] z// [D,D] [D,D] [D,D] [D,D] [E,E] |
+[F,2F2] [F,F] [F,F] [F,F] [F,F] [F,F] [F,F] |
+[C,2-C2-] [C,3/4C3/4] z// [C,C] [C,C] [C,C] [^A,^A] [=A,=A] |
+% Bar 40 (1:18)
+[G,2-G2-] [G,3/4G3/4] z// [G,G] [G,G] [G,G] [F,F] [E,E] |
+[D,2-D2-] [D,3/4D3/4] z// [D,D] [D,D] [D,D] [D,D] [E,E] |
+[F,2-F2-] [F,3/4F3/4] z// [F,F] [F,F] [F,F] [F,F] [F,F] |
+[C,2-C2-] [C,3/4C3/4] z// [C,C] [C,C] [C,C] [^A,^A] [=A,=A] |
+[G,2G2] [G,G] [G,G] [A,A] [G,G] [^A,^A] [G,G] |
+[D,2-D2-] [D,3/4D3/4] z// [D,D] [D,D] [D,D] [D,D] [E,E] |
+[F,2F2] [F,F] [F,F] [F,F] [F,F] [F,F] [F,F] |
+[C,2-C2-] [C,3/4C3/4] z// [C,C] [C,C] [C,C] [^A,^A] [=A,=A] |
+[G,2G2] [G,G] [G,G] [G,G] [G,G] [F,F] [F,F] |
++fff+ ^A, A, A, A, A, A, A, A, |
+% Bar 50 (1:38)
+^A, A, A, A, [C,C] [C,C] [C,C] [C,C] |
+[D,D] [D,D] [D,D] [D,D] [D,D] [D,D] [D,D] [D,D] |
+[D,D] [D,D] [D,D] [D,D] [F,F] [F,F] [F,F] [F,F] |
+^A, A, A, A, A, A, A, A, |
+^A, A, A, A, [C,C] [C,C] [C,C] [C,C] |
+[D,D] [D,D] [D,D] [D,D] [D,D] [D,D] [D,D] [D,D] |
+[F,4-F4-] [F,2-F2-] [F,3/2F3/2] z/ |
+[^A,2-^A2-] [A,-A-] [A,3/4A3/4] z// [A,2-A2-] [A,-A-] [A,3/4A3/4] z// |
+[^A,2^A2] [A,2A2] [Cc] [Cc] [Cc] [Cc] |
+[D2-d2-] [D-d-] [D3/4d3/4] z// [D2-d2-] [D-d-] [D3/4d3/4] z// |
+% Bar 60 (1:58)
+[F2f2] [F2f2] [Ff] [Ff] [Ff] [Ff] |
+[^A,2-^A2-] [A,-A-] [A,3/4A3/4] z// [A,2-A2-] [A,-A-] [A,3/4A3/4] z// |
+[G,2-G2-] [G,-G-] [G,3/4G3/4] z// [G,2-G2-] [G,-G-] [G,3/4G3/4] z// |
+[A,2-A2-] [A,-A-] [A,3/4A3/4] z// [A,2-A2-] [A,-A-] [A,3/4A3/4] z// |
+[A,2-A2-] [A,3/4A3/4] z// [A,A] [A,A] [A,A] [A,A] [A,A] |
+[D2-A2-d2-] [D3/4A3/4d3/4] z// [DAd] [DAd] [DAd] [DAd] [EBe] |
+[F2-c2-f2-] [F3/4c3/4f3/4] z// [Fcf] [Fcf] [Fcf] [Fcf] [Fcf] |
+[C2-G2-c2-] [C3/4G3/4c3/4] z// [CGc] [CGc] [CGc] [^Af^a] [=Ae=a] |
+[G2-d2-g2-] [G3/4d3/4g3/4] z// [Gdg] [Gdg] [Gdg] [Fcf] [EBe] |
+[D2-A2-d2-] [D3/4A3/4d3/4] z// [DAd] [DAd] [DAd] [DAd] [EBe] |
+% Bar 70 (2:18)
+[F2c2f2] [Fcf] [Fcf] [Fcf] [Fcf] [Fcf] [Fcf] |
+[C2-G2-c2-] [C3/4G3/4c3/4] z// [CGc] [CGc] [CGc] [^Af^a] [=Ae=a] |
+[G2-d2-g2-] [G3/4d3/4g3/4] z// [Gdg] [Gdg] [Gdg] [Fcf] [EBe] |
+[D2-A2-d2-] [D3/4A3/4d3/4] z// [DAd] [DAd] [DAd] [DAd] [EBe] |
+[F2-c2-f2-] [F3/4c3/4f3/4] z// [Fcf] [Fcf] [Fcf] [Fcf] [Fcf] |
+[C2-G2-c2-] [C3/4G3/4c3/4] z// [CGc] [CGc] [CGc] [^Af^a] [=Ae=a] |
+[G2d2g2] [Gdg] [Gdg] [Aea] [Gdg] [^Af^a] [Gdg] |
+[D2-A2-d2-] [D3/4A3/4d3/4] z// [DAd] [DAd] [DAd] [DAd] [EBe] |
+[F2c2f2] [Fcf] [Fcf] [Fcf] [Fcf] [Fcf] [Fcf] |
+[C2-G2-c2-] [C3/4G3/4c3/4] z// [CGc] [CGc] [CGc] [^Af^a] [=Ae=a] |
+% Bar 80 (2:38)
+[G2d2g2] [Gdg] [Gdg] [Gdg] [Gdg] [Fcf] [Fcf] |
+[^A,F^A] [A,FA] [A,FA] [A,FA] [A,FA] [A,FA] [A,FA] [A,FA] |
+[^A,F^A] [A,FA] [A,FA] [A,FA] [CGc] [CGc] [CGc] [CGc] |
+[DAd] [DAd] [DAd] [DAd] [DAd] [DAd] [DAd] [DAd] |
+[DAd] [DAd] [DAd] [DAd] [Fcf] [Fcf] [Fcf] [Fcf] |
+[^A,F^A] [A,FA] [A,FA] [A,FA] [A,FA] [A,FA] [A,FA] [A,FA] |
+[^A,F^A] [A,FA] [A,FA] [A,FA] [CGc] [CGc] [CGc] [CGc] |
+[DAd] [DAd] [DAd] [DAd] [DAd] [DAd] [DAd] [DAd] |
+[F4-c4-f4-] [F2-c2-f2-] [F3/2c3/2f3/2] z/ |
+[^A,2-F2-^A2-] [A,-F-A-] [A,3/4F3/4A3/4] z// [A,2-F2-A2-] [A,-F-A-] [A,3/4F3/4A3/4] z// |
+% Bar 90 (2:58)
+[^A,2F2^A2] [A,2F2A2] [CGc] [CGc] [CGc] [CGc] |
+[D2-A2-d2-] [D-A-d-] [D3/4A3/4d3/4] z// [D2-A2-d2-] [D-A-d-] [D3/4A3/4d3/4] z// |
+[F2c2f2] [F2c2f2] [Fcf] [Fcf] [Fcf] [Fcf] |
+[^A,2-F2-^A2-] [A,-F-A-] [A,3/4F3/4A3/4] z// [A,2-F2-A2-] [A,-F-A-] [A,3/4F3/4A3/4] z// |
+[G,2-D2-G2-] [G,-D-G-] [G,3/4D3/4G3/4] z// [G,2-D2-G2-] [G,-D-G-] [G,3/4D3/4G3/4] z// |
+[A,2-E2-A2-] [A,-E-A-] [A,3/4E3/4A3/4] z// [A,2-E2-A2-] [A,-E-A-] [A,3/4E3/4A3/4] z// |
+[A,2-E2-A2-] [A,3/4E3/4A3/4] z// [A,EA] [A,EA] [A,EA] [A,EA] [A,EA] |
++mf+ D A d f a d a f |
+a f d A d +f+ A D A |
+C G c e f g c' d |
+% Bar 100 (3:18)
+e c' g e c' g e c |
+F c f ^g c' g =g f |
+F c f c F c ^g f |
+^D G ^A ^d g ^a =d ^d |
+g ^d ^a g d ^A ^D A |
+^A, F ^A F A f ^a f |
+^G ^d ^g d G d g d |
+G ^A ^d g ^a g d A |
+^F ^A ^c ^f ^a f c A |
+c'3 f- f f- f c- |
+% Bar 110 (3:38)
+c F- F F- F [F,-F-] [F,F] [F,F] |
+[^A,2^A2] [A,2A2] +ff+ [A,2A2] +fff+ [A,2A2] |
+[^A,^A] [A,A] [A,A] [A,A] [A,A] [A,A] [A,A] [A,A] |
+[^D2-^A2-^d2-] [D3/4A3/4d3/4] z// [DAd] [DAd] [DAd] [DAd] [Fcf] |
+[^F2-^c2-^f2-] [F3/4c3/4f3/4] z// [Fcf] [Fcf] [Fcf] [Fcf] [Fcf] |
+[^C2-^G2-^c2-] [C3/4G3/4c3/4] z// [CGc] [CGc] [CGc] [B^fb] [^A=f^a] |
+[^G2-^d2-^g2-] [G3/4d3/4g3/4] z// [Gdg] [Gdg] [Gdg] [^F^c^f] [=F=c=f] |
+[^D2-^A2-^d2-] [D3/4A3/4d3/4] z// [DAd] [DAd] [DAd] [DAd] [Fcf] |
+[^F2^c2^f2] [Fcf] [Fcf] [Fcf] [Fcf] [Fcf] [Fcf] |
+[^C2-^G2-^c2-] [C3/4G3/4c3/4] z// [CGc] [CGc] [CGc] [B^fb] [^A=f^a] |
+% Bar 120 (3:58)
+[^G2-^d2-^g2-] [G3/4d3/4g3/4] z// [Gdg] [Gdg] [Gdg] [^F^c^f] [=F=c=f] |
+[^D2-^A2-^d2-] [D3/4A3/4d3/4] z// [DAd] [DAd] [DAd] [DAd] [Fcf] |
+[^F2-^c2-^f2-] [F3/4c3/4f3/4] z// [Fcf] [Fcf] [Fcf] [Fcf] [Fcf] |
+[^C2-^G2-^c2-] [C3/4G3/4c3/4] z// [CGc] [CGc] [CGc] [B^fb] [^A=f^a] |
+[^G2^d2^g2] [Gdg] [Gdg] [^Af^a] [Gdg] [B^fb] [Gdg] |
+[^D2-^A2-^d2-] [D3/4A3/4d3/4] z// [DAd] [DAd] [DAd] [DAd] [Fcf] |
+[^F2^c2^f2] [Fcf] [Fcf] [Fcf] [Fcf] [Fcf] [Fcf] |
+[^C2-^G2-^c2-] [C3/4G3/4c3/4] z// [CGc] [CGc] [CGc] [B^fb] [^A=f^a] |
+[^G2^d2^g2] [Gdg] [Gdg] [Gdg] [Gdg] [^F^c^f] [Fcf] |
++mf+ ^d4- d2- d3/2 z/ |
+% Bar 130 (4:18)
+^d4- d2- d3/2 z/ |
+^c4- c2- c3/2 z/ |
+^c4- c2- c3/2 z/ |
+^G4- G2- G3/2 z/ |
+^G4- G2- G3/2 z/ |
+B4- B2- B3/2 z/ |
++pp+ B4- B2- B3/2 z/ |
+z8 |]

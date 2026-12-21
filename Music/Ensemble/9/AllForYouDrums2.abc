@@ -1,0 +1,151 @@
+%abc-2.1
+%%song-title       AllForYou
+%%song-duration    3:29
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 18
+T: AllForYou (3:29) - Basic Drum 2
+%%part-name Basic Drum
+Z: Faninreth of Gladden
+M: 4/4
+Q: 139
+K: C maj
+
++ff+ z8 |
+^C,/ z/ C,/ z/ C,/ z/ +mp+ C,/ z/ +mf+ C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +p+ C,/ z/ |
++fff+ ^C,/ z/ +pp+ C,/ z/ +fff+ C,/ z/ +mp+ C,/ z/ +ff+ C,/ z/ +p+ C,/ z/ +f+ C,/ z/ +mf+ C,/ z/ |
+^C,/ z/ +mp+ C,/ z/ +ff+ C,/ z/ +p+ C,/ z/ +fff+ C,/ z/ +mf+ C,/ z/ +f+ C,/ z/ +mp+ C,/ z/ |
++fff+ ^C,/ z/ +mp+ C,/ z/ +mf+ C,/ z/ +p+ C,/ z/ +mf+ C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +mf+ C,/ z/ |
++fff+ ^C,/ z/ +p+ C,/ z/ +fff+ C,/ z/ +p+ C,/ z/ +f+ C,/ z/ +pp+ C,/ z/ +fff+ C,/ z/ +pp+ C,/ z/ |
++f+ ^C,/ z/ +p+ C,/ z/ +mp+ C,/ z/ +pp+ C,/ z/ +f+ C,/ z/ +pp+ C,/ z/ +ff+ C,/ z/ +mf+ C,/ z/ |
++ff+ ^C,/ z/ +p+ C,/ z/ +mp+ C,/ z/ C,/ z/ +p+ C,/ z/ C,/ z/ +mf+ C,/ z/ +f+ C,/ z/ |
++fff+ ^C,/ z/ +p+ C,/ z/ C,/ z/ +mf+ C,/ z/ +mp+ C,/ z/ +fff+ c/ z/ +f+ C,/ z/ +p+ C,/ z/ |
+% Bar 10 (0:15)
+^C,/ z/ +mp+ C,/ z/ C,/ z/ +p+ C,/ z/ C,/ z/ C,/ z/ +f+ C,/ z/ +p+ C,/ z/ |
++ff+ ^C,/ z/ +p+ C,/ z/ +f+ C,/ z/ +mf+ C,/ z/ +f+ C,/ z/ +mf+ c/ z/ +fff+ C,/ z/ +mf+ C,/ z/ |
++mp+ ^C,/ z/ +ppp+ C,/ z/ +mf+ C,/ z/ +mp+ C,/ z/ +f+ C,/ z/ +p+ C,/ z/ +mp+ C,/ z/ C,/ z/ |
++p+ ^C,/ z/ C,/ z/ +mp+ C,/ z/ +mf+ C,/ z/ +ff+ C,/ z/ +mp+ c/ z/ +fff+ C,/ z/ +mp+ C,/ z/ |
+^C,/ z/ +p+ C,/ z/ +fff+ C,/ z/ +mp+ C,/ z/ +mf+ C,/ z/ C,/ z/ +mp+ C,/ z/ C,/ z/ |
+^C,/ z/ +ppp+ C,/ z/ +f+ C,/ z/ +p+ C,/ z/ +mp+ C,/ z/ +mf+ C,/ z5/2 |
+z2 +ff+ A/ z3/2 +fff+ c/ z3/2 c/ z3/2 |
+c/ z3/2 c/ z3/2 c/ z3/2 c/ z3/2 |
+A/ z3/2 c/ z3/2 c/ z3/2 c/ z3/2 |
+c/ z/ +mp+ c/ z/ +fff+ c/ z3/2 c/ z3/2 c/ z3/2 |
+% Bar 20 (0:32)
+c/ z3/2 c/ z/ +ppp+ c/ z/ +fff+ c/ z/ +pp+ c/ z/ +fff+ c/ z/ +mp+ c/ z/ |
++fff+ c/ z3/2 c/ z3/2 c/ z3/2 c/ z/ +mp+ c/ z/ |
++fff+ c/ z/ +f+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +ppp+ c/ z/ +fff+ c/ z/ +pppp+ c/ z/ |
++fff+ c/ z3/2 c/ z/ +ppp+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +f+ c/ z/ |
++ff+ c/ z/ +mp+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +ff+ c/ z/ +fff+ c/ z/ c/ z/ |
++f+ c/ z/ +mp+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +mp+ c/ z/ |
++fff+ c/ z/ +pppp+ c/ z/ +ff+ c/ z11/2 |
+z4 z G/ +mf+ G/ +fff+ A/ z3/2 |
++ff+ ^C,/ z/ C,/ z/ C,/ z/ +mp+ C,/ z/ +mf+ C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +p+ C,/ z/ |
++fff+ ^C,/ z/ +pp+ C,/ z/ +fff+ C,/ z/ +mp+ C,/ z/ +ff+ C,/ z/ +p+ C,/ z/ +f+ C,/ z/ +mf+ C,/ z/ |
+% Bar 30 (0:50)
+^C,/ z/ +mp+ C,/ z/ +ff+ C,/ z/ +p+ C,/ z/ +fff+ C,/ z/ +mf+ C,/ z/ +f+ C,/ z/ +mp+ C,/ z/ |
++fff+ ^C,/ z/ +mp+ C,/ z/ +mf+ C,/ z/ +p+ C,/ z/ +mf+ C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +mf+ C,/ z/ |
++fff+ ^C,/ z/ +p+ C,/ z/ +fff+ C,/ z/ +p+ C,/ z/ +f+ C,/ z/ +pp+ C,/ z/ +fff+ C,/ z/ +pp+ C,/ z/ |
++f+ ^C,/ z/ +p+ C,/ z/ +mp+ C,/ z/ +pp+ C,/ z/ +f+ C,/ z/ +pp+ C,/ z/ +ff+ C,/ z/ +mf+ C,/ z/ |
++ff+ ^C,/ z/ +p+ C,/ z/ +mp+ C,/ z/ C,/ z/ +p+ C,/ z/ C,/ z/ +mf+ C,/ z/ +f+ C,/ z/ |
++fff+ ^C,/ z/ +p+ C,/ z/ C,/ z/ +mf+ C,/ z/ +mp+ C,/ z/ +fff+ c/ z/ +f+ C,/ z/ +p+ C,/ z/ |
+^C,/ z/ +mp+ C,/ z/ C,/ z/ +p+ C,/ z/ C,/ z/ C,/ z/ +f+ C,/ z/ +p+ C,/ z/ |
++ff+ ^C,/ z/ +p+ C,/ z/ +f+ C,/ z/ +mf+ C,/ z/ +f+ C,/ z/ +mf+ c/ z/ +fff+ C,/ z/ +mf+ C,/ z/ |
++mp+ ^C,/ z/ +ppp+ C,/ z/ +mf+ C,/ z/ +mp+ C,/ z/ +f+ C,/ z/ +p+ C,/ z/ +mp+ C,/ z/ C,/ z/ |
++p+ ^C,/ z/ C,/ z/ +mp+ C,/ z/ +mf+ C,/ z/ +ff+ C,/ z/ +mp+ c/ z/ +fff+ C,/ z/ +mp+ C,/ z/ |
+% Bar 40 (1:07)
+^C,/ z/ +p+ C,/ z/ +fff+ C,/ z/ +mp+ C,/ z/ +mf+ C,/ z/ C,/ z/ +mp+ C,/ z/ C,/ z/ |
+^C,/ z/ +ppp+ C,/ z/ +f+ C,/ z/ +p+ C,/ z/ +mp+ C,/ z/ +mf+ C,/ z5/2 |
+z2 +ff+ A/ z3/2 +fff+ c/ z3/2 c/ z3/2 |
+c/ z3/2 c/ z3/2 c/ z3/2 c/ z3/2 |
+A/ z3/2 c/ z3/2 c/ z3/2 c/ z3/2 |
+c/ z/ +mp+ c/ z/ +fff+ c/ z3/2 c/ z3/2 c/ z3/2 |
+c/ z3/2 c/ z/ +ppp+ c/ z/ +fff+ c/ z/ +pp+ c/ z/ +fff+ c/ z/ +mp+ c/ z/ |
++fff+ c/ z3/2 c/ z3/2 c/ z3/2 c/ z/ +mp+ c/ z/ |
++fff+ c/ z/ +f+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +ppp+ c/ z/ +fff+ c/ z/ +pppp+ c/ z/ |
++fff+ c/ z3/2 c/ z/ +ppp+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +f+ c/ z/ |
+% Bar 50 (1:24)
++ff+ c/ z/ +mp+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +ff+ c/ z/ +fff+ c/ z/ c/ z/ |
++f+ c/ z/ +mp+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +mp+ c/ z/ |
++fff+ c z c/ z3/2 c/ z3/2 c z |
+c/ z15/2 |
+A/ z3/2 +f+ G/ z3/2 +fff+ G/ z3/2 G/ z3/2 |
++f+ G/ z3/2 +fff+ G/ z3/2 G/ z3/2 +ff+ G/ z3/2 |
++mf+ G/ z3/2 +ff+ G/ z3/2 +fff+ G/ z3/2 G/ z3/2 |
+G/ z3/2 G/ z3/2 G/ z3/2 +f+ A/ z/ A/ z/ |
++mp+ G/ z3/2 +ff+ G/ z3/2 +fff+ G/ z3/2 G/ z3/2 |
+G/ z3/2 G/ z3/2 G/ z3/2 +f+ A/ z/ +mf+ A/ z/ |
+% Bar 60 (1:41)
+G/ z3/2 +fff+ G/ z3/2 +mf+ G/ z3/2 +fff+ G/ z3/2 |
++mf+ G/ z3/2 +fff+ G/ z/ +ff+ G/ z/ +fff+ G/ z/ +p+ G/ z/ +ff+ G/ z/ +mf+ G/ z/ |
+z8 |
++fff+ A/ z3/2 G/ z3/2 G/ z3/2 G/ z3/2 |
+G/ z3/2 G/ z3/2 +mf+ G/ z3/2 +fff+ G/ z3/2 |
++f+ G/ z3/2 +fff+ G/ z3/2 G/ z3/2 G/ z3/2 |
+G/ z3/2 G/ z3/2 +f+ G/ z3/2 +mf+ G/ z3/2 |
++fff+ G/ z3/2 +ff+ G/ z3/2 +fff+ G/ z3/2 G/ z3/2 |
++ff+ G/ z3/2 +f+ G/ z3/2 +fff+ G/ z3/2 G/ z3/2 |
++ff+ G/ z3/2 +fff+ G/ z3/2 G/ z3/2 G/ z3/2 |
+% Bar 70 (1:59)
+G/ z3/2 G/ z3/2 G/ z3/2 A/ z3/2 |
+G/ z3/2 G/ z3/2 G/ z3/2 +f+ G/ z3/2 |
++fff+ G/ z3/2 +f+ G/ z3/2 +fff+ G/ z3/2 A/ z3/2 |
+G/ z3/2 G/ z3/2 G/ z3/2 G/ z3/2 |
+G/ z3/2 G/ z3/2 +ff+ G/ z3/2 +fff+ G/ z3/2 |
+G/ z3/2 G/ z3/2 G/ z3/2 G/ z3/2 |
+G/ z3/2 G/ z3/2 G/ z3/2 G/ z3/2 |
++f+ G/ z3/2 +fff+ G/ z3/2 +f+ G/ z3/2 +fff+ G/ z3/2 |
++ff+ G/ z3/2 +f+ G/ z3/2 +fff+ G/ z3/2 G/ z3/2 |
+[^C,/A/] z/ +ff+ C,/ z/ C,/ z/ +mp+ C,/ z/ +mf+ C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +p+ C,/ z/ |
+% Bar 80 (2:16)
++fff+ ^C,/ z/ +pp+ C,/ z/ +fff+ C,/ z/ +mp+ C,/ z/ +ff+ C,/ z/ +p+ C,/ z/ +f+ C,/ z/ +mf+ C,/ z/ |
+^C,/ z/ +mp+ C,/ z/ +ff+ C,/ z/ +p+ C,/ z/ +fff+ C,/ z/ +mf+ C,/ z/ +f+ C,/ z/ +mp+ C,/ z/ |
++fff+ ^C,/ z/ +mp+ C,/ z/ +mf+ C,/ z/ +p+ C,/ z/ +mf+ C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +mf+ C,/ z/ |
++fff+ ^C,/ z/ +p+ C,/ z/ +fff+ C,/ z/ +p+ C,/ z/ +f+ C,/ z/ +pp+ C,/ z/ +fff+ C,/ z/ +pp+ C,/ z/ |
++f+ ^C,/ z/ +p+ C,/ z/ +mp+ C,/ z/ +pp+ C,/ z/ +f+ C,/ z/ +pp+ C,/ z/ +ff+ C,/ z/ +mf+ C,/ z/ |
++ff+ ^C,/ z/ +p+ C,/ z/ +mp+ C,/ z/ C,/ z/ +p+ C,/ z/ C,/ z/ +mf+ C,/ z/ +f+ C,/ z/ |
++fff+ ^C,/ z/ +p+ C,/ z/ C,/ z/ +mf+ C,/ z/ +mp+ C,/ z/ +fff+ c/ z/ +f+ C,/ z/ +p+ C,/ z/ |
+^C,/ z/ +mp+ C,/ z/ C,/ z/ +p+ C,/ z/ C,/ z/ C,/ z/ +f+ C,/ z/ +p+ C,/ z/ |
++ff+ ^C,/ z/ +p+ C,/ z/ +f+ C,/ z/ +mf+ C,/ z/ +f+ C,/ z/ +mf+ c/ z/ +fff+ C,/ z/ +mf+ C,/ z/ |
++mp+ ^C,/ z/ +ppp+ C,/ z/ +mf+ C,/ z/ +mp+ C,/ z/ +f+ C,/ z/ +p+ C,/ z/ +mp+ C,/ z/ C,/ z/ |
+% Bar 90 (2:33)
++p+ ^C,/ z/ C,/ z/ +mp+ C,/ z/ +mf+ C,/ z/ +ff+ C,/ z/ +mp+ c/ z/ +fff+ C,/ z/ +mp+ C,/ z/ |
+^C,/ z/ +p+ C,/ z/ +fff+ C,/ z/ +mp+ C,/ z/ +mf+ C,/ z/ C,/ z/ +mp+ C,/ z/ C,/ z/ |
+^C,/ z/ +ppp+ C,/ z/ +f+ C,/ z/ +p+ C,/ z/ +mp+ C,/ z/ +mf+ C,/ z5/2 |
+z2 +fff+ A/ z11/2 |
+z8 |
+^C,/ z/ +ppp+ C,/ z/ +fff+ C,/ z/ +f+ C,/ z/ +fff+ C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +f+ C,/ z/ |
++fff+ ^C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +p+ C,/ z/ +fff+ C,/ z/ +mf+ C,/ z/ |
++ff+ ^C,/ z/ +mf+ C,/ z/ +fff+ C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +mf+ C,/ z/ |
++fff+ ^C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ C,/ z/ C,/ z/ +mf+ C,/ z/ +fff+ C,/ z/ +p+ C,/ z/ |
++fff+ ^C,/ z/ +p+ C,/ z/ +fff+ C,/ z/ +mf+ C,/ z/ +ff+ C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +ff+ C,/ z/ |
+% Bar 100 (2:50)
++fff+ ^C,/ z/ +mf+ C,/ z/ +fff+ C,/ z/ +mf+ C,/ z/ +fff+ C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +mp+ C,/ z/ |
++fff+ ^C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +mf+ C,/ z/ +fff+ C,/ z/ +mf+ C,/ z/ |
++fff+ ^C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +mp+ C,/ z/ +fff+ C,/ z/ +ff+ C,/ z/ |
+c z +fff+ c z c z +f+ c z |
++fff+ A z7 |
+A/ z3/2 c/ z3/2 c/ z3/2 c/ z3/2 |
+c/ z/ +mp+ c/ z/ +fff+ c/ z3/2 c/ z3/2 c/ z3/2 |
+c/ z3/2 c/ z/ +ppp+ c/ z/ +fff+ c/ z/ +pp+ c/ z/ +fff+ c/ z/ +mp+ c/ z/ |
++fff+ c/ z3/2 c/ z3/2 c/ z3/2 c/ z/ +mp+ c/ z/ |
++fff+ c/ z/ +f+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +ppp+ c/ z/ +fff+ c/ z/ +pppp+ c/ z/ |
+% Bar 110 (3:08)
++fff+ c/ z3/2 c/ z/ +ppp+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +f+ c/ z/ |
++ff+ c/ z/ +mp+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +ff+ c/ z/ +fff+ c/ z/ c/ z/ |
++f+ c/ z/ +mp+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +mp+ c/ z/ |
++fff+ A/ z3/2 c/ z3/2 c/ z3/2 c/ z3/2 |
+c/ z/ +mp+ c/ z/ +fff+ c/ z3/2 c/ z3/2 c/ z3/2 |
+c/ z3/2 c/ z/ +ppp+ c/ z/ +fff+ c/ z/ +pp+ c/ z/ +fff+ c/ z/ +mp+ c/ z/ |
++fff+ c/ z3/2 c/ z3/2 c/ z3/2 c/ z/ +mp+ c/ z/ |
++fff+ c/ z/ +f+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +ppp+ c/ z/ +fff+ c/ z/ +pppp+ c/ z/ |
++fff+ c/ z3/2 c/ z/ +ppp+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +f+ c/ z/ |
++ff+ c/ z/ +mp+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +ff+ c/ z/ +fff+ c/ z/ c/ z/ |
+% Bar 120 (3:25)
++f+ c/ z/ +mp+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +mf+ c/ z/ +fff+ c/ z/ +mp+ c/ z/ |
++fff+ c/ z/ +pppp+ c/ z/ +ff+ c/ z11/2 |
+z8 |]
+
+
+

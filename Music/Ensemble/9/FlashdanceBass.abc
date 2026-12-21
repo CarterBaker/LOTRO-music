@@ -1,0 +1,127 @@
+X: 3
+T: Flashdance (What A Feeling) (3:33) - Basic Theorbo
+%%part-name Basic Theorbo
+C: Irene Cara
+Z: Faninreth of Gladden
+M: 4/4
+Q: 126
+K: C maj
+
+%%Q: 96
++fff+ z21/2 |
+^A,63/8 +ff+ D21/16 ^D21/16 |
+F21/16 +fff+ C21/16 F,21/8- F,21/8 +ff+ A,21/16 ^A,21/16 |
+C63/8 ^D21/16 F21/16 |
++fff+ G21/16 +ff+ D21/16 G,21/8- G,21/8 F,21/32 ^F,21/32 G,21/16 |
+^A,63/8 +fff+ D21/16 +ff+ ^D21/16 |
+F63/8 F21/32 E21/32 ^D21/32 =D21/64 ^C21/64 |
+C63/8 ^D21/16 F21/16 |
++fff+ G21/4- G21/16 +ff+ D21/16 G,21/8 |
+% Bar 10 (0:22)
+^D63/8 D21/32 =D21/32 ^C21/32 =C21/64 B,21/64 |
+^A,63/8 A,21/8 |
+^G,21/4- G,21/16 ^D21/16 +mf+ ^G21/16 D21/16 |
++fff+ F,21/4- F,21/16 C21/16 +mf+ F21/16 C21/16 |
++ff+ ^A,63/8 D21/16 ^D21/16 |
+F63/8 F21/32 E21/32 ^D21/32 =D21/64 ^C21/64 |
++fff+ C63/8 +ff+ ^D21/16 F21/16 |
+G63/8 +fff+ G,21/32 ^G,21/64 A,21/64 ^A,21/64 B,21/64 [C21/64^C21/64] D21/64 |
++ff+ ^D63/8 D21/32 =D21/32 ^C21/32 =C21/64 B,21/64 |
+^A,21/4- A,63/16 +fff+ A,21/16 |
+% Bar 20 (0:47)
+%%Q: 126
++ff+ ^G,2 G,2 G,2 G,2 |
+^G,2 G,2 G, G, G,2 |
+F,2 F,2 F,2 F,2 |
+F,2 F,2 F,2 F,2 |
+^A,3 A, A,2 D, ^D, |
+F,3 F, F,2 A, ^A, |
+C3 C C2 ^D, F, |
+G,3 G, G,2 G, F, |
+^D,3 D, D,2 G, A, |
+^A,3 A, A,2 A, F, |
+% Bar 30 (1:06)
+^G,2 G,2 G, G, G,2 |
+F,3 F, F, F, z F, |
+G,2 G G, F,2 F F, |
+^D,2 ^D D, D, D z G, |
+G,2 G G, F,2 F F, |
+^D,2 ^D D, D, F z ^A, |
+^A, A, z C C C z C |
+D D z ^D D D ^D,2 |
+F,2 F2 F, F, F2 |
+F,2 F2 F, F, z G, |
+% Bar 40 (1:25)
+G,2 G G, F,2 F F, |
+^D,2 ^D D, D, F z G, |
+G,2 G G, F,2 F F, |
+^D,2 ^D D, D, F z ^A, |
+^A, A, z C C C z C |
+D D z ^D2 D ^D,2 |
+F,2 F2 F, F, F2 |
+F,2 F2 F, F, F2 |
+^A,2 z A, A,2 D, ^D, |
+F,2 z F, F,2 A, ^A, |
+% Bar 50 (1:44)
+C2 z C C2 ^D, F, |
+G,2 z G, G,2 G, F, |
+^D,2 z D, D,2 G, A, |
+^A,2 z A, A,2 A, F, |
+^G,2 G,2 G, G, G,2 |
+F,2 F,2 F, F, z F, |
+^A,3 A, A,2 D, ^D, |
+F,3 F, F,2 A, ^A, |
+C3 C C2 ^D, F, |
+G,3 G, G,2 G, F, |
+% Bar 60 (2:03)
+^D,3 D, D,2 G, A, |
+^A,3 A, A,2 A, F, |
+^G,2 G,2 G, G, G,2 |
+F,3 F, F, F, z F, |
+G,2 G G, F,2 F F, |
+^D,2 ^D D, D, D z G, |
+G,2 G G, F,2 F F, |
+^D,2 ^D D, D, F z ^A, |
+^A, A, z C C C z C |
+D D z ^D D D ^D,2 |
+% Bar 70 (2:22)
+F,2 F2 F, F, F2 |
+F,2 F2 F, F, z G, |
+G,2 G G, F,2 F F, |
+^D,2 ^D D, D, F z G, |
+G,2 G G, F,2 F F, |
+^D,2 ^D D, D, F z ^A, |
+^A, A, z C C C z C |
+D D z ^D2 D ^D,2 |
+F,2 F2 F, F, F2 |
+F,2 F2 F, F, F2 |
+% Bar 80 (2:41)
+^G, G, z ^G G, G, z G |
+^G, G, z ^G G, G, z G |
+F, F, z F F, F, z F |
+F, F, z F F, F, z F |
+^G, G, z ^G G, G, z G |
+^G, G, z ^G G, G, z G |
+F, F, z F F, F, z F |
+F, F, z F F, F, z G, |
+G, G, z3 G, G, z |
+^D, D, D, z2 F, F, z |
+% Bar 90 (3:00)
+G, G, z3 G, G, z |
+^D, D, D, z2 F, F, z |
+^A, A, z C C C z C |
+D D z ^D2 D ^D,2 |
+F,2 F2 F, F, F2 |
+F, F, F2 F, F, F G, |
+G, G, G G, F, F, F F, |
+^D, D, ^D D, F, F, F G, |
+G, G, G G, F, F, F F, |
+^D, D, ^D D, F, F, F G, |
+% Bar 100 (3:19)
+G, G, G G, F, F, F F, |
+^D, D, ^D D, F, F, F G, |
+G, G, G G, F, F, F F, |
+^D, D, ^D D, F, F, F G, |
+G,2 G,3 D, F, G,- |
+G, D, F, ^A,5- |
+^A,4 A, z3 |]

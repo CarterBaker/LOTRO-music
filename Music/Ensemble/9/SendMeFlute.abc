@@ -1,0 +1,127 @@
+X: 4
+T: Send Me On My Way (3:13) - Basic Flute
+%%part-name Basic Flute
+%%made-for Basic Flute
+C: Rusted Root
+Z: Raymiond of Gladden
+M: 4/4
+Q: 120
+K: C maj
+L: 1/8
+
++fff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+C2 G G z D2 z |
+% Bar 10 (0:18)
+c3/2 c3/2 c z G3 |
+z G2 G d2 c2 |
+z G2 G d3/2 B B/ c- |
+c z7 |
+z5 G/ G/ A F/ F/ |
+G2 z6 |
+z7 G |
+C2 G G z D E2 |
+z E2 E E D C2 |
+z G2 G d2 c2 |
+% Bar 20 (0:38)
+z G2 G d c B B/ c/- |
+c2 z6 |
+z5 G/ G/ A F/ F/ |
+G2 z6 |
+z8 |
+z e2 e e2 e2 |
+e2/3 d2/3 c2/3 z c z c/ c/ c z |
+z c c/ c [G3/2g3/2] c c c |
+z A A/ A [A3/2a3/2] A A A |
+z e2 e e2 e2 |
+% Bar 30 (0:58)
+e2/3 d2/3 c2/3 z c z c/ c/ c z |
+z c c/ c [G3/2g3/2] c c c |
+z B B/ B [G4g4] [A/a/] |
+[G8g8] |
+%%Q: 60
+z7/2
+	%%Q: 120
+	z// e/ d/ B/ G/ c2 z2 |
+z2 e/ d/ B/ G/ c2 z2 |
+z2 e/ e/ e/ e/ e d c2 |
+z2 G/ G/ G/ d3/2 c3 |
+z2 e/ d/ B/ G/ c2 z2 |
+z2 e/ d/ B/ G/ c2 z2 |
+% Bar 40 (1:18)
+z2 G/ G/ G/ d3/2 c3 |
+z2 G2 d c3 |
+z8 |
+z +f+ D/ C/ D D C2 z2 |
+z/ D C/ D D C4 |
+z D/ C/ D D C2 z2 |
+z/ D C/ D D C4 |
+z D/ C/ D D C2 z2 |
+z/ D C/ D D C4 |
+z D/ C/ D D C2 z2 |
+% Bar 50 (1:38)
+z/ D C/ D D z4 |
+z D/ C/ D D C2 z2 |
+z/ D C/ D D C4 |
+z D/ C/ D D C2 z2 |
+z/ D C/ D D C4 |
+z D/ C/ D D C2 z2 |
+z/ D C/ D D C4 |
+z D/ C/ D D C2 z2 |
+z/ D C/ D D +fff+ C2 G G |
+z D3 c3/2 c3/2 c |
+% Bar 60 (1:58)
+z G3 z G2 G |
+d2 c2 z G2 G |
+d3/2 B B/ c2 z3 |
+z8 |
+z G/ G/ A F/ F/ G2 z2 |
+z8 |
+z3 G C2 G G |
+z D E2 z E2 E |
+E D C2 z G2 G |
+d2 c2 z G2 G |
+% Bar 70 (2:18)
+d2 d d d/ e3 z/ |
+z8 |
+z G/ G/ A F/ F/ G2 z2 |
+z8 |
+z5 e2 e |
+e2 e2 e3/4 d/ c3/4 z c |
+z c/ c/ c z2 c c/ c [G/-g/-] |
+[Gg] c c c z A A/ A [A/-a/-] |
+[Aa] A A A z e2 e |
+e2 e2 e3/4 d/ c3/4 z c |
+% Bar 80 (2:38)
+z c/ c/ c z2 c c/ c [G/-g/-] |
+[Gg] c c c z B B/ B [G/-g/-] |
+[G7/2g7/2] [A/a/] [G4-g4-] |
+[G2g2] e/ d/ B/ G/ c4 |
+z2 e/ d/ B/ G/ c4 |
+z2 G/ G/ G/ d3/2 c3 |
+z2 G2 d c3 |
+z5 e2 e |
+e2 e2 e3/4 d/ c3/4 z c |
+z c/ c/ c z2 c c/ c [G/-g/-] |
+% Bar 90 (2:58)
+[Gg] c c c z A A/ A [A/-a/-] |
+[Aa] A A A z e2 e |
+e2 e2 e2/3 d2/3 c2/3 z c |
+z c/ c/ c z
+	%%Q: 113
+	z120/113 c120/113 c60/113 c120/113 [G60/113-g60/113-] |
+[G120/113g120/113] c120/113 c120/113 c120/113
+	%%Q: 105
+	z8/7 B8/7 B4/7 B8/7 [G4/7-g4/7-] |
+[G4g4] [A4/7a4/7]
+	%%Q: 97
+	[G480/97-g480/97-] |
+[G480/97g480/97]
+	%%Q: 90
+	[C8/3c8/3] z8/3 |]

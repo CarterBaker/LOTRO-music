@@ -1,0 +1,147 @@
+X: 61
+T: Moran's Return (4:27) - Basic Bassoon
+%%part-name Basic Bassoon
+%%made-for Basic Bassoon
+C: The Whistlebinkies (MIDI by Valorye MacSiolesean)
+Z: Raymiond of Sting
+M: 4/4
+Q: 89
+K: C maj
+L: 1/8
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+%%Q: 80
+z267/40
+	%%Q: 89
+	z2 |
+% Bar 10 (0:25)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4
+	%%Q: 80
+	z89/40
+	%%Q: 89
+	z2 |
+^D4 C4 |
+^D4 C4 |
+% Bar 20 (0:52)
+F4 F4 |
+F4 ^A,4 |
+^D4 ^A,4 |
+C4 G,4 |
+^D4 C4 |
+F4
+	%%Q: 80
+	^D89/20 |
+%%Q: 89
+^D4 C4 |
+^D4 C4 |
+F4 F4 |
+F4 ^A,4 |
+% Bar 30 (1:19)
+^D4 ^A,4 |
+C4 G,4 |
+^D4 C4 |
+F4 ^D3 z |
+F8 |
+^D8 |
+^D4 C4 |
+F8 |
+F8 |
+^D8 |
+% Bar 40 (1:46)
+^D4 C4 |
+%%Q: 80
+F89/20 ^D89/40-
+	%%Q: 89
+	D z |
+F4 F4 |
+^D4 D4 |
+^D4 C4 |
+F8 |
+F4 F4 |
+^D4 D4 |
+^D4 C4 |
+%%Q: 80
+F89/20 ^D267/80 z89/80 |
+% Bar 50 (2:14)
+%%Q: 89
+^D4 C4 |
+^D4 C4 |
+F4 F4 |
+F4 ^A,4 |
+^D4 ^A,4 |
+C4 G,4 |
+^D4 C4 |
+F4 ^D4 |
+^D4 C4 |
+^D4 C4 |
+% Bar 60 (2:41)
+F4 F4 |
+F4 ^A,4 |
+^D4 ^A,4 |
+C4 G,4 |
+^D4 C4 |
+F4
+	%%Q: 80
+	^D267/80 z89/80 |
+%%Q: 89
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (3:08)
+z8 |
+z8 |
+z8 |
+z6 G,/ ^G,/ ^A, |
+F4 F4 |
+^D4 D4 |
+^D4 C4 |
+F8 |
+F4 F4 |
+^D4 D4 |
+% Bar 80 (3:35)
+^D4 C4 |
+F4 ^D3 z |
+^D4 C4 |
+^D4 C4 |
+F4 F4 |
+F4 ^A,4 |
+^D4 ^A,4 |
+C4 G,4 |
+^D4 C4 |
+F4 ^D4 |
+% Bar 90 (4:02)
+^D4 C4 |
+^D4 C4 |
+F4 F4 |
+F4 ^A,4 |
+^D4 ^A,4 |
+C4 G,4 |
+^D4
+	%%Q: 80
+	C89/20 |
+%%Q: 69
+F89/69-
+	%%Q: 50
+	F267/50
+	%%Q: 80
+	^D267/80-
+	%%Q: 40
+	D89/80-
+	%%Q: 30
+	D89/60- |
+^D89/15 |]

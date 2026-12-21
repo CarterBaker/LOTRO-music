@@ -1,0 +1,115 @@
+X: 19
+T: My Lie (duet w/ fiddle) (3:04) - Lonely Mountain Fiddle
+%%part-name Lonely Mountain Fiddle
+C: Masaru Yokoyama
+Z: Raymiond of Gladden
+M: 3/4
+Q: 86
+K: C maj
+
++mp+ f6- |
+f2- f3/2 z5/2 |
+f6- |
+f2- f3/2 z5/2 |
+e6- |
+e2- e3/2 z5/2 |
+%%Q: 18
+a86/9- a43/12
+	%%Q: 86
+	z13/4 |
++mf+ D, A, D2- D- D3/4 z// |
+E, C D2- D- D3/4 z// |
+% Bar 10 (0:22)
+F,2 C2 f e |
+c G f e c G |
+F,2 c G f c |
+g c f c- c e- |
+e- e3/4 z// F,2 G c |
+f e c G e c |
+f e c G f e |
+c G f e c G |
+F,4- F,- F,3/4 z// |
+z6 |
+% Bar 20 (0:43)
+z4
+	%%Q: 18
+	z43/9 z43/12
+	%%Q: 86
+	z// |
+z4 +f+ [E,2E2] |
+[F,4-F4-] [F,-F-] [F,3/4F3/4] z// |
+[G,4-D4-G4-] [G,-D-G-] [G,3/4D3/4G3/4] z// |
+[A,2-G2-] [A,-G-] [A,3/4G3/4] z// G2 |
+E,2- E,- E,3/4 z// C2 |
+[F,4-C4-] [F,-C-] [F,3/4C3/4] z// |
+[G,2-D2-] [G,-D-] [G,3/4D3/4] z// G2 |
+[A,4-G4-] [A,-G-] [A,3/4G3/4] z// |
+G d e z z2 |
+% Bar 30 (1:06)
+F d e z z2 |
+E d- d2- d- d3/4 z// |
+A, e- e2- e- e3/4 z// |
+G, B- B2- B- B3/4 z// |
+E,4- E,- E,3/4 z// |
++mf+ E,4- E,- E,3/4 z// |
++mp+ G2 d2 G2- |
+G- G3/4 z// +mf+ G2- G- G3/4 z// |
+F,2 C2 F2 |
+F,2 C2 F2 |
+% Bar 40 (1:27)
+F,2 D2 G2 |
+F,2 D2 G2 |
+E,2 D2 G2 |
+E,2 D2 G2 |
+A,2 G2 c2 |
++f+ A,2 G2 c2 |
+D,2 A,2 F2 |
+c2 A2 F2 |
+G,2 F2 c2 |
+^G,2 E,2 G,2 |
+% Bar 50 (1:48)
+A,2 E2 c2 |
+B2 A2 A,2 |
+G,2 D2 B2 |
++ff+ G,2 D2 B2 |
+F,2 C2 [A2c2] |
++fff+ F,2 C2 [A2c2] |
+F,2 D2 [B2d2] |
+G2 D2 [B2d2g2] |
+E,2 G2 [B2d2] |
+[d2g2] [B2d2] G2 |
+% Bar 60 (2:09)
+[A,2G2] G2 [c2g2] |
+d2 +ff+ g2 +f+ e2- |
+%%Q: 54
+e172/27- e43/27- e43/54- e43/216 z43/216
+	%%Q: 86
+	z// |
+z2 +mf+ D,2- D,2- |
+D,- D,3/4 z// D2- D- D3/4 z// |
+G2 F,2- F,2- |
+F,4- F,3/2 z/ |
+z2
+	%%Q: 14
+	z43/7
+	%%Q: 86
+	G, E G |
+z G z2 c2 |
+G4- G- G3/4 z// |
+% Bar 70 (2:33)
++f+ [A,4-G4-c4-] [A,-G-c-] [A,3/4G3/4c3/4] z// |
+E,4- E,- E,3/4 z// |
+F,2- F,- F,3/4 z// c2 |
+[G,4-D4-B4-] [G,-D-B-] [G,3/4D3/4B3/4] z// |
+[A,4-G4-] [A,-G-] [A,3/4G3/4] z// |
++ff+ [^A,6-F6-G6-] |
+[^A,4-F4-G4-] [A,3/2F3/2G3/2] z/ |
++fff+ c'6- |
+c'4- c'3/2 z/ |
++f+ [^A,4-F4-G4-] [A,-F-G-] [A,3/4-F3/4G3/4] A,//- |
+% Bar 80 (2:54)
++mf+ [^A,6G6-] |
++f+ [^A,6-G6] |
++mf+ [^A,6G6-] |
++f+ [^A,6-G6-] |
+[^A,4-G4-] [A,3/4G3/4-] G// z |]

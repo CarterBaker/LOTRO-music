@@ -1,0 +1,92 @@
+%abc-2.1
+%%song-title       It's Too Late
+%%song-duration    2:45
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 4
+T: It's Too Late (2:45) - Horn2
+%%part-name Horn2
+Z: Kaoss of Gladden
+M: 4/4
+Q: 100
+K: C maj
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:21)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:45)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:09)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:33)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:57)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+B,4- B,2- B,- B,// A,3/4- |
+A,// z3/4 +fff+ D- D2- D- D// z E// z// +mp+ F// +mf+ E// z// +ff+ D/ |
+% Bar 60 (2:21)
+z/ +fff+ G3/4 z// +f+ E z/ +fff+ E/ z// +mf+ D z// +ff+ C3/4 B, z// +f+ C- |
+C// z// A,3/4 z/ +fff+ E3/2 z// C3/4 z// +ff+ A, G,3/4 +f+ E,3/4 G,3/4 +mf+ A,//- |
+A,// z3/4 +fff+ A,- A,2- A,4- |
+A,// z5/4 E z/ G3/4 z// +f+ E- E// +mf+ A, z// +fff+ D3/4 z// +ff+ C/ |
+A, z// +f+ G,/ z// +ff+ A,3/4 G,/ z// E, D,/ z/ +fff+ E,5/2- |
+E,4- E,/ z// G, z// +ff+ A,3/4 z// +fff+ B,- |
+B,3/4 z/ B,5/4 z/ +ff+ B,- B,4- |
+B,4- B,- B,3/4 z/ +f+ D C3/4 |
+z3/4 +mf+ A,27/4 z// +mp+ G,//- |
+G,3/2 +mf+ E,13/2- |
+% Bar 70 (2:45)
+E, z z2 z4 |]
+

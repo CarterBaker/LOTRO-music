@@ -1,0 +1,126 @@
+%abc-2.1
+%%song-title       What Child Is This
+%%song-composer    Christmas
+%%song-duration    2:28
+%%song-transcriber Converted by Kellinore of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 8
+T: What Child Is This (2:28) - Basic Drum
+%%part-name Basic Drum
+C: Christmas
+Z: Converted by Kellinore of Gladden
+M: 3/4
+Q: 120
+K: C maj
+
++ff+ z6 |
+[^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z ^C,/ [C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z ^C,/ [C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z ^C,/ [C,/^D/] z3/2 +f+ D/ z/ [C,/D/] z/ |
+% Bar 10 (0:13)
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z ^C,/ [C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z/ [C,/D/] z/ |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
+% Bar 20 (0:28)
++ff+ [^C/G/] z ^C,/ [C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z ^C,/ [C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z ^C,/ [C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z ^C,/ [C,/^D/] z3/2 +f+ [C/D/] z +mf+ C,/ |
++ff+ [^C/G/] z3/2 [^C,/A,/^D/] z3/2 +f+ [A,/C/D/] z/ G/ z/ |
++ff+ [^C/G/] z ^C,/ [C,/^D/] z3/2 +f+ [C/D/] z +mf+ C,/ |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z +mf+ C,/ |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
+% Bar 30 (0:43)
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z ^C,/ [C,/A,/^D/] z3/2 +f+ [A,/C/D/] z/ G/ z/ |
++ff+ [^C/G/] z ^C,/ [C,/A,/^D/] z3/2 +f+ [A,/C/D/] z/ G/ z/ |
++ff+ [^C/G/] z11/2 |]
++ff+ z6 |
+[^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z ^C,/ [C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z ^C,/ [C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z ^C,/ [C,/^D/] z3/2 +f+ D/ z/ [C,/D/] z/ |
+% Bar 10 (0:13)
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z ^C,/ [C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z/ [C,/D/] z/ |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
+% Bar 20 (0:28)
++ff+ [^C/G/] z ^C,/ [C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z ^C,/ [C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z ^C,/ [C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z ^C,/ [C,/^D/] z3/2 +f+ [C/D/] z +mf+ C,/ |
++ff+ [^C/G/] z3/2 [^C,/A,/^D/] z3/2 +f+ [A,/C/D/] z/ G/ z/ |
++ff+ [^C/G/] z ^C,/ [C,/^D/] z3/2 +f+ [C/D/] z +mf+ C,/ |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z +mf+ C,/ |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
+% Bar 30 (0:43)
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z ^C,/ [C,/A,/^D/] z3/2 +f+ [A,/C/D/] z/ G/ z/ |
++ff+ [^C/G/] z ^C,/ [C,/A,/^D/] z3/2 +f+ [A,/C/D/] z/ G/ z/ |
++ff+ [^C/G/] z11/2 |]
++ff+ z6 |
+[^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z ^C,/ [C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z ^C,/ [C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z ^C,/ [C,/^D/] z3/2 +f+ D/ z/ [C,/D/] z/ |
+% Bar 10 (0:13)
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z ^C,/ [C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z3/2 |
++ff+ [^C/c/] z3/2 [^C,/^D/] z3/2 +f+ D/ z/ [C,/D/] z/ |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
+% Bar 20 (0:28)
++ff+ [^C/G/] z ^C,/ [C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z ^C,/ [C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z ^C,/ [C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z ^C,/ [C,/^D/] z3/2 +f+ [C/D/] z +mf+ C,/ |
++ff+ [^C/G/] z3/2 [^C,/A,/^D/] z3/2 +f+ [A,/C/D/] z/ G/ z/ |
++ff+ [^C/G/] z ^C,/ [C,/^D/] z3/2 +f+ [C/D/] z +mf+ C,/ |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z +mf+ C,/ |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
+% Bar 30 (0:43)
++ff+ [^C/G/] z3/2 [^C,/^D/] z3/2 +f+ [C/D/] z3/2 |
++ff+ [^C/G/] z ^C,/ [C,/A,/^D/] z3/2 +f+ [A,/C/D/] z/ G/ z/ |
++ff+ [^C/G/] z ^C,/ [C,/A,/^D/] z3/2 +f+ [A,/C/D/] z/ G/ z/ |
++ff+ [^C/G/] z11/2 |]
+

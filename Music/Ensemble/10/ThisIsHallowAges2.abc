@@ -1,0 +1,95 @@
+X: 12
+T: This Is Halloween3_Multi10 [Lute of Ages 2] (3:12)
+%%part-name Lute of Ages 2
+C: Denis Rionnet
+Z: Arranged by Fin
+M: 4/4
+Q: 83
+K: C maj
+
+ |]
+
+
+X: 21
+T: This Is Halloween3_Multi10 [Harp] (3:12)
+%%part-name Harp
+C: Denis Rionnet
+Z: Arranged by Fin
+M: 4/4
+Q: 83
+K: C maj
+
++mf+ z6 [f/3g/3] +mp+ [d/6e/6] +mf+ [B/3c/3] [G/6A/6] [E/3F/3] [C/6D/6] +mp+ B,/3 A,/6 |
++p+ G,/- G,/3 z31/6 +mf+ [G,/3A,/3] +p+ [G,/6B,/6] +pp+ [C/3D/3] +p+ [C/6E/6] +pp+ [F/3G/3] +p+ [F/6A/6B/6] [c/3d/3] +mp+ [e/6f/6-] |
++pp+ [f/3g/3-] g/6- g/3 z43/6 |
+z8 |
+z6 +mf+ f/3 [d/6e/6c'/6] +f+ [a/3b/3] +mf+ [f/6g/6] [d/3e/3] +mp+ c/6 +mf+ [A/3-B/3] +p+ [G/6-A/6] |
+G/ z/ z z2 z4 |
+z8 |
++mp+ c/- +p+ [c/3g/3-] g/6- g/3 +pp+ ^d/6- +p+ [d/3g/3-] g/6 +mp+ c/ g/ +p+ d/- [d/3g/3] z/6 +mp+ ^A/ ^g/ +p+ =d/ g/ +mp+ A/ +p+ g/ d/ g/3 z/6 |
++mp+ ^A/ ^g/ +p+ d/ g/3 z/6 +mp+ A/3 z/6 g/ +p+ d/ g/3 z/6 +mp+ A/3 z/6 =g/ +p+ ^d/ g/3 z/ [=A/6B/6] +mp+ [c/3=d/3-] [d/6e/6] f/3 +mf+ [g/6a/6-] [a/3b/3] c'/6 |
+% Bar 10 (0:26)
+z8 |
+z8 |
+z8 |
+z8 |
+z2 +p+ [^F,/3^G,/3-] +ppp+ [G,/6^A,/6] +pp+ B,/3 +p+ [B,/6^C/6^D/6] [C/3E/3^F/3^G/3] [^A/6B/6^c/6] +mp+ [^d/3e/3] ^f/6 z2 +mf+ [F,/3G,/3] +p+ [F,/6A,/6B,/6]
+	[C/3D/3E/3] [F/6G/6] [A/3B/3c/3] [d/6e/6] f/3 z/6 |
+z4 z3 +mp+ [A/3^c/3^d/3^f/3] z2/3 |
+z [A/3^c/3^d/3^f/3] z5/3 [A/3c/3d/3f/3] z5/3 [A/3c/3d/3f/3] z5/3 [A/3c/3d/3f/3] z2/3 |
+z [A/3^c/3^d/3^f/3] z5/3 [=c/3d/3f/3^a/3] z2/3 +mf+ [c/3d/3f/3a/3] z2/3 +f+ [c/3d/3f/3a/3] z5/3 +mp+ [A/3^c/3d/3f/3] z2/3 |
+z [A/3^c/3^d/3^f/3] z5/3 [A/3c/3d/3f/3] z5/3 [A/3c/3d/3f/3] z5/3 [A/3c/3d/3f/3] z2/3 |
+z +p+ [A/3^c/3^d/3^f/3] z2/3 +mf+ [=c/3d/3f/3^a/3] z3/2 e/6 +mp+ [^c/3d/3] [a/6b/6] [f/3^g/3] [d/6e/6] [B/3c/3] [^G/6^A/6] [E/3^F/3] ^D/6 z2 |
+% Bar 20 (0:54)
+z8 |
+z2 +mf+ f/ +mp+ c'/ ^g/ +mf+ f/ +f+ f/ +mf+ c'/ +mp+ g/ +mf+ f/ f/ +mp+ c'/ g/ +mf+ f/ |
++mp+ f/3 [d/6e/6] +mf+ [b/3c'/3] [g/6a/6] +p+ f/ z/ z2 z4 |
+z2 +mf+ b/3 z2/3 +f+ b/3 z2/3 b/3 z2/3 +mp+ ^a/3 z/6 +p+ ^g/3 z/6 +mp+ =g/3 z2/3 +mf+ ^d/3 z/ +p+ [G/6A/6-] |
++mf+ [A/3B/3^g/3] +pp+ [c/6d/6] +p+ [e/3f/3] [d/6=g/6a/6b/6] +mp+ [d/3e/3f/3a/3c'/3] +mf+ ^g/6 z/ z2 z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:23)
+z8 |
+z8 |
+z4 +p+ [E,/3^F,/3-] +ppp+ [F,/6^G,/6] +pp+ A,/3 +p+ [A,/6B,/6^C/6] +f+ [B,/3D/3E/3^F/3] +p+ [^G/6A/6B/6] +mp+ [^c/3d/3] e/6 z2 |
++mf+ [E,/3^F,/3] +p+ [E,/6^G,/6A,/6] [B,/3^C/3D/3] [E/6^F/6] +f+ [D/3-^G/3A/3B/3] +p+ [D/6^c/6d/6] e/3 z37/6 |
+z +mp+ [G/3B/3^c/3e/3] z5/3 [G/3B/3c/3e/3] z5/3 [G/3B/3c/3e/3] z5/3 [G/3B/3c/3e/3] z2/3 |
+z [G/3B/3^c/3e/3] z5/3 [G/3B/3c/3e/3] z5/3 [^A/3c/3e/3^g/3] z2/3 +mf+ [A/3c/3e/3g/3] z2/3 +f+ [A/3c/3e/3g/3] z2/3 |
+z +mp+ [G/3B/3^c/3e/3] z5/3 [G/3B/3c/3e/3] z5/3 [G/3B/3c/3e/3] z5/3 [G/3B/3c/3e/3] z2/3 |
+z [G/3B/3^c/3e/3] z5/3 +p+ [G/3B/3c/3e/3] z2/3 +mf+ [^A/3c/3e/3^g/3] z3/2 d/6 +mp+ [c/3b/3] [g/6a/6] [e/3^f/3] [c/6d/6] [=A/3B/3] [^F/6^G/6] [D/3E/3] ^C/6 |
+z +p+ [^F/^A/^d/] z/ z +mp+ [F/A/d/] z/ z [F/A/d/] z/ z [F/A/d/] z/ |
+z +mf+ [^F/B/d/] z/ z +mp+ [F/B/d/] z/ z [^G/B/^d/] z/ +mf+ [G/B/d/] z/ +f+ [G/B/d/] z/ |
+% Bar 40 (1:52)
++mp+ c/3 z2/3 d/3 z2/3 +mf+ f/3 z2/3 ^g/3 z2/3 +f+ a/3 z2/3 a/3 z2/3 a/3 z/6 +mf+ =g/3 z/6 f/3 z2/3 |
+z8 |
+z4 z3 +f+ f/3 [B/6c/6d/6e/6] [F/3G/3A/3] [C/6D/6E/6] |
++mf+ [A,/3B,/3] +mp+ [G,/6A,/6] z/ z z2 z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 z2 z/ z/3 +mf+ [f/6g/6] +f+ [c/3d/3e/3] +mf+ [G/6A/6B/6] [E/3F/3] [B,/6C/6D/6] |
+A,/3 z23/3 |
+% Bar 50 (2:21)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 z2 z3/2 +mp+ [g/3^a/3] [d/6g/6-] |
+[g/3^a/3-] a/6 +mf+ g/ +mp+ d/3 z/6 a/ g/ d/3 z/6 ^A/ G/3 z25/6 |
+z8 |
+z3 +f+ [G/3A/3B/3] +mp+ [A/6c/6d/6e/6] [f/3g/3a/3] [d/6f/6g/6b/6c'/6] +mf+ [d/3e/3f/3g/3-c'/3] g11/3 |
+% Bar 60 (2:50)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2 +fff+ [^A,DG^A] z z4 |]

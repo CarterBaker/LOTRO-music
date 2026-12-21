@@ -1,0 +1,317 @@
+%abc-2.1
+%%song-title       06255O
+%%song-duration    8:25
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 2
+T: Moskau (long ver.) (8:25) - Basic Harp
+%%part-name Basic Harp
+C: Dschinghis Khan
+Z: Kaoss of Gladden
+M: 4/4
+Q: 130
+K: C maj
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:16)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:35)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:53)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:11)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:30)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2 [^A/^d/g/] z7/2 [A/e/g/] z3/2 |
+z2 [c/f/^g/] z7/2 [c/f/g/] z3/2 |
+% Bar 60 (1:48)
+z2 +ff+ [^A/^d/g/] z7/2 +f+ [A/e/g/] z3/2 |
+z2 [c/f/^g/] z7/2 [c/f/g/] z3/2 |
+z2 [^A/^d/g/] z7/2 +ff+ [A/e/g/] z3/2 |
+z2 +f+ [c/f/^g/] z7/2 [c/f/g/] z3/2 |
+z2 [^c/f/^g/] z7/2 [c/f/^a/] z3/2 |
+z2 [c/e/g/] z7/2 +ff+ [c/e/g/] z3/2 |
+z2 +f+ [c/e/g/] z7/2 [c/e/g/] z3/2 |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [=c/^d/g/] z/ [c/d/g/] z/ +ff+ [c/d/g/] z/ |
+z +f+ [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z3/2 [=c/f/^g/] z/ +ff+ [c/f/g/] z/ +f+ [c/f/g/] z/ |
+% Bar 70 (2:07)
+z [^c/f/^a/] z/ [d/f/b/] z/ [c/f/b/] z3/2 [e/g/c'/] z/ [e/g/c'/] z/ [e/g/c'/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [=c/^d/g/] z/ [c/d/g/] z/ [c/d/g/] z/ |
+z [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z3/2 [=c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/e/g/] z/ [c/e/g/] z/ [c/e/g/] z/ [c/f/^g/] z3/2 [c/f/g/] z3/2 |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [=c/^d/g/] z/ [c/d/g/] z/ [c/d/g/] z/ |
+z [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z3/2 [=c/f/^g/] z/ +ff+ [c/f/g/] z/ +f+ [c/f/g/] z/ |
+z [^c/f/^a/] z/ [d/f/b/] z/ [c/f/b/] z3/2 [e/g/c'/] z/ [e/g/c'/] z/ [e/g/c'/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+% Bar 80 (2:25)
+z [^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [=c/^d/g/] z/ [c/d/g/] z/ [c/d/g/] z/ |
+z [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z3/2 [=c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/e/g/] z/ [c/e/g/] z/ [c/e/g/] z9/2 |
+z3 [c/f/^g/] [c/f/g/] [c4-f4-g4-] |
+[c4f4^g4] z4 |
+z3 [^A/^d/g/] [A/d/g/] [A4-d4-g4-] |
+[^A4^d4g4] z4 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (2:44)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 100 (3:02)
+z8 |
+z8 |
+z6 [^A/^d/g/] z3/2 |
+z2 [^A/e/g/] z7/2 [c/f/^g/] z3/2 |
+z2 [c/f/^g/] z7/2 [^A/^d/=g/] z3/2 |
+z2 [^A/e/g/] z7/2 [c/f/^g/] z3/2 |
+z2 [c/f/^g/] z7/2 +ff+ [^A/^d/=g/] z3/2 |
+z2 [^A/e/g/] z7/2 +f+ [c/f/^g/] z3/2 |
+z2 [c/f/^g/] z7/2 [^c/f/g/] z3/2 |
+z2 [^c/f/^a/] z7/2 [=c/e/g/] z3/2 |
+% Bar 110 (3:21)
+z2 [c/e/g/] z7/2 [c/e/g/] z3/2 |
+z2 [c/e/g/] z5/2 [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/f/^g/] z/ +ff+ [c/f/g/] z/ +f+ [c/f/g/] z3/2 [^c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/^d/^g/] z/ [c/d/g/] z/ +ff+ [c/d/g/] z3/2 +f+ [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [^c/f/^a/] z/ [d/f/b/] z/ [c/f/b/] z/ |
+z [e/g/c'/] z/ [e/g/c'/] z/ [e/g/c'/] z3/2 [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [^c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/^d/^g/] z/ [c/d/g/] z/ [c/d/g/] z3/2 [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [c/e/=g/] z/ [c/e/g/] z/ [c/e/g/] z/ |
+[c/f/^g/] z3/2 [c/f/g/] z5/2 [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+% Bar 120 (3:39)
+z [c/f/^g/] z/ +ff+ [c/f/g/] z/ [c/f/g/] z3/2 +f+ [^c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/^d/^g/] z/ [c/d/g/] z/ [c/d/g/] z3/2 [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [^c/f/^a/] z/ [d/f/b/] z/ [c/f/b/] z/ |
+z [e/g/c'/] z/ [e/g/c'/] z/ [e/g/c'/] z3/2 [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [^c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/^d/^g/] z/ [c/d/g/] z/ [c/d/g/] z3/2 [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [c/e/=g/] z/ [c/e/g/] z/ [c/e/g/] z/ |
+z8 |
+z8 |
+z8 |
+% Bar 130 (3:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 140 (4:16)
+z8 |
+z8 |
+z8 |
+z8 |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [=c/^d/g/] z/ [c/d/g/] z/ +ff+ [c/d/g/] z/ |
+z +f+ [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z3/2 [=c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [^c/f/^a/] z/ [d/f/b/] z/ [c/f/b/] z3/2 [e/g/c'/] z/ [e/g/c'/] z/ [e/g/c'/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [c/f/g/] z/ +ff+ [c/f/g/] z/ +f+ [c/f/g/] z/ |
+z [^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [=c/^d/g/] z/ [c/d/g/] z/ [c/d/g/] z/ |
+% Bar 150 (4:35)
+z [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z3/2 [=c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/e/g/] z/ [c/e/g/] z/ +ff+ [c/e/g/] z9/2 |
+z8 |
+z8 |
+z8 |
+z6 +f+ [^A/^d/g/] z3/2 |
+z2 [^A/e/g/] z7/2 [c/f/^g/] z3/2 |
+z2 [c/f/^g/] z7/2 [^A/^d/=g/] z3/2 |
+z2 [^A/e/g/] z7/2 [c/f/^g/] z3/2 |
+z2 [c/f/^g/] z7/2 [^A/^d/=g/] z3/2 |
+% Bar 160 (4:53)
+z2 [^A/e/g/] z7/2 [c/f/^g/] z3/2 |
+z2 [c/f/^g/] z7/2 [^c/f/g/] z3/2 |
+z2 [^c/f/^a/] z7/2 [=c/e/g/] z3/2 |
+z2 [c/e/g/] z7/2 [c/e/g/] z3/2 |
+z2 [c/e/g/] z5/2 [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [^c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/^d/^g/] z/ [c/d/g/] z/ [c/d/g/] z3/2 [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z/ |
+z [c/f/^g/] z/ +ff+ [c/f/g/] z/ +f+ [c/f/g/] z3/2 [^c/f/^a/] z/ [d/f/b/] z/ [c/f/b/] z/ |
+z [e/g/c'/] z/ [e/g/c'/] z/ [e/g/c'/] z3/2 [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [^c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+% Bar 170 (5:11)
+z [c/^d/^g/] z/ [c/d/g/] z/ [c/d/g/] z3/2 [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [c/e/=g/] z/ [c/e/g/] z/ [c/e/g/] z/ |
+[c/f/^g/] z3/2 [c/f/g/] z5/2 [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [^c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/^d/^g/] z/ [c/d/g/] z/ +ff+ [c/d/g/] z3/2 +f+ [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z/ |
+z [c/f/^g/] z/ +ff+ [c/f/g/] z/ +f+ [c/f/g/] z3/2 [^c/f/^a/] z/ [d/f/b/] z/ [c/f/b/] z/ |
+z [e/g/c'/] z/ [e/g/c'/] z/ [e/g/c'/] z3/2 [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [^c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/^d/^g/] z/ [c/d/g/] z/ +ff+ [c/d/g/] z3/2 +f+ [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [c/e/=g/] z/ [c/e/g/] z/ +ff+ [c/e/g/] z/ |
+% Bar 180 (5:30)
+z4 z3 +fff+ [c/f/] +ff+ [c/f/] |
++fff+ [c8-f8-] |
+[c8f8] |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 190 (5:48)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 200 (6:07)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 210 (6:25)
+z8 |
+z8 |
+z8 |
+z8 |
+z +f+ [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [=c/^d/g/] z/ [c/d/g/] z/ [c/d/g/] z/ |
+z [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z3/2 [=c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [^c/f/^a/] z/ [d/f/b/] z/ [c/f/b/] z3/2 [e/g/c'/] z/ [e/g/c'/] z/ [e/g/c'/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [=c/^d/g/] z/ [c/d/g/] z/ +ff+ [c/d/g/] z/ |
+% Bar 220 (6:44)
+z +f+ [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z3/2 [=c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/e/g/] z/ [c/e/g/] z/ [c/e/g/] z/ [c/f/^g/] z3/2 [c/f/g/] z3/2 |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [=c/^d/g/] z/ [c/d/g/] z/ +ff+ [c/d/g/] z/ |
+z +f+ [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z3/2 [=c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [^c/f/^a/] z/ [d/f/b/] z/ [c/f/b/] z3/2 [e/g/c'/] z/ [e/g/c'/] z/ [e/g/c'/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [=c/^d/g/] z/ [c/d/g/] z/ [c/d/g/] z/ |
+z [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z3/2 [=c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/e/g/] z/ [c/e/g/] z/ +ff+ [c/e/g/] z9/2 |
+% Bar 230 (7:02)
+z3 +f+ [c/f/^g/] [c/f/g/] [c4-f4-g4-] |
+[c4f4^g4] z4 |
+z3 [^A/^d/g/] [A/d/g/] [A4-d4-g4-] |
+[^A4^d4g4] z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 240 (7:21)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z6 [^A/^d/g/] z3/2 |
+% Bar 250 (7:39)
+z2 [^A/e/g/] z7/2 [c/f/^g/] z3/2 |
+z2 [c/f/^g/] z7/2 [^A/^d/=g/] z3/2 |
+z2 [^A/e/g/] z7/2 [c/f/^g/] z3/2 |
+z2 [c/f/^g/] z7/2 [^A/^d/=g/] z3/2 |
+z2 [^A/e/g/] z7/2 [c/f/^g/] z3/2 |
+z2 [c/f/^g/] z7/2 [^c/f/g/] z3/2 |
+z2 [^c/f/^a/] z7/2 [=c/e/g/] z3/2 |
+z2 [c/e/g/] z7/2 [c/e/g/] z3/2 |
+z2 [c/e/g/] z5/2 [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/f/^g/] z/ +ff+ [c/f/g/] z/ +f+ [c/f/g/] z3/2 [^c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+% Bar 260 (7:58)
+z [c/^d/^g/] z/ [c/d/g/] z/ [c/d/g/] z3/2 [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [^c/f/^a/] z/ [d/f/b/] z/ [c/f/b/] z/ |
+z [e/g/c'/] z/ [e/g/c'/] z/ [e/g/c'/] z3/2 [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [^c/f/g/] z/ [c/f/g/] z/ [c/f/g/] z/ |
+z [c/^d/^g/] z/ [c/d/g/] z/ [c/d/g/] z3/2 [^c/f/^a/] z/ [c/f/a/] z/ [c/f/a/] z/ |
+z [c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [c/e/=g/] z/ [c/e/g/] z/ [c/e/g/] z/ |
+[c/f/^g/] z3/2 [^c/g/] z5/2 [c/^f/a/] z/ [c/f/a/] z/ [c/f/a/] z/ |
+z [^c/^f/a/] z/ [c/f/a/] z/ +ff+ [c/f/a/] z3/2 +f+ [d/f/a/] z/ [d/f/a/] z/ [d/f/a/] z/ |
+z [^c/e/a/] z/ [c/e/a/] z/ [c/e/a/] z3/2 [d/^f/b/] z/ [d/f/b/] z/ [d/f/b/] z/ |
+z [^c/^f/a/] z/ [c/f/a/] z/ [c/f/a/] z3/2 [d/f/b/] z/ [^d/f/c'/] z/ [=d/f/c'/] z/ |
+% Bar 270 (8:16)
+z [^c/f/^g/] z/ [c/f/g/] z/ [c/f/g/] z3/2 [c/^f/a/] z/ [c/f/a/] z/ [c/f/a/] z/ |
+z [^c/^f/a/] z/ +ff+ [c/f/a/] z/ +f+ [c/f/a/] z3/2 [d/f/a/] z/ [d/f/a/] z/ [d/f/a/] z/ |
+z [^c/e/a/] z/ [c/e/a/] z/ [c/e/a/] z3/2 [d/^f/b/] z/ [d/f/b/] z/ [d/f/b/] z/ |
+z [^c/^f/a/] z/ [c/f/a/] z/ [c/f/a/] z3/2 +ff+ [c/=f/^g/] z/ [^G/c/f/] z/ [c/f/g/] z/ |
+[^c/^f/a/] z3/2 [A/c/f/a/] z11/2 |]
+

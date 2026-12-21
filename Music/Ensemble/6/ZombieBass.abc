@@ -1,0 +1,253 @@
+%abc-2.1
+%%song-title       Zombie
+%%song-composer    Cranberries
+%%song-duration    5:18
+%%song-transcriber Evan
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 30
+T: Zombie (5:18) - Basic Theorbo
+%%part-name Basic Theorbo
+C: Cranberries
+Z: Evan
+M: 4/4
+Q: 161
+K: C maj
+
++fff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 ^F,3 z |
+% Bar 10 (0:13)
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E,3/2 z/ |
+E,3/2 z/ E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+C3/2 z/ C3/2 z/ C3/2 z/ C3/2 z/ |
+C3/2 z/ C3/2 z/ D3/2 z/ C3/2 z/ |
+G,3/2 z/ G,3/2 z/ G,3/2 z/ G,3/2 z/ |
+G,3/2 z/ G,3/2 z/ A,3/2 z/ G,3/2 z/ |
+^F,3/2 z/ F,3/2 z/ F,3/2 z/ F,3/2 z/ |
+^F,3/2 z/ G,3/2 z/ F,3/2 z/ G,3/2 z/ |
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E,3/2 z/ |
+E,3/2 z/ E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+% Bar 20 (0:28)
+C3/2 z/ C3/2 z/ C3/2 z/ C3/2 z/ |
+C3/2 z/ C3/2 z/ D3/2 z/ C3/2 z/ |
+G,3/2 z/ G,3/2 z/ G,3/2 z/ G,3/2 z/ |
+G,3/2 z/ G,3/2 z/ A,3/2 z/ G,3/2 z/ |
+^F,3/2 z/ F,3/2 z/ F,3/2 z/ F,3/2 z/ |
+^F,3/2 z/ G,3/2 z/ F,3/2 z/ G,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+% Bar 30 (0:43)
+G,3/2 z/ G,3 z G,3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+% Bar 40 (0:58)
+^F,3/2 z/ F,3 z F,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+% Bar 50 (1:13)
+E,3/2 z/ E,3 z E,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+% Bar 60 (1:27)
+C3/2 z/ C3 z C3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E,3/2 z/ |
+E,3/2 z/ E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+C3/2 z/ C3/2 z/ C3/2 z/ C3/2 z/ |
+C3/2 z/ C3/2 z/ D3/2 z/ C3/2 z/ |
+% Bar 70 (1:42)
+G,3/2 z/ G,3/2 z/ G,3/2 z/ G,3/2 z/ |
+G,3/2 z/ G,3/2 z/ A,3/2 z/ G,3/2 z/ |
+^F,3/2 z/ F,3/2 z/ F,3/2 z/ F,3/2 z/ |
+^F,3/2 z/ G,3/2 z/ F,3/2 z/ G,3/2 z/ |
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E,3/2 z/ |
+E,3/2 z/ E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+C3/2 z/ C3/2 z/ C3/2 z/ C3/2 z/ |
+C3/2 z/ C3/2 z/ D3/2 z/ C3/2 z/ |
+G,3/2 z/ G,3/2 z/ G,3/2 z/ G,3/2 z/ |
+G,3/2 z/ G,3/2 z/ A,3/2 z/ G,3/2 z/ |
+% Bar 80 (1:57)
+^F,3/2 z/ F,3/2 z/ F,3/2 z/ F,3/2 z/ |
+^F,3/2 z/ G,3/2 z/ F,3/2 z/ G,3/2 z/ |
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E,3/2 z/ |
+E,3/2 z/ E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+C3/2 z/ C3/2 z/ C3/2 z/ C3/2 z/ |
+C3/2 z/ C3/2 z/ D3/2 z/ C3/2 z/ |
+G,3/2 z/ G,3/2 z/ G,3/2 z/ G,3/2 z/ |
+G,3/2 z/ G,3/2 z/ A,3/2 z/ G,3/2 z/ |
+^F,3/2 z/ F,3/2 z/ F,3/2 z/ F,3/2 z/ |
+^F,3/2 z/ G,3/2 z/ F,3/2 z/ G,3/2 z/ |
+% Bar 90 (2:12)
+E,3/2 z/ E,3 z E,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+% Bar 100 (2:27)
+C3/2 z/ C3 z C3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+% Bar 110 (2:42)
+G,3/2 z/ G,3 z G,3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+% Bar 120 (2:57)
+^F,3/2 z/ F,3 z F,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+E,3/2 z/ E,3 z E,3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+C3/2 z/ C3 z C3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+G,3/2 z/ G,3 z G,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+^F,3/2 z/ F,3 z F,3/2 z/ |
+% Bar 130 (3:12)
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E,3/2 z/ |
+E,3/2 z/ E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+C3/2 z/ C3/2 z/ C3/2 z/ C3/2 z/ |
+C3/2 z/ C3/2 z/ D3/2 z/ C3/2 z/ |
+G,3/2 z/ G,3/2 z/ G,3/2 z/ G,3/2 z/ |
+G,3/2 z/ G,3/2 z/ A,3/2 z/ G,3/2 z/ |
+^F,3/2 z/ F,3/2 z/ F,3/2 z/ F,3/2 z/ |
+^F,3/2 z/ G,3/2 z/ F,3/2 z/ G,3/2 z/ |
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E,3/2 z/ |
+E,3/2 z/ E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+% Bar 140 (3:27)
+C3/2 z/ C3/2 z/ C3/2 z/ C3/2 z/ |
+C3/2 z/ C3/2 z/ D3/2 z/ C3/2 z/ |
+G,3/2 z/ G,3/2 z/ G,3/2 z/ G,3/2 z/ |
+G,3/2 z/ G,3/2 z/ A,3/2 z/ G,3/2 z/ |
+^F,3/2 z/ F,3/2 z/ F,3/2 z/ F,3/2 z/ |
+^F,3/2 z/ G,3/2 z/ F,3/2 z/ G,3/2 z/ |
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E,3/2 z/ |
+E,3/2 z/ E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+C3/2 z/ C3/2 z/ C3/2 z/ C3/2 z/ |
+C3/2 z/ C3/2 z/ D3/2 z/ C3/2 z/ |
+% Bar 150 (3:42)
+G,3/2 z/ G,3/2 z/ G,3/2 z/ G,3/2 z/ |
+G,3/2 z/ G,3/2 z/ A,3/2 z/ G,3/2 z/ |
+^F,3/2 z/ F,3/2 z/ F,3/2 z/ F,3/2 z/ |
+^F,3/2 z/ G,3/2 z/ F,3/2 z/ G,3/2 z/ |
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E,3/2 z/ |
+E,3/2 z/ E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+C3/2 z/ C3/2 z/ C3/2 z/ C3/2 z/ |
+C3/2 z/ C3/2 z/ D3/2 z/ C3/2 z/ |
+G,3/2 z/ G,3/2 z/ G,3/2 z/ G,3/2 z/ |
+G,3/2 z/ G,3/2 z/ A,3/2 z/ G,3/2 z/ |
+% Bar 160 (3:57)
+^F,3/2 z/ F,3/2 z/ F,3/2 z/ F,3/2 z/ |
+^F,3/2 z/ G,3/2 z/ F,3/2 z/ G,3/2 z/ |
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E, E, |
+E, E, E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+C3/2 z/ C3/2 z/ C3/2 z/ C C |
+D3/2 z/ C3/2 z/ A,3/2 z/ G,3/2 z/ |
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E, E, |
+E, E, E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+C3/2 z/ C3/2 z/ C3/2 z/ C C |
+D3/2 z/ C3/2 z/ A,3/2 z/ G,3/2 z/ |
+% Bar 170 (4:11)
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E, E, |
+E, E, E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+C3/2 z/ C3/2 z/ C3/2 z/ C C |
+D3/2 z/ C3/2 z/ A,3/2 z/ G,3/2 z/ |
+E,3/2 z/ E, E, E,3/2 z/ E,3/2 z/ |
+E, E, E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+C3/2 z/ C3/2 z/ C3/2 z/ C3/2 z/ |
+D3/2 z/ C3/2 z/ A,3/2 z/ G,3/2 z/ |
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E,3/2 z/ |
+E,3/2 z/ E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+% Bar 180 (4:26)
+C3/2 z/ C3/2 z/ C3/2 z/ C3/2 z/ |
+C3/2 z/ C3/2 z/ D3/2 z/ C3/2 z/ |
+G,3/2 z/ G,3/2 z/ G,3/2 z/ G,3/2 z/ |
+G,3/2 z/ G,3/2 z/ A,3/2 z/ G,3/2 z/ |
+^F,3/2 z/ F,3/2 z/ F,3/2 z/ F,3/2 z/ |
+^F,3/2 z/ G,3/2 z/ F,3/2 z/ G,3/2 z/ |
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E,3/2 z/ |
+E,3/2 z/ E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+C3/2 z/ C3/2 z/ C3/2 z/ C3/2 z/ |
+C3/2 z/ C3/2 z/ D3/2 z/ C3/2 z/ |
+% Bar 190 (4:41)
+G,3/2 z/ G,3/2 z/ G,3/2 z/ G,3/2 z/ |
+G,3/2 z/ G,3/2 z/ A,3/2 z/ G,3/2 z/ |
+^F,3/2 z/ F,3/2 z/ F,3/2 z/ F,3/2 z/ |
+^F,3/2 z/ G,3/2 z/ F,3/2 z/ G,3/2 z/ |
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E,3/2 z/ |
+E,3/2 z/ E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+C3/2 z/ C3/2 z/ C3/2 z/ C3/2 z/ |
+C3/2 z/ C3/2 z/ D3/2 z/ C3/2 z/ |
+G,3/2 z/ G,3/2 z/ G,3/2 z/ G,3/2 z/ |
+G,3/2 z/ G,3/2 z/ A,3/2 z/ G,3/2 z/ |
+% Bar 200 (4:56)
+^F,3/2 z/ F,3/2 z/ F,3/2 z/ F,3/2 z/ |
+^F,3/2 z/ G,3/2 z/ F,3/2 z/ G,3/2 z/ |
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E, E, |
+E,3/2 z/ E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+C3/2 z/ C3/2 z/ C3/2 z/ C C |
+D3/2 z/ C3/2 z/ A,3/2 z/ G,3/2 z/ |
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E, E, |
+E, E, E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+C3/2 z/ C3/2 z/ C3/2 z/ C C |
+D3/2 z/ C3/2 z/ A,3/2 z/ G,3/2 z/ |
+% Bar 210 (5:11)
+E,3/2 z/ E,3/2 z/ E,3/2 z/ E, E, |
+E, E, E,3/2 z/ G,3/2 z/ E,3/2 z/ |
+C3/2 z/ C3/2 z/ C3/2 z/ C C |
+D3/2 z/ C3/2 z/ A,3/2 z/ G,3/2 z/ |
+E,3/2 z13/2 |]
+

@@ -1,0 +1,151 @@
+X: 3
+T: A Cruel Angel's Thesis (MULTI) (4:00) - Basic Theorbo
+%%part-name Basic Theorbo
+C: Yoko Takahashi
+Z: Raymiond of Gladden
+M: 4/4
+Q: 128
+K: C maj
+
+%%Q: 80
++fff+ z64/5 |
+z64/5 |
+%%Q: 76
+z256/19 |
+z256/19 |
+z128/19
+	%%Q: 128
+	z4 |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ D/ z/ ^D/ D/ z/ D/ D =D |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ A,/ z/ C/ z/ C/ z/ C/ z/ C/ z/ |
+% Bar 10 (0:22)
+^D8 |
+^A,8 |
+C4 ^A,4 |
+^G,8 |
+^A,4 A,4 |
+^D4 C4 |
+D8 |
+G,4 G4 |
+^D8 |
+^A,8 |
+% Bar 20 (0:41)
+C4 ^A,4 |
+^G,8 |
+^A,4 A,4 |
+^D4 C4 |
+D8 |
+G,2 G,2 G2 G,2 |
+^G,/ z/ G,/ z/ G,/ G, G,/ G,/ G, G,/ G,/ G, G,/ |
+G,/ z/ G,/ z/ G,/ G,/ F,/ G,/ C/ C C/ C/ C/ ^A,/ C/ |
+F,/ z/ F,/ z/ F,/ F,/ F,/ F,/ ^A,/ A, A,/ A,/ A,/ A,/ A,/ |
+^A,/ z/ A,/ z/ A,/ A,/ F,/ A,/ ^D/ D D/ D/ D/ A,/ G,/ |
+% Bar 30 (0:59)
+^G,/ z/ G,/ z/ G,/ G, G,/ G,/ G, G,/ G,/ G, G,/ |
+G,/ z/ G,/ z/ G,/ G,/ F,/ G,/ C/ C C/ C/ C/ ^A,/ C/ |
+D/ z/ D/ z/ D/ D/ D/ D/ D/ D D/ D/ D/ D/ D/ |
+G,/ z/ G,/ z/ G,/ G,/ G,/ G,/ G,/ G, G,/ G,/ G,/ G,/ G,/ |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ D/ z/ ^D/ D/ z/ D/ D =D |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ D/ z/ ^D/ D/ z/ D/ D =D |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ D/ z/ ^D/ D/ z/ D/ D =D |
+% Bar 40 (1:18)
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ A,/ A,/ C/ C/ z/ C/ C/ z/ C/ z/ |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ D/ z/ ^D/ D/ z/ D/ D =D |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ G,/ z/ A,/ z/ A,3/2 C/ z2 |
+C,/ ^A,/ C/ G,/ A,/ C,/ ^D,/ G,/ C,/ A,/ C/ G,/ A,/ C,/ D,/ G,/ |
+C,/ ^A,/ C/ G,/ A,/ C,/ ^D,/ G,/ C,/ A,/ C/ G,/ A,/ C,/ D,/ G,/ |
+^G,/ =G,/ ^G,/ ^D,/ C,/ D,/ =G,/ ^G,/ G,/ =G,/ ^G,/ D,/ C,/ D,/ =G,/ ^G,/ |
+^A,/ ^G,/ A,/ F,/ D,/ F,/ G,/ A,/ A,/ G,/ A,/ F,/ D,/ F,/ G,/ A,/ |
+% Bar 50 (1:37)
+C,/ ^A,/ C/ G,/ A,/ C,/ ^D,/ G,/ C,/ A,/ C/ G,/ A,/ C,/ D,/ G,/ |
+C,/ ^A,/ C/ G,/ A,/ C,/ ^D,/ G,/ C,/ A,/ C/ G,/ A,/ C,/ D,/ G,/ |
+^G,/ =G,/ ^G,/ ^D,/ C,/ D,/ =G,/ ^G,/ G,/ =G,/ ^G,/ D,/ C,/ D,/ =G,/ ^G,/ |
+^A,/ ^G,/ A,/ F,/ D,/ F,/ G,/ A,/ A,/ G,/ A,/ F,/ D,/ F,/ G,/ A,/ |
+F,/ z/ F,3/2 F,/ F,/ F,/ F,/ z/ F,3/2 F,/ F,/ F,/ |
+G,/ z/ G,3/2 G,/ G,/ G,/ G,/ z/ G,3/2 G,/ G,/ G,/ |
+^G,/ z/ G,3/2 G,/ G,/ G,/ G,/ z/ G,3/2 G,/ G,/ G,/ |
+G,/ z/ G,3/2 G,/ G,/ G,/ G,/ z/ G,3/2 G,/ G,/ G,/ |
+F,/ z/ F,3/2 F,/ F,/ F,/ F,/ z/ F,3/2 F,/ F,/ F,/ |
+G,/ z/ G,3/2 G,/ G,/ G,/ G,/ z/ G,3/2 G,/ G,/ G,/ |
+% Bar 60 (1:56)
+^G,/ z/ G,3/2 G,/ G,/ G,/ G,/ z/ G,3/2 G,/ G,/ G,/ |
+^A,/ z/ A,3/2 A,/ A,/ A,/ A,2 B,2 |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ D/ z/ ^D/ D/ z/ D/ D =D |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ A,/ z/ C/ C/ z/ C/ A, C |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ D/ z/ ^D/ D/ z/ D/ D =D |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ A,/ z/ C/ z/ C/ z/ C/ z/ C/ z/ |
+% Bar 70 (2:14)
+^D8 |
+^A,8 |
+C4 ^A,4 |
+^G,8 |
+^A,4 A,4 |
+^D4 C4 |
+D8 |
+G,4 G4 |
+^D8 |
+^A,8 |
+% Bar 80 (2:33)
+C4 ^A,4 |
+^G,8 |
+^A,4 A,4 |
+^D4 C4 |
+D8 |
+G,2 G,2 G2 G,2 |
+^G,/ z/ G,/ z/ G,/ G, G,/ G,/ G, G,/ G,/ G, G,/ |
+G,/ z/ G,/ z/ G,/ G,/ F,/ G,/ C/ C C/ C/ C/ ^A,/ C/ |
+F,/ z/ F,/ z/ F,/ F,/ F,/ F,/ ^A,/ A, A,/ A,/ A,/ A,/ A,/ |
+^A,/ z/ A,/ z/ A,/ A,/ F,/ A,/ ^D/ D D/ D/ D/ A,/ G,/ |
+% Bar 90 (2:52)
+^G,/ z/ G,/ z/ G,/ G, G,/ G,/ G, G,/ G,/ G, G,/ |
+G,/ z/ G,/ z/ G,/ G,/ F,/ G,/ C/ C C/ C/ C/ ^A,/ C/ |
+D/ z/ D/ z/ D/ D/ D/ D/ D/ D D/ D/ D/ D/ D/ |
+G,/ z/ G,/ z/ G,/ G,/ G,/ G,/ G,/ G, G,/ G,/ G,/ G,/ G,/ |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ D/ z/ ^D/ D/ z/ D/ D =D |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ D/ z/ ^D/ D/ z/ D/ D =D |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ D/ z/ ^D/ D/ z/ D/ D =D |
+% Bar 100 (3:11)
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ A,/ A,/ C/ C/ z/ C/ C/ z/ C/ z/ |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ D/ z/ ^D/ D/ z/ D/ D =D |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+F,/ z/ F,/ z/ G,/ z/ G,/ z/ ^G,/ z/ G,/ z/ ^A,/ z/ A,/ z/ |
+^G,/ z/ G,/ z/ G,/ G, G,/ G,/ G, G,/ G,/ G, G,/ |
+G,/ z/ G,/ z/ G,/ G,/ F,/ G,/ C/ C C/ C/ C/ ^A,/ C/ |
+F,/ z/ F,/ z/ F,/ F,/ F,/ F,/ ^A,/ A, A,/ A,/ A,/ A,/ A,/ |
+^A,/ z/ A,/ z/ A,/ A,/ F,/ A,/ ^D/ D D/ D/ D/ A,/ G,/ |
+% Bar 110 (3:29)
+^G,/ z/ G,/ z/ G,/ G, G,/ G,/ G, G,/ G,/ G, G,/ |
+G,/ z/ G,/ z/ G,/ G,/ F,/ G,/ C/ C C/ C/ C/ ^A,/ C/ |
+D/ z/ D/ z/ D/ D/ D/ D/ D/ D D/ D/ D/ D/ D/ |
+G,/ z/ G,/ z/ G,/ G,/ G,/ G,/ G,/ G, G,/ G,/ G,/ G,/ G,/ |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ D/ z/ ^D/ D/ z/ D/ D =D |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ D/ z/ ^D/ D/ z/ D/ D =D |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ D/ z/ ^D/ D/ z/ D/ D =D |
+% Bar 120 (3:48)
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ A,/ A,/ C/ C/ z/ C/ C/ z/ C/ z/ |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ A,/ z/ D/ z/ ^D/ D/ z/ D/ D =D |
+C/ z/ C/ z/ C/ z/ D/ ^D/ F/ F/ z/ F/ D C |
+^A,/ z/ A,/ z/ G,/ z/ A,/ z/ A,3/2 C/ z2 |
+z8 |]

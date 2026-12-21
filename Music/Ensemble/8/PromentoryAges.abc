@@ -1,0 +1,199 @@
+X: 11
+T: Promentory [Lute of Ages] (4:22)
+%%part-name Lute of Ages
+C: Dougie MacLean, Trevor Jones, Circle Paleo, Daffin Bolderbrook
+Z: Dallofin Bolderbrook of Crickhollow
+M: 4/4
+Q: 160
+K: C maj
+
+%%Q: 72
++f+ z160/9 |
+A,5/9- [A,5/9-D5/9-A5/9-] [A,70/9D70/9A70/9d70/9] z80/9 |
+A,5/9- [A,5/9-E5/9-G5/9-] [A,5/9-E5/9-G5/9-c5/9-] [A,65/9E65/9G65/9c65/9e65/9] z80/9 |
+A,5/9- [A,5/9-D5/9-A5/9-] [A,5/9-D5/9-A5/9-d5/9-] [A,65/9D65/9A65/9d65/9f65/9] A,5/9- [A,5/9-C5/9-G5/9-] [A,5/9-C5/9-G5/9-c5/9-] [A,65/9C65/9G65/9c65/9e65/9] |
+A,5/9- [A,5/9-D5/9-A5/9-] [A,70/9D70/9A70/9d70/9] z80/9 |
+A,5/9- [A,5/9-D5/9-A5/9-] [A,70/9D70/9A70/9d70/9] z80/9 |
+A,5/9- [A,5/9-E5/9-G5/9-] [A,5/9-E5/9-G5/9-c5/9-] [A,65/9E65/9G65/9c65/9e65/9] z80/9 |
+A,5/9- [A,5/9-D5/9-A5/9-] [A,5/9-D5/9-A5/9-d5/9-] [A,65/9D65/9A65/9d65/9f65/9] A,5/9- [A,5/9-C5/9-G5/9-] [A,5/9-C5/9-G5/9-c5/9-] [A,65/9C65/9G65/9c65/9e65/9] |
+A,5/9- [A,5/9-D5/9-A5/9-] [A,70/9D70/9A70/9d70/9] z80/9 |
+% Bar 10 (0:29)
+%%Q: 160
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++mf+ [A,DAd] A,/- [A,/-D/-A/-] [A,3D3A3d3] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] |
+[A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] [A,DAd] [A,3-D3-A3-d3-] |
+[A,DAd] [A,DAd] [A,2D2A2d2] [A,DAd] [A,2D2A2d2] [A,DAd] |
+[A,EAc] [A,4E4A4c4] [A,EAc] [A,2E2A2c2] |
+% Bar 20 (0:44)
+[A,EAc] [A,2E2A2c2] [A,EAc] [A,EAc] [A,3-E3-A3-c3-] |
+[A,EAc] [A,EAc] [A,2E2A2c2] [A,EAc] [A,2E2A2c2] [A,EAc] |
+[A,DAdf] [A,4D4A4d4f4] [A,DAdf] [A,2D2A2d2f2] |
+[A,DAdf] [A,2D2A2d2f2] [A,DAdf] [A,EAce] [A,3-E3-A3-c3-e3-] |
+[A,EAce] [A,EAce] [A,2E2A2c2e2] [A,EAce] [A,2E2A2c2e2] [A,EAce] |
+[A,DAd] [A,4D4A4d4] [A,DAd] [A,2D2A2d2] |
+[A,DAd] [A,2D2A2d2] [A,DAd] [A,DAd] [A,3-D3-A3-d3-] |
+[A,DAd] [A,DAd] [A,2D2A2d2] [A,DAd] [A,2D2A2d2] [A,DAd] |
+[A,DAd] [A,4D4A4d4] [A,DAd] [A,2D2A2d2] |
+[A,DAd] [A,2D2A2d2] [A,DAd] [A,DAd] [A,3-D3-A3-d3-] |
+% Bar 30 (0:59)
+[A,DAd] [A,DAd] [A,2D2A2d2] [A,DAd] [A,2D2A2d2] [A,DAd] |
+[A,EAc] [A,4E4A4c4] [A,EAc] [A,2E2A2c2] |
+[A,EAc] [A,2E2A2c2] [A,EAc] [A,EAc] [A,3-E3-A3-c3-] |
+[A,EAc] [A,EAc] [A,2E2A2c2] [A,EAc] [A,2E2A2c2] [A,EAc] |
+[A,DAdf] [A,4D4A4d4f4] [A,DAdf] [A,2D2A2d2f2] |
+[A,DAdf] [A,2D2A2d2f2] [A,DAdf] [A,EAce] [A,3-E3-A3-c3-e3-] |
+[A,EAce] [A,EAce] [A,2E2A2c2e2] [A,EAce] [A,2E2A2c2e2] [A,EAce] |
+[A,DAd] [A,4D4A4d4] [A,DAd] [A,2D2A2d2] |
+[A,DAd] [A,2D2A2d2] [A,DAd] [A,DAd] [A,3-D3-A3-d3-] |
+[A,DAd] [A,DAd] [A,2D2A2d2] [A,DAd] [A,2D2A2d2] [A,DAd] |
+% Bar 40 (1:14)
+[A,DAd] A,/- [A,/-D/-A/-] [A,3D3A3d3] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] |
+[A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] [A,DAd] [A,3-D3-A3-d3-] |
+[A,DAd] [A,DAd] [A,2D2A2d2] [A,DAd] [A,2D2A2d2] [A,DAd] |
+[A,EAc] [A,4E4A4c4] [A,EAc] [A,2E2A2c2] |
+[A,EAc] [A,2E2A2c2] [A,EAc] [A,EAc] [A,3-E3-A3-c3-] |
+[A,EAc] [A,EAc] [A,2E2A2c2] [A,EAc] [A,2E2A2c2] [A,EAc] |
+[A,DAdf] [A,4D4A4d4f4] [A,DAdf] [A,2D2A2d2f2] |
+[A,DAdf] [A,2D2A2d2f2] [A,DAdf] [A,EAce] [A,3-E3-A3-c3-e3-] |
+[A,EAce] [A,EAce] [A,2E2A2c2e2] [A,EAce] [A,2E2A2c2e2] [A,EAce] |
+[A,DAd] [A,4D4A4d4] [A,DAd] [A,2D2A2d2] |
+% Bar 50 (1:29)
+[A,DAd] [A,2D2A2d2] [A,DAd] [A,DAd] [A,3-D3-A3-d3-] |
+[A,DAd] [A,DAd] [A,2D2A2d2] [A,DAd] [A,2D2A2d2] [A,DAd] |
+[A,DAd] A,/- [A,/-D/-A/-] [A,3D3A3d3] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] |
+[A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] [A,DAd] [A,3-D3-A3-d3-] |
+[A,DAd] [A,DAd] [A,2D2A2d2] [A,DAd] [A,2D2A2d2] [A,DAd] |
+[A,EAc] [A,4E4A4c4] [A,EAc] [A,2E2A2c2] |
+[A,EAc] [A,2E2A2c2] [A,EAc] [A,EAc] [A,3-E3-A3-c3-] |
+[A,EAc] [A,EAc] [A,2E2A2c2] [A,EAc] [A,2E2A2c2] [A,EAc] |
+[A,DAdf] [A,4D4A4d4f4] [A,DAdf] [A,2D2A2d2f2] |
+[A,DAdf] [A,2D2A2d2f2] [A,DAf] [A,EAce] [A,3-E3-A3-c3-e3-] |
+% Bar 60 (1:44)
+[A,EAce] [A,EAce] [A,2E2A2c2e2] [A,EAce] [A,2E2A2c2e2] [A,EAce] |
+%%Q: 144
++f+ A,5/9- [A,5/9-D5/9-A5/9-] [A,10/9D10/9A10/9d10/9] z20/9 z40/9 |
+z40/9
+	%%Q: 116
+	z160/29 |
+z320/29 |
+%%Q: 144
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+% Bar 70 (2:02)
+z80/9 |
+z80/9 |
+z80/9 |
++p+ A,5/9- [A,5/9-D5/9-A5/9-] [A,10/9D10/9A10/9d10/9] z20/9 z40/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+% Bar 80 (2:18)
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+A,5/9- [A,5/9-D5/9-A5/9-] [A,10/9D10/9A10/9d10/9] z20/9 z40/9 |
+z80/9 |
+z80/9 |
+%%Q: 120
+z32/3 |
+z32/3 |
+% Bar 90 (2:36)
+z32/3 |
+z32/3 |
+z32/3 |
+z32/3 |
+z32/3 |
+z32/3 |
+z32/3 |
+z32/3 |
+z16/3
+	%%Q: 160
+	+pppp+ [A,DAd] [A,3-D3-A3-d3-] |
+[A,DAd] +ppp+ [A,DAd] [A,2D2A2d2] [A,DAd] +pp+ [A,2D2A2d2] [A,DAd] |
+% Bar 100 (2:55)
+[A,DAd] +p+ [A,4D4A4d4] [A,DAd] +mp+ [A,2D2A2d2] |
+[A,DAd] [A,2D2A2d2] [A,DAd] +mf+ [A,DAd] A,/- [A,/-D/-A/-] [A,2-D2-A2-d2-] |
+[A,DAd] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] |
+[A,DAd] [A,4D4A4d4] [A,DAd] [A,2D2A2d2] |
+[A,DAd] [A,2D2A2d2] [A,DAd] [A,EAc] [A,3-E3-A3-c3-] |
+[A,EAc] [A,EAc] [A,2E2A2c2] [A,EAc] [A,2E2A2c2] [A,EAc] |
+[A,EAc] [A,4E4A4c4] [A,EAc] [A,2E2A2c2] |
+[A,EAc] [A,2E2A2c2] [A,EAc] [A,DAdf] [A,3-D3-A3-d3-f3-] |
+[A,DAdf] [A,DAdf] [A,2D2A2d2f2] [A,DAdf] [A,2D2A2d2f2] [A,DAf] |
+[A,EAce] [A,4E4A4c4e4] [A,EAce] [A,2E2A2c2e2] |
+% Bar 110 (3:10)
+[A,EAce] [A,2E2A2c2e2] [A,EAce] [A,DAd] A,/- [A,/-D/-A/-] [A,2-D2-A2-d2-] |
+[A,DAd] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] |
+[A,DAd] [A,4D4A4d4] [A,DAd] [A,2D2A2d2] |
+[A,DAd] [A,2D2A2d2] [A,DAd] [A,DAd] A,/- [A,/-D/-A/-] [A,2-D2-A2-d2-] |
+[A,DAd] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] |
+[A,DAd] [A,4D4A4d4] [A,DAd] [A,2D2A2d2] |
+[A,DAd] [A,2D2A2d2] [A,DAd] [A,EAc] [A,3-E3-A3-c3-] |
+[A,EAc] [A,EAc] [A,2E2A2c2] [A,EAc] [A,2E2A2c2] [A,EAc] |
+[A,EAc] [A,4E4A4c4] [A,EAc] [A,2E2A2c2] |
+[A,EAc] [A,2E2A2c2] [A,EAc] [A,DAdf] [A,3-D3-A3-d3-f3-] |
+% Bar 120 (3:25)
+[A,DAdf] [A,DAdf] [A,2D2A2d2f2] [A,DAdf] [A,2D2A2d2f2] [A,DAf] |
+[A,EAce] [A,4E4A4c4e4] [A,EAce] [A,2E2A2c2e2] |
+[A,EAce] [A,2E2A2c2e2] [A,EAce] [A,DAd] A,/- [A,/-D/-A/-] [A,2-D2-A2-d2-] |
+[A,DAd] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] |
+[A,DAd] [A,4D4A4d4] [A,DAd] [A,2D2A2d2] |
+[A,DAd] [A,2D2A2d2] [A,DAd] [A,DAd] A,/- [A,/-D/-A/-] [A,2-D2-A2-d2-] |
+[A,DAd] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] |
+[A,DAd] [A,4D4A4d4] [A,DAd] [A,2D2A2d2] |
+[A,DAd] [A,2D2A2d2] [A,DAd] [A,EAc] [A,3-E3-A3-c3-] |
+[A,EAc] [A,EAc] [A,2E2A2c2] [A,EAc] [A,2E2A2c2] [A,EAc] |
+% Bar 130 (3:40)
+[A,EAc] [A,4E4A4c4] [A,EAc] [A,2E2A2c2] |
+[A,EAc] [A,2E2A2c2] [A,EAc] [A,DAdf] [A,3-D3-A3-d3-f3-] |
+[A,DAdf] [A,DAdf] [A,2D2A2d2f2] [A,DGdf] [A,2D2A2d2f2] [A,DAf] |
+[A,EAce] [A,4E4A4c4e4] [A,EAce] [A,2E2A2c2e2] |
+[A,EAce] [A,2E2A2c2e2] [A,EAce] [A,DAd] A,/- [A,/-D/-A/-] [A,2-D2-A2-d2-] |
+[A,DAd] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] |
+[A,DAd] [A,4D4A4d4] [A,DAd] [A,2D2A2d2] |
+[A,DAd] [A,2D2A2d2] [A,DAd] [A,DAd] A,/- [A,/-D/-A/-] [A,2-D2-A2-d2-] |
+[A,DAd] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] |
+[A,DAd] [A,4D4A4d4] [A,DAd] [A,2D2A2d2] |
+% Bar 140 (3:55)
+[A,DAd] [A,2D2A2d2] [A,DAd] [A,EAc] [A,3-E3-A3-c3-] |
+[A,EAc] [A,EAc] [A,2E2A2c2] [A,EAc] [A,2E2A2c2] [A,EAc] |
+[A,EAc] [A,4E4A4c4] [A,EAc] [A,2E2A2c2] |
+[A,EAc] [A,2E2A2c2] [A,EAc] [A,DAdf] [A,3-D3-A3-d3-f3-] |
+[A,DAdf] [A,DAdf] [A,2D2A2d2f2] [A,DAdf] [A,2D2A2d2f2] [A,DAf] |
+[A,EAce] [A,4E4A4c4e4] [A,EAce] [A,2E2A2c2e2] |
+[A,EAce] [A,2E2A2c2e2] [A,EAce] [A,DAd] A,/- [A,/-D/-A/-] [A,2-D2-A2-d2-] |
+[A,DAd] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] [D/-A/-d/-] [A,3/2D3/2A3/2d3/2] [A,DAd] |
+[A,DAd] [A,4D4A4d4] [A,DAd] [A,2D2A2d2] |
+[A,DAd] [A,2D2A2d2] [A,DAd] [A,DAd] [A,3-D3-A3-d3-] |
+% Bar 150 (4:10)
+[A,DAd] [A,DAd] [A,2D2A2d2] [A,DAd] [A,2D2A2d2] [A,DAd] |
+[A,DAd] [A,4D4A4d4] [A,DAd] [A,2D2A2d2] |
+[A,DAd] [A,2D2A2d2] [A,DAd]
+	%%Q: 144
+	+mp+ [A,10/9D10/9A10/9d10/9] [A,20/9-D20/9-A20/9-d20/9-]
+	%%Q: 132
+	[A,40/33-D40/33-A40/33-d40/33-] |
+[A,40/33D40/33A40/33d40/33] [A,40/33D40/33A40/33d40/33]
+	%%Q: 124
+	+p+ [A,80/31D80/31A80/31d80/31] [A,40/31D40/31A40/31d40/31]
+	%%Q: 112
+	+pp+ [A,10/7-D10/7-A10/7-d10/7-] [A,10/7D10/7A10/7d10/7]
+	%%Q: 92
+	[A,40/23D40/23A40/23d40/23] |
+%%Q: 80
+z16 |
+z16 |]

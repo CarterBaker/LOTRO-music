@@ -1,0 +1,73 @@
+X:1
+T:Still Alive (Portal Theme) - Lute [Digero.v1]
+C:Jonathan Coulton
+M:4/4
+Q:120
+K:C maj
+z8 | z8 | z8 | z8 | z8 | z8 | z8 | z8 | z8 | z8 | z8 | z8 | z8 | z8 | z8 | z8 | 
++ff+ [F3a5/4z] c +fff+ c' +ff+ c [C3g] c +fff+ c' +ff+ c/ z/ | 
++fff+ [^A11/4^a3/4] z/4 +f+ [d/=a3/4] z/ +ff+ g [f5/4z] [F3a3/2z] +fff+ c +ff+ f3/4 z/4 +fff+ c/ z/ | 
++ff+ [F7/2a] c3/4 z/4 +fff+ [fc'] +ff+ c3/4 z/4 [G15/4g5/4z] +fff+ c [ec'] c/ z/ | 
++ff+ [^A2d5/4^a3/4] z/4 +f+ =a +fff+ [d3/4g] z/4 [f5/4z] [F4a5/4z] c f +ff+ c3/4 z/4 | 
++fff+ [g^a] +ff+ d +fff+ [f5/4=a] c/ z/ [e3/4g2] z/4 [c9/4z] +ff+ [f3/2z] g/ z/ | 
++fff+ [f3/4A3/4] z/4 c [eG3/4] z/4 c/ z/ [dF3/4] z/4 A/ z/ [dz/4] [G7/4z3/4] c | 
+[^A5/4z] +ff+ d +fff+ [f5/4z] +ff+ d +fff+ [=A3z] +ff+ [e9/4z] +fff+ ^f3/4 z/4 f- | 
++f+ [A,3A3^f/4] z3/4 +mf+ [Dd5/4] +fff+ [^F3f3z] +mp+ [Dd5/4] +mf+ [B,3B3z] [Dd5/4] +ff+ [F2-f2-z] +mf+ [Dd-] | 
++ff+ [A,3^FA3d/4^f] z3/4 +mf+ [Dd5/4] +ff+ [F3f3z] +mf+ [Dd] +ff+ [B,3B3z] +mp+ [Dd5/4] +ff+ [F2-f2-z] +f+ [Dd] | 
++fff+ [A,3^FA3^f] +mp+ [Dd5/4] +ff+ [F3f3z] +mf+ [Dd] +f+ [B,3B3z] +mp+ [Dd] +mf+ [F2-f2-z] [Dd] | 
+[A,3^FA3^f] [Dd5/4] [F3f3z] +mp+ [Dd] +mf+ [B,3B3z] +mp+ [Dd] +mf+ [F2-f2-z] +mp+ [Dd] | 
++mf+ [A,3^FA3^f] +mp+ [Dd] +mf+ [F3f3z] +mp+ [Dd] +mf+ [B,3B3z] +mp+ [Dd] [F2-f2-z] [Dd] | 
+[A,3^FA3^f] [Dd] +mf+ [F3f3z] [Dd] [B,3B3z] +mp+ [Dd] +mf+ [F2f2z] +mp+ [Dd] | 
++mf+ [A,3A3z] +mp+ [Dd] +mf+ [^F3^f3z] +mp+ [Dd] +mf+ [B,3B3z] +mp+ [Dd] +mf+ [F2-f2-z] +mp+ [Dd] | 
++mf+ [A,3^FA3^f] +mp+ [Dd] +mf+ [F3f3z] +mp+ [Dd] +mf+ [B,3B3z] +mp+ [Dd] +mf+ [Ff] +p+ [Dd] | 
++f+ [A,2A2z] +mf+ [Dd] +f+ [Ee] +mf+ [Dd] +f+ [Gg] +mf+ [Ee] [Dd] +f+ [Ee] | 
+[A,2A2z] +mf+ [^C^c] [Ee] [Cc] +f+ [Gg] +mf+ [Ee] [Cc] [Ee] | 
++f+ [D,A,3DA3] +mf+ [Dd] +mp+ [^F3^f3z] [Dd] +mf+ [B,3B3z] +mp+ [Dd] +mf+ [F2-f2-z] +mp+ [Dd] | 
++mf+ [A,3^FA3^f] +mp+ [Dd] +mf+ [F3f3z] +mp+ [Dd] +mf+ [B,3B3z] +mp+ [Dd] +mf+ [F2-f2-z] +mp+ [Dd] | 
++mf+ [A,3^FA3^f] +p+ [Dd] +mf+ [F3f3z] [Dd] [B,3B3z] +mp+ [Dd] +mf+ [F2-f2-z] +mp+ [Dd] | 
++mf+ [A,3^FA3^f] +mp+ [Dd] +mf+ [F3f3z] +mp+ [Dd] [B,3B3z] [Dd] +mf+ [F2-f2-z] +mp+ [Dd] | 
++mf+ [A,3^FA3^f] +mp+ [Dd] +mf+ [F3f3z] +p+ [Dd] +mf+ [B,3B3z] +mp+ [Dd] +mf+ [F2-f2-z] +mp+ [Dd] | 
++mf+ [A,3^FA3^f] +mp+ [Dd] +mf+ [F3f3z] +p+ [Dd] +mp+ [B,3B3z] [Dd] +mf+ [Ff] +mp+ [Dd] | 
++f+ [A,2A2z] +mf+ [Dd] +f+ [Ee] +mf+ [Dd] +f+ [Gg] +mf+ [Ee] [Dd] +f+ [Ee] | 
+[A,2A2z] +mf+ [^C^c] [Ee] [Cc] +f+ [Gg] +mf+ [Ee] [Cc] [Ee] | 
++f+ [F,^A,D2F^Ad2] z7 | +mf+ [F,2C2F2] z [F,CF] [C2G2c2] z [CGc] | 
+[^A,2F2^A2] z [A,FA] [F,2C2F2] z +f+ [F,CF] | 
++mf+ [F,2C2F2] z [F,CF] [C2G2c2] z [CGc] | 
+[^A,2F2^A2] z [A,FA] [F,2C2F2] [F,2C2F2] | 
++f+ [^A,4F4^A4] +mf+ [C2G2c2] [C2G2c2] | 
++f+ [F2c2f2] +mf+ [E2c2e2] [D2A4d2] [C2c2] | 
+[^A,2F2^A2] +f+ [A,2F2A2] +mf+ [=A,2E2=A2] [A,2E2A2] | 
++f+ [A,3DA8d] +mf+ [D2d2z] +f+ [^F3^f3z] +mf+ [D2d2z] +f+ [B,3B3z] +mf+ [D2d2z] +f+ [F2-f2-z] +mp+ [D-d-] | 
++mf+ [A,3D^FA3d^f] [D2d2z] [F4f3z] [Dd] +f+ [B,3A4B3dg] [Dd2f] +mf+ [F2-f2-z] [Dde] | 
+[A,3D^FA8d^f] [D2d2z] [F3f3z] +mp+ [D2d2z] +mf+ [B,3B3z] +mp+ [D2d2z] +mf+ [F2-f2-z] +mp+ [D-d-] | 
++mf+ [A,3D^FA8-d^f] +mp+ [D2d2z] +mf+ [F3f3z] +mp+ [D2d2z] [B,3B3z] [D2d2z] [F2f2z] +p+ [D-d-] | 
+[D8-A8-d8-] | [D8-A8-d8-] | [D/4A/4d/4] z31/4 | z8 | z8 | z8 | 
++mf+ [A,3A3z] +mp+ [Dd] +mf+ [^F3^f3z] +p+ [Dd] +mp+ [B,3B3z] [Dd] +mf+ [F2-f2-z] +mp+ [Dd] | 
++mf+ [A,3^FA3^f] +mp+ [Dd] [F3f3z] [Dd] +mf+ [B,3B3z] +mp+ [Dd] [F2-f2-z] [Dd] | 
++mf+ [A,3^FA3^f] +mp+ [Dd] +mf+ [F3f3z] +mp+ [Dd] +mf+ [B,3B3z] +mp+ [Dd] +mf+ [F2-f2-z] +mp+ [Dd] | 
++mf+ [A,3^FA3^f] +mp+ [Dd] [F3f3z] [Dd] +mf+ [B,3B3z] +p+ [Dd] +mf+ [F2-f2-z] +mp+ [Dd] | 
++mf+ [A,3^FA3^f] +mp+ [Dd] +mf+ [F3f3z] +mp+ [Dd] +mf+ [B,3B3z] +p+ [Dd] +mf+ [F2-f2-z] +mp+ [Dd] | 
++mf+ [A,3^FA3^f] +mp+ [Dd] +mf+ [F3f3z] +mp+ [Dd] [B,3B3z] [Dd] +mf+ [Ff] +mp+ [Dd] | 
++f+ [A,2A2z] +mf+ [Dd] +f+ [Ee] +mf+ [Dd] +f+ [Gg] +mf+ [Ee] [Dd] +f+ [Ee] | 
+[A,2A2z] +mf+ [^C^c] [Ee] [Cc] +f+ [Gg] +mf+ [Ee] [Cc] [Ee] | 
+[F,2^A,2D2F2^A2d2] [F,A,DFAd] z [F,A,2D2FA2d2] +mp+ [F,F] +mf+ [F,A,DFAd] z | 
+[F,2C2F2] z [F,CF] [C2G2c2] z [CGc] | 
+[^A,2F2^A2] z [A,FA] [F,2C2F2] z +f+ [F,CF] | 
++mf+ [F,2C2F2] z [F,CF] [C2G2c2] z [CGc] | 
+[^A,2F2^A2] z [A,FA] [F,2C2F2] [F,2C2F2] | 
++f+ [^A,4F4^A4] +mf+ [C2G2c2] [C2G2c2] | 
++f+ [F2c2f2] +mf+ [E2c2e2] [D2A4d2] [C2c2] | 
+[^A,2F2^A2] +f+ [A,2F2A2] +mf+ [=A,2E2=A2] [A,2E2A2] | 
++f+ [A,3DA8d] +mf+ [D2d2z] +f+ [^F3^f3z] +mf+ [D2d2z] +f+ [B,3B3z] +mf+ [D2d2z] [F2-f2-z] [D-d-] | 
+[A,3D^FA3d^f] [D2d2z] [F3f3z] [Dd] +f+ [B,3A4B3dg] [Dd2f] +mf+ [F2-f2-z] [Dde] | 
+[A,3D^FA8d^f] +mp+ [D2d2z] +f+ [F3f3z] +mp+ [D2d2z] +mf+ [B,3B3z] +mp+ [D2d2z] +mf+ [F2-f2-z] +mp+ [D-d-] | 
++f+ [A,3D^FA8d^f] +mp+ [D2d2z] +mf+ [F3f3z] +mp+ [D2d2z] +mf+ [B,3B3z] +p+ [D2d2z] +mp+ [F2-f2-z] +p+ [D-d-] | 
++mf+ [A,3D^FA8d^f] +mp+ [D2d2z] +mf+ [F3f3z] +mp+ [D2d2z] +mf+ [B,3B3z] +p+ [D2d2z] +mf+ [F2-f2-z] +p+ [D-d-] | 
++mf+ [A,3D^FA8d^f] +p+ [D2d2z] +mp+ [F3f3z] [D2d2z] +mf+ [B,3B3z] +p+ [D2d2z] +mf+ [F2-f2-z] +mp+ [D-d-] | 
++mf+ [A,3D/4^FA3d/4^f] z3/4 +mp+ [Dd] +mf+ [F3f3z] +p+ [Dd] +mf+ [B,3B3z] +mp+ [Dd] +mf+ [F2-f2-z] +mp+ [Dd] | 
++mf+ [A,3^FA3^f] +mp+ [Dd] [F3f3z] [Dd] +mf+ [B,3B3z] +p+ [Dd] +mf+ [F2-f2-z] +mp+ [Dd] | 
++mf+ [A,3^FA3^f] +mp+ [Dd] +mf+ [F3f3z] +p+ [Dd] +mf+ [B,3B3z] +mp+ [Dd] [F2-f2-z] [Dd] | 
++mf+ [A,3^FA3^f] +mp+ [Dd] +mf+ [F3f3z] +mp+ [Dd] +mf+ [B,3B3z] +p+ [Dd] +mf+ [F2-f2-z] +mp+ [Dd] | 
++mf+ [A,3^FA3^f] +mp+ [Dd] +mf+ [F3f3z] +mp+ [Dd] +mf+ [B,3B3z] +mp+ [Dd] +mf+ [F2f2z] +mp+ [Dd] | 
++mf+ [A,3A3z] +p+ [Dd] +mp+ [^F2^f2z] [Dd] [B,2B2z] [Dd] +mf+ [Ff] [Dd] | 
++p+ [D4d4] z4 |]

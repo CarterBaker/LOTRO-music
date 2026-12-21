@@ -1,0 +1,29 @@
+X:3
+T:The Fading - Theorbo
+C:Composer:Alana Cook
+N:Remarks:
+Q:200
+M:6/8
+L:1/8
+K:C
+%Intro
+| z6 | z6 | z6 | z6 |
+%Verse
+| z6 | z6 | z6 | z6 | z6 | z6 | z6 | G,2 A,2 B,2 |
+| A,6 | A,6 | A,6 | A,6 | F,6 | E,3 G, B,2 | A,6 | A,6 |
+| A,6 | A,6 | A,6 | A,6 | G,6 | E,6 | F,6 | G,2 A,2 B,2 |
+| A,6 | A,6 | A,6 | A,6 | F,6 | G,6 | A,3 B, ^C E | A2 B,2 ^C2 |
+%Dm Break
+| D4 C2 | _B,6 | A,4 G,2 | F,6 | G,6 | E,6 | A,4 B,2 | ^C2 D2 E2 |
+| D4 C2 | _B,6 | A,4 G,2 | F,6 | _B,6 | E,6 | z6 |
+| A,6 | z6 | z6 | z6 |
+%Verse
+| A,6 | A,6 | A,6 | A,6 | G,6 | E,6 | F,6 | G,2 A,2 B,2 |
+| A,6 | A,6 | A,6 | A,6 | F,6 | E,3 G, B,2 | A,6 | A,6 |
+| A,6 | A,6 | A,6 | A,6 | G,6 | E,6 | F,6 | G,2 A,2 B,2 |
+| A,6 | A,6 | A,6 | A,6 | F,6 | G,6 | A,3 B, ^C E | A2 B,2 ^C2 |
+%Dm Break
+| D4 C2 | _B,6 | A,4 G,2 | F,6 | G,6 | E,6 | A,4 B,2 | ^C2 D2 E2 |
+| D4 C2 | _B,6 | A,4 G,2 | F,6 | _B,6 | E,6 | z6 |
+| A,6 | A,6 | A,6 | A,6 | A,6 | (2A,z (2zz | z4 | A,6 |
+%End of file

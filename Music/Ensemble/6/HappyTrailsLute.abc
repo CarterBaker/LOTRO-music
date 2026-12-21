@@ -1,0 +1,86 @@
+%abc-2.1
+%%song-title       Happy Trails
+%%song-composer    Roy Rogers & Dale Evans
+%%song-duration    2:00
+%%song-transcriber Converted by Kellinore of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 11
+T: Happy Trails (2:00) - Basic Lute
+%%part-name Basic Lute
+C: Roy Rogers & Dale Evans
+Z: Converted by Kellinore of Gladden
+M: 4/4
+Q: 98
+K: C maj
+
++ff+ z6 ^A z// A3/4 |
+[^D-^a-] [D//a//-] +mf+ [^A/a/-] a//- +ff+ [A//^d//g//a//-] a- [A//-d//g//-a//-] [A//g//a//-] a//- +mf+ [D//a//-] a- [D//a//] z/ +ff+ [A//d//g//a//-] a3/4- a//-
+	+f+ [A/d/g/a/] z// |
++ff+ [C2G2g2] [^A//e//g//-] g3/4- g// [A//e//g//-] g/- +f+ [C-g-] [C//g//] +mf+ G/ z// +ff+ [A/e/g/^g/-] g/- g// [A/e/=g/^a/] z// |
+[F5/4-c'5/4-] [F3/4-c3/4c'3/4-] +f+ [F//f//-c'//-] [f/c'/-] [^g//-c'//-] [g//c'//] +ff+ f/ z// [^A,2d2-] [^A/d/-] d z/ |
+[^D5/4-^d5/4-] [D/-^A/d/-] [D//d//] +f+ [d//-g//] d3/4- d// [d//-g//] d/- +ff+ [D/A/d/-] d/ z// +f+ [D//A//] z/ +ff+ [d//g//] z [d//-g//] d// z// |
++fff+ [^D-^a-] [D//-a//-] +mf+ [D//-^A//-^d//g//a//-] [D//A//a//-] a//- +ff+ [A//d//g//a//-] a- +f+ [D//a//-] a/- +mp+ [A//a//-] a3/4- a//- +mf+ [D/a/] z// +ff+
+	[A//d//g//a//-] a3/4- a//- +mf+ [D//a//-] a// z// |
++ff+ [^A3/4g3/4-] g/- +mp+ [^D//g//-] g/ +ff+ [A//^d//g//-] g3/4- g// +f+ [A//-d//g//-] [A//g//-] g//- +mf+ [D//g//-] g- [D/g/-] g// +ff+ [A//d//g//-] g3/4 z//
+	[D//A//-] A// z// |
+[^D/c/-] c3/4- +mf+ [D/c/-] c//- +ff+ [^A/c/-^d/g/] c/ z// +f+ [A/-d/g/] A// +ff+ [E-^c-] [E//c//-] +mp+ [A/c/-] c//- +ff+ [c3/4-e3/4g3/4] c// z// [A/-e/g/] A// |
+[^A,-d-] [A,//-d//-] +f+ [A,/F/d/-] d// +ff+ [^A//d//-f//] d3/4- d// +mf+ [A//d//-f//] d/- [A,-d-] [A,//d//-] +f+ [F//-d//] F// z// +ff+ [A//-d//f//] A/ z/ +f+
+	[A//-d//f//] A// z// |
+% Bar 10 (0:22)
++ff+ [^A,-^a-] [A,//a//-] +f+ [F//a//-] a/- +ff+ [^A//d//f//a//-] a- [A//d//f//a//-] a/- +f+ [A,a-] a//- +mf+ [F//a//] z/ +ff+ [A//d//f//a//-] a- +mf+
+	[A//-d//f//a//] A// z// |
++ff+ [^A,5/4-f5/4-] +f+ [A,//F//-f//-] [F//f//-] f// [^G//d//f//-] f3/4- f// +ff+ [G//-d//f//-] [G//f//-] f//- +f+ [A,-f-] [A,//f//-] [F/f/] z// +ff+
+	[G//^A//-d//f//] A- +f+ [G//-A//d//f//-] [G//f//] z// |
++ff+ [^A,-f-] [A,//-f//-] +f+ [A,/F/f/-] f// +ff+ [^A//d//f//-] f3/4- f// [A/-d/f/] A// ^f5/4- +mp+ [A/f/-] f// +ff+ [A3/4d3/4f3/4] A/ +f+ [A/-d/f/-] [A//f//] |
++ff+ [^D-g-] [D//-g//-] +f+ [D/^A/g/-] g// +ff+ [^d/g/-] g/- g// [d/g/-] g//- +f+ [D5/4-g5/4-] [D3/4-A3/4g3/4] +ff+ [D//d//g//] z [d//g//^a//-] a// z// |
+[^D3/4-G3/4-^A3/4-^a3/4] [D//-G//-A//-] [D//-G//-A//-] [D/G/A/g/-] g//- +f+ [^c//g//] z/ +ff+ g// z// [c//g//] z/ [D//G//A//g//-] g3/4 z// [D//G//A//-f//-]
+	[A//f//-] f//- [c/f/-] f// ^d/- +mf+ [D//G//A//d//-] d// z// |
++ff+ [^G,5/4-^a5/4-] +mf+ [G,/-^D/a/-] [G,//a//-] +ff+ [^G//c//^d//a//-] a- [G//-c//d//-a//] [G//d//] z// [G,5/4-^g5/4-] +mf+ [G,//D//g//-] g/- +ff+
+	[G//-c//d//-g//-] [G//d//g//-] g// z/ [G/c/d/=g/] z// |
+[C-G-g-] [C3/4-G3/4g3/4-] [C//g//-] +f+ [^A/e/g/-] g/ z// +mf+ [A/e/-] e// +ff+ [C/-G/c/-] [C/-c/-] [C//-c//] [C/-G/c/-] [C//c//] [A/e/-] e/- e// [A/c/-e/] c// |
+[F2-^G2c2g2-] [F//f//-g//-] [f//g//-] g/- g//- +mf+ [F/g/] z// +ff+ [^A,5/4-f5/4-] [A,3/4-F3/4f3/4] +f+ [A,//^A//-] A/- +mf+ [A//d//-] d// +ff+ [A/-f/] A// |
+[^D-^a-] [D//a//-] +mf+ [^A/a/-] a//- +ff+ [A//^d//g//a//-] a- [A//-d//g//-a//-] [A//g//a//-] a//- +mf+ [D//a//-] a- [D//a//] z/ +ff+ [A//d//g//a//-] a3/4- a//-
+	+f+ [A/d/g/a/] z// |
++ff+ [C2G2g2] [^A//e//g//-] g3/4- g// [A//e//g//-] g/- +f+ [C-g-] [C//g//] +mf+ G/ z// +ff+ [A/e/g/^g/-] g/- g// [A/e/=g/^a/] z// |
+% Bar 20 (0:46)
+[F5/4-c'5/4-] [F3/4-c3/4c'3/4-] +f+ [F//f//-c'//-] [f/c'/-] [^g//-c'//-] [g//c'//] +ff+ f/ z// [^A,2d2-] [^A/d/-] d z/ |
+[^D5/4-^d5/4-] [D/-^A/d/-] [D//d//] +f+ [d//-g//] d3/4- d// [d//-g//] d/- +ff+ [D/A/d/-] d/ z// +f+ [D//A//] z/ +ff+ [d//g//] z [d//-g//] d// z// |
++fff+ ^D- D//- +mf+ [D//-^A//-^d//g//] [D//A//] z// +ff+ [A//d//g//] z +f+ D// z/ +mp+ A// z +mf+ D/ z// +ff+ [A//d//g//] z +mf+ D// z/ |
++mp+ ^A3/4 z/ ^D// z/ +ff+ [A//^d//g//] z +f+ [A//-d//g//-] [A//g//] z// +mf+ D// z D/ z// +ff+ [A//d//g//] z +mf+ D// z/ |
++f+ ^D/ z3/4 +mf+ D/ z// +ff+ [^A/^d/g/] z3/4 +f+ [A/d/g/] z// +ff+ E- E// +mp+ A/ z// +ff+ [e3/4g3/4] z/ [e/g/] z// |
++f+ ^A,- A,//- [A,/F/] z// +ff+ [^A//d//f//] z +mf+ [A//d//f//] z/ A,- A,// +f+ F/ z// +ff+ [A//d//f//] z +f+ [A//d//f//] z/ |
+^A,- A,// F// z/ +ff+ [^A//d//f//] z [A//d//f//] z/ +f+ A, z// +mf+ F// z/ +ff+ [A//d//f//] z +mf+ [A//-d//f//] A// z// |
++f+ ^A,5/4- [A,//F//-] F// z// [^G//d//f//] z +ff+ [G//-d//f//] G// z// +f+ A,- A,// F/ z// +ff+ [G//d//f//] z +f+ [G//-d//f//-] [G//f//] z// |
++ff+ ^A,- A,//- +f+ [A,/F/] z// +ff+ [^A//d//f//] z [A/d/f/] z3/2 +mp+ A/ z// +ff+ [A3/4d3/4^f3/4] z/ +f+ [A/-d/f/-] [A//f//] |
+^D- D//- [D/^A/] z// +ff+ [^d/g/] z3/4 [d/g/] z// +f+ D5/4- [D3/4-A3/4] +ff+ [D//d//g//] z +f+ [d//g//^a//-] a/ |
+% Bar 30 (1:11)
++ff+ [^D3/4-G3/4-^A3/4-^a3/4] [D//-G//-A//-] [D//-G//-A//-] [D/G/A/g/-] g//- +f+ [^c//g//] z/ +ff+ g// z// [c//g//] z/ [D//G//A//g//-] g3/4 z// [D//G//A//-f//-]
+	[A//f//-] f//- [c/f/-] f// ^d/- +mf+ [D//G//A//d//-] d// z// |
++ff+ [^G,5/4-^a5/4-] +mf+ [G,/-^D/a/-] [G,//a//-] +ff+ [^G//c//^d//a//-] a- [G//-c//d//-a//] [G//d//] z// [G,5/4-^g5/4-] +mf+ [G,//D//g//-] g/- +ff+
+	[G//-c//d//-g//-] [G//d//g//-] g// z/ [G/c/d/=g/] z// |
+[C-G-g-] [C3/4-G3/4g3/4-] [C//g//-] +f+ [^A/e/g/-] g/ z// +mf+ [A/e/-] e// +ff+ [C/-G/c/-] [C/-c/-] [C//-c//] [C/-G/c/-] [C//c//] [A/e/-] e/- e// [A/c/-e/] c// |
+[F2-^G2c2g2-] [F//f//-g//-] [f//g//-] g/- g//- +mf+ [F/g/] z// +ff+ [^A,5/4-f5/4-] [A,3/4-F3/4f3/4] +f+ [A,//^A//-] A/- +mf+ [A//d//-] d// +ff+ [A/-f/] A// |
+[^D-^a-] [D//a//-] +mf+ [^A/a/-] a//- +ff+ [A//^d//g//a//-] a- [A//-d//g//-a//-] [A//g//a//-] a//- +mf+ [D//a//-] a- [D//a//] z/ +ff+ [A//d//g//a//-] a3/4- a//-
+	+f+ [A/d/g/a/] z// |
++ff+ [C2G2g2] [^A//e//g//-] g3/4- g// [A//e//g//-] g/- +f+ [C-g-] [C//g//] +mf+ G/ z// +ff+ [A/e/g/^g/-] g/- g// [A/e/=g/^a/] z// |
+[F5/4-c'5/4-] [F3/4-c3/4c'3/4-] +f+ [F//f//-c'//-] [f/c'/-] [^g//-c'//-] [g//c'//] +ff+ f/ z// [^A,2d2-] [^A/d/-] d z/ |
+[^D4-G4-^A4-^d4-g4-] [D2-G2-A2-d2-g2-] [D3/4-G3/4A3/4-d3/4-g3/4-] [D//A//-d//g//] A// +mf+ ^a3/4 |
++f+ [^D-^a-] [D//-a//] +mf+ [D3/2-G3/2-g3/2-] +mp+ [D-G-^A-g] [D//-G//-A//-] +mf+ [D-G-A-^d-f-] [D//-G//-A//-d//-f//] [D3/4-G3/4-A3/4-=d3/4-^d3/4-]
+	[D/-G/-A/-=d/^d/-] [D//-G//A//-d//] +f+ [D//A//d//-] d/ z/ |
++mf+ [^G2-^a2-] +p+ [G-c-a-] [G3/4-c3/4-a3/4] [G//-c//-] +mp+ [G13/4-c13/4-^d13/4-^g13/4-] +mf+ [^D3/4-G3/4-c3/4-d3/4-g3/4-] |
+% Bar 40 (1:35)
++mp+ [^G,2-^D2-^G2-c2-^d2-^g2] [G,3/4D3/4-G3/4c3/4-d3/4] [D//c//] z +ff+ [C-=g] C//- +mp+ [C3/2-e3/2] +f+ [C/-=G/-c/-] +mf+ [C//-G//-^A//-c//] [C/-G/-A/-] |
+[C-G-^A-c-e-] [C//-G//-A//-c//e//-] [C//-G//-A//-d//-e//] [C//G//A//d//-] d3/4 z// c z// [F2-^G2-c2^d2-g2-] [F//G//d//g//-] g// z// +mp+ ^g/- [=g//-^g//] =g/ |
++mf+ [^A,4-^A4-d4-f4-] [A,-A-d-f-] [A,//-A//-d//f//-] [A,//A//f//] z/ +f+ A3/4 z/ +mf+ A3/4 |
++ff+ [^D-^a-] [D//a//-] +mf+ [^A/a/-] a//- +ff+ [A//^d//g//a//-] a- [A//-d//g//-a//-] [A//g//a//-] a//- +mf+ [D//a//-] a- [D//a//] z/ +ff+ [A//d//g//a//-] a3/4-
+	a//- +f+ [A/d/g/a/] z// |
++ff+ [C2G2g2] [^A//e//g//-] g3/4- g// [A//e//g//-] g/- +f+ [C-g-] [C//g//] +mf+ G/ z// +ff+ [A/e/g/^g/-] g/- g// [A/e/=g/^a/] z// |
+[F5/4-c'5/4-] [F3/4-c3/4c'3/4-] +f+ [F//f//-c'//-] [f/c'/-] [^g//-c'//-] [g//c'//] +ff+ f/ z// [^A,2d2-] [^A/d/-] d z/ |
+[^D5/4-^d5/4-] [D/-^A/d/-] [D//d//] +f+ [d//-g//] d3/4- d// [d//-g//] d/- +ff+ [D/A/d/-] d/ z// +f+ [D//A//] z/ +ff+ [d//g//] z [d//-g//] d// z// |
++f+ [F2-^G2-c2-f2-^g2-] [F//G//c//f//g//] z7/4 [^A,-^A-d-f-] [A,/A/-d/-f/-] [A//d//f//] z9/4 |
+[^D8-G8-^A8-^d8-] |
+[^D8-G8-^A8-^d8-] |
+% Bar 50 (2:00)
+[^D/G/^A/^d/] z15/2 |]

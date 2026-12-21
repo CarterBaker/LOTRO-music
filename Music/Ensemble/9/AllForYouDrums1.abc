@@ -1,0 +1,151 @@
+%abc-2.1
+%%song-title       AllForYou
+%%song-duration    3:29
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 8
+T: AllForYou (3:29) - Basic Drum 1
+%%part-name Basic Drum
+Z: Faninreth of Gladden
+M: 4/4
+Q: 139
+K: C maj
+
++fff+ z8 |
+^A z ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++f+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++ff+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mp+ A/ z/ |
++f+ ^A/ z3/2 +fff+ ^D/ z7/2 +ff+ D/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 ^D/ z7/2 +ff+ D/ z/ +mf+ A/ z/ |
++f+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++f+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mp+ A/ z/ |
++ff+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
+% Bar 10 (0:15)
++f+ ^A z +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++ff+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++f+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 ^D/ z7/2 +ff+ D/ z/ +mf+ A/ z/ |
++ff+ ^A/ z3/2 +fff+ ^D/ z7/2 D z |
+z2 ^A/ z7/2 E A/ z/ |
+z ^A/ z/ E A/ z/ E/ z/ +f+ A/ +fff+ E/ E/ z/ A/ z/ |
+^A/ z3/2 E/ z/ A/ z3/2 +ff+ A/ z/ +fff+ E/ z/ A/ z/ |
+z +f+ ^A/ z/ +fff+ E/ z/ A/ z3/2 A/ z/ E/ z/ +ff+ A/ z/ |
+% Bar 20 (0:32)
++fff+ ^A/ z3/2 E/ z/ A/ z3/2 +ff+ A/ z/ +fff+ E/ z/ A/ z/ |
+z ^A/ z/ E/ z/ A/ z3/2 A/ z/ E/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ A/ z3/2 A/ z/ E/ z/ A/ z/ |
+z ^A/ z/ E/ z/ A/ z3/2 +f+ A/ z/ +fff+ E/ z/ +f+ A/ z/ |
++fff+ ^A z E A z A/ z/ E/ z/ A/ z/ |
+^A/ z +ff+ E/ +fff+ E/ z/ A z A/ z/ E/ z/ A/ z/ |
+[A/^A/] z5/2 [=A/^A/] z3/2 [=A/^A/] z/ E/ z/ [=A/^A/] z/ |
+[A/^A/] z15/2 |
+^A z ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++f+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
+% Bar 30 (0:50)
++ff+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mp+ A/ z/ |
++f+ ^A/ z3/2 +fff+ ^D/ z7/2 +ff+ D/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 ^D/ z7/2 +ff+ D/ z/ +mf+ A/ z/ |
++f+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++f+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mp+ A/ z/ |
++ff+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++f+ ^A z +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++ff+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++f+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 ^D/ z7/2 D/ z/ +mf+ A/ z/ |
+% Bar 40 (1:07)
++fff+ ^A/ z3/2 ^D/ z7/2 +ff+ D/ z/ +mf+ A/ z/ |
++ff+ ^A/ z3/2 +fff+ ^D/ z7/2 D z |
+z2 ^A/ z7/2 E A/ z/ |
+z ^A/ z/ E A/ z/ E/ z/ +f+ A/ +fff+ E/ E/ z/ A/ z/ |
+^A/ z3/2 E/ z/ A/ z3/2 +ff+ A/ z/ +fff+ E/ z/ A/ z/ |
+z +f+ ^A/ z/ +fff+ E/ z/ A/ z3/2 A/ z/ E/ z/ +ff+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ A/ z3/2 +ff+ A/ z/ +fff+ E/ z/ A/ z/ |
+z ^A/ z/ E/ z/ A/ z3/2 A/ z/ E/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ A/ z3/2 A/ z/ E/ z/ A/ z/ |
+z ^A/ z/ E/ z/ A/ z3/2 +f+ A/ z/ +fff+ E/ z/ +f+ A/ z/ |
+% Bar 50 (1:24)
++fff+ ^A z E A z A/ z/ E/ z/ A/ z/ |
+^A/ z3/2 E/ z/ A z A/ z/ E/ z/ A/ z/ |
+^A z E/ z/ A z A/ z/ E/ z/ +ff+ A/ z/ |
++fff+ ^A z/ +ff+ E/ +fff+ E ^C/ z/ E z/ +ff+ E/ +fff+ C/ z/ C/ z/ |
+^A z3 E z2 +f+ A/ z/ |
++fff+ ^A z2 +mf+ A/ z/ +fff+ E/ z/ +f+ B,/ z/ +mf+ a/ z/ +mp+ ^C/ z/ |
++fff+ ^A/ z7/2 E/ z5/2 +mf+ A/ z/ |
++fff+ ^A/ z5/2 +p+ A/ z/ +fff+ E/ z/ +f+ B, +mf+ a +f+ ^C/ z/ |
++fff+ ^A z3 E z3 |
+^A/ z5/2 +ff+ A/ z/ +fff+ E/ z7/2 |
+% Bar 60 (1:41)
+^A/ z5/2 +mp+ A/ z/ +fff+ E/ z7/2 |
+^A3/2 z3/2 A/ z/ E/ z5/2 +ff+ A/ z/ |
++fff+ ^A/ z/ E/ z/ +ff+ E/ E/ +fff+ ^C/ z/ E/ z/ E/ z/ E/ E/ z |
+^A/ z3/2 E/ z/ A/ z3/2 +ff+ A/ z/ +fff+ E/ z/ +ff+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ +f+ A/ z3/2 +fff+ A/ z/ E/ z/ +f+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ +mf+ A/ z3/2 +ff+ A/ z/ +fff+ E/ z/ +f+ A/ z/ |
++ff+ ^A/ z3/2 +fff+ E/ z/ +ff+ A/ z3/2 +fff+ A/ z/ E/ z/ +mp+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ +ff+ A/ z3/2 A/ z/ +fff+ E/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ +f+ A/ z3/2 +fff+ A/ z/ E/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ +f+ A/ z3/2 +ff+ A/ z/ +fff+ E/ z/ +mf+ A/ z/ |
+% Bar 70 (1:59)
++ff+ ^A/ z3/2 +fff+ E/ z/ +ff+ A/ z3/2 +f+ A/ z/ +fff+ E/ z3/2 |
+^A/ z3/2 E/ z/ +ff+ A/ z3/2 +f+ A/ z/ +fff+ E/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ +ff+ A/ z3/2 +fff+ A/ z/ E/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ +f+ A/ z3/2 +fff+ A/ z/ E/ z/ +mp+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ +ff+ A/ z3/2 A/ z/ +fff+ E/ z/ +mp+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ A/ z3/2 A/ z/ E/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ +ff+ A/ z3/2 +f+ A/ z/ +fff+ E/ z/ +f+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ A/ z3/2 +mf+ A/ z/ +fff+ E/ z/ +p+ A/ z/ |
++ff+ ^A/ z3/2 +fff+ E/ z/ +ff+ A/ z3/2 +f+ A/ z/ +fff+ E/ z/ +ppp+ A/ z/ |
++fff+ ^A/ z3/2 ^D/ z7/2 D/ z/ +mf+ A/ z/ |
+% Bar 80 (2:16)
++f+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++ff+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mp+ A/ z/ |
++f+ ^A/ z3/2 +fff+ ^D/ z7/2 +ff+ D/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 ^D/ z7/2 +ff+ D/ z/ +mf+ A/ z/ |
++f+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++f+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mp+ A/ z/ |
++ff+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++f+ ^A z +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++ff+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++f+ ^A/ z3/2 +fff+ ^D/ z7/2 D/ z/ +mf+ A/ z/ |
+% Bar 90 (2:33)
++fff+ ^A/ z3/2 ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 ^D/ z7/2 +ff+ D/ z/ +mf+ A/ z/ |
++ff+ ^A/ z3/2 +fff+ ^D/ z7/2 D z |
+z2 ^A z2 +mf+ A +fff+ E +pp+ E/ z/ |
++p+ E/ z/ +mp+ E/ z/ +mf+ E/ z/ E/ z/ +f+ E/ z/ +ff+ E/ z/ +fff+ E z |
+^A/ z3/2 ^D/ z7/2 D/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 ^D/ z7/2 D/ z/ +mp+ A/ z/ |
++fff+ ^A/ z3/2 ^D/ z7/2 D/ z/ +p+ A/ z/ |
++fff+ ^A/ z3/2 ^D/ z7/2 D/ z/ +pp+ A/ z/ |
++fff+ ^A/ z3/2 ^D/ z7/2 D/ z/ +mp+ A/ z/ |
+% Bar 100 (2:50)
++fff+ ^A/ z3/2 ^D/ z7/2 D/ z/ +mp+ A/ z/ |
++fff+ ^A/ z3/2 ^D/ z7/2 +ff+ D/ z/ +p+ A/ z/ |
++fff+ ^A/ z3/2 ^D/ z7/2 D/ z3/2 |
+^A z2 +ff+ A/ z/ +fff+ A3/2 z3/2 +ff+ A/ z/ |
++fff+ ^A z E ^C/ E/ +ff+ C/ z/ +fff+ E/ z/ E/ C/ E/ E/ |
+^A/ z3/2 E/ z/ A/ z3/2 +ff+ A/ z/ +fff+ E/ z/ A/ z/ |
+z +f+ ^A/ z/ +fff+ E/ z/ A/ z3/2 A/ z/ E/ z/ +ff+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ A/ z3/2 +ff+ A/ z/ +fff+ E/ z/ A/ z/ |
+z ^A/ z/ E/ z/ A/ z3/2 A/ z/ E/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ A/ z3/2 A/ z/ E/ z/ A/ z/ |
+% Bar 110 (3:08)
+z ^A/ z/ E/ z/ A/ z3/2 +f+ A/ z/ +fff+ E/ z/ +f+ A/ z/ |
++fff+ ^A z E A z A/ z/ E/ z/ A/ z/ |
+^A/ z3/2 E/ z/ A z A/ z/ E/ z/ A/ z/ |
+^A/ z3/2 E/ z/ A/ z3/2 +ff+ A/ z/ +fff+ E/ z/ A/ z/ |
+z +f+ ^A/ z/ +fff+ E/ z/ A/ z3/2 A/ z/ E/ z/ +ff+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ A/ z3/2 +ff+ A/ z/ +fff+ E/ z/ A/ z/ |
+z ^A/ z/ E/ z/ A/ z3/2 A/ z/ E/ z/ +mf+ A/ z/ |
++fff+ ^A/ z3/2 E/ z/ A/ z3/2 A/ z/ E/ z/ A/ z/ |
+z ^A/ z/ E/ z/ A/ z3/2 +f+ A/ z/ +fff+ E/ z/ +f+ A/ z/ |
++fff+ ^A z E A z A/ z/ E/ z/ A/ z/ |
+% Bar 120 (3:25)
+^A/ z3/2 E/ z/ A z A/ z/ E/ z/ A/ z/ |
+[A/^A/] z5/2 [=A/^A/] z3/2 [=A/^A/] z/ E/ z/ [=A/^A/] z/ |
+[A/^A/] z15/2 |]
+
+
+

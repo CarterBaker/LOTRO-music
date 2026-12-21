@@ -1,0 +1,110 @@
+X: 21
+T: DingDongMerrily_Multi6 [Misty Mountain Harp] (2:00)
+%%part-name Misty Mountain Harp
+Z: Tweaked by Finarphin
+M: 4/4
+Q: 180
+K: C maj
+
++p+ c'2 z2 +pp+ f2 z2 |
++p+ g2 z2 +pp+ [c2c'2] z2 |
++p+ c'2- c'/ z3/2 +pp+ f2- f/ z3/2 |
++p+ g2 z2 [c3/2c'3/2] z5/2 |
+c' z +pp+ f z +p+ g z [c/-c'/] c/ z |
+c' z +pp+ f z g z [c/c'/] z3/2 |
+c' z +p+ f z g z [c/-c'/] c/ z |
+c' z f z g/ z3/2 [c/-c'/] c/ z |
++pp+ c' z f z +p+ g z [c/c'/] z3/2 |
+% Bar 10 (0:11)
+f z g/ z3/2 [f/a/] z/ [g/c'/] z/ [fa] z |
++mp+ c' z +p+ f z +pp+ g z +p+ [c/-c'/] c/ z |
+c' z f z g z +pp+ [cc'] z |
++p+ c' z +pp+ f z +p+ g/ z3/2 [c/c'/] z3/2 |
+f z g/ z3/2 [f/a/] z/ +pp+ [g/c'/] z/ +p+ [fac'] z |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:25)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[F/f/] z3/2 +mp+ f2 +p+ e2 +mp+ d2 |
+[c2c'2] [^A2^a2] [=A2=a2] +p+ [F/f/] z3/2 |
+[F3/2f3/2-] f/ [^A/^a/] z3/2 +mp+ [A3/2a3/2-] a/ [G3/2g3/2] z/ |
+% Bar 30 (0:38)
+[A/a/] z3/2 +p+ [A/a/] z/ [G/g/] z/ [F-f] F/ z5/2 |
+[F/-f/] F/ z f/ z3/2 +mp+ e/ z3/2 +p+ d/ z3/2 |
+[c/c'/] z3/2 [^A/^a/] z3/2 [=A/=a/] z3/2 [F/f/] z3/2 |
+f2 [^A/^a/] z3/2 +mp+ [A3/2a3/2-] a/ [G3/2g3/2] z/ |
+[A/a/] z3/2 +p+ [A/a/] z/ [G/g/] z/ [F-f] F/ z5/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (0:51)
+z6 +mp+ f z |
+f z +p+ d z d/ z3/2 +mp+ [c/c'/] z3/2 |
+[c/c'/] z/ +p+ ^a/ z/ =a/ z/ g/ z/ +mp+ [F/c/f/a/] z7/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+d3/2 z/ +p+ d/ z3/2 d/ z3/2 +mp+ d/ z3/2 |
++mf+ d/ z3/2 +p+ d/ z3/2 +mp+ d/ z3/2 d/ z3/2 |
+d/ z15/2 |
+% Bar 50 (1:05)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (1:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+^d z ^g z f/ z3/2 ^a/ z3/2 |
++p+ g/ z3/2 ^d/ z/ ^a/ z/ +mp+ ^g/ z3/2 d/ z3/2 |
++p+ ^g/ z/ +pp+ =g/ z/ +p+ f/ z/ +mp+ ^d/ z/ [c/c'/] z3/2 d/ z3/2 |
+% Bar 70 (1:31)
+^g/ z7/2 g/ z7/2 |
+^d/ z3/2 ^g/ z3/2 +p+ f/ z3/2 +mp+ ^a/ z3/2 |
++p+ g/ z3/2 +mp+ ^d/ z/ +p+ ^a/ z/ +mp+ ^g/ z3/2 d/ z3/2 |
++p+ ^g/ z/ +pp+ =g/ z/ +p+ f/ z/ +mp+ ^d/ z/ +p+ [c/c'/] z3/2 d/ z3/2 |
+^g/ z7/2 g/ z7/2 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (1:45)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+%%Q: 118
+z45/118
+	%%Q: 115
+	z9/23
+	%%Q: 117
+	z5/13 +mf+ ^d10/13 z10/13 ^c5/13 z15/13 c'10/13 z10/13 +mp+ ^a10/13 z10/13 +p+ ^g5/13 z15/13 +mp+ =g10/13 z10/13 +p+ f10/13 z15/13 |
++mf+ ^d5/13 z10/13 +mp+ d5/13 z15/13 ^c5/13 +mf+ c5/13 z10/13 +mp+ [=c10/13c'10/13] z10/13 +mf+ [^A5/13-^a5/13] A5/13 z10/13 [^G5/13-^g5/13] G5/13 z10/13
+	[A5/13-=g5/13-] +p+ [A5/13g5/13a5/13] z10/13 +mp+ ^c5/13 z20/13 |
++f+ [^d5/13c'5/13] z155/13 |
+z160/13 |]

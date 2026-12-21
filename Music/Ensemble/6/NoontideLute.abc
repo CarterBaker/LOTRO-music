@@ -1,0 +1,47 @@
+X:10
+T:Noontide [lute]
+C:Composer:Alana Cook
+N:Remarks:
+Q:1/8=380
+M:6/8
+L:1/8
+K:G
+ | +f+ |
+%intro portion-----------------------------------------------------
+| z6 | z6 | z6 | z6 | z6 | z6 | z6 | z6 | z6 | z6 | z6 | z6 | z6 | z6 | z6 | z6 |
+%first verse--------------------------------------------------------
+| [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [G,4D4G4B4g4] +p+ [DGBg] [DGBg] | +f+ [D3A3d3f3] +p+ [DAdf] [DAdf] [DAdf] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] | +f+ [C2E2G2c2e2] +p+ [Gce] [E2G2c2e2] [EGce] | +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [A,2E2A2c2e2] +p+ [B,2D2G2B2] [C2E2G2c2e2] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] |
+| +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [G,4D4G4B4g4] +p+ [DGBg] [DGBg] | +f+ [D3A3d3f3] +p+ [DAdf] [DAdf] [DAdf] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] | +f+ [C2E2G2c2e2] +p+ [Gce] [E3G3c3e3] | +f+ [D2A2d2f2] [D2A2d2f2] [D2A2d2f2] | [G,3D3G3B3g3] +p+ [DGBg] [DGBg] [EGcg] | +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] |
+| +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [G,4D4G4B4g4] +p+ [DGBg] [DGBg] | +f+ [D3A3d3f3] +p+ [DAdf] [DAdf] [DAdf] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] | +f+ [C2E2G2c2e2] +p+ [Gce] [E2G2c2e2] [EGce] | +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [A,2E2A2c2e2] +p+ [B,2D2G2B2] [C2E2G2c2e2] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] |
+| +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [G,4D4G4B4g4] +p+ [DGBg] [DGBg] | +f+ [D3A3d3f3] +p+ [DAdf] [DAdf] [DAdf] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] | +f+ [C2E2G2c2e2] +p+ [Gce] [E3G3c3e3] | +f+ [D2A2d2f2] [D2A2d2f2] [D2A2d2f2] | [G,3D3G3B3g3] +p+ [DGBg] [DGBg] [EGcg] | +f+ [G,2D2G2B2g2] +p+ [D2G2B2g2] [F,2A,2D2A2d2f2] |
+%bridge---------------------------------------------------------------
+| +f+ [E,6B,6E6G6B6e6] | e2 B2 G2 | [B,6F6B6d6f6] | f2 d2 B2 | [A,6E6A6c6e6] | e2 c2 A2 | [C2e2] c2 G2 | [D2f2] d2 A2 |
+[E,6B,6E6G6B6e6] | e2 B2 G2 | [B,6F6B6d6f6] | f2 d2 B2 | [A,6E6A6c6e6] | [G,6D6G6B6g6] | [C6E6G6c6e6] | [D6A6d6f6] |
+%second verse--------------------------------------------------------
+| [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [G,4D4G4B4g4] +p+ [DGBg] [DGBg] | +f+ [D3A3d3f3] +p+ [DAdf] [DAdf] [DAdf] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] | +f+ [C2E2G2c2e2] +p+ [Gce] [E2G2c2e2] [EGce] | +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [A,2E2A2c2e2] +p+ [B,2D2G2B2] [C2E2G2c2e2] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] |
+| +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [G,4D4G4B4g4] +p+ [DGBg] [DGBg] | +f+ [D3A3d3f3] +p+ [DAdf] [DAdf] [DAdf] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] | +f+ [C2E2G2c2e2] +p+ [Gce] [E3G3c3e3] | +f+ [D2A2d2f2] [D2A2d2f2] [D2A2d2f2] | [G,3D3G3B3g3] +p+ [DGBg] [DGBg] [EGcg] | +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] |
+| +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [G,4D4G4B4g4] +p+ [DGBg] [DGBg] | +f+ [D3A3d3f3] +p+ [DAdf] [DAdf] [DAdf] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] | +f+ [C2E2G2c2e2] +p+ [Gce] [E2G2c2e2] [EGce] | +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [A,2E2A2c2e2] +p+ [B,2D2G2B2] [C2E2G2c2e2] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] |
+| +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [G,4D4G4B4g4] +p+ [DGBg] [DGBg] | +f+ [D3A3d3f3] +p+ [DAdf] [DAdf] [DAdf] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] | +f+ [C2E2G2c2e2] +p+ [Gce] [E3G3c3e3] | +f+ [D2A2d2f2] [D2A2d2f2] [D2A2d2f2] | [G,3D3G3B3g3] +p+ [DGBg] [DGBg] [EGcg] | +f+ [G,2D2G2B2g2] +p+ [D2G2B2g2] [F,2A,2D2A2d2f2] |
+%bridge---------------------------------------------------------------
+| +f+ [E,6B,6E6G6B6e6] | e2 B2 G2 | [B,6F6B6d6f6] | f2 d2 B2 | [A,6E6A6c6e6] | e2 c2 A2 | [C2e2] c2 G2 | [D2f2] d2 A2 |
+| [E,6B,6E6G6B6e6] | e2 B2 G2 | [B,6F6B6d6f6] | f2 d2 B2 | [A,6E6A6c6e6] | [G,6D6G6B6g6] | [C6E6G6c6e6] | [D6A6d6f6] |
+%break----------------------------------------------------------------
+| G,2 B2 G2 | [D2g2] B2 G2 | D2 d2 A2 | [f2D2] d2 A2 | E,2 B2 G2 | [E2e2] B2 G2 | B,2 d2 B2 | [F2f2] d2 B2 | C2 c2 G2 | [E2e2] c2 G2 | G,2 B2 G2 | [D2g2] B2 G2 | A,2 c2 A2 | [E2e2] c2 A2 | [C2c2] G2 [E2e2] | [D2d2] A2 [A2f2] |
+| G,2 B2 G2 | [D2g2] B2 G2 | D2 d2 A2 | [f2D2] d2 A2 | E,2 B2 G2 | [E2e2] B2 G2 | B,2 d2 B2 | [F2f2] d2 B2 | C2 c2 G2 | [E2e2] c2 G2 | G,2 B2 G2 | [D2g2] B2 G2 | [A,6E6A6c6e6] | [G,6D6G6B6g6] | [C6E6G6c6e6] | [D6A6d6f6] |
+%third verse-----------------------------------------------------------
+| [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [G,4D4G4B4g4] +p+ [DGBg] [DGBg] | +f+ [D3A3d3f3] +p+ [DAdf] [DAdf] [DAdf] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] | +f+ [C2E2G2c2e2] +p+ [Gce] [E2G2c2e2] [EGce] | +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [A,2E2A2c2e2] +p+ [B,2D2G2B2] [C2E2G2c2e2] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] |
+| +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [G,4D4G4B4g4] +p+ [DGBg] [DGBg] | +f+ [D3A3d3f3] +p+ [DAdf] [DAdf] [DAdf] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] | +f+ [C2E2G2c2e2] +p+ [Gce] [E3G3c3e3] | +f+ [D2A2d2f2] [D2A2d2f2] [D2A2d2f2] | [G,3D3G3B3g3] +p+ [DGBg] [DGBg] [EGcg] | +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] |
+| +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [G,4D4G4B4g4] +p+ [DGBg] [DGBg] | +f+ [D3A3d3f3] +p+ [DAdf] [DAdf] [DAdf] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] | +f+ [C2E2G2c2e2] +p+ [Gce] [E2G2c2e2] [EGce] | +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [A,2E2A2c2e2] +p+ [B,2D2G2B2] [C2E2G2c2e2] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] |
+| +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [G,4D4G4B4g4] +p+ [DGBg] [DGBg] | +f+ [D3A3d3f3] +p+ [DAdf] [DAdf] [DAdf] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] | +f+ [C2E2G2c2e2] +p+ [Gce] [E3G3c3e3] | +f+ [D2A2d2f2] [D2A2d2f2] [D2A2d2f2] | [G,3D3G3B3g3] +p+ [DGBg] [DGBg] [EGcg] | +f+ [G,2D2G2B2g2] +p+ [D2G2B2g2] [F,2A,2D2A2d2f2] |
+%bridge---------------------------------------------------------------
+| +f+ [E,6B,6E6G6B6e6] | e2 B2 G2 | [B,6F6B6d6f6] | f2 d2 B2 | [A,6E6A6c6e6] | e2 c2 A2 | [C2e2] c2 G2 | [D2f2] d2 A2 |
+| [E,6B,6E6G6B6e6] | e2 B2 G2 | [B,6F6B6d6f6] | f2 d2 B2 | [A,6E6A6c6e6] | [G,6D6G6B6g6] | [C6E6G6c6e6] | [D6A6d6f6] |
+| [E,2B,2E2G2B2e2] +p+ [EGBe] [E2G2B2e2] [EGBe] | +f+ e2 B2 G2 | [B,2F2B2d2f2] +p+ [Bdf] [B2d2f2] [Bdf] | +f+ f2 d2 B2 | [A,2E2A2c2e2] +p+ [EAce] [E2A2c2e2] [EAce] | +f+ e2 c2 A2 | [C2e2] c2 G2 | [D2f2] d2 A2 |
+| [E,2B,2E2G2B2e2] +p+ [EGBe] [E2G2B2e2] [EGBe] | +f+ e2 B2 G2 | [B,2F2B2d2f2] +p+ [Bdf] [B2d2f2] [Bdf] | +f+ f2 d2 B2 | [A,6E6A6c6e6] | [G,6D6G6B6g6] | [C6E6G6c6e6] | [D6A6d6f6] |
+%outro------------------------------------------------------------------
+| [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [G,4D4G4B4g4] +p+ [DGBg] [DGBg] | +f+ [D3A3d3f3] +p+ [DAdf] [DAdf] [DAdf] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] | +f+ [C2E2G2c2e2] +p+ [Gce] [E2G2c2e2] [EGce] | +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [A,2E2A2c2e2] +p+ [B,2D2G2B2] [C2E2G2c2e2] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] |
+| +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [G,4D4G4B4g4] +p+ [DGBg] [DGBg] | +f+ [D3A3d3f3] +p+ [DAdf] [DAdf] [DAdf] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] | +f+ [C2E2G2c2e2] +p+ [Gce] [E3G3c3e3] | +f+ [D2A2d2f2] [D2A2d2f2] [D2A2d2f2] | [G,3D3G3B3g3] +p+ [DGBg] [DGBg] [EGcg] | +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] |
+| +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [G,4D4G4B4g4] +p+ [DGBg] [DGBg] | +f+ [D3A3d3f3] +p+ [DAdf] [DAdf] [DAdf] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] | +f+ [C2E2G2c2e2] +p+ [Gce] [E2G2c2e2] [EGce] | +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [A,2E2A2c2e2] +p+ [B,2D2G2B2] [C2E2G2c2e2] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] |
+| +f+ [G,3D3G3B3g3] +p+ [DGBg] [D2G2B2g2] | +f+ [G,4D4G4B4g4] +p+ [DGBg] [DGBg] | +f+ [D3A3d3f3] +p+ [DAdf] [DAdf] [DAdf] | +f+ [D3A3d3f3] +p+ [DAdf] [D2A2d2f2] | +mf+ [CEGce] z5 | [DAdf] z5 | [B,FBdf] z5 | [E,B,E^GBe] z5 |
+| [C2E2G2c2e2] +p+ [CEGce] [C3E3G3c3e3] | +f+ [D2A2d2f2] [D2A2d2f2] [D2A2d2f2] | [G,2D2G2B2g2] [GDGBg] [GDGBg] [GDGBg] [GEGcg] | [GDGBg] z5 |
+%End of file

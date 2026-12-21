@@ -1,0 +1,186 @@
+%abc-2.1
+%%song-title       OLD SIAM, SIR
+%%song-duration    4:07
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: OLD SIAM, SIR (4:07) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Kaoss & Ruin
+M: 4/4
+Q: 150
+K: C maj
+
++ffff+ z8 |
+z8 |
+z8 |
+z6 [da] [e-b-] |
+[e/b/] z15/2 |
+z2 G,- [G,/A,/-] A,/ B, G, A, E, |
+E,3/2 z5/2 E,3/2 z5/2 |
+E,3/2 z5/2 E, z3 |
+E,3/2 z5/2 E,3/2 z5/2 |
+% Bar 10 (0:14)
+E, z G, A, B, G, A, E,/ z/ |
+E,3/2 z5/2 E, z3 |
+E,/ z7/2 E, z3 |
+E,3/2 z5/2 E, z3 |
+E,/ z3/2 G, A, B, G, A, E,/ z/ |
+E, z3 E,/ z7/2 |
+E,3/2 z5/2 E,3/2 z5/2 |
+E, z3 E,/ z7/2 |
+E,3/2 z/ G,- [G,/A,/-] A,/ B, +fff+ G, +ffff+ A, E,/ z/ |
+E,3/2 z5/2 E3/2 z5/2 |
+% Bar 20 (0:30)
+E, z2 E, E z D E |
+E, z3 E3/2 z5/2 |
+E,3/2 z3/2 E,/ z/ E3/2 z/ D E |
+E,3/2 z5/2 E2- E/ ^D/ =D/ z/ |
+E,3/2 z5/2 E3 ^D/ =D/ |
+E,3/2 z5/2 E3 ^D/ =D/ |
+[E,/-E/] E,/ z G, A, B, +fff+ A, +ffff+ B, D |
+E,3/2 z9/2 E z |
+E,3/2 z/ E z3 D E |
+E,2 E/ z7/2 D +fff+ E/ z/ |
+% Bar 30 (0:46)
++ffff+ E,3/2 z/ E/ z7/2 B, ^A,/ A,/ |
+E,3/2 z/ E3/2 z5/2 D E/ z/ |
+E, z E z3 D2 |
+E,3/2 z/ E z3 D +fff+ E |
++ffff+ E, z E z D/ z/ D/ z/ D/ z/ D |
+E,3/2 z5/2 E3/2 z5/2 |
+E, z2 E, E z D E |
+E, z3 E3/2 z5/2 |
+E,3/2 z3/2 E,/ z/ E3/2 z/ D E |
+E,3/2 z5/2 E2- E/ ^D/ =D/ z/ |
+% Bar 40 (1:02)
+E,3/2 z5/2 E3 ^D/ =D/ |
+E,3/2 z5/2 E3 ^D/ =D/ |
+[E,/-E/] E,/ z G, A, B, +fff+ A, +ffff+ B, D |
+A,8 |
+G/ A15/2 |
+G,8 |
+G/ A15/2 |
+[^F,/-G/] F,7/2- F,/ z3/2 F,2 |
+G/ A15/2 |
+G,6 G,3/2 z/ |
+% Bar 50 (1:18)
+^G,4- G,2- G,3/2 z/ |
+A,4- A, z A,2 |
+^G/ A15/2 |
+G,4- G,3/2 z/ G,2 |
+G/ A15/2 |
+[^F,/-G/] F,7/2- F,3/2 z/ F,2 |
+G/ A15/2 |
+[G,/-^G/] G,7/2- G, z G,2 |
+^G,6 z2 |
+A, +fff+ E,- +ffff+ [E,/G,/-] G,/ +fff+ A, +ffff+ D z D C- |
+% Bar 60 (1:34)
+C8 |
+A,- +ff+ [E,/-A,/] E,/- +fff+ [E,/G,/-] G,/ +ffff+ A, +fff+ D A,/ z/ +ffff+ D C- |
+C4- C2- C/ z3/2 |
+A, +ff+ E, +fff+ G,/ z/ +ffff+ A, D +fff+ A,/ z/ +ffff+ D C- |
+C4- C2- C/ z3/2 |
+A, E, G, A, D z D C- |
+C2- C3/2 z3/2 D3 |
+E3/2 z13/2 |
+z6 [da] [e-b-] |
+[e/b/] z15/2 |
+% Bar 70 (1:50)
+z2 G,- [G,/A,/-] A,/ B, G, A, E, |
+E,3/2 z5/2 E3/2 z5/2 |
+E, z2 E, E z D E |
+E, z3 E3/2 z5/2 |
+E,3/2 z3/2 E,/ z/ E3/2 z/ D E |
+E,3/2 z5/2 E2- E/ ^D/ =D/ z/ |
+E,3/2 z5/2 E3 ^D/ =D/ |
+E,3/2 z5/2 E3 ^D/ =D/ |
+[E,/-E/] E,/ z G, A, B, +fff+ A, +ffff+ B, D |
+E,3/2 z9/2 E z |
+% Bar 80 (2:06)
+E,3/2 z/ E z3 D E |
+E,2 E/ z7/2 D +fff+ E/ z/ |
++ffff+ E,3/2 z/ E/ z7/2 B, ^A,/ A,/ |
+E,3/2 z/ E3/2 z5/2 D E/ z/ |
+E, z E z3 D2 |
+E,3/2 z/ E z3 D +fff+ E |
++ffff+ E, z E z D/ z/ D/ z/ D/ z/ D |
+E,3/2 z5/2 E3/2 z5/2 |
+E, z2 E, E z D E |
+E, z3 E3/2 z5/2 |
+% Bar 90 (2:22)
+E,3/2 z3/2 E,/ z/ E3/2 z/ D E |
+E,3/2 z5/2 E2- E/ ^D/ =D/ z/ |
+E,3/2 z5/2 E3 ^D/ =D/ |
+E,3/2 z5/2 E3 ^D/ =D/ |
+[E,/-E/] E,/ z G, A, B, +fff+ A, +ffff+ B, D |
+A,8 |
+G/ A15/2 |
+G,8 |
+G/ A15/2 |
+[^F,/-G/] F,7/2- F,/ z3/2 F,2 |
+% Bar 100 (2:38)
+G/ A15/2 |
+G,6 G,3/2 z/ |
+^G,4- G,2- G,3/2 z/ |
+A,4- A, z A,2 |
+^G/ A15/2 |
+G,4- G,3/2 z/ G,2 |
+G/ A15/2 |
+[^F,/-G/] F,7/2- F,3/2 z/ F,2 |
+G/ A15/2 |
+[G,/-^G/] G,7/2- G, z G,2 |
+% Bar 110 (2:54)
+^G,6 z2 |
+A, +fff+ E,- +ffff+ [E,/G,/-] G,/ +fff+ A, +ffff+ D z D C- |
+C8 |
+A,- +ff+ [E,/-A,/] E,/- +fff+ [E,/G,/-] G,/ +ffff+ A, +fff+ D A,/ z/ +ffff+ D C- |
+C4- C2- C/ z3/2 |
+A, +ff+ E, +fff+ G,/ z/ +ffff+ A, D +fff+ A,/ z/ +ffff+ D C- |
+C4- C2- C/ z3/2 |
+A, E, G, A, D z D C- |
+C2- C3/2 z3/2 D3 |
+E3/2 z13/2 |
+% Bar 120 (3:10)
+z6 [da] [e-b-] |
+[e/b/] z15/2 |
+z2 G,- [G,/A,/-] A,/ B, G, A, E, |
+E,3/2 z5/2 E3/2 z5/2 |
+E, z2 E, E z D E |
+E, z3 E3/2 z5/2 |
+E,3/2 z3/2 E,/ z/ E3/2 z/ D E |
+E,3/2 z5/2 E2- E/ ^D/ =D/ z/ |
+E,3/2 z5/2 E3 ^D/ =D/ |
+E,3/2 z5/2 E3 ^D/ =D/ |
+% Bar 130 (3:26)
+[E,/-E/] E,/ z G, A, B, +fff+ A, +ffff+ B, D |
+E,3/2 z9/2 E z |
+E,3/2 z/ E z3 D E |
+E,2 E/ z7/2 D +fff+ E/ z/ |
++ffff+ E,3/2 z/ E/ z7/2 B, ^A,/ A,/ |
+E,3/2 z/ E3/2 z5/2 D E/ z/ |
+E, z E z3 D2 |
+E,3/2 z/ E z3 D +fff+ E |
++ffff+ E, z E z D/ z/ D/ z/ D/ z/ D |
+E/ z/ E/ z/ E E/ z/ E/ z/ E/ z/ E/ z/ E/ z/ |
+% Bar 140 (3:42)
+E E/ z/ E E/ z/ E/ z/ E/ z/ E E/ z/ |
+E E/ z/ E E/ z/ E E/ z/ E/ z/ E/ z/ |
+E/ z/ E/ z/ E E/ z/ E/ z/ E/ z/ E/ z/ E/ z/ |
+E/ z/ E/ z/ E/ z/ E/ z/ E/ z/ E/ z/ E/ z/ E/ z/ |
+E/ z/ E/ z/ E E/ z/ E E/ z/ E E/ z/ |
+E/ z/ E/ z/ E/ z/ E/ z/ E/ z/ E/ z/ E/ z/ E/ z/ |
+E, z +fff+ G, +ffff+ A, B, +ff+ A, +fff+ B, D |
+E,3/2 z9/2 +ffff+ E z |
+E,3/2 z/ E z3 D +ff+ E |
++fff+ E,2 E/ z7/2 D +f+ E/ z/ |
+% Bar 150 (3:58)
++fff+ E,3/2 z/ E/ z7/2 +ff+ B, ^A,/ A,/ |
+E,3/2 z/ E3/2 z5/2 D +f+ E/ z/ |
+E, z E z3 D2 |
+E,3/2 z/ E z3 +mf+ D E |
+E, z E z D/ z/ +mp+ D/ z/ +mf+ D/ z/ +mp+ D |
+E4 z4 |]
+

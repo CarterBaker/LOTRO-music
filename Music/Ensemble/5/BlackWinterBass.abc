@@ -1,0 +1,195 @@
+X: 3
+T: Black Winter Day (3:43) - Theorbo
+%%part-name Theorbo
+%%made-for Basic Theorbo
+C: Amorphis
+Z: Helefrey of Gladden
+M: 3/4
+Q: 140
+K: C maj
+L: 1/8
+
++ffff+ ^D,2 D, D, D, D, |
+^F,2 F, F, F,2 |
+^G,3 G, G,2 |
+E,3 E, ^F,2 |
+^G,3 G, G,2 |
+^F,3 F, B,2 |
+^G,3 G, G,2 |
+E,3 E, ^F,2 |
+^D,2 D, D, D, D, |
+% Bar 10 (0:11)
+^F,2 F, F, F,2 |
+^G,3 G, G,2 |
+E,3 E, ^F,2 |
+^G,3 G, G,2 |
+^F,3 F, B,2 |
+^G,3 G, G,2 |
+E,3 E, ^F,2 |
+^D,2 D, D, D, D, |
+^F,2 F, F, F,2 |
+^C,3 C, C,2 |
+% Bar 20 (0:24)
+E,3 E, E,2 |
+^C,3 C, C,2 |
+B,3 B, B,2 |
+^C,3 C, C,2 |
+E,3 E, E,2 |
+^C,2 C,2 B,2 |
+^C6 |
+^C,3 C, C,2 |
+E,3 E, E,2 |
+^C,3 C, C,2 |
+% Bar 30 (0:37)
+B,3 B, B,2 |
+^C,3 C, C,2 |
+E,3 E, E,2 |
+^C,2 C,2 B,2 |
+^C6 |
+^G,2 z G, z G, |
+B,2 B,2 B,2 |
+^G,3 G, z G, |
+^C2 z C z C |
+^G,2 z G, z G, |
+% Bar 40 (0:50)
+^G,3 G, G, G, |
+^C ^D2 D2 D |
+^C ^D2 D2 D |
+^G,2 z G, z G, |
+B,2 B,2 B,2 |
+^G,3 G, z G, |
+^C2 z C z C |
+^G,2 z G, z G, |
+^G,3 G, G, G, |
+^C ^D2 D2 D |
+% Bar 50 (1:02)
+^C ^D2 D2 D |
+^G,2 z G, z G, |
+B,2 B,2 B,2 |
+^G,3 G, z G, |
+^C2 z C z C |
+^G,2 z G, z G, |
+^G,3 G, G, G, |
+^C ^D2 D2 D |
+^C ^F2 F F F |
+^G,2 z G, z G, |
+% Bar 60 (1:15)
+B,2 B,2 B,2 |
+^G,3 G, z G, |
+^C2 z C z C |
+^G,2 z G, z G, |
+^G,3 G, G, G, |
+^C ^D2 D2 D |
+^C ^F2 F F F |
+^C4 C C |
+^C2 B,4 |
+^C4 C C |
+% Bar 70 (1:28)
+^C2 D4 |
+^C4 C C |
+^C2 B,4 |
+^C4 C C |
+^C2 ^F4 |
+^C4 C C |
+^C2 B,4 |
+^C4 C C |
+^C2 D4 |
+^C4 C C |
+% Bar 80 (1:41)
+^C2 B,4 |
+^C4 C C |
+^C2 ^F4 |
+^G,2 z G, z G, |
+B,2 B,2 B,2 |
+^G,3 G, z G, |
+^C C2 C2 C |
+^G,2 z G, z G, |
+^G,3 G, G, G, |
+^C ^D2 D2 D |
+% Bar 90 (1:54)
+^C ^D2 D2 D |
+^G,2 z G, z G, |
+B,2 B,2 B,2 |
+^G,3 G, z G, |
+^C2 z C z C |
+^G,2 z G, z G, |
+^G,3 G, G, G, |
+^C ^D2 D2 D |
+^C ^D2 D2 D |
+^G,2 z G, z G, |
+% Bar 100 (2:07)
+B,2 B,2 B,2 |
+^G,3 G, z G, |
+^C2 z C z C |
+^G,2 z G, z G, |
+^G,3 G, G, G, |
+^D,2 D, D, D, D, |
+^F,2 F, F, F, F, |
+^G,2 z G, z G, |
+B,2 B,2 B,2 |
+^G,3 G, z G, |
+% Bar 110 (2:20)
+^C2 z C z C |
+^G,2 z G, z G, |
+^G,3 G, G, G, |
+^D,2 D, D, D, D, |
+^F,2 F, F, F, F, |
+^G,3 G, G,2 |
+E,3 E, ^F,2 |
+^G,3 G, G,2 |
+^F,3 F, B,2 |
+^G,3 G, G,2 |
+% Bar 120 (2:32)
+E,3 E, ^F,2 |
+^D,2 D, D, D, D, |
+^F,2 F, F, F,2 |
+^G,3 G, G,2 |
+E,3 E, ^F,2 |
+^G,3 G, G,2 |
+^F,3 F, B,2 |
+^G,3 G, G,2 |
+E,3 E, ^F,2 |
+^D,2 D, D, D, D, |
+% Bar 130 (2:45)
+^F,2 F, F, F,2 |
+^C,3 C, C,2 |
+E,3 E, E,2 |
+^C,3 C, C,2 |
+B,3 B, B,2 |
+^C,3 C, C,2 |
+E,3 E, E,2 |
+^C,2 C,2 B,2 |
+^C6 |
+^C,3 C, C,2 |
+% Bar 140 (2:58)
+E,3 E, E,2 |
+^C,3 C, C,2 |
+B,3 B, B,2 |
+^C,3 C, C,2 |
+E,3 E, E,2 |
+^C,2 C,2 B,2 |
+^C6 |
+^C,3 C, C,2 |
+E,3 E, E,2 |
+^C,3 C, C,2 |
+% Bar 150 (3:11)
+B,3 B, B,2 |
+^C,3 C, C,2 |
+E,3 E, E,2 |
+^C,2 C,2 B,2 |
+^C6 |
+^C,3 C, C,2 |
+E,3 E, E,2 |
+^C,3 C, C,2 |
+B,3 B, B,2 |
+^C,3 C, C,2 |
+% Bar 160 (3:24)
+E,3 E, E,2 |
+%%Q: 75
+^C,56/15 C,56/15 B,56/15 |
+^C56/5 |
+%%Q: 55
+^G,168/11 |
+B,168/11 |
+^C168/11- |
+^C175/22 z161/22 |]

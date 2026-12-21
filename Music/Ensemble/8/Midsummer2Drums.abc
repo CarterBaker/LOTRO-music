@@ -1,0 +1,57 @@
+X: 1
+T: A Midsummer Dance-drum (Mary Jean Holmes)(3:15)
+Z: Transcribed by LotRO MIDI Player: http://lotro.acasylum.com/midi
+%  Original file: midsummer.mid
+%  Transpose: 0
+L: 1/4
+Q: 118
+K: C
+
+z47/8 [F,23/8CF] A c7/8 z/8 [^A,23/8F7/8^A7/8] z/8 F7/8 z/8 D7/8
+[C3Gc] G E [F,23/8C7/8F7/8] z/8 =A7/8 z/8 F7/8 z/8 [^A,23/8z7/8] D F
+[G,23/8DG] ^A D7/8 z/8 [C23/8G7/8c7/8] z/8 G7/8 z/8 E7/8 [C3Gc] G E
+[F,23/8C7/8F7/8] z/8 =A7/8 z/8 c7/8 z/8 [^A,23/8F7/8^A7/8] F D
+[C23/8Gc] G E7/8 z/8 [F,23/8C7/8F7/8] z/8 =A7/8 z/8 F7/8 [^A,3z] D F
+[G,23/8D7/8G7/8] z/8 ^A7/8 z/8 D7/8 z/8 [C23/8G7/8c7/8] G E
+[F,23/8CF] =A c7/8 z/8 [^A,23/8z] D7/8 F [F,3CF] A F
+[^A,23/8F7/8^A7/8] z/8 F7/8 z/8 D7/8 z/8 [F,23/8C7/8F7/8] =A c
+[^A,23/8z] D7/8 z/8 F7/8 z/8 [G,23/8D7/8G7/8] z/8 ^A7/8 D [C3Gc] G E
+[C23/8G7/8c7/8] z/8 G7/8 z/8 ^A7/8 z/8 [F,23/8C7/8F7/8] =A c
+[^A,23/8F^A] F7/8 z/8 D7/8 z/8 [C23/8G7/8c7/8] z/8 G7/8 E [F,3CF] =A
+F [^A,23/8z] D7/8 z/8 F7/8 z/8 [C,23/8C7/8G7/8] c G [F,23/8CF] A7/8
+z/8 c7/8 z/8 [F,15/8C15/8F15/8] z [F,3CF] A c [^A,23/8F7/8^A7/8] z/8
+F7/8 z/8 D7/8 z/8 [C23/8G7/8c7/8] G E [F,23/8CF] =A7/8 z/8 F7/8 z/8
+[^A,23/8z] D7/8 F [G,3DG] ^A D [C23/8G7/8c7/8] z/8 G7/8 z/8 E7/8 z/8
+[C23/8G7/8c7/8] G E [F,23/8CF] =A7/8 z/8 c7/8 z/8 [^A,23/8F7/8^A7/8]
+z/8 F7/8 D [C3Gc] G E [F,23/8C7/8F7/8] z/8 =A7/8 z/8 F7/8 z/8
+[^A,23/8z7/8] D F [G,23/8DG] ^A7/8 z/8 D7/8 z/8 [C23/8G7/8c7/8] z/8
+G7/8 E [F,3CF] =A c [^A,23/8z] D7/8 z/8 F7/8 z/8 [F,23/8C7/8F7/8] A F
+[^A,23/8F^A] F7/8 z/8 D7/8 z/8 [F,23/8C7/8F7/8] z/8 =A7/8 c [^A,3z] D
+F [G,23/8D7/8G7/8] z/8 ^A7/8 z/8 D7/8 [C3Gc] G E [C23/8Gc] G7/8 z/8
+^A7/8 z/8 [F,23/8C7/8F7/8] z/8 =A7/8 c [^A,23/8F^A] F D7/8 z/8
+[C23/8G7/8c7/8] z/8 G7/8 z/8 E7/8 [F,3CF] =A F [^A,23/8z] D7/8 z/8
+F7/8 z/8 [C,23/8C7/8G7/8] z/8 c7/8 G [F,23/8CF] A c7/8 z/8
+[F,15/8C15/8F15/8] z [F,3CF] A c [^A,23/8F^A] F7/8 z/8 D7/8 z/8
+[C23/8G7/8c7/8] z/8 G7/8 E [F,23/8CF] =A F7/8 z/8 [^A,23/8z] D7/8 z/8
+F7/8 [G,3DG] ^A D [C23/8Gc] G7/8 z/8 E7/8 z/8 [C23/8G7/8c7/8] z/8
+G7/8 E [F,23/8CF] =A c7/8 z/8 [^A,23/8F7/8^A7/8] z/8 F7/8 z/8 D7/8
+[C3Gc] G E [F,23/8CF] =A7/8 z/8 F7/8 z/8 [^A,23/8z] D7/8 F [G,23/8DG]
+^A D7/8 z/8 [C23/8G7/8c7/8] z/8 G7/8 z/8 E7/8 [F,3CF] =A c [^A,23/8z]
+D7/8 z/8 F7/8 z/8 [F,23/8C7/8F7/8] z/8 A7/8 F [^A,23/8F^A] F D7/8 z/8
+[F,23/8C7/8F7/8] z/8 =A7/8 z/8 c7/8 [^A,3z] D F [G,23/8DG] ^A7/8 z/8
+D7/8 z/8 [C23/8G7/8c7/8] z/8 G7/8 E [C23/8Gc] G ^A7/8 z/8
+[F,23/8C7/8F7/8] z/8 =A7/8 z/8 c7/8 [^A,3F^A] F D [C23/8Gc] G7/8 z/8
+E7/8 z/8 [F,23/8C7/8F7/8] =A F [^A,23/8z] D F7/8 z/8 [C,23/8C7/8G7/8]
+z/8 c7/8 z/8 G7/8 [F,3CF] A c [F,15/8C15/8F15/8] z9/8
+[F,23/8C7/8F7/8] A c [^A,23/8F^A] F D7/8 z/8 [C23/8G7/8c7/8] z/8 G7/8
+z/8 E7/8 [F,3CF] =A F [^A,23/8z] D7/8 z/8 F7/8 z/8 [G,23/8D7/8G7/8]
+^A D [C23/8Gc] G E7/8 z/8 [C23/8G7/8c7/8] z/8 G7/8 z/8 E7/8 [F,3CF]
+=A c [^A,23/8F7/8^A7/8] z/8 F7/8 z/8 D7/8 z/8 [C23/8G7/8c7/8] G E
+[F,23/8CF] =A F7/8 z/8 [^A,23/8z] D7/8 z/8 F7/8 [G,3DG] ^A D
+[C23/8G7/8c7/8] z/8 G7/8 z/8 E7/8 z/8 [F,23/8C7/8F7/8] =A c
+[^A,23/8z] D F7/8 z/8 [F,23/8C7/8F7/8] z/8 A7/8 z/8 F7/8 [^A,3F^A] F
+D [F,23/8C7/8F7/8] z/8 =A7/8 z/8 c7/8 z/8 [^A,23/8z7/8] D F
+[G,23/8DG] ^A D7/8 z/8 [C23/8G7/8c7/8] z/8 G7/8 z/8 E7/8 [C3Gc] G ^A
+[F,23/8C7/8F7/8] z/8 =A7/8 z/8 c7/8 z/8 [^A,23/8F7/8^A7/8] F D
+[C23/8Gc] G E7/8 z/8 [F,23/8C7/8F7/8] z/8 =A7/8 F [^A,3z] D F z/8
+[C,13/4CG] c9/8 G9/8 z/8 [F,27/8CF] z/8 A9/8 c9/8 [F,9/4C9/4F9/4] 

@@ -1,0 +1,124 @@
+X: 6
+T: YouCanLeaveYourHatOn (4:35) - Basic Horn 1
+%%part-name Basic Horn 1
+Z: Faninreth of Gladden
+M: 4/4
+Q: 90
+K: C maj
+
++fff+ z8 |
+z6 [^A,^A] +ff+ [Cc] |
+[^D2^d2] [Cc] +fff+ [D-d-] [Dd] +ff+ [Cc] +fff+ [^A,^A] +ff+ [Cc] |
++fff+ [^D2^d2] +ff+ [Cc] [D-d-] [Dd] [Cc] +fff+ [^A,^A] +f+ [Cc] |
++fff+ [^D2^d2] +f+ [Cc] +fff+ [D-d-] [Dd] +ff+ [Cc] +fff+ [^A,^A] +ff+ [C/c/] z/ |
++fff+ [F,/F/] [G,/G/] [^A,-^A-] [A,2-A2-] [A,4A4] |
+z8 |
+z4 z3 +ffff+ [cc'] |
+z8 |
+% Bar 10 (0:24)
+z8 |
+z8 |
+z8 |
+z8 |
+z4 z3 ^a/ z/ |
+z8 |
+z8 |
+z8 |
+z4 z3 [c/c'/] z/ |
+z8 |
+% Bar 20 (0:50)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 [F2-f2-] [F-f-] [F//f//] z3/4 |
+[^A3/4^a3/4] z// [A/a/] z13/2 |
+z2 e// z7/4 +fff+ e +ff+ e +fff+ e e// z3/4 |
+z4 e +ff+ e +fff+ e e// z3/4 |
+z8 |
+% Bar 30 (1:17)
+z4 z3 +ffff+ [cc'] |
+[^A//^a//] [G/g/] z29/4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z2 B// z7/4 +fff+ B +ff+ B +fff+ B B// z3/4 |
+z4 B +ff+ B +fff+ B B// z3/4 |
+% Bar 40 (1:44)
+z2 +ffff+ e// z7/4 +fff+ e3/4 z// +ff+ e +fff+ e3/4 z5/4 |
+z8 |
+z8 |
+z4 [F2-f2-] [F-f-] [F//f//] z3/4 |
++ffff+ [^A3/4^a3/4] z// [A/a/] z13/2 |
+z8 |
+z8 |
+z2 +fff+ [^A/^a/] z3/2 +ff+ [Aa] +f+ [Aa] +fff+ [Aa] +ff+ [=A/=a/] z/ |
+z8 |
+z8 |
+% Bar 50 (2:10)
+z8 |
+z2 +fff+ [^A/^a/] z3/2 +ff+ [Aa] +f+ [Aa] +fff+ [Aa] +ff+ [=A/=a/] z/ |
+z8 |
+z8 |
+z8 |
+z2 +fff+ [^A/^a/] z3/2 +ff+ [Aa] +f+ [Aa] +fff+ [Aa] +ff+ [=A/=a/] z/ |
+z8 |
+z8 |
+z8 |
+z2 +fff+ [^A/^a/] z3/2 +ff+ [Aa] +f+ [Aa] +fff+ [Aa] +ff+ [=A/=a/] z/ |
+% Bar 60 (2:37)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (3:04)
+z8 |
+z6 +ffff+ [^A,^A] [Cc] |
++fff+ [^D2^d2] [Cc] [D-d-] [D-d-] [C//-D//c//-d//] [C3/4c3/4] +ffff+ [^A,^A] [C/c/] z/ |
+z6 [^A,^A] [C-c-] |
+[C//^D//-c//^d//-] [D7/4d7/4] [C-c] [C//D//-d//-] [D3/4-d3/4-] [D-d-] [C//-D//c//-d//] [C3/4-c3/4-] [^A,//-C//^A//-c//] [A,3/4-A3/4-] [A,//C//-A//c//-] [C/c/]
+	z// |
+z6 [^A,^A^a] +fff+ [Ccc'-] |
+[^D//-^d//-c'//] [D7/4d7/4] +ffff+ [C-c-c'-] [C//D//-c//d//-c'//] [D3/4-d3/4-] [D-d-] [C//-D//c//-d//c'//-] [C3/4-c3/4-c'3/4-] +fff+
+	[^A,//-C//^A//-c//^a//-c'//] [A,3/4A3/4a3/4] +ffff+ [C/c/c'/-] c'// z// |
+[^A,^A^a] [^G,//^G//^g//] z27/4 |
+z8 |
+z8 |
+% Bar 80 (3:30)
+z2 +fff+ [^A/^a/] z3/2 +ff+ [Aa] +f+ [Aa] +fff+ [Aa] +ff+ [=A/=a/] z/ |
+z8 |
+z8 |
+z8 |
+z2 +fff+ [^A/^a/] z3/2 +ff+ [Aa] +f+ [Aa] +fff+ [Aa] +ff+ [=A/=a/] z/ |
+z8 |
+z8 |
+z8 |
+z2 +fff+ [^A/^a/] z3/2 +ff+ [Aa] +f+ [Aa] +fff+ [Aa] +ff+ [=A/=a/] z/ |
+z8 |
+% Bar 90 (3:57)
+z8 |
+z8 |
+z2 +fff+ [^A/^a/] z3/2 +ff+ [Aa] +f+ [Aa] +fff+ [Aa] +ff+ [=A/=a/] z/ |
+z8 |
+z8 |
+z8 |
+z2 +fff+ [^A/^a/] z3/2 +ff+ [Aa] +f+ [Aa] +fff+ [Aa] +ff+ [=A/=a/] z/ |
+z8 |
+z8 |
+z8 |
+% Bar 100 (4:24)
+z2 +fff+ [^A/^a/] z3/2 +ff+ [Aa] +f+ [Aa] +fff+ [Aa] +ff+ [=A/=a/] z/ |
+z8 |
+z8 |
+z8 |
+z2 +fff+ [^A/^a/] z3/2 +ff+ [Aa] +f+ [Aa] +fff+ [Aa] +ffff+ [^G//e//-^g//] e// [e//f//] z// |]

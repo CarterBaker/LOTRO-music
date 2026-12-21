@@ -1,0 +1,157 @@
+%abc-2.1
+%%song-title       The Wheat Fields
+%%song-duration    3:19
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 1
+T: The Wheat Fields (3:19) - Lute of Ages
+%%part-name Lute of Ages
+Z: Kaoss & Ruin
+M: 4/4
+Q: 155
+K: C maj
+
++ffff+ D2- D3/2 z/ [D4A4] |
+D3/2 z/ D2- [D4A4] |
+[D2-c2-] [D3/2c3/2] z/ [D4B4] |
+[D3/2-B3/2] D/ [D/-B/] [D-c] [D/B/] [D4A4] |
+D4- [D4A4] |
+D3/2 z/ D2- [D2-A2-] [D-A-c] [DAB] |
+[D2-c2-] [D3/2c3/2] z/ [D4B4] |
+[D3/2A3/2] z/ [DA] [CG] [D4A4] |
+z8 |
+% Bar 10 (0:13)
+z8 |
+z8 |
+z8 |
+D2 F2 G2 A2 |
+G2 A2 F2 D2 |
+D2 F2 G2 A2 |
+G2 G F D2- +fff+ [D-a] [Db] |
++ffff+ [D2c'2] F2 [G2b2] A2 |
+[G2b2] [A2c'2] [F2a2] [D-a] +fff+ [Db] |
++ffff+ [D2c'2] F2 [G2b2] A- +fff+ [A/-d/] [A/a/] |
+% Bar 20 (0:29)
++ffff+ [G2d2] [Gg] [Ff] [D2-d2] D2 |
+[D4A4d4a4] [D4A4d4a4] |
+[C3/2G3/2c3/2g3/2] z/ [C2G2c2g2] [D4A4d4a4] |
+[D4A4d4a4] [C4G4c4g4] |
+[A,3/2E3/2A3/2e3/2] z/ [A,2E2A2e2] [D4A4d4a4] |
+[D4A4d4a4] [D4A4d4a4] |
+[C3/2G3/2c3/2g3/2] z/ [C2G2c2g2] [D4A4d4a4] |
+[D4A4d4a4] [C4G4c4g4] |
+[A,3/2E3/2A3/2e3/2] z/ [A,2E2A2e2] [D4A4d4a4] |
+D2- D3/2 z/ [D4A4] |
+% Bar 30 (0:44)
+D3/2 z/ D2- [D4A4] |
+[D2-c2-] [D3/2c3/2] z/ [D4B4] |
+[D3/2-B3/2] D/ [D/-B/] [D-c] [D/B/] [D4A4] |
+D4- [D4A4] |
+D3/2 z/ D2- [D2-A2-] [D-A-c] [DAB] |
+[D2-c2-] [D3/2c3/2] z/ [D4B4] |
+[D3/2A3/2] z/ [DA] [CG] [D4A4] |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:00)
+z8 |
+D2 F2 G2 A2 |
+G2 A2 F2 D2 |
+D2 F2 G2 A2 |
+G2 G F D2- +fff+ [D-a] [Db] |
++ffff+ [D2c'2] F2 [G2b2] A2 |
+[G2b2] [A2c'2] [F2a2] [D-a] +fff+ [Db] |
++ffff+ [D2c'2] F2 [G2b2] A- +fff+ [A/-d/] [A/a/] |
++ffff+ [G2d2] [Gg] [Ff] [D2-d2] D2 |
+d2 f2 g2 a2 |
+% Bar 50 (1:15)
+g2 a2 f2 d2 |
+d2 f2 g2 a2 |
+g2 g f d2- +fff+ [d-a] [db] |
++ffff+ [d2c'2] f2 [g2b2] a2 |
+[g2b2] [a2c'2] [f2a2] [d-a] +fff+ [db] |
++ffff+ [d2c'2] f2 [g2b2] a- +fff+ [d/a/] a/ |
++ffff+ [d2g2] g f +fff+ d4 |
++ffff+ [D4A4d4a4] [D4A4d4a4] |
+[C3/2G3/2c3/2g3/2] z/ [C2G2c2g2] [D4A4d4a4] |
+[D4A4d4a4] [C4G4c4g4] |
+% Bar 60 (1:31)
+[A,3/2E3/2A3/2e3/2] z/ [A,2E2A2e2] [D4A4d4a4] |
+[D4A4d4a4] [D4A4d4a4] |
+[C3/2G3/2c3/2g3/2] z/ [C2G2c2g2] [D4A4d4a4] |
+[D4A4d4a4] [C4G4c4g4] |
+[A,3/2E3/2A3/2e3/2] z/ [A,2E2A2e2] [D4A4d4a4] |
+[C4G4c4g4] [C4G4c4g4] |
+[^A,3/2F3/2^A3/2f3/2] z/ [A,2F2A2f2] [C4G4c4g4] |
+[C4G4c4g4] [^A,4F4^A4f4] |
+[G,3/2D3/2G3/2d3/2] z/ [G,2D2G2d2] [C4G4c4g4] |
+[C4G4c4g4] [C4G4c4g4] |
+% Bar 70 (1:46)
+[^A,3/2F3/2^A3/2f3/2] z/ [A,2F2A2f2] [C4G4c4g4] |
+[C4G4c4g4] [^A,4F4^A4f4] |
+[G,3/2D3/2G3/2d3/2] z/ [G,2D2G2d2] [C4G4c4g4] |
+[D,/d/-a/-] [F,d-a-] [G,/d/-a/-] [A,/d/-a/-] [Cd-a-] [D/d/-a/-] [E/d/-a/-] +fff+ [Gd-a-] +ffff+ [A/d/-a/-] +fff+ [c/d/a/-] +ffff+ [d-a-] [d/e/a/] |
+D,/ F, G,/ A,/ C D/ E/ +fff+ G +ffff+ A/ +fff+ c/ +ffff+ d e/ |
+D,/ F, G,/ A,/ C D/ E/ +fff+ G +ffff+ A/ +fff+ c/ +ffff+ d e/ |
+D,/ F, G,/ A,/ C D/ E/ +fff+ G +ffff+ A/ +fff+ c/ +ffff+ d e/ |
+z8 |
+z8 |
+z8 |
+% Bar 80 (2:02)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (2:17)
+z8 |
+z8 |
+z8 |
+D2 F2 G2 A2 |
+G2 A2 F2 D2 |
+D2 F2 G2 A2 |
+G2 G F D2- +fff+ [D-a] [Db] |
++ffff+ [D2c'2] F2 [G2b2] A2 |
+[G2b2] [A2c'2] [F2a2] [D-a] +fff+ [Db] |
++ffff+ [D2c'2] F2 [G2b2] A- +fff+ [A/-d/] [A/a/] |
+% Bar 100 (2:33)
++ffff+ [G2d2] [Gg] [Ff] [D2-d2] D2 |
+d2 f2 g2 a2 |
+g2 a2 f2 d2 |
+d2 f2 g2 a2 |
+g2 g f d2- +fff+ [d-a] [db] |
++ffff+ [d2c'2] f2 [g2b2] a2 |
+[g2b2] [a2c'2] [f2a2] [d-a] +fff+ [db] |
++ffff+ [d2c'2] f2 [g2b2] a- +fff+ [d/a/] a/ |
++ffff+ [d2g2] g f +fff+ d4 |
+z8 |
+% Bar 110 (2:48)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 120 (3:04)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
++ffff+ D,/ F, G,/ A,/ C D/ E/ +fff+ G +ffff+ A/ +fff+ c/ +ffff+ d e/ |
+D,/ F, G,/ A,/ C D/ E/ +fff+ G +ffff+ A/ +fff+ c/ +ffff+ d e/ |
+D,/ F, G,/ A,/ C D/ E/ +fff+ G +ffff+ A/ +fff+ c/ +ffff+ d e/ |
+D,/ F, G,/ A,/ C D/ E/ +fff+ G +ffff+ A/ +fff+ c/ +ffff+ d e/ |
+z8 |]
+

@@ -1,0 +1,93 @@
+X: 3
+T: OnlyWhenISleep(Acoustic) (3:57) - Basic Theorbo
+%%part-name Basic Theorbo
+%%made-for Basic Theorbo
+Z: k&r
+M: 4/4
+Q: 76
+K: C maj
+L: 1/8
+
++ffff+ z8 |
+B, B, z2 B, B, z2 |
+D D z3/2 A,/ D/ A,/ D3/2 B,/ D |
+E4 E E3 |
+E4 A, A,3 |
+B,4 A, A,3 |
+E, E,3 E, E,3 |
+B,4 A, A,3 |
+E E5/2 B,/ E/ B,/ E3/2 B,/ E/ B,/ |
+% Bar 10 (0:28)
+B, B,3 A, A,3 |
+E7/2 B,/ E/ B,/ E3/2 B,/ ^C |
+G, G,3 G, G,2 G,/ A,/ |
+D D5/2 A,/ D// ^D// E// D// =D2 B,/ D/ |
+G, G,2 D/ +fff+ E/ +ffff+ G, G,5/2 ^F,/ |
+^A, B, ^C ^F, z4 |
+B, B,3 B, B,3 |
+D D3 D/ A,/ D2 B,/ D/ |
+E E3 E, E,3 |
+E, E,3 A, A,3 |
+% Bar 20 (1:00)
+B, B,3 B, B,2 A,/ B,/ |
+D D5/2 A,/ D// ^D// E// D// =D2 B,/ D/ |
+E E3 E, E,3 |
+E E5/2 E,/ A, A,3 |
+B, B,3 A, A,3 |
+E E3 E/ B,/ E2 E |
+B, B,3 A, A,3 |
+E E5/2 B,/ E E3/2 B,/ E/ B,/ |
+B, B,3 A, A,3 |
+E E5/2 B,/ E/ B,/ E3/2 B,/ ^C |
+% Bar 30 (1:31)
+G, G,3/2 D3/2 G, G,2 G,/ A,/ |
+D D5/2 A,/ D// ^D// E// D// =D2 B,/ D/ |
+G, G,5/2 D/ G, G,5/2 ^F,/ |
+^A, B, ^C ^F, z4 |
+B, B,3 B, B,2 A,/ B,/ |
+D D3 D/ A,/ D2 B,/ D/ |
+E E B,/ B,/ D/ B,/ E E3 |
+E E3 A, A,3 |
+B, B,3 B, B,2 A,/ B,/ |
+D D5/2 A,/ D// ^D// E// D// =D2 B,/ D/ |
+% Bar 40 (2:03)
+E E3 E, E,2 A,/ B,/ |
+E E3 A, A,3 |
+G, G,3 G, G,3 |
+^G, G,3 G, G,3 |
+A, A,3 A, A,5/2 ^F,/ |
+^A, B, ^C ^F, z4 |
+B, B,5/2 ^F/ B, B,2 F/ B,/ |
+D D3 D/ A,/ D2 B,/ D/ |
+E E3 E E3 |
+E E5/2 E/ A, A,3 |
+% Bar 50 (2:34)
+B, B,5/2 ^F/ B, B,3 |
+D D3 D/ A,/ D2 A,/ B,/ |
+E E3 E, E,3 |
+E E5/2 E/ A, A,3 |
+z8 |
+z8 |
+z8 |
+^F, F, F, F, ^A, B, ^C F, |
+^F,4 z4 |
+B, B,3 B, B,2 A,/ B,/ |
+% Bar 60 (3:06)
+D D3 D/ A,/ D2 A,/ B,/ |
+E E3 E E3 |
+E E5/2 E/ A, A,3 |
+B, B,3 B, B,2 A,/ B,/ |
+D D3 D/ A,/ D2 A,/ B,/ |
+E E3/2 B,/ D/ B,/ E E3 |
+E E3 A, A,3 |
+B, B,3 B, B,2 A,/ B,/ |
+D D5/2 A,/ D// ^D// E// D// =D2 B,/ D/ |
+E E3 E, E,3 |
+% Bar 70 (3:37)
+E E3 A, A,3 |
+B, B,3 B, B,3 |
+D D3 A,/ D A,/ D A,/ B,/ |
+E2 E/ D D/ ^C C/ B, B,3/2 |
+B,4 A, A,3 |
+B,8 |
+z8 |]

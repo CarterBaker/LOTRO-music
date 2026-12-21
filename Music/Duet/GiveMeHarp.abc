@@ -1,0 +1,137 @@
+X: 2
+T: Give Me Your Hand (2:07) - Basic Harp
+%%part-name Basic Harp
+C: Unknown
+Z: Raymiond of Gladden
+M: 3/4
+Q: 160
+K: C maj
+
+%%Q: 120
++f+ z16/3
+	%%Q: 160
+	D2 |
++ff+ E2 G2 G2 |
+G4 +f+ D2 |
++ff+ E2 +fff+ G2 +ff+ G3/2 A/ |
+G4 +f+ D2 |
++ff+ E2 G2 G2 |
+G2 A2 +fff+ B2 |
++ff+ B2 +fff+ e2 +ff+ d2 |
++f+ B4 A +ff+ G |
+% Bar 10 (0:10)
+A2 A2 +fff+ e +ff+ d |
++f+ B2 +ff+ B2 d +f+ B |
+A2 +ff+ A B A G |
+E4 +f+ D2 |
++ff+ E2 G2 G2 |
+G4 +f+ D2 |
++ff+ E2 +fff+ G2 +ff+ G2 |
+G4 +f+ D2 |
++ff+ E2 G2 G2 |
+G2 A2 +fff+ B2 |
+% Bar 20 (0:21)
++ff+ d3 +f+ B +ff+ A B |
++f+ G4 D2 |
++ff+ E2 +fff+ G2 +ff+ G2 |
+G2 A2 B2 |
+B2 +fff+ e2 +ff+ d2 |
++f+ B4 A G |
++fff+ A2 +ff+ A2 +fff+ e +ff+ d |
++f+ B2 +ff+ B2 d B |
+A2 A2 B +fff+ d |
++ff+ e4 d +f+ B |
+% Bar 30 (0:32)
++ff+ d2 d2 e2 |
++fff+ g4 +ff+ e d |
+e2 e2 g/ e g/ |
+a4 +f+ d +ff+ e |
+g2 g2 +f+ d +ff+ e |
+g2 g2 +f+ d +ff+ e |
+g2 g2 a/ g a/ |
+b6 |
+b2 b2 b2 |
+b4 a g |
+% Bar 40 (0:44)
+a g a +fff+ b +ff+ a b |
++f+ a4 g +ff+ ^f |
+e2 e2 g +f+ e |
++ff+ d2 d2 e d |
++f+ B2 B2 +ff+ d +f+ B |
+A4 +ff+ B +f+ A |
+G2 +ff+ G2 +fff+ B d |
++ff+ f4 e d |
+e2 e2 g2 |
+e4 d +f+ B |
+% Bar 50 (0:55)
++ff+ d2 d2 +fff+ g2 |
++f+ B2 B2 +ff+ d2 |
++f+ A2 +ff+ c B A G |
+G4 D2 |
+E2 G2 G2 |
+G4 +f+ D2 |
++ff+ E2 G2 G3/2 +fff+ A/ |
++ff+ G4 +f+ D2 |
++ff+ E2 G2 G2 |
+G2 A2 +fff+ B2 |
+% Bar 60 (1:06)
++ff+ B2 +fff+ e2 +ff+ d2 |
++f+ B4 A +ff+ G |
+A2 A2 +fff+ e +ff+ d |
+B2 B2 d B |
+A2 A B A G |
++f+ E4 D2 |
++ff+ E2 G2 G2 |
+G4 +f+ D2 |
++ff+ E2 +fff+ G2 +ff+ G2 |
+G4 +f+ D2 |
+% Bar 70 (1:17)
++ff+ E2 G2 G2 |
+G2 A2 B2 |
++fff+ d3 +ff+ B +f+ A +ff+ B |
+G4 +f+ D2 |
++ff+ E2 G2 G2 |
+G2 +fff+ A2 +ff+ B2 |
+B2 +fff+ e2 +ff+ d2 |
++f+ B4 +ff+ A +f+ G |
++fff+ A2 +ff+ A2 +fff+ e +ff+ d |
++f+ B2 +ff+ B2 d B |
+% Bar 80 (1:29)
++f+ A2 +ff+ A2 B +fff+ d |
++ff+ e4 +f+ d B |
++ff+ d2 d2 +fff+ e2 |
++ff+ g4 +f+ e +ff+ d |
+e2 e2 g/ +f+ e +ff+ g/ |
+a4 +f+ d +fff+ e |
++ff+ g2 g2 +f+ d +ff+ e |
+g2 g2 +f+ d +ff+ e |
+g2 g2 +fff+ a/ +ff+ g a/ |
++fff+ b6 |
+% Bar 90 (1:40)
++ff+ b2 b2 b2 |
+b4 +f+ a g |
++ff+ a g a b a b |
++f+ a4 +ff+ g ^f |
+e2 e2 g +f+ e |
++ff+ d2 d2 e d |
+B2 B2 d B |
+A4 B A |
++f+ G2 +ff+ G2 B d |
+f4 e +f+ d |
+% Bar 100 (1:51)
++ff+ e2 e2 g2 |
++f+ e4 +ff+ d +f+ B |
++ff+ d2 d2 +fff+ g2 |
++f+ B2 B2 +ff+ d2 |
+A2 c B A +f+ G |
++ff+ G4 +f+ D2 |
++ff+ E2 G2 G2 |
+G4 +f+ D2 |
++ff+ E2 +fff+ G2 +ff+ G2 |
+G4 +f+ D2 |
+% Bar 110 (2:02)
++ff+ E2 +fff+ G2 +ff+ G2 |
+G2 A2 B2 |
+d3 B A B |
+G6 |
+z6 |]

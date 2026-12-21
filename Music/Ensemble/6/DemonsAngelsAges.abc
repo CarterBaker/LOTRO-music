@@ -1,0 +1,76 @@
+X: 1
+T: demons and angels (2:38) - Lute of Ages
+%%part-name Lute of Ages
+%%made-for Lute of Ages
+Z: K&R
+M: 4/4
+Q: 90
+K: C maj
+L: 1/8
+
++mp+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:24)
+z8 |
+z8 |
+z8 |
+z8 |
+z3 [f/^a/] +mf+ [f^g-] g/ +mp+ [f/a/] z/ +f+ [f/g/-] g/ +mp+ [f/a/] z/ |
+[f/^a/c'/] +mf+ f/ z/ [c/f/] z/ ^d/ z/ [c/-d/-] [cd] [c/f/] z/ [c/d/-^g/-] [d/g/] c/ z/ |
+z [f/^a/] z [f/^g/] z/ [f/-g/-] [fg] [f/a/-] a/- +f+ [f/g/a/] +mp+ [f/a/] +f+ [f/g/] +mp+ [f/a/b/c'/-] |
+c' +mf+ f/ z [c/f/] z2 [c/f/] +mp+ ^d/ [c/f/] +mf+ [cd^g] z/ |
+z +mp+ [f/^a/] z +mf+ [f/^g/] z/ [f/-g/-] [fg] [f/a/] [f/-g/-] [fg] +mp+ [f/-a/] +mf+ [f/g/] |
+[f/^a/c'/] f/ z/ [c/f/] z/ ^d/ z/ +mp+ [c/-d/-] [cd] +mf+ [c/f/] z/ [c/d/-^g/-] [d/g/] c/ z/ |
+% Bar 20 (0:50)
+z2 z/ +mp+ ^d/ +mf+ g/ [d/-^a/-] [d2-a2-] [d/-a/] [d/^g/] +p+ =g/ z/ |
+z +mf+ [c/f/] z +mp+ [c/-^d/-] [cd] +mf+ [c/d/] z/ +mp+ d/ z/ +f+ [cd] +mf+ f/ z/ |
+z [c/-f/] +p+ [c/^d/] +mp+ [c/f/] +mf+ [cd^g] z/ [c/f/] d/ +mp+ [c/f/] +mf+ [c-d-g] [c/d/] [c/f/] +mp+ d/ |
+z +mf+ [c/f/] z [c/f/] z2 +p+ f/ +mf+ [c/-^d/-] [cd] [c/f/] +p+ d/- |
+^d- +mp+ [c/-d/f/] +pp+ [c/d/] +mp+ f/ +mf+ [c-d^g] c/ [c/-f/] [c/d/] +mp+ [c/f/] +f+ [cd-g] d/ +mf+ [c/f/] +mp+ d/ |
+z +mf+ [c/f/] z +mp+ [c/f/] z2 +mf+ [c/f/] z [c/-f/-] [cf] |
++mp+ [c3-e3-] [c/e/] z/ z +mf+ [c/f/] +mp+ ^d/ [c/f/] +f+ [c/d/-^g/-] [d/g/] +mp+ c/ |
++mf+ [c/-f/] +mp+ [c/^d/] [c/f/] +mf+ [c-d-^g] [c/d/] [c/f/] +mp+ d/ z +mf+ [c/f/] z [c/f/] z |
+z +p+ f/ +mf+ [c/-^d/-] [cd] [c/f/] z/ z [c/-f/] c/ +mp+ [c/f/] +f+ [c/d/-^g/-] [d/g/] +mp+ c/ |
+[c/f/] ^d/ [c/f/] +mf+ [c-d^g] c/ [c/f/] z/ z +mp+ [c/f/] z +mf+ [c/f/] z |
+% Bar 30 (1:17)
+z +mp+ [c/f/] z [cf] z/ z [c/e/] z/ z +mf+ [c/e/] z/ |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z3 +mp+ [f/^a/] +mf+ [f^g-] g/ +mp+ [f/a/] z/ +f+ [f/g/-] g/ +mp+ [f/a/] z/ |
+% Bar 40 (1:44)
+[f/^a/c'/] +mf+ f/ z/ [c/f/] z/ ^d/ z/ [c/-d/-] [cd] [c/f/] z/ [c/d/-^g/-] [d/g/] c/ z/ |
+z [f/^a/] z [f/^g/] z/ [f/-g/-] [fg] [f/a/-] a/- +f+ [f/g/a/] +mp+ [f/a/] +f+ [f/g/] +mp+ [f/a/b/c'/-] |
+c' +mf+ f/ z [c/f/] z2 [c/f/] +mp+ ^d/ [c/f/] +mf+ [cd^g] z/ |
+z +mp+ [f/^a/] z +mf+ [f/^g/] z/ [f/-g/-] [fg] [f/a/] [f/-g/-] [fg] +mp+ [f/-a/] +mf+ [f/g/] |
+[f/^a/c'/] f/ z/ [c/f/] z/ ^d/ z/ +mp+ [c/-d/-] [cd] +mf+ [c/f/] z/ [c/d/-^g/-] [d/g/] c/ z/ |
+z2 z/ +mp+ ^d/ +mf+ g/ [d/-^a/-] [d2-a2-] [d/-a/] [d/^g/] +p+ =g/ z/ |
+z +mf+ [c/f/] z +mp+ [c/-^d/-] [cd] +mf+ [c/d/] z/ +mp+ d/ z/ +f+ [cd] +mf+ f/ z/ |
+z [c/-f/] +p+ [c/^d/] +mp+ [c/f/] +mf+ [cd^g] z/ [c/f/] d/ +mp+ [c/f/] +mf+ [c-d-g] [c/d/] [c/f/] +mp+ d/ |
+z +mf+ [c/f/] z [c/f/] z2 +p+ f/ +mf+ [c/-^d/-] [cd] [c/f/] +p+ d/- |
+^d- +mp+ [c/-d/f/] +pp+ [c/d/] +mp+ f/ +mf+ [c-d^g] c/ [c/-f/] [c/d/] +mp+ [c/f/] +f+ [cd-g] d/ +mf+ [c/f/] +mp+ d/ |
+% Bar 50 (2:10)
+z +mf+ [c/f/] z +mp+ [c/f/] z2 +mf+ [c/f/] z [c/-f/-] [cf] |
++mp+ [c3-e3-] [c/e/] z/ z +mf+ [c/f/] +mp+ ^d/ [c/f/] +f+ [c/d/-^g/-] [d/g/] +mp+ c/ |
++mf+ [c/-f/] +mp+ [c/^d/] [c/f/] +mf+ [c-d-^g] [c/d/] [c/f/] +mp+ d/ z +mf+ [c/f/] z [c/f/] z |
+z +p+ f/ +mf+ [c/-^d/-] [cd] [c/f/] z/ z [c/-f/] c/ +mp+ [c/f/] +f+ [c/d/-^g/-] [d/g/] +mp+ c/ |
+[c/f/] ^d/ [c/f/] +mf+ [c-d^g] c/ [c/f/] z/ z +mp+ [c/f/] z +mf+ [c/f/] z |
+z +mp+ [c/f/] z [cf] z/ z [c/e/] z/ z +mf+ [c/e/] z/ |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (2:37)
+z8 |]

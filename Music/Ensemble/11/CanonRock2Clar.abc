@@ -1,0 +1,259 @@
+X: 71
+T: CanonRock2 [Clarinet] (5:20)
+%%part-name Clarinet
+C: Pachelbel/Jerry Chang
+Z: Dallofin Bolderbrook of Crickhollow
+M: 4/4
+Q: 200
+K: C maj
+
+%%Q: 80
++fff+ z20 |
+z20 |
+z20 |
+z20 |
+z20 |
+z20 |
+z20 |
+z20 |
+e10 d10 |
+% Bar 10 (0:27)
+c10 B10 |
+A10 G10 |
+A10 B5 c5/2 d5/2 |
+e10 d5/2 f5/2 e5/8 f5/4 e5/8 d5/2 |
+c15/2 d5/4 c5/4 B5/2 e5/2 g5/2 a5/2 |
+f5/2 e5/8 f5/4 e5/8 d5/2 f5/2 e5/2 d5/2 c5/8 d5/4 c5/8 G5/2 |
+A5/2 G5/2 F5/2 c5/2 B10 |
+%%Q: 200
+[C,2G,2C2] C,/ z/ C,/ z/ F E C,/ z/ C,/ z/ |
+[D,2G,2] G,/ z/ G,/ z/ D E G,/ z/ G,/ z/ |
+[E,2A,2] A,/ z/ A,/ z/ B, A,/ z/ C A,/ z/ |
+% Bar 20 (0:51)
+[E,2B,2] E,/ z/ E,/ z/ [D,A,] D,/ z/ [E,B,] E,/ z/ |
+[C,2F,2] F,/ z/ F,/ z/ F,/ z/ [F,2A,2] [G,B,] |
+[C,2G,2C2] C,/ z/ C,/ z/ F E D C |
+[C,2F,2] F,/ z/ F,/ z/ A, B, C B, |
+[D,2G,2] G,/ z/ G,/ z/ B, C D C |
+[C,2G,2C2] C,/ z/ C,/ z/ F E C,/ z/ C,/ z/ |
+[D,2G,2] G,/ z/ G,/ z/ D E G,/ z/ G,/ z/ |
+[E,2A,2] A,/ z/ A,/ z/ B, A,/ z/ C A,/ z/ |
+[E,2B,2] E,/ z/ E,/ z/ [D,A,] D,/ z/ [E,B,] E,/ z/ |
+[C,2F,2] F,/ z/ F,/ z/ F,/ z/ [F,2A,2] [G,B,] |
+% Bar 30 (1:03)
+[C,2G,2C2] C,/ z/ C,/ z/ F E D C |
+[C,2F,2] F,/ z/ F,/ z/ A, B, C B, |
+[D,2G,2] G,/ z/ G,/ z/ G,/ z/ b3 |
+e8 |
+d4 z4 |
+c4 z c3 |
+B4 G2 C/ z/ C/ A/- |
+A4- A3/2 G F3/2 |
+G2 c2 E7/2- [E/A/-] |
+A4 A3/2 G F3/2 |
+% Bar 40 (1:15)
+B6 c d |
+e4 z e3 |
+d6 z2 |
+c4 z c3 |
+B2 e2 g2 z2 |
+a2 g2 f2 g2 |
+g2 f2 e2 g2 |
+a2 g2 f2 a2 |
+b8 |
+C2 B,2 C2 E,2 |
+% Bar 50 (1:27)
+G,4 A,2 B,2 |
+C2 B,/ z/ B,/ z/ C2 E2 |
+G8 |
+F2 E/ F E/ D2 F2 |
+E D C A, G,4 |
+A,2 G,2 F,2 C2 |
+B2 G,/ z/ D,/ z/ C,/ z/ B,/ z/ G2 |
+C2 B,2 C2 E,2 |
+G,4 A,2 B,2 |
+C E A c e c A E |
+% Bar 60 (1:39)
+G3 G/ A/ G2 z2 |
+F2 E/ F E/ D2 F2 |
+E2 G2 c2 e2 |
+f e d c B A G F |
+B A G F E D G,2 |
+D,/ G,/ B,/ D/ G/ B/ d/ g d/ B/ G/ D/ G,/ B, |
+b/ g/ d/ B/ g/ d/ [G/B/] D/ G,2 z2 |
+g2 e f g2 e f |
+g G A B c d e f |
+e2 c d e2 E F |
+% Bar 70 (1:51)
+G A G F G c B c |
+F2 A G F2 E D |
+E D C D E F G A |
+F2 A G A2 B c |
+G A B c d e f g |
+e2 c d e2 d c |
+d B c d d2 c B |
+c2 A B c2 E F |
+G A G F G c B c |
+A2 c B A2 G F |
+% Bar 80 (2:03)
+G F E F G A B c |
+A2 c B c2 B A |
+B c d c B c A B |
+c4 F E C,/ z/ C,/ z/ |
+[D,2G,2] G,/ z/ G,/ z/ D E G,/ z/ G,/ z/ |
+[E,2A,2] A,/ z/ A,/ z/ B, A,/ z/ C A,/ z/ |
+[E,2B,2] E,/ z/ E,/ z/ [D,A,] D,/ z/ [E,B,] E,/ z/ |
+[C,2F,2] F,/ z/ F,/ z/ F,/ z/ [F,2A,2] [G,B,] |
+[C,2G,2C2] C,/ z/ C,/ z/ F E D C |
+[C,2F,2] F,/ z/ F,/ z/ A, B, C B, |
+% Bar 90 (2:15)
+D/ E F/ G/ A B/ G/ A B/ B/ c d/ |
+e8 |
+d6 z2 |
+c4 z c3 |
+B4 G2 C/ z/ C/ z/ |
+c4- c G2 F |
+G2 c2 E4 |
+F/ F/ F/ F/ A/ A/ A/ A/ B/ B/ B/ B/ c/ c/ c/ c/ |
+B/ c/ d/ e/ f/ g/ f/ e/ d/ c/ B/ A/ G/ A/ [B/c/] d/ |
+e6 g2 |
+% Bar 100 (2:27)
+d4 c2 B2 |
+c4 z c3 |
+B2 e2 g2 z2 |
+a2 g2 f2 a2 |
+g2 b2 c'4 |
+a/ f/ c/ A/ c/ f/ a/ f/ a/ f/ c/ A/ c/ f/ a/ f/ |
+b/ g/ d/ B/ b/ g/ d/ B/ D4 |
+C C,/ z/ B, C,/ z/ C C,/ z/ E, F, |
+G, A, G, ^F, G, A, B, G, |
+C A,/ z/ B, A,/ z/ C A,/ z/ E A,/ z/ |
+% Bar 110 (2:39)
+g3 B,/ z/ C D E G |
+A A, G A, F A, A A, |
+G2 C/ E G/ c3 z |
+c/ A/ F/ C/ A,/ C/ F/ A/ c/ A/ F/ C/ A,/ C/ F/ A/ |
+d/ B/ G/ D/ d/ B/ G/ D/ G,4 |
+C C,/ z/ B, C,/ z/ C C,/ z/ E, F, |
+G, A, G, ^F, G, A, B, G, |
+C A,/ z/ B, A,/ z/ C A,/ z/ E A,/ z/ |
+g8 |
+A A, G A, F A, A A, |
+% Bar 120 (2:51)
+G2 C/ E/ G/ c/ e/ g/ e/ c/ G/ c/ e/ g/ |
+a/ f/ c/ A/ c/ f/ a/ f/ a/ f/ c/ A/ c/ f/ a/ f/ |
+b6 z2 |
+g2 e f g2 e f |
+g G A B c d e f |
+e2 c d e2 E F |
+G A G F G c B c |
+F2 A G F2 E D |
+E D C D E F G A |
+F2 A G A2 B c |
+% Bar 130 (3:03)
+G A B c d e f g |
+e2 c d e2 d c |
+d B c d e2 c B |
+c2 A B c2 E F |
+G A G F G c B c |
+A2 c B A2 G F |
+G F E F G A B c |
+A2 c B c2 B A |
+B c d c B c A B |
+%%Q: 100
+c16 |
+% Bar 140 (3:16)
+z16 |
+z16 |
+z8 G,8- |
+G,4 z4 G,4 A,4 |
+G,2 A, G, F,4 E,8- |
+E,4 z4 C2 C,3/2 z/ B,2 C,3/2 z/ |
+C2 C,3/2 z/ E2 C,3/2 z/ E2 G2 C,3/2 z/ F2 |
+E2 C,3/2 z/ D2 B,2 C2 C,3/2 z/ B,2 C,3/2 z/ |
+C2 C,3/2 z/ E2 C,3/2 z/
+	%%Q: 200
+	E G C,/ z/ A |
+G C,/ z/ B G A/ A G/ A/ F A/ |
+% Bar 150 (3:39)
+E/ G F/ E/ D C/ G/ G F/ G/ E G/ |
+D/ C B,/ A,/ G, F,/ E,/ F, G,/ A,/ B, C/ |
+A,/ B, C/ D/ E F/ D/ E F/ G/ A B/ |
+c/ A/ B/ c/ d/ B/ c/ d/ e/ c/ G/ E/ G/ c/ e/ c/ |
+e/ c/ G/ E/ G/ c/ e/ c/ c/ A/ F/ C/ F/ A/ c/ A/ |
+f/ c/ A/ F/ f/ c/ F/ C/ B/ G/ D/ B,/ D/ G/ B/ G/ |
+d/ B/ D/ B,/ D/ G/ B/ d/ c/ G/ E/ C/ E/ G/ c/ G/ |
+G/ E/ C/ G,/ G/ E/ C/ G,/ G/ D/ B,/ G,/ B,/ D/ G/ D/ |
+d/ B/ G/ D/ G/ B/ d/ B/ e/ c/ A/ E/ e/ c/ A/ E/ |
+f/ c/ A/ E/ g/ e/ c/ A/ a/ e/ c/ A/ c/ e/ a/ e/ |
+% Bar 160 (3:51)
+a/ e/ c/ A/ c/ e/ a/ e/ g/ d/ B/ G/ d/ B/ G/ D/ |
+B/ G/ D/ B,/ G,2 g2 ^d f |
+g2 ^d f g G ^G B |
+c d ^d f d2 c =d |
+^d2 ^D F G ^G =G F |
+G c B c ^G2 c ^A |
+^G2 =G F G F ^D F |
+G ^G B c G2 c B |
+c2 d ^d G ^G B c |
+d ^d f g d2 c =d |
+% Bar 170 (4:03)
+^d2 =d c d B c d |
+d2 c B c2 ^G B |
+c2 ^D F G ^G =G F |
+G c B c ^G2 c ^A |
+^G2 =G F G F ^D F |
+G ^G B c G2 c B |
+c2 z2 z4 |
+z8 |
+z8 |
+z8 |
+% Bar 180 (4:15)
+z8 |
++ff+ g2 e f g2 e f |
++fff+ g G A B c d e f |
+e2 c d e2 e f |
+g a g f g3/2 a b3/2 |
+c'4- c'3/2 b a3/2 |
+g3 e/ g/ a/ g/ e/ g/ e/ d/ e/ d/ |
+e/ d/ c/ d/ c/ A/ c/ A/ G/ A/ G/ E/ G/ E/ D/ E/ |
+G/ E/ [D/E/] D/ D/ B,/ [A,/B,/] A,/ G,4 |
+g2 e f g2 e f |
+% Bar 190 (4:27)
+g/ a f/ a/ e a/ d/ a c/ a/ B a/ |
+a2- a/ z/ b4 c'- |
+c'2 a g e ^d =d c |
+g6 g f |
+e2 f/ g/ f/ e/ d/ c/ B/ A/ B/ c/ B/ A/ |
+G/ F/ E/ F/ G/ F/ E/ D/ E/ F/ E/ D/ C/ B,/ A,/ B,/ |
+C/ B,/ A,/ B,/ C/ B,/ A,/ B,/ G,2 z2 |
+c4 z2 g2 |
+g2 a2 g2 f2 |
+e4 z2 e2 |
+% Bar 200 (4:39)
+e2 f2 e2 d2 |
+c2 B2 A/ z/ A,/ z/ B/ z/ A,/ z/ |
+c4 B/ c/ B/ c/ B/ c/ B/ c/ |
+c2 B/ z/ A,/ z/ A/ z/ A,/ z/ B/ z/ A,/ z/ |
+B2 g/ d/ [G/B/] D/ G,2 z2 |
+c4 z2 g2 |
+g2 a2 g2 f/ g f/ |
+e3 g3 g2 |
+b8 |
+g4 a2 b2 |
+% Bar 210 (4:51)
+c'3 g5 |
+a2 g g2 f f2 |
+e e2 d d2 G2 |
+%%Q: 90
+C20/3 G20/9 G20/9 A20/9 G20/9 F20/9 |
+E40/9 z20/9 E20/9 E20/9 F20/9 E5/9 F10/9 E5/9 D20/9 |
+C20/9 B,20/9 A,20/9 B,20/9 C40/9 z40/9 |
+C20/9 B,20/9 A,20/9 ^A,20/9 B,40/9 G40/9 |
+c40/9 z20/9 g20/9 g20/9 a20/9 g20/9 f20/9 |
+e40/9 z20/9 e20/9 e20/9 f20/9 e20/9 d20/9 |
+c20/9 B20/9 A20/9 B20/9 c20/3 z20/9 |
+% Bar 220 (5:13)
+c20/9 B20/9 A20/9 c20/9 B20/3 c10/9 d10/9 |
+[G160/9-c160/9-] |
+[G40/3c40/3] z40/9 |]

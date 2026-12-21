@@ -1,0 +1,81 @@
+X: 1
+T: Love and Loss (1:57) - Basic Lute
+%%part-name Basic Lute
+C: Two Steps from Hell
+Z: Raymiond of Gladden
+M: 4/4
+Q: 130
+K: C maj
+
++fff+ [D,8-F,8-A,8-D8-] |
+[D,8F,8A,8D8] |
++ff+ [F,8A,8C8F8] |
+[C,8G,8C8E8] |
++f+ [D,A,F] D,- +mf+ [D,E] +f+ D,- +mf+ [D,-C] +mp+ [D,-A,] +mf+ [D,D] D, |
++f+ [D,A,F] D,- +mf+ [D,E] +f+ D,- +mf+ [D,-C] +mp+ [D,-A,] +mf+ [D,D] D, |
++f+ [F,A,F] F,- +mf+ [F,E] +f+ F,- +mf+ [F,-C] +mp+ [F,-A,] +mf+ [F,D] F, |
++f+ [C,A,F] C,- +mf+ [C,E] +f+ C,- +mf+ [C,-C] +mp+ [C,-A,] +mf+ [C,D] C, |
++f+ [D,A,F] D,- +mf+ [D,E] +f+ D,- +mf+ [D,-C] +mp+ [D,-A,] +mf+ [D,D] D, |
+% Bar 10 (0:16)
++f+ [D,A,F] D,- +mf+ [D,E] +f+ D,- +mf+ [D,-C] +mp+ [D,-A,] +mf+ [D,D] D, |
++f+ [F,A,F] F,- +mf+ [F,E] +f+ F,- +mf+ [F,-C] +mp+ [F,-A,] +mf+ [F,D] F, |
++f+ [C,A,F] C,- +mf+ [C,E] +f+ C,- +mf+ [C,-C] +mp+ [C,-A,] +mf+ [C,D] C, |
++f+ [D,Af] D,- +mf+ [D,Ae] +f+ D,- +mf+ [D,Af] D,- [D,Ad] D, |
++f+ [D,Af] D,- +mf+ [D,Ae] +f+ D,- +mf+ [D,Af] D,- [D,Ad] D, |
++f+ [F,Af] F,- +mf+ [F,Ae] +f+ F,- +mf+ [F,Af] F,- [F,Ac] F, |
++f+ [C,Ge] C,- +mf+ [C,Gd] +f+ C,- +mf+ [C,Ge] C,- [C,Gc] C, |
++f+ [D,Af] D,- +mf+ [D,Ae] +f+ D,- +mf+ [D,Af] D,- [D,Ad] D, |
++f+ [D,Af] D,- +mf+ [D,Ae] +f+ D,- +mf+ [D,Af] D,- [D,Ad] D, |
++f+ [F,Af] F,- +mf+ [F,Ae] +f+ F,- +mf+ [F,Af] F,- [F,Ac] F, |
+% Bar 20 (0:35)
++f+ [C,Ge] C,- +mf+ [C,Gd] +f+ C,- +mf+ [C,Ge] C,- [C,f] C, |
++f+ [D,fa] D,- +mf+ [D,eg] +f+ D,- +mf+ [D,fa] D,- [D,df] D, |
++f+ [D,fa] D,- +mf+ [D,eg] +f+ D,- +mf+ [D,fa] D,- [D,df] D, |
++f+ [F,fa] F,- +mf+ [F,eg] +f+ F,- +mf+ [F,fa] F,- [F,df] F, |
++f+ [C,eg] C,- +mf+ [C,df] +f+ C,- +mf+ [C,eg] C,- [C,ce] C, |
+[F,8^A,8D8] |
+[^A,4-F4] [A,4E4] |
++fff+ [D,4-F,4-A,4] +mf+ [D,2F,2-A,2-] [D,-F,-A,] [D,F,A,] |
+[C,4-G,4E4] [C,4C4] |
+[D,4-F,4^A,4-] [D,2-F,2-A,2] [D,-F,A,-] [D,F,A,] |
+% Bar 30 (0:53)
+[F,4^A,4-D4] [A,4C4] |
+[D,4F,4-A,4] +p+ [D,-F,] [D,2-F,2] [D,F,A,] |
++mp+ D,- [D,-A,] [D,-F,] [D,F,A,] +mf+ D,- [D,-A,] [D,-F,] [D,F,A,] |
++fff+ [F,8^A,8-D8] |
++f+ [F,^A,D] A,- [F,A,D] A,- +ff+ [F,A,C] +f+ A,- +ff+ [F,A,C] +fff+ A, |
+[D,4F,4^A,4] +f+ F,2 D,2 |
+C,2 C,2- +fff+ [C,2E,2] C,2 |
++mp+ G, +f+ G, G, +mf+ ^A, +fff+ [D,G,] +mf+ A, G, A, |
++fff+ [D,G,] +mf+ ^A, G, A, +f+ D,2 +mp+ G,2 |
++f+ [A,4^A,4-] +p+ [F,4A,4-] |
+% Bar 40 (1:11)
++mp+ [G,4^A,4] E,4 |
++mf+ [C,-E,-G,] [C,-E,G,-] [C,-F,-G,] [C,-F,G,] [C,-G,] [C,G,-] [C,-G,] [C,G,] |
+[C,-E,-G,] [C,-E,G,-] [C,-F,-G,] [C,-F,G,] [C,-G,] [C,G,-] [C,-G,] C, |
+[D,4D4] A,2 D, A, |
+^A,2- [A,2-F2] [A,2-E2] A,2 |
+[D,2-F,2-A,2D2-] [D,2F,2-A,2-D2-] [D,2-F,2-A,2D2-] [D,2F,2A,2D2] |
+[C,4-G,4B,4E4] [C,4C4] |
+[D,2F,2A,2^A,2-] [F,2A,2-] [D,2=A,2^A,2-] [F,2A,2] |
+[F,4^A,4-D4] [F,2A,2-C2] +f+ [F,A,-] [=A,^A,] |
++fff+ [D,F,A,] +f+ D,- [D,F,] D,- +fff+ [D,F,A,] +f+ D,- [D,-F,] +fff+ [D,A,] |
+% Bar 50 (1:30)
+[C,E,G,] +f+ C,- +fff+ [C,E,] +f+ C,- +fff+ [C,E,G,] +ff+ C,- [C,2E,2] |
++f+ [^A,4-F4d4] [A,2-F2-] [A,2F2^A2] |
++ff+ [^A,4-F4d4] +f+ [A,4F4c4] |
+[^A,6D6F6] F,2 |
+C,2- +ff+ [C,2-G,2] +mp+ [C,4E4] |
++ff+ [G,-^A,D] +mf+ [D,G,-] [G,-A,] [D,G,] +f+ [G,-D] +mf+ [D,G,-] +f+ [G,-A,] [D,G,] |
++fff+ [G,-^A,D] +f+ [D,G,-] [G,-A,] +mf+ [D,G,] +f+ [G,2-D2] [G,2G2] |
+[^A,A-] [A,-A] [A,G-] [A,-G] [A,A-] [A,-A] [A,F-] [A,F] |
+[C,/-C/-E/-] [C,/-C/-E/-G/-] [C,-G,-CEG] [C,-G,F-] [C,-G,-F] [C,-G,G-] [C,-G,-G] [C,-G,C-] [C,G,-C] |
+[C,-G,C-E-G-] [C,-G,-CEG] [C,-G,F-] [C,-G,-F] [C,-G,G-] [C,-G,-G] [C,-G,C-] [C,C] |
+% Bar 60 (1:48)
++mf+ [D,8-F,8-A,8-D8-] |
+[D,8F,8A,8D8] |
++f+ [F,8A,8C8F8] |
++ff+ [C,8G,8C8E8] |
++fff+ [D,8-F,8-A,8-D8-] |
+[D,8F,8A,8D8] |
+z8 |]

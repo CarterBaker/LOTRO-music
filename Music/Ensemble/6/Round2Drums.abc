@@ -1,0 +1,87 @@
+X: 4
+T: Round and Round v2 (1:55) - Basic Drum (6)
+%%part-name Basic Drum (6)
+%%made-for Basic Drum
+C: Squid Game 2 - Mingle song
+Z: Raymiond of Gladden
+M: 12/8
+Q: 160
+K: C maj
+L: 1/8
+
++ff+ z6 |
+z6 |
+z6 |
+z6 |
+z F/6 z/3 F/3 z/6 z/ F/6 z/3 z F/6 z/3 F/3 z/6 z/ F/6 z/3 |
+z F/6 z/3 z F/6 z/3 z F/6 z/3 F/3 z/6 z/ F/6 z/3 |
+z F/6 z/3 F/3 z/6 z/ F/6 z/3 z F/6 z/3 z F/6 z/3 |
+z F/6 z/3 z F/6 z/3 z F/6 z/3 F/6 z/3 z/ F/6 z/3 |
+z F/6 z/3 F/3 z/6 z/ F/6 z/3 z F/6 z/3 F/3 z/6 z/ F/6 z/3 |
+% Bar 10 (0:20)
+z F/6 z/3 z F/6 z/3 z F/6 z/3 F/3 z/6 z/ F/6 z/3 |
+z F/6 z/3 F/3 z/6 z/ F/6 z/3 z F/6 z/3 F/3 z/6 z/ F/6 z/3 |
+z F/6 z/3 z F/6 z/3 z11/4 z// |
+%% EDIT 1
+%% z F// z// F// z3/4 F// z5/4 F// z// F// z3/4 F// z// |
+%% z F// z5/4 F// z5/4 F// z// F// z3/4 F// z// |
+%% z F// z// F// z3/4 F// z5/4 F// z5/4 F// z// |
+%% z F// z5/4 F// z5/4 F// z// F// z3/4 F// z// |
+%% z F// z// F// z3/4 F// z5/4 F// z// F// z3/4 F// z// |
+%% z F// z5/4 F// z5/4 F// z// F// z3/4 F// z// |
+%% z F// z// F// z3/4 F// z5/4 F// z// F// z3/4 F// z// |
+%% Bar 20 (0:42)
+%% z F// z5/4 F// z3/2 z/ z5/4 |
+% Bar 13 (0:27)
+%% CHORUS
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+%% CHORUS ENDS AND GOES BACK INTO VERSE
+z4 F// z// F// z3/4 F// z// |
+z F// z// F// z3/4 F// z5/4 F// z5/4 F// z// |
+% Bar 22 (0:47)
+z F// z// F// z3/4 F// z5/4 F// z// F// z3/4 F// z// |
+z F// z5/4 F// z5/4 F// z5/4 F// z// |
+z F// z// F// z3/4 F// z5/4 F// z// F// z3/4 F// z// |
+z F// z// F// z3/4 F// z5/4 F// z5/4 F// z// |
+z F// z// F// z3/4 F// z5/4 F// z// F// z3/4 F// z// |
+z F// z// F// z3/4 F// z5/4 F// z5/4 F// z// |
+z5/4 z/ z z// 
+%% EDIT 2
+% Bar 28 (1:01)
+%% CHORUS
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+%% CHORUS ENDS AND GOES BACK INTO VERSE
+z4 F// z// F// z3/4 F// z// |
+z F// z// F// z3/4 F// z5/4 F// z5/4 F// z// |
+% Bar 37 (1:22)
+z F// z// F// z3/4 F// z5/4 F// z// F// z3/4 F// z// |
+z F// z5/4 F// z5/4 F// z5/4 F// z// |
+z F// z// F// z3/4 F// z5/4 F// z// F// z3/4 F// z// |
+z F// z// F// z3/4 F// z5/4 F// z5/4 F// z// |
+z F// z// F// z3/4 F// z5/4 F// z// F// z3/4 F// z// |
+z F// z// F// z3/4 F// z5/4 F// z5/4 F// z// |
+% Bar 43 (1:35)
+z5/4 z/ z z5/4 
+%% END EDIT
+F// z// F// z3/4 F// z// |
+z F// z// F// z3/4 F// z5/4 F// z5/4 F// z// |
+z F// z// F// z3/4 F// z5/4 F// z// F// z3/4 F// z// |
+z F// z5/4 F// z5/4 F// z5/4 F// z// |
+% Bar 47 (1:44)
+z F// z// F// z3/4 F// z5/4 F// z// F// z3/4 F// z// |
+z F// z// F// z3/4 F// z5/4 F// z5/4 F// z// |
+z F// z// F// z3/4 F// z5/4 F// z// F// z3/4 F// z// |
+z F// z// F// z3/4 F// z7/4 F/ z |
+z11/4 z/ z11/4 |]

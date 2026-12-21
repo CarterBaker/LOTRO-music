@@ -1,0 +1,109 @@
+%abc-2.1
+%%song-title       Epica_-_Introspect
+%%song-duration    4:00
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v3.1.5
+%%export-timestamp 2024-03-23 16:25:39
+%%swing-rhythm true
+%%mix-timings true
+%%abc-version 2.1
+
+X: 6
+T: Epica_-_Introspect (4:00) - Basic Horn
+%%part-name Basic Horn
+%%made-for Basic Horn
+Z: Turinthi of Gladden
+M: 4/4
+Q: 80
+K: C maj
+L: 1/8
+
++p+ z8 |
+z8 |
+e4 ^d2 c'2 |
+^d2 e6 |
+B4 c4 |
+z8 |
+e4 ^d2 c'2 |
+^d z// c'// d// c'// b6 |
+[E4B4] [E4^c4] |
+% Bar 10 (0:27)
+z8 |
++mp+ [E4e4] [^D2^d2] [C2c2] |
+[^D2^d2] [E6e6] |
++p+ e4 ^d2 a2 |
+b8 |
+z8 |
+z8 |
++mp+ ^d8 |
++p+ [E4e4-] [^D2^d2e2-] [C2c2e2] |
+[^D2^d2] [E6e6] |
+% Bar 20 (0:57)
+z8 |
++mp+ e4 ^d2 c'2 |
+^d c' b6 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:27)
+z8 |
+z8 |
+z2 +p+ d e/ z3/2 e/ z5/2 |
+e/ z5/2 e/ z5/2 g/ z3/2 |
+g ^f/ z3/2 f +mp+ [C-c-d] +p+ [C/-c/-e/] [C3/2-c3/2-] [C/-c/-e/] [C/c/] |
+z2 +mp+ [B,/-B/-e/] [B,/B/] z2 [B,/-B/-e/] [B,/B/] [A,A] [B,B] |
+[C-c-d] +p+ [C/-c/-e/] [C3/2-c3/2-] [C/-c/-e/] [C5/2c5/2] +mp+ [G,/-G/-e/] [G,3/2G3/2] |
+z [B,/-B/-e/] [B,5/2B5/2] [E,/-E/-e/] [E,/E/] +p+ b/ z/ a/ z/ g/ z/ |
+^f/ z/ e/ z/ e/ z/ b/ z/ a/ z/ g/ z/ f/ z/ e/ z/ |
+z8 |
+% Bar 40 (1:57)
+z8 |
+z8 |
+z8 |
+z4 +mp+ [C-c-d] +p+ [C/-c/-e/] [C3/2-c3/2-] [C/-c/-e/] [C/c/] |
+z2 +mp+ [B,/-B/-e/] [B,/B/] z2 [B,/-B/-e/] [B,/B/] [A,A] [B,B] |
+[C-c-d] +p+ [C/-c/-e/] [C3/2-c3/2-] [C/-c/-e/] [C5/2c5/2] +mp+ [G,/-G/-e/] [G,3/2G3/2] |
+z [B,/-B/-e/] [B,5/2B5/2] [E,/-E/-e/] [E,/E/] [B,/E/G/B/b/] [C/E/G/c/] [B,/E/G/B/a/] z/ g/ z/ |
+[C/-E/-G/-c/-^f/] [C/E/G/c/] [B,/-E/-G/-B/-e/] [B,/E/G/B/] e/ z/ [B,/E/G/B/b/] [C/c/] [B,/E/G/B/a/] z/ g/ z/ [C/-E/-G/-c/-f/] [C/E/G/c/] [B,/-E/-G/-B/-e/]
+	[B,/E/G/B/] |
+z4 +mf+ [EGBeb] [^D^d] z2 |
+z2 +mp+ [C2c2] [B,3B3] z |
+% Bar 50 (2:27)
++mf+ [EGBeb] [^D^d] +mp+ [B,3/2E3/2G3/2B3/2] [A,3/2C3/2A3/2] [G,3/2B,3/2G3/2] +p+ [^F,3/2=D3/2^F3/2] |
++mp+ [B,6E6] z2 |
+e ^d c' a b4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (2:57)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (3:27)
+z4 +mf+ [^C3^F3A3a3] [CE^G^g] |
+z2 [A,3-^C3-^F3-^f3] +mp+ [A,CF^c-] c2 |
++mf+ [A,6^C6E6A6^c6e6] [A,2C2^F2A2c2^f2] |
+z4 [A,4^C4E4A4^c4e4] |
+z2 [A,4^C4^F4A4^f4-] f2 |
+[D-^F-A-d-e] +p+ [D/-F/-A/-d/-^f/] [D3/2-F3/2-A3/2-d3/2-] [D/-F/-A/-d/-f/] [D5/2F5/2A5/2d5/2] +mf+ [^C/-F/-A/-^c/-f/] [C/F/A/c/] z |
+^C [C/-^F/-A/-^c/-^f/] [C/F/A/c/] [B,E^GB] [CFAc] [D-F-A-d-e] +p+ [D/-F/-A/-d/-f/] [D3/2-F3/2-A3/2-d3/2-] [D/-F/-A/-d/-f/] [D/F/A/d/] |
+z2 +mf+ [A,3^C3E3A3^c3e3] [C/-F/-A/-c/-f/-^f/] [C5/2F5/2A5/2c5/2=f5/2] |
++mp+ [^C/-^c/-^f/] [C5/2c5/2] +mf+ [^F,3C3-^F3A3-c3-f3-] +mp+ [CD-Acd-f] [Dd] |
+z [^F,3^C3^F3A3^c3^f3] [^G,4E4^G4B4e4] |
+% Bar 80 (3:57)
+z5 [^A,3^F3^A3^c3^f3] |]

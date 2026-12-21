@@ -1,0 +1,86 @@
+X: 3
+T: Isabellas Lullaby (2:25) - Basic Theorbo
+%%part-name Basic Theorbo
+C: Takahiro Obata
+Z: Raymiond of Gladden
+M: 4/4
+Q: 112
+K: C maj
+
++fff+ c8 |
+z8 |
+z8 |
+^A,6 A,2- |
+^A,4 A,4- |
+^A,2 A,2- A,4 |
+^A,6 A,2- |
+^A,4 A,4- |
+^A,2 z2 z4 |
+% Bar 10 (0:19)
+^A,2 F2- F2 A,2 |
+^F4 ^A,2 ^G2- |
+^G2 ^A,2 ^F4 |
+^A,2 F2- F2 ^G,2 |
+^G4 ^F,2 ^F2- |
+^F2 =F2 ^A4 |
+^D2 ^A2- A2 ^C2 |
+F4 ^F,2 ^F2- |
+^F2 =F2 ^G4 |
+^A,2 F2- F2 A,2 |
+% Bar 20 (0:40)
+^G4 ^A,2 G2- |
+^G2 ^A,2 G4 |
++f+ ^A,2 F2- F2 A,2 |
+^F4 ^A,2 ^G2- |
+^G2 ^A,2 ^F4 |
+^A,2 F2- F2 ^G,2 |
+^G4 ^F,2 F2- |
+F2 ^F,2 ^A4 |
+^D,2 ^F2- F2 F,2 |
+^G4 ^F,2 ^C2- |
+% Bar 30 (1:02)
+^C2 F,2 ^G4 |
+^D,2 ^F2- F2 F,2 |
+^G4 ^F,2 ^A2- |
+^A2 G,2 G4 |
+F,2 ^A2- A2 F,2 |
+F4 +mf+ f4- |
+f2 +ff+ F// A// ^A// c// z +f+ F, f A// =A// +ff+ ^F// =F// ^D// ^C// =C/ |
+^F,2 ^A ^F A2 ^G,2 |
+^G ^D G2 F,2 G F |
+c2 ^A,2 ^A ^d A2 |
+% Bar 40 (1:23)
+^D,2 ^A ^F ^c2 F,2 |
+A F c2 ^A,2 ^A F |
+^c2 B,2 ^G F B2 |
+^F,2 ^A ^F ^c2 ^G,2 |
+c ^G ^d2 A,2 c A |
+^d2 ^A,2 ^c ^A c2 |
+^D,2 ^A ^F ^c2 F,2 |
+^G F c2 G,2 F ^D |
+G2 F, F, C F// A// ^A// c// ^d// f// z/ F, |
+^F, ^G ^F c ^A ^d ^G, ^c |
+% Bar 50 (1:44)
+^D ^G C ^C F, C =C G |
+F ^c ^A, A, ^A ^D ^C A, |
+^D, ^F, ^A, ^D ^F ^A =F, F |
+F ^D ^C =C ^A, ^A C ^C |
+^D F ^G, F ^C G, F, ^C, |
+G, G ^A ^d A ^D ^F ^f |
+^d ^A ^F ^D =F F =A c |
+A, A ^A, f ^a ^c f c |
+^D ^d ^f ^a ^c a ^D, d |
+^c ^a ^f ^d F =c =f ^g |
+% Bar 60 (2:06)
+c' ^g F c c' g f c |
+^A,2 f2- f2 +f+ A,2- |
+^A,4 A,4- |
+^A,2 A,2- A,4 |
++mf+ ^A6 A2- |
+^A4 A4- |
+^A- A3/4 z//
+	%%Q: 91
+	A32/13- A64/13- |
+^A32/13 A32/13- A64/13- |
+^A128/13- |
+^A64/13 z64/13 |]

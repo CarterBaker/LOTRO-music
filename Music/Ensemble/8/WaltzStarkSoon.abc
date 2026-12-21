@@ -1,0 +1,127 @@
+X: 61
+T: Waltz for Stark and Fern (1:49) - Basic Bassoon
+%%part-name Basic Bassoon
+%%made-for Basic Bassoon
+C: Evan Call (Frieren OST) (MIDI by Aragi Shota)
+Z: Raymiond of Sting
+M: 3/4
+Q: 173
+K: C maj
+L: 1/8
+
++fff+ z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 10 (0:09)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 20 (0:19)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 30 (0:30)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+^d6- |
+^d6 |
+c6- |
+% Bar 40 (0:40)
+c6 |
+[d6f6] |
+^a6 |
+[d6g6] |
+f6 |
+[^d6f6] |
+^a6 |
+[c6-a6-] |
+[c6a6] |
+[d6^a6] |
+% Bar 50 (0:50)
+[c6a6] |
+[d6f6] |
+z6 |
+^c5 z |
+^c5 z |
+^c5 z |
+z2 ^c4 |
+^d5 z |
+^d5 z |
+^d6- |
+% Bar 60 (1:01)
+^d z d2 ^A2 |
+^f6- |
+^f3 z3 |
+^f6- |
+^f3 z3 |
+f6- |
+f2 ^d2 ^c2 |
+c2 E D E2 |
+F z5 |
+z6 |
+% Bar 70 (1:11)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 80 (1:22)
+z6 |
+z6 |
+z6 |
+z6 |
++ffff+ f6 |
+^g6- |
+^g4 f g |
+^a6 |
+f6 |
+^g6 |
+% Bar 90 (1:32)
+^g4 f g |
+^a5 z |
+z2 f2 ^g2 |
+^a4 a2 |
+^a2 ^g3 f |
+^d6 |
+^c4 =c2 |
+^c4 z2 |
+c4 z2 |
+^c6 |
+% Bar 100 (1:43)
+z4
+	%%Q: 135
+	^G346/135 |
+^c173/27 z173/135 |
+^d346/135 f346/135 d346/135 |
+^c346/45- |
+^c173/135 z173/27 |]

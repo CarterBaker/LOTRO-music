@@ -1,0 +1,115 @@
+X: 9
+T: Ame Wo Matsu (Waiting for Rain) (4:52) - Traveller's Trusty Fiddle
+%%part-name Traveller's Trusty Fiddle
+%%made-for Traveller's Trusty Fiddle
+C: Minami (MIDI by kesmo)
+Z: Raymiond of Gladden
+M: 4/4
+Q: 75
+K: C maj
+L: 1/8
+
++f+ z3 c/6 z/3 z3/2 C/6 z/3 z/ F/6 z/3 z/ c/6 z/3 z/ |
+z8 |
+z3 f/6 z/3 z3/2 F/6 z/3 z/ G/6 z/3 z/ c/6 z/3 z/ |
+z8 |
+z3 c/6 z/3 z3/2 C/6 z/3 z/ F/6 z/3 z/ c/6 z/3 z/ |
+z8 |
+z3 f/6 z/3 z3/2 F/6 z/3 z/ G/6 z/3 z/ c/6 z/3 z/ |
+z8 |
++mf+ F/ z/ A,/ A,/ A,/ A,/ A,/ ^A,9/2 |
+% Bar 10 (0:28)
+^A,/ G,/ G/ F3/2 =A,/ ^A,9/2 |
+A,/ z/ A,/ A,/ A,/ A,/ A,/ ^A,5/2 z A, |
+^D/ D/ =D/ D/ ^A,/ A,/ F,/ F,/ ^D,/ D,/ =D,/ D,/ ^D,/ D,/ F,/ F,/ |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (1:00)
+z8 |
+z8 |
+z8 |
+z5 +f+ ^A, C d |
+c/ ^A// z// A// z// G F/ G/ d/ c/ A// z// A// z// A/ z/ A/ A// z// A// z// |
+A/ G// z// A/ G// z// A/ G// z// A/ G// z// A/ G/ ^A/ F/ z2 |
+f/ z/ c// z// c ^A f3/4 z3/4 c// z// c A/ A// z// A// z// |
+A/ G// z// A/ G// z// A/ G// z// A A/ G/ A/ D ^D/ F/ d/ |
+c/ ^A// z// A/ z/ D/ ^D/ F/ d/ c/ A/ A// z// A// z// c/ A/ c/ A/ |
+c/ ^A// z// c/ A// z// c/ A// z// c/ A/ ^d3/4 =d5/4 z/ G F/ |
+% Bar 30 (1:32)
+D// C// ^A,3/2 G/ G/ d/ c ^A/ A// z// A// z// =A/ ^A/ =A/ ^A/ |
+A/ G/ G2 g f z3 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (2:04)
+z8 |
+z7/2 +p+ ^A/ ^a2 =a ^a |
++mp+ g// +p+ f// f7/2 z/ c/ c/ ^A/ c/ A/ c/ A/ |
+c/ ^A/ c/ A/ c/ A/ c/ A/ f/ z/ d/ z/ c3/2 A/ |
+c ^A +mp+ G A c d f d |
+f d +mf+ f ^a +f+ =a f g ^a |
+^A6 +mf+ F2 |
+F4 ^A3 c |
+d2 g2 f2 c2 |
+^A4 f3 g |
+% Bar 50 (2:36)
+^a2 g d f4 |
++f+ f2 ^a2 c'2 +ff+ a2 |
+f// z5/4 +f+ ^A// z5/4 A// z3/4 c// z5/4 c// z5/4 c// z3/4 |
+^A// z5/4 A// z5/4 A// z3/4 c// z5/4 c// z5/4 c// z3/4 |
++p+ ^A8 |
+z8 |
+z8 |
+z8 |
++mp+ F8 |
+A4 ^A4 |
+% Bar 60 (3:08)
+z8 |
+z8 |
+z5
+	%%Q: 72
+	z25/8 |
+z25/4 +f+ D25/96 ^D25/96 E25/96 F25/96 ^F25/96 G25/96 ^G25/96 A25/96 |
+%%Q: 75
++ff+ ^A6 +f+ F2 |
+F4 ^A3 c |
++mf+ d2 g2 f2 c2 |
+^A4 f3 g |
+^a2 g d f4 |
++f+ f2 ^a2 c'2 +ff+ a2 |
+% Bar 70 (3:40)
+f// z5/4 ^A// z5/4 A// z3/4 c// z5/4 c// z5/4 c// z3/4 |
+A// z5/4 A// z5/4 A// z3/4 A// z5/4 A// z5/4 A// z3/4 |
++f+ c'3/2 ^a3/2 f5 |
+c'3/2 ^a3/2 a5 |
+c'3/2 ^a3/2 f5 |
+c'3/2 ^a3/2 a5 |
+g/ z/ g/ z/ g/ z/ g/ z/ f/ z/ f/ z/ f/ z/ f/ z/ |
+d/ z/ d/ z/ d/ z/ d/ z/ c/ z/ c/ z/ c/ z/ c/ z/ |
+d/ z/ d/ z/ d/ z/ d/ z/ c/ z/ c/ z/ c/ z/ c/ z/ |
+^A/ z/ A/ z/ A/ z/ A/ z/ f/ z/ f/ z/ f/ z/ f/ z/ |
+% Bar 80 (4:12)
++mf+ ^a3/2 =a3/2 f4 z |
+^a3/2 =a3/2 f4 z |
+^A3/2 =A3/2 F4 z |
+^A3/2 =A3/2 F4 z |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 90 (4:44)
+z8 |
+z8 |
+z8 |]

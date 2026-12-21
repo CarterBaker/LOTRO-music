@@ -1,0 +1,139 @@
+%abc-2.1
+%%song-title       Saint Anne's Reel
+%%song-composer    Barry Taylor
+%%song-duration    1:50
+%%song-transcriber Kellinore of Gladden
+%%abc-creator Maestro v4.1.3
+%%export-timestamp 2025-09-26 23:08:54
+%%swing-rhythm false
+%%mix-timings true
+%%organic             false
+%%organic-multi-stage false
+%%skip-silence-at-start true
+%%delete-minimal-notes false
+%%abc-version 2.1
+
+X: 1
+T: Saint Anne's Reel (1:50) - Lute of Ages
+%%part-name Lute of Ages
+%%made-for Lute of Ages
+C: Barry Taylor
+Z: Kellinore of Gladden
+M: 2/4
+Q: 110
+K: C maj
+L: 1/16
+
++mf+ z8 |
+z8 |
+D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ G,2- [G,-DGBg] +mp+ [G,g] +mf+ [G,-D-] +mp+ [G,-Dg] +mf+ [G,-DGBg] +mp+ [G,g] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ G,2- [G,-DGBg] +mp+ [G,g] +mf+ A,- +mp+ [A,-g] +mf+ [A,-EA^cg] +mp+ [A,g] |
+% Bar 10 (0:10)
++mf+ D2 [A,-D^FAd^f] +mp+ [A,f] +mf+ [A,-D-F-] +mp+ [A,-D-Ff] [A,-D-Adf] [A,Df] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ G,2- [G,-DGBg] +mp+ [G,g] +mf+ [G,-D-] +mp+ [G,-Dg] +mf+ [G,-DGBg] +mp+ [G,g] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ G,2- [G,-DGBg] +mp+ [G,g] +mf+ A,- +mp+ [A,-g] +mf+ [A,-EA^cg] +mp+ [A,g] |
++mf+ D2 [A,-D^FAd^f] +mp+ [A,f] +mf+ [A,-D-F-] +mp+ [A,-D-Ff] [A,-D-Adf] [A,Df] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ [A,-F-] +mp+ [A,-Ff] +mf+ [A,-DFAdf] +mp+ [A,f] |
+% Bar 20 (0:21)
++mf+ E2 [EGA^cg] +mp+ g +mf+ [A,-A-] +mp+ [A,-Ag] +mf+ [A,-EGAcg] +mp+ [A,g] |
++mf+ E2 [EGA^cg] +mp+ g +mf+ [A,-A-] +mp+ [A,-Ag] +mf+ [A,-EGAcg] +mp+ [A,g] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ [A,-A-] +mp+ [A,-Af] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ [A,-A-] +mp+ [A,-Af] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ E2 [EGA^cg] +mp+ g +mf+ [A,-A-] +mp+ [A,-Ag] +mf+ [A,-EGAcg] +mp+ [A,g] |
++mf+ E2 [EGA^cg] +mp+ g +mf+ [A,-A-] +mp+ [A,-Ag] +mf+ [A,-EAcg] +mp+ [A,g] |
++mf+ [A,2D2] [A,-D^FA^cg] +mp+ [A,g] +mf+ [D2-F2] +mp+ [D-Ad^f] [Df] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ [A,-F-] +mp+ [A,-Ff] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ E2 [EGA^cg] +mp+ g +mf+ [A,-A-] +mp+ [A,-Ag] +mf+ [A,-EGAcg] +mp+ [A,g] |
++mf+ E2 [EGA^cg] +mp+ g +mf+ [A,-A-] +mp+ [A,-Ag] +mf+ [A,-EGAcg] +mp+ [A,g] |
+% Bar 30 (0:32)
++mf+ D2 [D^FAd^f] +mp+ f +mf+ [A,-A-] +mp+ [A,-Af] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ [A,-A-] +mp+ [A,-Af] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ E2 [EGA^cg] +mp+ g +mf+ [A,-A-] +mp+ [A,-Ag] +mf+ [A,-EGAcg] +mp+ [A,g] |
++mf+ E2 [EGA^cg] +mp+ g +mf+ [A,-A-] +mp+ [A,-Ag] +mf+ [A,-EAcg] +mp+ [A,g] |
++mf+ [A,2D2] [A,-D^FA^cg] +mp+ [A,g] +mf+ [D2-F2] +mp+ [D-Ad^f] [Df] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ G,2- [G,-DGBg] +mp+ [G,g] +mf+ [G,-D-] +mp+ [G,-Dg] +mf+ [G,-DGBg] +mp+ [G,g] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
+% Bar 40 (0:43)
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ G,2- [G,-DGBg] +mp+ [G,g] +mf+ A,- +mp+ [A,-g] +mf+ [A,-EA^cg] +mp+ [A,g] |
++mf+ D2 [A,-D^FAd^f] +mp+ [A,f] +mf+ [A,-D-F-] +mp+ [A,-D-Ff] [A,-D-Adf] [A,Df] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ G,2- [G,-DGBg] +mp+ [G,g] +mf+ [G,-D-] +mp+ [G,-Dg] +mf+ [G,-DGBg] +mp+ [G,g] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ A,- +mp+ [A,-f] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ G,2- [G,-DGBg] +mp+ [G,g] +mf+ A,- +mp+ [A,-g] +mf+ [A,-EA^cg] +mp+ [A,g] |
+% Bar 50 (0:54)
++mf+ D2 [A,-D^FAd^f] +mp+ [A,f] +mf+ [A,-D-F-] +mp+ [A,-D-Ff] [A,-D-Adf] [A,Df] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ [A,-F-] +mp+ [A,-Ff] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ E2 [EGA^cg] +mp+ g +mf+ [A,-A-] +mp+ [A,-Ag] +mf+ [A,-EGAcg] +mp+ [A,g] |
++mf+ E2 [EGA^cg] +mp+ g +mf+ [A,-A-] +mp+ [A,-Ag] +mf+ [A,-EGAcg] +mp+ [A,g] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ [A,-A-] +mp+ [A,-Af] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ [A,-A-] +mp+ [A,-Af] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ E2 [EGA^cg] +mp+ g +mf+ [A,-A-] +mp+ [A,-Ag] +mf+ [A,-EGAcg] +mp+ [A,g] |
++mf+ E2 [EGA^cg] +mp+ g +mf+ [A,-A-] +mp+ [A,-Ag] +mf+ [A,-EAcg] +mp+ [A,g] |
++mf+ [A,2D2] [A,-D^FA^cg] +mp+ [A,g] +mf+ [D2-F2] +mp+ [D-Ad^f] [Df] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ [A,-F-] +mp+ [A,-Ff] +mf+ [A,-DFAdf] +mp+ [A,f] |
+% Bar 60 (1:05)
++mf+ E2 [EGA^cg] +mp+ g +mf+ [A,-A-] +mp+ [A,-Ag] +mf+ [A,-EGAcg] +mp+ [A,g] |
++mf+ E2 [EGA^cg] +mp+ g +mf+ [A,-A-] +mp+ [A,-Ag] +mf+ [A,-EGAcg] +mp+ [A,g] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ [A,-A-] +mp+ [A,-Af] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ D2 [D^FAd^f] +mp+ f +mf+ [A,-A-] +mp+ [A,-Af] +mf+ [A,-DFAdf] +mp+ [A,f] |
++mf+ E2 [EGA^cg] +mp+ g +mf+ [A,-A-] +mp+ [A,-Ag] +mf+ [A,-EGAcg] +mp+ [A,g] |
++mf+ E2 [EGA^cg] +mp+ g +mf+ [A,-A-] +mp+ [A,-Ag] +mf+ [A,-EAcg] +mp+ [A,g] |
++mf+ [A,2D2] [A,-D^FA^cg] +mp+ [A,g] +mf+ [D-F-] +mp+ [D-Fe] [D-^GBe] [De] |
++mf+ E2 [E^GBe^g] +mp+ g +mf+ B,- +mp+ [B,-g] +mf+ [B,-EGBeg] +mp+ [B,g] |
++mf+ E2 [E^GBe^g] +mp+ g +mf+ B,- +mp+ [B,-g] +mf+ [B,-EGBeg] +mp+ [B,g] |
++mf+ A,2- [A,-EA^ca] +mp+ [A,a] +mf+ [A,-E-] +mp+ [A,-Ea] +mf+ [A,-EAca] +mp+ [A,a] |
+% Bar 70 (1:16)
++mf+ E2 [E^GBe^g] +mp+ g +mf+ B,- +mp+ [B,-g] +mf+ [B,-EGBeg] +mp+ [B,g] |
++mf+ E2 [E^GBe^g] +mp+ g +mf+ B,- +mp+ [B,-g] +mf+ [B,-EGBeg] +mp+ [B,g] |
++mf+ E2 [E^GBe^g] +mp+ g +mf+ B,- +mp+ [B,-g] +mf+ [B,-EGBeg] +mp+ [B,g] |
++mf+ A,2- [A,-EA^ca] +mp+ [A,a] +mf+ B,- +mp+ [B,-a] +mf+ [B,-^FB^da] +mp+ [B,a] |
++mf+ E2 [B,-E^GBe^g] +mp+ [B,g] +mf+ [B,-E-G-] +mp+ [B,-E-Gg] [B,-E-Beg] [B,Eg] |
++mf+ E2 [E^GBe^g] +mp+ g +mf+ B,- +mp+ [B,-g] +mf+ [B,-EGBeg] +mp+ [B,g] |
++mf+ E2 [E^GBe^g] +mp+ g +mf+ B,- +mp+ [B,-g] +mf+ [B,-EGBeg] +mp+ [B,g] |
++mf+ A,2- [A,-EA^ca] +mp+ [A,a] +mf+ [A,-E-] +mp+ [A,-Ea] +mf+ [A,-EAca] +mp+ [A,a] |
++mf+ E2 [E^GBe^g] +mp+ g +mf+ B,- +mp+ [B,-g] +mf+ [B,-EGBeg] +mp+ [B,g] |
++mf+ E2 [E^GBe^g] +mp+ g +mf+ B,- +mp+ [B,-g] +mf+ [B,-EGBeg] +mp+ [B,g] |
+% Bar 80 (1:27)
++mf+ E2 [E^GBe^g] +mp+ g +mf+ B,- +mp+ [B,-g] +mf+ [B,-EGBeg] +mp+ [B,g] |
++mf+ A,2- [A,-EA^ca] +mp+ [A,a] +mf+ B,- +mp+ [B,-a] +mf+ [B,-^FB^da] +mp+ [B,a] |
++mf+ E2 [B,-E^GBe^g] +mp+ [B,g] +mf+ [B,-E-G-] +mp+ [B,-E-Gg] [B,-E-Beg] [B,Eg] |
++mf+ E2 [E^GBe^g] +mp+ g +mf+ [B,-G-] +mp+ [B,-Gg] +mf+ [B,-EGBeg] +mp+ [B,g] |
++mf+ ^F2 [FAB^da] +mp+ a +mf+ [B,-B-] +mp+ [B,-Ba] +mf+ [B,-FABda] +mp+ [B,a] |
++mf+ ^F2 [FAB^da] +mp+ a +mf+ [B,-B-] +mp+ [B,-Ba] +mf+ [B,-FABda] +mp+ [B,a] |
++mf+ E2 [E^GBe^g] +mp+ g +mf+ [B,-B-] +mp+ [B,-Bg] +mf+ [B,-EGBeg] +mp+ [B,g] |
++mf+ E2 [E^GBe^g] +mp+ g +mf+ [B,-B-] +mp+ [B,-Bg] +mf+ [B,-EGBeg] +mp+ [B,g] |
++mf+ ^F2 [FAB^da] +mp+ a +mf+ [B,-B-] +mp+ [B,-Ba] +mf+ [B,-FABda] +mp+ [B,a] |
++mf+ ^F2 [FAB^da] +mp+ a +mf+ [B,-B-] +mp+ [B,-Ba] +mf+ [B,-FBda] +mp+ [B,a] |
+% Bar 90 (1:38)
++mf+ [B,2E2] [B,-E^GB^da] +mp+ [B,a] +mf+ [E2-G2] +mp+ [E-Be^g] [Eg] |
++mf+ E2 [E^GBe^g] +mp+ g +mf+ [B,-G-] +mp+ [B,-Gg] +mf+ [B,-EGBeg] +mp+ [B,g] |
++mf+ ^F2 [FAB^da] +mp+ a +mf+ [B,-B-] +mp+ [B,-Ba] +mf+ [B,-FABda] +mp+ [B,a] |
++mf+ ^F2 [FAB^da] +mp+ a +mf+ [B,-B-] +mp+ [B,-Ba] +mf+ [B,-FABda] +mp+ [B,a] |
++mf+ E2 [E^GBe^g] +mp+ g +mf+ [B,-B-] +mp+ [B,-Bg] +mf+ [B,-EGBeg] +mp+ [B,g] |
++mf+ E2 [E^GBe^g] +mp+ g +mf+ [B,-B-] +mp+ [B,-Bg] +mf+ [B,-EGBeg] +mp+ [B,g] |
++mf+ ^F2 [FAB^da] +mp+ a +mf+ [B,-B-] +mp+ [B,-Ba] +mf+ [B,-FABda] +mp+ [B,a] |
++mf+ ^F2 [FAB^da] +mp+ a +mf+ [B,-B-] +mp+ [B,-Ba] +mf+ [B,-FBda] +mp+ [B,a] |
++mf+ [B,2E2] [B,-E^GB^da] +mp+ [B,a] +mf+ [E2-G2-] +mp+ [E-G-Be^g] [EGg] |
+z8 |
+% Bar 100 (1:49)
+z6 [E2B2e2^g2] |
+z6 |]
+
+

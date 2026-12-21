@@ -1,0 +1,132 @@
+%abc-2.1
+%%song-title       Memory
+%%song-duration    4:03
+%%song-transcriber Kaoss & Ruin
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 2
+T: Memory (4:03) - Misty Mountain Harp
+%%part-name Misty Mountain Harp
+Z: Kaoss & Ruin
+M: 12/8
+Q: 82
+K: C maj
+
++fff+ z6 |
+z6 |
+^a3/2 a/- a3/2 =a/ ^a/ c'/- c'/ a// g// |
+^a3/2 a/- a3/2 =a/ ^a/ c'/ a3/4 f// |
+g3/2 g/- g3/2 ^d/ f/ g/ f/ d/ |
+d4- d/ d/- d/ f/ |
+f3/2 c/- c/ d/ ^d3/4 f3/4 g3/4 a3/4 |
+^a/ =a/ g/ f/- f2- f/ z/ d/ ^A/ |
+f4 G/ G/- G/ A/ |
+% Bar 10 (0:39)
+^A3 ^a3/2 a/- a- |
+^a/ =a/ ^a/ c'/ a/ g/ a3/2 a/- a- |
+^a/ =a/ ^a/ c'/ a3/4 f// g3/2 g/- g- |
+g/ ^d/ f/ g3/4 f// d/ =d- d2- |
+d3/2 d/- d/ f/ f c/ c/- c/ d/ |
+^d3/4 f3/4 g3/4 a3/4 ^a/ =a/ g/ f/- f- |
+f3/2 z/ d/ ^A/ f3/2 f/- f- |
+f3/2 G/- G/ A/ ^A- A2 |
+A3/2 d/- d A3/2 G/- G |
+A3/2 d/- d A- A z/ G/ |
+% Bar 20 (1:23)
+A3/2 d/- d d3/2 c/- c/ ^A/ |
+c3/2 c/- c2- c/ z/ z |
+f3/2 f/- f f/ a/- a g/ f/ |
+e3/2 e/- e e/ g/- g3/2 f/ |
+a2- a/ a/ a3/2 b/- b |
+c'3/2 g/- g2- g/ z/ z |
+^a3/2 a/- a3/2 =a/ ^a/ c'/ a/ g/ |
+^a3/2 a/- a3/2 =a/ ^a/ c'/ a/ f/ |
+g3/2 g/- g3/2 ^d/ f/ g/ f/ d/ |
+d4- d/ d/- d/ f/ |
+% Bar 30 (2:07)
+f3/2 c/- c/ d/ ^d3/4 f3/4 g3/4 a3/4 |
+^a/ =a/ g/ f/- f2- f/ d/- d/ ^A/ |
+f3/2 f/- f2- f/ G/- G3/4 A// |
+^A3 z z2 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 40 (2:51)
+z6 |
+F3/2 ^A/- A F3/2 ^D/- D |
+F2- F/ ^A/ F3/2 z/ z/ ^D/ |
+F3/2 ^A/- A A- A3/2 ^G// ^F// |
+^G3/2 G/- G2- G/ z/ z/ ^c/ |
+^c3/2 c/- c c- c- c// f// ^d// c// |
+c3/2 c/- c c/ ^d/- d3/2 ^c/ |
+f3/2 f/- f f3/2 g/- g |
+^g3/2 ^d3/4 d9/4 z/ z |
+^c3/2 c/- c3/2 c'/ c/ ^d/ c3/4 ^a// |
+% Bar 50 (3:35)
+^c3/2 c/- c3/2 c'/ c/ ^d/ c/ ^g/ |
+^a3/2 a/- a3/2 ^f/ ^g/ a/- a/ g// f// |
+f4- f/ f/- f/ ^g/ |
+^g3/2 ^d/- d/ f/ ^f3/4 g3/4 ^a3/4 c'3/4 |
+^c/ c'/ ^a/ ^g/- g/- g3/8-
+	%%Q: 81
+	g41/108-
+	%%Q: 80
+	g41/80-
+	%%Q: 79
+	g123/316-
+	%%Q: 78
+	g41/104 f41/312-
+	%%Q: 77
+	f123/308
+	%%Q: 76
+	z41/76
+	%%Q: 75
+	c41/100-
+	%%Q: 74
+	c41/296 |
+^g123/296-
+	%%Q: 73
+	g123/292-
+	%%Q: 72
+	g41/72-
+	%%Q: 71
+	g41/142 g41/284-
+	%%Q: 70
+	g123/280-
+	%%Q: 69
+	g41/69-
+	%%Q: 68
+	g123/272-
+	%%Q: 67
+	g41/67-
+	%%Q: 66
+	g41/88-
+	%%Q: 65
+	g41/65-
+	%%Q: 64
+	g41/128 ^A41/256-
+	%%Q: 63
+	A41/84-
+	%%Q: 64
+	A41/256-
+	%%Q: 65
+	A41/260-
+	%%Q: 66
+	A41/264-
+	%%Q: 67
+	A41/268
+	%%Q: 69
+	^c41/276-
+	%%Q: 70
+	c41/280-
+	%%Q: 71
+	c41/284-
+	%%Q: 72
+	c41/288 |
+%%Q: 78
+^c41/13 z41/39 z82/39 |]
+

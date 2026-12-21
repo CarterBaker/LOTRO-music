@@ -1,0 +1,92 @@
+%abc-2.1
+%%song-title       Arkansas Traveler-basic lute
+%%song-duration    2:45
+%%abc-creator Maestro v3.1.5
+%%export-timestamp 2024-04-11 11:08:51
+%%swing-rhythm false
+%%mix-timings true
+%%abc-version 2.1
+
+X: 1
+T: Arkansas Traveler (v2) basic lute (2:52)
+%%part-name basic lute
+%%made-for Basic Lute
+Z: Trystan Laryssa
+M: 4/4
+Q: 95
+K: C maj
+L: 1/8
+
++mf+ z8 |
+B, [^D^FB^d] ^G, [D^GBd] ^F, [^CF^Ae] B, [DFBd] |
+^F, [^C^F^Ae] C [CFAe] F, [CFAe] C [CFAe] |
+B, [^D^FB^d] ^G, [D^GBd] ^F, [^CF^Ae] B, [DFBd] |
+^F, [^D^FB^d] E [E^GBe] F, [^CF^Ae] B, [DFBd] |
+B, [^D^FB^d] ^G, [D^GBd] ^F, [^CF^Ae] B, [DFBd] |
+^F, [^C^F^Ae] C [CFAe] F, [CFAe] C [CFAe] |
+B, [^D^FB^d] ^G, [D^GBd] ^F, [^CF^Ae] B, [DFBd] |
+^F, [^D^FB^d] E [E^GBe] F, [^CF^Ae] B, [DFBd] |
+% Bar 10 (0:22)
+E [^D^FB^d] ^F, [E^GBe] B, [DFBd] F, [^CF^Ae] |
+B, [^D^FB^d] E [E^GBe] ^C [CG^cf] ^F, [CF^Ae] |
+B, [^D^FB^d] ^C [E^GBe] B, [DFBd] ^F, [CF^Ae] |
+B, [^D^FB^d] E [E^GBe] ^F, [^CF^Ae] B, [DFBd] |
+E [^D^FB^d] ^F, [E^GBe] B, [DFBd] F, [^CF^Ae] |
+B, [^D^FB^d] E [E^GBe] ^C [CG^cf] ^F, [CF^Ae] |
+B, [^D^FB^d] ^C [E^GBe] B, [DFBd] ^F, [CF^Ae] |
+B, [^D^FB^d] E [E^GBe] ^F, [^CF^Ae] B, [DFBd] |
+B, [^D^FB^d] ^G, [D^GBd] ^F, [^CF^Ae] B, [DFBd] |
+^F, [^C^F^Ae] C [CFAe] F, [CFAe] C [CFAe] |
+% Bar 20 (0:48)
+B, [^D^FB^d] ^G, [D^GBd] ^F, [^CF^Ae] B, [DFBd] |
+^F, [^D^FB^d] E [E^GBe] F, [^CF^Ae] B, [DFBd] |
+B, [^D^FB^d] ^G, [D^GBd] ^F, [^CF^Ae] B, [DFBd] |
+^F, [^C^F^Ae] C [CFAe] F, [CFAe] C [CFAe] |
+B, [^D^FB^d] ^G, [D^GBd] ^F, [^CF^Ae] B, [DFBd] |
+^F, [^D^FB^d] E [E^GBe] F, [^CF^Ae] B, [DFBd] |
+E [^D^FB^d] ^F, [E^GBe] B, [DFBd] F, [^CF^Ae] |
+B, [^D^FB^d] E [E^GBe] ^C [CG^cf] ^F, [CF^Ae] |
+B, [^D^FB^d] ^C [E^GBe] B, [DFBd] ^F, [CF^Ae] |
+B, [^D^FB^d] E [E^GBe] ^F, [^CF^Ae] B, [DFBd] |
+% Bar 30 (1:13)
+E [^D^FB^d] ^F, [E^GBe] B, [DFBd] F, [^CF^Ae] |
+B, [^D^FB^d] E [E^GBe] ^C [CG^cf] ^F, [CF^Ae] |
+B, [^D^FB^d] ^C [E^GBe] B, [DFBd] ^F, [CF^Ae] |
+B, [^D^FB^d] E [E^GBe] ^F, [^CF^Ae] B, [DFBd] |
+B, [^D^FB^d] ^G, [D^GBd] ^F, [^CF^Ae] B, [DFBd] |
+^F, [^C^F^Ae] C [CFAe] F, [CFAe] C [CFAe] |
+B, [^D^FB^d] ^G, [D^GBd] ^F, [^CF^Ae] B, [DFBd] |
+^F, [^D^FB^d] E [E^GBe] F, [^CF^Ae] B, [DFBd] |
+B, [^D^FB^d] ^G, [D^GBd] ^F, [^CF^Ae] B, [DFBd] |
+^F, [^C^F^A^f] C [CFAf] F, [CFAe] C [CFAe] |
+% Bar 40 (1:38)
+B, [^D^FB^d] ^G, [D^GBd] ^F, [^CF^Ae] B, [DFBd] |
+^F, [^D^FB^d] E [E^GBe] F, [^CF^Ae] B, [DFBd] |
+E [^D^FB^d] ^F, [E^GBe] B, [DFBd] F, [^CF^Ae] |
+B, [^D^FB^d] E [E^GBe] ^C [CG^cf] ^F, [CF^Ae] |
+B, [^D^FB^d] ^C [E^GBe] B, [DFBd] ^F, [CF^Ae] |
+B, [^D^FB^d] E [E^GBe] ^F, [^CF^Ae] B, [DFBd] |
+E [^D^FB^d] ^F, [E^GBe] B, [DFBd] F, [^CF^Ae] |
+B, [^D^FB^d] E [E^GBe] ^C [CG^cf] ^F, [CF^Ae] |
+B, [^D^FB^d] ^C [E^GBe] B, [DFBd] ^F, [CF^Ae] |
+B, [^D^FB^d] E [E^GBe] ^F, [^CF^Ae] B, [DFBd] |
+% Bar 50 (2:03)
+B, [^D^FB^d] ^G, [D^GBd] ^F, [^CF^Ae] B, [DFBd] |
+^F, [^C^F^Ae] C [CFAe] F, [CFAe] C [CFAe] |
+B, [^D^FB^d] ^G, [D^GBd] ^F, [^CF^Ae] B, [DFBd] |
+^F, [^D^FB^d] E [E^GBe] F, [^CF^Ae] B, [DFBd] |
+B, [^D^FB^d] ^G, [D^GBd] ^F, [^CF^Ae] B, [DFBd] |
+^F, [^C^F^Ae] C [CFAe] F, [CFAe] C [CFAe] |
+B, [^D^FB^d] ^G, [D^GBd] ^F, [^CF^Ae] B, [DFBd] |
+^F, [^D^FB^d] E [E^GBe] F, [^CF^Ae] B, [DFBd] |
+E [^D^FB^d] ^F, [E^GBe] B, [DFBd] F, [^CF^Ae] |
+B, [^D^FB^d] E [E^GBe] ^C [CG^cf] ^F, [CF^Ae] |
+% Bar 60 (2:29)
+B, [^D^FB^d] ^C [E^GBe] B, [DFBd] ^F, [CF^Ae] |
+B, [^D^FB^d] E [E^GBe] ^F, [^CF^Ae] B, [DFBd] |
+E [^D^FB^d] ^F, [E^GBe] B, [DFBd] F, [^CF^Ae] |
+B, [^D^FB^d] E [E^GBe] ^C [CG^cf] ^F, [CF^Ae] |
+B, [^D^FB^d] ^C [E^GBe] B, [DFBd] ^F, [CF^Ae] |
+B, [^D^FB^d] E [E^GBe] ^F, [^CF^Ae] B, [DFBd] |
+z8 |]
+

@@ -1,0 +1,248 @@
+X: 1
+T: Caribbean Blue (2:54) - Lute of Ages
+%%part-name Lute of Ages
+C: Enya
+Z: Raymiond of Gladden
+M: 3/4
+Q: 169
+K: C maj
+
++ff+ z6 |
+A,6 |
++f+ ^C6 |
+B,6 |
++mf+ ^F,6 |
+A,6 |
++f+ B,6 |
+^C6 |
++mf+ ^G,6 |
+% Bar 10 (0:09)
+A,6 |
++f+ ^C6 |
++mf+ B,6 |
++f+ ^F,6 |
++mp+ A,6 |
++mf+ B,6 |
++mp+ [E,6E6] |
++mf+ A, +f+ E +mf+ A +f+ E +mp+ A +f+ E |
++mf+ ^C +f+ E +mf+ ^G +f+ E +mp+ G +f+ E |
+B, ^F +mp+ B +f+ F +p+ B +mf+ F |
+% Bar 20 (0:20)
++f+ ^F, ^C A +mf+ C A +f+ C |
++mf+ A, +f+ E +p+ A +f+ E +mf+ A +f+ E |
++mp+ B, +f+ ^F +mf+ B +f+ F +p+ B +f+ F |
+^C E +mf+ ^G +f+ E +p+ G +f+ E |
+^G, +mp+ ^G +f+ B, +mf+ G ^C +mp+ G |
++f+ A, E +mf+ A +f+ E +mf+ A +f+ E |
++mf+ ^C E +mp+ ^G +f+ E +mf+ G +f+ E |
+B, +mf+ ^F B F +mp+ B +f+ F |
+^F, ^C +mf+ A C +mp+ A +f+ C |
++mf+ A, +f+ E +mp+ A +f+ E +p+ A +f+ E |
+% Bar 30 (0:30)
+B, ^F +mf+ B F +f+ B,2 |
++mf+ E,6- |
+E,6 |
++f+ B, +mf+ ^F B +f+ F +mp+ B +mf+ F |
++f+ A, E +mf+ A +f+ E +mp+ A +f+ E |
+E, B, +mp+ ^G +f+ B, +mf+ G +f+ B, |
+E, B, +mf+ ^G +f+ B, +mf+ G +ff+ B, |
++f+ B, ^F B F +mp+ B +f+ F |
+A, E +mf+ A +f+ E +mf+ A +ff+ E |
++f+ ^A, +mf+ ^F ^A F +mp+ A +f+ F |
+% Bar 40 (0:41)
+^A, ^F +mf+ ^A +f+ F +mf+ A F |
++f+ B, ^F +p+ B +f+ F +mf+ B +f+ F |
+A, E A E +mp+ A +f+ E |
+E, B, +mf+ ^G +f+ B, +mf+ G +f+ B, |
+E, B, +mf+ ^G +f+ B, +mf+ G +f+ B, |
+B, +mf+ ^F +f+ B +mf+ F +mp+ B +mf+ F |
++f+ A, E +mf+ A E +mp+ A +mf+ E |
++f+ ^A, +p+ ^F +mp+ ^A +mf+ F A +mp+ F |
++f+ ^A, +mf+ ^F ^A +f+ F +mf+ A F |
++f+ B, +mf+ ^F B +f+ F +mf+ B F |
+% Bar 50 (0:52)
++f+ B, +mf+ ^F +f+ B z3 |
+A, E +mf+ A +f+ E +mf+ A +f+ E |
+^C E ^G E +mf+ G +f+ E |
+B, ^F +mf+ B +f+ F B F |
+^F, ^C +mp+ A +f+ C +mp+ A +f+ C |
+A, E +mf+ A +f+ E A E |
++mf+ B, +f+ ^F +mf+ B +f+ F +mf+ B F |
++f+ ^C E +mf+ ^G +f+ E +mp+ G E |
++ff+ ^G, +mp+ ^G +ff+ B, +mf+ G +f+ ^C +mf+ G |
++ff+ A, +f+ E A E +mf+ A +f+ E |
+% Bar 60 (1:02)
+^C E +mp+ ^G +f+ E +mf+ G +f+ [EG] |
++mf+ B, +f+ ^F +mf+ B +f+ F +p+ B +f+ F |
+^F, ^C +mp+ A +f+ C +mp+ A +f+ C |
++ff+ A, +f+ E +mf+ A +f+ E +mf+ A +f+ E |
+B, ^F +mf+ B +f+ F +ff+ B,2 |
++f+ E, B, E B, +mp+ E +ff+ B, |
++f+ A, E A E +mp+ A +mf+ E |
++f+ ^C E ^G E +mf+ G +f+ E |
+B, ^F +mf+ B +f+ F +mp+ B +mf+ F |
++f+ ^F, ^C A +mf+ C A +f+ C |
+% Bar 70 (1:13)
+A, +ff+ E +mf+ A +f+ E +mp+ A +f+ E |
+B, ^F +mf+ B F +mp+ B +mf+ F |
++f+ ^C E +mf+ ^G +f+ E +mf+ G +f+ E |
+^G, +mf+ ^G +ff+ B, +mp+ G +f+ ^C +mf+ G |
++ff+ A, +f+ E +mp+ A +f+ E +p+ A +f+ E |
+^C E +mf+ ^G +f+ E +mf+ G +f+ E |
++ff+ B, +mf+ ^F B F B F |
++f+ ^F, ^C +mf+ A +f+ C +p+ A +f+ C |
+A, E +mf+ A +f+ E +mf+ A +f+ E |
+B, ^F +mf+ B +f+ F +mp+ B +mf+ F |
+% Bar 80 (1:24)
++ff+ E, B, +f+ E +ff+ B, +f+ E B, |
+E, B, E ^G B e |
++mf+ F +f+ A c A +mf+ c +f+ A |
+C E G E G +mf+ E |
++f+ E G +mf+ B +f+ G +mp+ B +f+ G |
+A, E +mp+ A +f+ E +mp+ A +f+ E |
+G, D B D +mf+ B +f+ D |
+D F +mf+ A +f+ F +mf+ A +f+ F |
+C G +mf+ c +f+ G +mf+ c +f+ G |
+^A, F +mf+ ^A +f+ F +mp+ A +f+ F |
+% Bar 90 (1:34)
+B, G +mp+ B +f+ G +mf+ B +f+ G |
+C G +mf+ c +f+ G +mf+ c +f+ G |
+E G B +mf+ G +mp+ B +f+ G |
+A, E +mf+ A +f+ E +mp+ A +f+ E |
+G, D +p+ B +f+ D +mf+ B +f+ D |
+D F +mf+ A +f+ F +mf+ A +f+ F |
+C G c G +mf+ c +f+ G |
+B, G +mf+ B +f+ G +mp+ B +f+ G |
+B, G B G B G |
++mf+ C +f+ G +mf+ c +f+ G +mf+ c +f+ G |
+% Bar 100 (1:45)
+C G c z3 |
+^A, F ^A F +mf+ A +f+ F |
+D F +mf+ A +f+ F +mf+ A +f+ F |
+C G +mf+ c +f+ G +mf+ c +f+ G |
+G, D ^A D +mf+ A +f+ D |
+^A, F ^A F A +mf+ F |
++f+ C G +mf+ c +f+ G +mf+ c +f+ G |
+D F A +mf+ F A F |
++ff+ A, +mp+ A +ff+ C +mf+ A +ff+ D +mf+ A |
++f+ ^A, F +mp+ ^A +f+ F +p+ A +mf+ F |
+% Bar 110 (1:56)
++f+ D F +mf+ A +f+ F +mp+ A +f+ F |
+C G +mf+ c +f+ G +mf+ c +f+ G |
++ff+ G, +f+ D +mf+ ^A +f+ D +mf+ A +f+ D |
+^A, F +mf+ ^A +f+ F +mf+ A +f+ F |
+C G +mf+ c +f+ G +mp+ c +f+ G |
+D F A F +mf+ A F |
++ff+ A, +mp+ A +ff+ C +mp+ A +f+ D +mp+ A |
++f+ ^A, F +mf+ ^A +f+ F +mf+ A +f+ F |
++ff+ D +f+ F +mf+ A F A +f+ F |
+C G +mf+ c +f+ G +p+ c +f+ G |
+% Bar 120 (2:06)
++fff+ G, +f+ D +mf+ ^A +f+ D +mp+ A +f+ D |
+^A, F ^A F A F |
+C G +mf+ c +f+ G +mp+ c +f+ G |
+D +mf+ F A +f+ F +mf+ A F |
++ff+ A, +mf+ A +f+ C +mp+ A +ff+ D +mp+ A |
++f+ ^A, +mf+ F ^A +f+ F A +mf+ F |
++f+ D F A F +mp+ A +mf+ F |
++f+ C G +mf+ c +f+ G +mf+ c +f+ G |
++ff+ G, +f+ D ^A D +mf+ A +f+ D |
+^A, F ^A F +mf+ A +f+ F |
+% Bar 130 (2:17)
+C G +mf+ c +f+ G +mf+ c G |
++f+ D F +mf+ A +f+ F +p+ A +f+ F |
++ff+ A, +mp+ A +f+ C +mf+ A +f+ D +mp+ A |
++f+ ^A, F +mf+ ^A +f+ F +mf+ A +f+ F |
+D F +mf+ A +f+ F +mp+ A +f+ F |
+C G c G +mp+ c +f+ G |
+G, D ^A D +mp+ A +f+ D |
+^A, F +mp+ ^A +f+ F +mp+ A +mf+ F |
++f+ C G +mf+ c +f+ G +mf+ c +f+ G |
+D F +mp+ A +mf+ F +f+ A F |
+% Bar 140 (2:28)
++ff+ A, +mf+ A +ff+ C +mf+ A +f+ D +mp+ A |
++f+ ^A, F +mf+ ^A F A +f+ [FA] |
+D F +mp+ A +mf+ F +mp+ A +p+ F |
++f+ C +mf+ G +mp+ c +f+ G +mf+ c G |
++ff+ G, +f+ D +mf+ ^A +f+ D +mf+ A +f+ D |
++ff+ ^A, +f+ F +mf+ ^A +f+ F +mf+ A +f+ F |
+C G +mf+ c +f+ G +mp+ c +f+ G |
+D F +mf+ A +f+ F +mf+ A F |
++ff+ A, +mf+ A +ff+ C +mf+ A +f+ D +mf+ A |
++ff+ ^A, +f+ F +mf+ ^A +f+ F +mf+ A +f+ F |
+% Bar 150 (2:38)
+D F A F A +mf+ F |
++f+ C G +mf+ c +f+ G +mp+ c +mf+ G |
++f+ G, D ^A D +mf+ A +f+ D |
+^A, F ^A F A F |
+C G c G +mp+ c +f+ G |
+D +mf+ F +f+ A F +mf+ A +f+ F |
++fff+ A, +mf+ A +f+ C +mp+ A +f+ D +p+ A |
++ff+ ^A, +f+ F ^A F +mp+ A +f+ F |
+D F A F +mf+ A +f+ F |
+C G c G +mf+ c +f+ G |
+% Bar 160 (2:49)
+G, D ^A D A D |
+^A, F ^A F A F |
+%%Q: 163
+C169/326-
+	%%Q: 157
+	C169/314
+	%%Q: 151
+	G169/302-
+	%%Q: 145
+	G169/290
+	%%Q: 140
+	+mp+ c169/280-
+	%%Q: 134
+	c169/268
+	%%Q: 128
+	+f+ G169/256-
+	%%Q: 125
+	G169/500-
+	%%Q: 123
+	G169/492
+	%%Q: 121
+	+mp+ c169/484-
+	%%Q: 117
+	c13/36-
+	%%Q: 114
+	c169/456-
+	%%Q: 111
+	c169/444
+	%%Q: 109
+	+f+ G169/436-
+	%%Q: 105
+	G169/420-
+	%%Q: 103
+	G169/412-
+	%%Q: 100
+	G169/400
+	%%Q: 163
+	F,169/326- |
+%%Q: 160
+F,169/320-
+	%%Q: 157
+	F,169/314-
+	%%Q: 153
+	F,169/306-
+	%%Q: 148
+	F,169/296-
+	%%Q: 145
+	F,169/290-
+	%%Q: 139
+	F,169/278-
+	%%Q: 136
+	F,169/272-
+	%%Q: 131
+	F,169/262-
+	%%Q: 128
+	F,169/256-
+	%%Q: 125
+	F,169/500-
+	%%Q: 123
+	F,169/492-
+	%%Q: 121
+	F,169/484- F,169/484 |
+%%Q: 120
+z169/60 z169/30 |]

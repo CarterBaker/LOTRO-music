@@ -1,0 +1,135 @@
+X: 31
+T: Any Way You Want It (3:20) - Theorbo
+%%part-name Theorbo
+C: Journey
+Z: Linaric
+M: 4/4
+Q: 137
+K: C maj
+
++f+ z4 z3 G, |
+z6 +ff+ ^F, F, |
+z4 z3 E, |
+z4 z3 C- |
+C B, C B, +f+ C +ff+ B, G, C- |
+C D E D +f+ C +ff+ B, A, G, |
+z G, G, G, +f+ G, +ff+ ^F, F, F, |
+z ^F, F, F, +f+ F, +ff+ E, E, E, |
+z E, E, E, E, E, E, C- |
+% Bar 10 (0:15)
+C B, C B, C B, G, G, |
+z G, G, G, +f+ G, +ff+ ^F, F, F, |
+z ^F, F, F, +f+ F, +ff+ E, E, E, |
+z E, E, E, +f+ E, +ff+ E, E, C- |
+C B, C B, C B, G, G, |
+z G, G, G, G, ^F, F, F, |
+z ^F, F, F, F, E, E, E, |
+z E, E, E, +f+ E, +ff+ E, E, C- |
+C B, C B, +f+ C +ff+ B, G, G, |
+z G, G, G, +f+ G, +ff+ ^F, F, F, |
+% Bar 20 (0:33)
+z ^F, F, F, +f+ F, +ff+ E, E, E, |
+z E, E, ^F, +f+ G, +ff+ A, B, C- |
+C D E ^F G A B G- |
+G G, G, G, +f+ G, +ff+ G, ^F, F,- |
+^F, F, F, F, +f+ F, +ff+ F, E, E,- |
+E, E, E, E, +f+ E, +ff+ E, G, C- |
+C B, C B, +f+ C +ff+ B, G, G,- |
+G, G, G, G, G, G, ^F, F,- |
+^F, F, F, F, F, F, E, E,- |
+E, E, ^F, G, G, A, B, C- |
+% Bar 30 (0:50)
+C D E D C B, A, G, |
+z G, G, G, G, ^F, F, F, |
+z ^F, F, F, F, E, E, E, |
+z E, E, E, +f+ E, +ff+ E, E, C- |
+C B, C B, +f+ C +ff+ B, G, G, |
+z +f+ G, +ff+ G, G, +f+ G, +ff+ ^F, F, F, |
+z ^F, F, F, +f+ F, +ff+ E, E, E, |
+z E, E, E, +f+ E, +ff+ E, E, C- |
+C B, C B, +f+ C +ff+ B, G, G, |
+z G, G, G, G, ^F, F, F, |
+% Bar 40 (1:08)
+z ^F, F, F, F, E, E, E, |
+z E, E, E, +f+ E, +ff+ E, E, C- |
+C B, C B, +f+ C +ff+ B, G, G, |
+z G, G, G, +f+ G, +ff+ ^F, F, F, |
+z ^F, F, F, +f+ F, +ff+ E, E, E, |
+z E, E, ^F, +f+ G, +ff+ A, B, C- |
+C D E ^F +f+ G +ff+ A B G- |
+G G, G, G, G, G, ^F, F,- |
+^F, F, F, F, F, F, E, E,- |
+E, E, E, E, E, E, G, C- |
+% Bar 50 (1:25)
+C B, C B, C B, G, G,- |
+G, G, G, G, G, G, ^F, F,- |
+^F, F, F, F, F, F, E, E,- |
+E, E, ^F, G, +f+ G, +ff+ A, B, C- |
+C C C C +f+ C +ff+ B, G, G, |
+z G, z G, +f+ G, +ff+ G, G, ^F, |
+z ^F, z F, +f+ F, +ff+ F, F, E,- |
+E, E, z E, E, E, E, C- |
+C B, C B, C B, A, G, |
+z G, z G, +f+ G, +ff+ G, G, ^F, |
+% Bar 60 (1:43)
+z ^F, z F, +f+ F, +ff+ F, F, E,- |
+E, ^F, F, G, +f+ G, +ff+ A, B, +f+ C- |
+C +ff+ D E ^F +f+ G +ff+ A B G |
+z G, G, G, +f+ G, +ff+ ^F, F, F, |
+z ^F, F, F, +f+ F, +ff+ E, E, E, |
+z E, E, E, +f+ E, +ff+ E, E, C- |
+C C2 C2 G,2 G, |
+z G, G, G, G, ^F, F, F, |
+z ^F, F, F, F, E, E, E, |
+z E, E, ^F, G, A, B, C- |
+% Bar 70 (2:00)
+C C2 C2 G,2 G, |
+z G, z G, G, G, G, ^F, |
+z ^F, z F, F, F, F, E, |
+z E, z E, +f+ E, +ff+ E, E, C- |
+C B, C B, +f+ C +ff+ B, G, G, |
+z +f+ G, z G, G, G, +ff+ G, +f+ ^F, |
+z ^F, z F, F, F, +ff+ F, E,- |
+E, ^F, F, G,2 A, B, C- |
+C2- C/ z/ C2 B, G, G, |
+z G, z G, +f+ G, +ff+ G, G, ^F, |
+% Bar 80 (2:18)
+z ^F, z F, +f+ F, +ff+ F, F, E, |
+z E, z E, +f+ E, +ff+ ^F, G, C- |
+C B, C B, +f+ C +ff+ B, G, G, |
+z G, z G, G, G, G, ^F, |
+z ^F, z F, F, F, F, E,- |
+E, ^F, F, G,2 A, B, C- |
+C2- C/ z/ C2 B, G, G, |
+z +f+ G, z +ff+ G, +f+ G, +ff+ G, G, ^F, |
+z ^F, z F, +f+ F, +ff+ F, F, E, |
+z E, z E, +f+ E, +ff+ E, E, C- |
+% Bar 90 (2:35)
+C B, C B, +f+ C +ff+ B, G, G, |
+z G, z G, +f+ G, +ff+ G, G, ^F, |
+z ^F, z F, +f+ F, +ff+ F, F, E,- |
+E, ^F,2 G,2 A, B, C- |
+C4- C B, G, G,- |
+G, G, G, G, G, z G, ^F,- |
+^F, F, F, F, F, F, F, E,- |
+E, ^F, F, G, G, A, B, C- |
+C B, C B, C B, G, G,- |
+G, G, G, G, +f+ G, +ff+ G, ^F, F, |
+% Bar 100 (2:53)
+z ^F, z F, +f+ F, +ff+ F, E, E,- |
+E, ^F,2 G,2 A, B, C- |
+C4- C B, G, G,- |
+G, G, G, G, +f+ G, +ff+ G, ^F, F,- |
+^F, F, F, F, +f+ F, +ff+ F, E, E,- |
+E, ^F, F, G, +f+ G, +ff+ A, B, C- |
+C2- C/ z/ C2 B, G, G,- |
+G, G, G, G, +f+ G, +ff+ G, ^F, F,- |
+^F, F, F, F, +f+ F, +ff+ F, E, E,- |
+E, ^F, F, G, +f+ G, +ff+ A, B, C- |
+% Bar 110 (3:10)
+C2- C/ z/ +f+ C2 +ff+ B, G, +f+ G,- |
+G, G, G, G, G, G, ^F, F,- |
+^F, +mf+ F, F, F, F, F, E, E,- |
+E, +mp+ ^F, F, G, G, A, +p+ B, C- |
+C2- C/ z/ +pp+ C2 B, G, +ppp+ G, |
+z8 |]

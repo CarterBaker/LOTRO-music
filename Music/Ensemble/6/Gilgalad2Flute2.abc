@@ -1,0 +1,68 @@
+X: 52
+T: The Fall of Gil-Galad [flute 2] (3:20)
+C: The Lonely Mountain Band
+Z: Astleigh
+L: 1/8
+Q: 160
+K: F
+
++p+
+
+% ----- bridge
+
+z12 z12 z12 z12
+z12 z12 z12 z12
+z12 z12
+
+% ----- instrumental
+
+z12 z12 z12 z12
+z12 z12 z12 z12
+
+% ----- verse A
+
+z12 z12 z12 z12
+
+% ----- verse B
+
+z12 z12 z12 z12
+
+% ----- instrumental
+
+C12 A6 G6
+C12 F6 E6
+C12 A6 G6
+C12 F6 E6
+
+% ----- verse A
+
+z12 z12 z12 z12
+
+% ----- verse B
+
+z12 G,12 C,12 F,6 E,6
+
+% ----- bridge
+
+z12 z12 z12 z12
+z12 z12 z12 z12
+z12 z12
+
+% ----- instrumental
+
+z12 z12 z12 z12
+z12 z12 z12 z12
+
+% ----- verse C
+
+G,12 ^F,12 =F,12 E,12
+
+% ----- verse D
+
+C,12 C,3 D,3 _E,6 | C,12 C,12
+
+% ----- instrumental
+C,12 A,6 G,6
+C,12 F,6 E,6
+C,12 A,6 G,6
+C,12 F,6 E,6

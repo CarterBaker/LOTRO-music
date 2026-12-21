@@ -1,0 +1,246 @@
+X: 12
+T: Carribean Blue (2:52) - Misty Mountain Harp
+%%part-name Misty Mountain Harp
+Z: Duidhrastir of Crickhollow
+M: 3/4
+Q: 169
+K: C maj
+
++mf+ A,2- +mp+ [A,2-E2A2] [A,2E2A2] |
+^C2- [C2-E2^G2] [C2E2G2] |
++p+ B,2- [B,2-^F2B2] +mp+ [B,2F2B2] |
++p+ ^F,2- [F,2-^C2A2] +mp+ [F,2C2A2] |
++p+ A,2- +mp+ [A,2-E2A2] [A,2E2A2] |
+B,2- +p+ [B,2-^F2B2] [B,2F2B2] |
+^C2- +mp+ [C2-E2^G2] [C2E2G2] |
++p+ ^G,2- [G,2-^D2^G2] [G,2D2G2] |
+A,2- +mp+ [A,2-E2A2] [A,2E2A2] |
+% Bar 10 (0:09)
++p+ ^C2- +mp+ [C2-E2^G2] [C2E2G2] |
++p+ B,2- +mp+ [B,2-^F2B2] +p+ [B,2F2B2] |
+^F,2- +mp+ [F,2-^C2A2] [F,2C2A2] |
++p+ A,2- +mp+ [A,2-E2A2] [A,2E2A2] |
++p+ B,2- +mp+ [B,2-^D2^F2] [B,2D2F2] |
+[E,6E6^G6B6] |
++p+ A, E A E +pp+ A +mp+ E |
++p+ ^C E ^G E +pp+ G +mp+ E |
+B, +p+ ^F B +mp+ F +pp+ B +p+ F |
++mp+ ^F, +p+ ^C A C A C |
+% Bar 20 (0:20)
+A, +mp+ E +pp+ A +mp+ E +p+ A +mp+ E |
++pp+ B, +mp+ ^F +p+ B F +pp+ B +p+ F |
++mp+ ^C +p+ E ^G +mp+ E +pp+ G +p+ E |
++mp+ ^G, +p+ ^G +mp+ B, +p+ G ^C G |
+A, +mp+ E +p+ A E A +mp+ E |
++p+ ^C E ^G +mp+ E +p+ G +mp+ E |
+B, +p+ ^F B F +pp+ B +p+ F |
++mp+ ^F, ^C +p+ A C A C |
+A, E A E +pp+ A +mp+ E |
+B, +p+ ^F B F +mp+ B,2 |
+% Bar 30 (0:30)
++p+ [E,-e] [E,-E] [E,-^G] [E,-B] [E,-e] [E,-E] |
++mp+ [E,-^G] [E,-B] [E,-e] [E,-^g] +p+ [E,-b] +mp+ [E,e] |
+[B,^d-] +p+ [^Fd-] [Bd-] [Fd-] +pp+ [Bd-] +p+ [Fd] |
++mp+ [A,^c-] [Ec-] +p+ [Ac-] +mp+ [Ec-] +pp+ [Ac-] +mp+ [Ec] |
+[E,B-] [B,B-] +p+ [^GB-] +mp+ [B,B-] +p+ [GB-] [B,B-] |
++mp+ [E,B-] [B,B-] +p+ [^GB-] +mp+ [B,B-] +p+ [GB-] +mf+ [B,B] |
++mp+ [B,^d-] [^Fd-] +p+ [Bd-] +mp+ [Fd-] +pp+ [Bd-] +mp+ [Fd] |
+[A,^c-] [Ec-] +p+ [Ac-] +mp+ [Ec-] +p+ [Ac-] +mf+ [Ec] |
++mp+ [^A,^c-] +p+ [^Fc-] [^Ac-] [Fc-] [Ac-] [Fc-] |
++mp+ [^A,^c-] +p+ [^Fc-] [^Ac-] [Fc-] [Ac-] [Fc] |
+% Bar 40 (0:41)
++mp+ [B,^d-] +p+ [^Fd-] +pp+ [Bd-] +mp+ [Fd-] +p+ [Bd-] +mp+ [Fd] |
+[A,e-] [Ee-] [Ae-] [Ee] +p+ [A^d-] +mp+ [Ed] |
+[E,e-] +p+ [B,e-] [^Ge-] +mp+ [B,e-] +p+ [Ge-] +mp+ [B,e-] |
+[E,e-] [B,e] +p+ [^G^f-] +mp+ [B,f] [Ge-] [B,e] |
++p+ [B,^d-] [^Fd-] [Bd-] [Fd-] [Bd-] [Fd] |
++mp+ [A,e-] [Ee-] +p+ [Ae-] [Ee-] +pp+ [Ae-] +p+ [Ee] |
++mp+ [^A,^c-] +pp+ [^Fc-] [^Ac-] +p+ [Fc-] [Ac-] +pp+ [Fc-] |
++p+ [^A,^c-] [^Fc] [^A^d-] [Fd] [Ae-] [Fe] |
+[B,^d-] [^Fd-] [Bd-] [Fd-] [Bd-] [Fd-] |
+[B,^d-] [^Fd-] +mp+ [Bd] z3 |
+% Bar 50 (0:52)
+A, +p+ E A +mp+ E +p+ A E |
++mp+ ^C E +p+ ^G +mp+ E +p+ G +mp+ E |
+B, +p+ ^F B +mp+ F +p+ B F |
++mp+ ^F, +p+ ^C A C +pp+ A +mp+ C |
+A, E +p+ A +mp+ E +p+ A E |
+B, +mp+ ^F +p+ B F B F |
++mp+ ^C E +p+ ^G +mp+ E +p+ G E |
++mf+ ^G, +pp+ ^G +mf+ B, +p+ G +mp+ ^C +p+ G |
++mf+ A, +mp+ E +p+ A +mp+ E +p+ A +mp+ E |
+^C E +p+ ^G +mp+ E +p+ G [EG] |
+% Bar 60 (1:02)
+B, ^F B F +pp+ B +p+ F |
++mp+ ^F, ^C +p+ A +mp+ C +p+ A +mp+ C |
++mf+ A, +mp+ E +p+ A +mp+ E +p+ A +mp+ E |
+B, +p+ ^F B F +mf+ B,2 |
++mp+ E, B, +p+ E +mp+ B, +pp+ E +mf+ B, |
++mp+ A, E +p+ A +mp+ E +p+ A E |
++mp+ ^C +p+ E ^G +mp+ E +p+ G +mp+ E |
+B, +p+ ^F B F B F |
+^F, ^C A C A C |
++mp+ A, +mf+ E +p+ A +mp+ E +p+ A +mp+ E |
+% Bar 70 (1:13)
+B, +p+ ^F B F +pp+ B +p+ F |
++mp+ ^C E +p+ ^G +mp+ E +p+ G +mp+ E |
+^G, +p+ ^G +mf+ B, +pp+ G +mp+ ^C +p+ G |
++mf+ A, +mp+ E +pp+ A +mp+ E +pp+ A +mp+ E |
++p+ ^C +mp+ E +p+ ^G +mp+ E +p+ G E |
++mf+ B, +p+ ^F B F B F |
++mp+ ^F, ^C +p+ A C +pp+ A +mp+ C |
+A, E +p+ A +mp+ E +p+ A +mp+ E |
+B, +p+ ^F B F B F |
++mf+ E, B, +mp+ E +mf+ B, +p+ E +mp+ B, |
+% Bar 80 (1:24)
++p+ E, +mp+ B, E ^G +p+ B +mp+ e |
++p+ F +mp+ A +p+ c +mp+ A +p+ c +mp+ A |
++p+ C +mp+ E +p+ G E +mp+ G +p+ E |
+E +mp+ G +p+ B +mp+ G +p+ B +mp+ G |
+A, E +pp+ A +mp+ E +p+ A +mp+ E |
+G, D +p+ B +mp+ D +p+ B +mp+ D |
+D F +p+ A +mp+ F +p+ A F |
+C +mp+ G +p+ c +mp+ G +p+ c +mp+ G |
+^A, F +p+ ^A +mp+ F +pp+ A +mp+ F |
+B, G +pp+ B +mp+ G +p+ B +mp+ G |
+% Bar 90 (1:34)
+C G +p+ c +mp+ G +p+ c +mp+ G |
+E G +p+ B G +pp+ B +mp+ G |
+A, E +p+ A E +pp+ A +mp+ E |
+G, D +pp+ B +mp+ D +p+ B D |
++mp+ D F +p+ A +mp+ F +p+ A +mp+ F |
+C +p+ G c +mp+ G +p+ c G |
++mp+ B, G +p+ B +mp+ G +pp+ B +mp+ G |
++p+ B, +mp+ G +p+ B +mp+ G +p+ B G |
+C +mp+ G +p+ c G c G |
+C G +mp+ c z3 |
+% Bar 100 (1:45)
+^A, F ^A F +p+ A +mp+ F |
+D +p+ F A +mp+ F +p+ A +mp+ F |
+C G +p+ c +mp+ G +p+ c +mp+ G |
+G, D ^A D +p+ A +mp+ D |
+^A, F +p+ ^A F +mp+ A +p+ F |
++mp+ C +p+ G c +mp+ G +p+ c +mp+ G |
+D +p+ F A F A F |
++mf+ A, +pp+ A +mf+ C +p+ A +mf+ D +p+ A |
++mp+ ^A, F +p+ ^A F +pp+ A +p+ F |
+D F A +mp+ F +p+ A +mp+ F |
+% Bar 110 (1:56)
+C G +p+ c +mp+ G +p+ c +mp+ G |
++mf+ G, +mp+ D +p+ ^A +mp+ D +p+ A D |
++mp+ ^A, F +p+ ^A +mp+ F +p+ A +mp+ F |
+C G +p+ c +mp+ G +p+ c +mp+ G |
+D +p+ F +mp+ A +p+ F A F |
++mf+ A, +p+ A +mf+ C +p+ A +mp+ D +pp+ A |
++mp+ ^A, F +p+ ^A +mp+ F +p+ A F |
++mf+ D +mp+ F +p+ A F A +mp+ F |
+C G +p+ c G +pp+ c +mp+ G |
++f+ G, +mp+ D +p+ ^A +mp+ D +pp+ A +mp+ D |
+% Bar 120 (2:06)
+^A, F +p+ ^A +mp+ F +p+ A +mp+ F |
+C G +p+ c +mp+ G +p+ c G |
++mp+ D +p+ F A F A F |
++mf+ A, +p+ A +mp+ C +p+ A +mf+ D +p+ A |
++mp+ ^A, +p+ F ^A F A F |
++mp+ D F A +p+ F +pp+ A +p+ F |
++mp+ C G +p+ c +mp+ G +p+ c G |
++mf+ G, +mp+ D +p+ ^A +mp+ D +p+ A +mp+ D |
+^A, F +p+ ^A +mp+ F +p+ A F |
++mp+ C G +p+ c +mp+ G +p+ c G |
+% Bar 130 (2:17)
++mp+ D +p+ F A +mp+ F +pp+ A +mp+ F |
++mf+ A, +p+ A +mp+ C +p+ A +mp+ D +pp+ A |
++mp+ ^A, F +p+ ^A F A +mp+ F |
+D F +p+ A F +pp+ A +mp+ F |
++p+ C +mp+ G c +p+ G +pp+ c +mp+ G |
+G, +p+ D ^A +mp+ D +p+ A D |
+^A, F ^A +mp+ F +p+ A F |
+C +mp+ G +p+ c +mp+ G +p+ c G |
++mp+ D F +p+ A F A +mp+ F |
++mf+ A, +p+ A +mf+ C +p+ A +mp+ D +pp+ A |
+% Bar 140 (2:28)
++mp+ ^A, +p+ F ^A F A [FA] |
++mp+ D +p+ F A F A +pp+ F |
++mp+ C +p+ G +pp+ c +mp+ G +p+ c G |
++mf+ G, +mp+ D +p+ ^A +mp+ D +p+ A +mp+ D |
++mf+ ^A, +p+ F ^A F A +mp+ F |
+C +p+ G c G +pp+ c +mp+ G |
+D F +p+ A +mp+ F +p+ A F |
++mf+ A, +p+ A +mf+ C +p+ A +mp+ D +p+ A |
++mf+ ^A, +mp+ F +p+ ^A F A F |
+D +mp+ F +p+ A F A F |
+% Bar 150 (2:38)
++mp+ C G +p+ c +mp+ G +p+ c G |
++mp+ G, D ^A D +p+ A D |
++mp+ ^A, F ^A +p+ F +mp+ A F |
+C G +p+ c G +pp+ c +mp+ G |
+D +p+ F A F A F |
++mf+ A, +p+ A +mp+ C +pp+ A +mp+ D +pp+ A |
++mf+ ^A, +mp+ F ^A F +p+ A +mp+ F |
++p+ D F A +mp+ F +p+ A +mp+ F |
+C G +p+ c +mp+ G +p+ c +mp+ G |
+G, D +p+ ^A +mp+ D +p+ A +mp+ D |
+% Bar 160 (2:49)
+^A, F ^A F A +p+ F |
+%%Q: 164
++mp+ C169/328-
+	%%Q: 158
+	C169/316
+	%%Q: 151
+	G169/302-
+	%%Q: 146
+	G169/292
+	%%Q: 140
+	+p+ c169/280-
+	%%Q: 134
+	c169/268
+	%%Q: 129
+	+mp+ G169/258-
+	%%Q: 124
+	G169/248
+	%%Q: 121
+	+p+ c169/484-
+	%%Q: 118
+	c169/472-
+	%%Q: 114
+	c169/456-
+	%%Q: 112
+	c169/448
+	%%Q: 110
+	+mp+ G169/440-
+	%%Q: 106
+	G169/424-
+	%%Q: 103
+	G169/412-
+	%%Q: 101
+	G169/404 |
+%%Q: 164
+F,169/328-
+	%%Q: 161
+	F,169/322-
+	%%Q: 158
+	F,169/316-
+	%%Q: 154
+	F,169/308-
+	%%Q: 148
+	F,169/296-
+	%%Q: 145
+	F,169/290-
+	%%Q: 140
+	F,169/280-
+	%%Q: 137
+	F,169/274-
+	%%Q: 132
+	F,169/264-
+	%%Q: 129
+	F,169/258-
+	%%Q: 125
+	F,169/500-
+	%%Q: 124
+	F,169/496-
+	%%Q: 122
+	F,169/488-
+	%%Q: 121
+	F,169/484 |
+%%Q: 120
+z169/60 z169/30 |]

@@ -1,0 +1,32 @@
+% Information fields 
+X:1 % Reference Number 
+T:FFIX Ceremony (2nd Part)% Song title 
+C:Composer: Nobuo Uematsu % Composer 
+N:Remarks: % Notes 
+Q:1/4=180 % Tempo 
+M:12/8 % Meter 
+L:1/8 % Default note length 
+K:Bb % Key 
+%ABC Tune Notation 
+B,3 E3 B,3 B,1 z2| 
+B,3 G,3 D3 D1 z2| 
+C3 D3 C3 C1 z2| 
+C3 F,3 B,3 B,1 z2| 
+
+B,3 E3 B,3 B,1 z2| 
+B,3 G,3 D3 D1 z2| 
+C3 D3 C3 C1 z2| 
+C3 F,3 B,3 B,1 z2| 
+
+E3 C3 F3 B,1 z2| 
+E3 C3 F3 B,1 z2| 
+E3 C3 F3 B,1 z2| 
+M:18/8 % Meter 
+G,3 C3 F3 E3 D3 C3| 
+
+M:12/8 % Meter 
+B,3 E3 B,3 B,1 z2| 
+B,3 G,3 D3 D1 z2| 
+C3 D3 C3 C1 z2| 
+C3 F,3 B,3 B,3|] 
+%End of file

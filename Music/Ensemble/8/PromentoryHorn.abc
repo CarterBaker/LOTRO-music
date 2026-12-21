@@ -1,0 +1,199 @@
+X: 61
+T: Promentory [Basic Horn] (4:22)
+%%part-name Basic Horn
+C: Dougie MacLean, Trevor Jones, Circle Paleo, Daffin Bolderbrook
+Z: Dallofin Bolderbrook of Crickhollow
+M: 4/4
+Q: 160
+K: C maj
+
+%%Q: 72
++f+ z160/9 |
+z160/9 |
+z160/9 |
+z160/9 |
+z160/9 |
+z160/9 |
+z160/9 |
+z160/9 |
+z160/9 |
+% Bar 10 (0:29)
+%%Q: 160
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:44)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:59)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:14)
+D6 z2 |
+z3 D D4- |
+D2 z2 z3 D |
+C6 z2 |
+z3 C C4- |
+C2 z2 D2 E2 |
+F6 z2 |
+C2 F2 E4- |
+E2 z2 D2 C2 |
+D6 z2 |
+% Bar 50 (1:29)
+z3 D D4- |
+D2 z2 z3 D |
+D6 z2 |
+z3 D D4- |
+D2 z2 z3 D |
+C6 z2 |
+z3 C C4- |
+C2 z2 D2 E2 |
+F6 z2 |
+C2 F2 E4- |
+% Bar 60 (1:44)
+E2 z2 D2 C2 |
+%%Q: 144
+z80/9 |
+z40/9
+	%%Q: 116
+	z160/29 |
+z320/29 |
+%%Q: 144
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+% Bar 70 (2:02)
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+% Bar 80 (2:18)
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+z80/9 |
+%%Q: 120
+z32/3 |
+z32/3 |
+% Bar 90 (2:36)
+z32/3 |
+z32/3 |
+z32/3 |
+z32/3 |
+z32/3 |
+z32/3 |
+z32/3 |
+z32/3 |
+z16/3
+	%%Q: 160
+	z4 |
+z8 |
+% Bar 100 (2:55)
+z8 |
+z4 +fff+ [D4-f4-] |
+[D2f2-] f2 e2 d- +ff+ [Dd] |
++fff+ [D6A6-] A2 |
+d2 f- +ff+ [Df] +fff+ [C2-e2] [C2-g2-] |
+[C2g2-] g5- +ff+ [Cg-] |
+[C6g6] z2 |
+D2 E2 +fff+ [F2-f2] [F2-a2-] |
+[F2a2-] a2 [C2g2] [F2f2] |
+[E2-e2] [E2-g2-] [E2g2-] g2- |
+% Bar 110 (3:10)
++ff+ [D2g2] +fff+ [C2e2] [D4-e4-] |
+[D-e] [D/-f/] [D/e/] d2- d3- +ff+ [Dd-] |
+[D6d6] z2 |
+z3/2 +fff+ A/ B/ ^c/ [D/-d/] [D/e/] [D4-f4-] |
+[D2f2-] f2 e2 d- +ff+ [Dd] |
++fff+ [D6A6-] A2 |
+d2 f- +ff+ [Df] +fff+ [C2-e2] [C2-g2-] |
+[C2g2-] g5- +ff+ [Cg-] |
+[C6g6] z2 |
+D2 E2 +fff+ [F2-f2] [F2-a2-] |
+% Bar 120 (3:25)
+[F2a2-] a2 [C2g2] [F2f2] |
+[E2-e2] [E2-g2-] [E2g2-] g2- |
++ff+ [D2g2] +fff+ [C2e2] [D4-e4-] |
+[D-e] [D/-f/] [D/e/] [D2-d2-] [D4d4-] |
++ff+ [D6d6] D2- |
+D4 +fff+ [D3f3-] [F-f-] |
+[F2f2-] [D2-f2] +ff+ [De-] +fff+ [C-e] +ff+ [Cd-] +fff+ [^G,d] |
+[D3A3-] [F3A3-] [G2-A2] |
++ff+ [Gd-] +fff+ [A-d] +ff+ [Af-] +fff+ [Df] [C2-e2] [Cg-] [D-g-] |
+[D2g2-] [E3g3-] [F-g] [Ff-] [Gf] |
+% Bar 130 (3:40)
+[A3e3-] [^A3e3] c2- |
+c A2 C [F2-f2] [Fa-] [A,-a-] |
+[A,2a2] [^A,3g3] [C2f2-] [Ff] |
+[E2-e2] [Eg-] [A,-g-] [A,2g2-] [^A,2-g2-] |
+[^A,g] [C2e2-] [Ee] [D3e3-] [A-e-] |
+[A-e] [A/-f/] [A/e/] [F2-d2-] [Fd-] [E2d2-] [Fd-] |
+[D3d3-] [A,3d3] D2- |
+D C2 A, [D3f3-] [F-f-] |
+[F2f2] [D3e3] [C2d2-] [^G,d] |
+[D3A3-] [F3A3] [G2-d2-] |
+% Bar 140 (3:55)
+[Gd] [A2f2-] [Df] [C2-e2] [Cg-] [D-g-] |
+[D2g2-] [E3g3-] [F-g] [Fg] [Gf] |
+[A3e3-] [^A3e3] [c2-d2-] |
+[cd] [A2c2-] [Cc] [F2-f2] [Fa-] [A,-a-] |
+[A,2a2-] [^A,2-a2] [A,g-] [C-g] [Cf-] [Ff] |
+[E2-e2] [Eg-] [A,-g-] [A,2g2-] [^A,2-g2-] |
+[^A,g-] [C-g] [Cg-] [Eg] [D/-g/] [D/-^g/] [D2a2-] [A-a-] |
+[A2a2-] [F3a3-] [E2a2-] [Fa-] |
+[D3a3-] [A,3a3-] [D2-a2-] |
+[Da-] [C2a2-] [A,a-] [D4-a4] |
+% Bar 150 (4:10)
+D2 z2 z3 D |
+D6 z2 |
+z3 D
+	%%Q: 144
+	+f+ D10/3-
+	%%Q: 132
+	D40/33- |
+D80/33
+	%%Q: 124
+	z120/31
+	%%Q: 112
+	z10/7 z10/7
+	%%Q: 92
+	+mp+ D40/23 |
+%%Q: 80
++p+ A,16- |
+A,8 z8 |]

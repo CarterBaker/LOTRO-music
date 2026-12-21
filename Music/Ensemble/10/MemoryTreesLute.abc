@@ -1,0 +1,83 @@
+X: 11
+T: Memory Of Trees (4:13) - Basic Lute
+%%part-name Basic Lute
+C: Enya
+Z: Raymiond of Gladden
+M: 6/4
+Q: 96
+K: C maj
+
++ff+ z12 |
+z12 |
+z12 |
+z12 |
+z12 |
+z12 |
+z12 |
+z12 |
+z12 |
+% Bar 10 (0:33)
+z12 |
+z12 |
+z2 [G,3/2G3/2] z/ [^A,^A] z [C3c3] z [^D2-^d2-] |
+[^D/^d/] z3/2 [G,3/2G3/2] z/ [^A,^A] z [C3c3] z [A,2-A2-] |
+[^A,/-^A/] A,/ z [G,3/2G3/2] z/ +fff+ [A,A-] A/ z/ [C3c3] z [^D2-^d2-] |
+[^D^d] z +ff+ [G,G-] G/ z/ [^A,^A] z [C2-c2-] [C/-c/] C/ z [A,3/2A3/2] z/ |
+z2 +fff+ [^D3/2^d3/2] z/ +ff+ [=D=d] z +fff+ [^A,/-^A/] A,/ z +ff+ [G,G-] G/ z/ [A,A] z |
+[C8-c8-] [C2c2] +fff+ [D2-d2-] |
+[D3/2d3/2] z/ +ff+ [^D3/2^d3/2] z/ [=D=d] z [^A,^A] z [G,G-] G/ z/ [A,A] z |
++fff+ [D8-d8-] [D2d2] +ff+ [^D2-^d2-] |
+% Bar 20 (1:11)
+[^D3/2^d3/2] z/ +fff+ [G,3/2G3/2] z/ +ff+ [^A,^A] z +fff+ [C3c3] z [D2-d2-] |
+[^D/^d/] z3/2 [G,3/2G3/2] z/ +ff+ [^A,^A] z [C3c3] z [A,2-A2-] |
+[^A,/-^A/] A,/ z +fff+ [G,3/2G3/2] z/ [A,A-] A/ z/ [C3c3] z [^D2-^d2-] |
+[^D^d] z +ff+ [G,G-] G/ z/ +fff+ [^A,^A] z +ff+ [C2-c2-] [C/-c/] C/ z [A,3/2A3/2] z/ |
+z2 +fff+ [^D3/2^d3/2] z/ +ff+ [=D=d] z +fff+ [^A,/-^A/] A,/ z +ff+ [G,G-] G/ z/ [A,A] z |
+[C8-c8-] [C2c2] +fff+ [D2-d2-] |
+[D3/2d3/2] z/ +ff+ [^D3/2^d3/2] z/ [=D=d] z [^A,^A] z [G,G-] G/ z/ [A,A] z |
++fff+ [D8-d8-] [D2d2] +ff+ [^D2-^d2-] |
+[^D3/2^d3/2] z/ +fff+ [G,3/2G3/2] z/ +ff+ [^A,^A] z +fff+ [C3c3] z [D2-d2-] |
+[^D/^d/] z3/2 [G,3/2G3/2] z/ +ff+ [^A,^A] z [C3c3] z [A,2-A2-] |
+% Bar 30 (1:48)
+[^A,/-^A/] A,/ z +fff+ [G,3/2G3/2] z/ [A,A-] A/ z/ [C3c3] z [^D2-^d2-] |
+[^D^d] z +ff+ [G,G-] G/ z/ +fff+ [^A,^A] z +ff+ [C2-c2-] [C/-c/] C/ z [A,3/2A3/2] z/ |
++fff+ [^A,^A] z +ff+ [G,G] z +f+ [A,A] z +ff+ [C2-c2-] [C2c2] +f+ [^G,^G] z |
+[G,G] z +ff+ [^D,^D] z [G,G] z [F,F] z [=D,=D] z [F,F] z |
+[^A,3^A3] z [A,A] z [^D,3^D3] z +fff+ [D,D] z |
++ff+ [^G,3^G3-] G +f+ [G,G] z +mf+ [D,3D3] z +ff+ [D,D] z |
+[^A,^A] z [G,G] z +f+ [A,A] z [C2-c2-] [C2c2] +ff+ [^G,^G] z |
++f+ [G,G] z +ff+ [^D,^D] z +f+ [G,G] z +ff+ [F,F] z [=D,=D] z [F,F] z |
+[^A,^A] z [G,G] z [A,A] z [Cc] z [^G,^G] z +fff+ [Cc] z |
+[^D^d] z [=D=d] z [^A,^A] z [Dd] z +ffff+ [^D^d] z [Ff] z |
+% Bar 40 (2:26)
+[^D^d] z [G,2G2] +fff+ [^A,^A] z +ffff+ [C3c3] z [D2-d2-] |
+[^D^d] z +fff+ [G,3/2G3/2] z/ [^A,^A] z [C3c3] z [A,2-A2-] |
+[^A,/-^A/] A,/ z [G,3/2G3/2] z/ +ffff+ [A,A-] A/ z/ [C3c3] z [^D2-^d2-] |
+[^D^d] z +fff+ [G,G-] G/ z/ +ffff+ [^A,^A] z +fff+ [C2-c2-] [C/-c/] C/ z [A,3/2A3/2] z/ |
+z2 [^D3/2^d3/2] z/ +ff+ [=D=d] z +fff+ [^A,/-^A/] A,/ z +ff+ [G,G-] G/ z/ [A,A] z |
+[C8-c8-] [C2c2] +fff+ [D2-d2-] |
+[D3/2d3/2] z/ +ff+ [^D3/2^d3/2] z/ [=D=d] z [^A,^A] z [G,G-] G/ z/ [A,A] z |
++fff+ [D8-d8-] [D2d2] z2 |
++ffff+ [^D^d] z [G,2G2] +fff+ [^A,^A] z +ffff+ [C3c3] z [D2-d2-] |
+[^D^d] z +fff+ [G,3/2G3/2] z/ [^A,^A] z [C3c3] z [A,2-A2-] |
+% Bar 50 (3:03)
+[^A,/-^A/] A,/ z [G,3/2G3/2] z/ +ffff+ [A,A-] A/ z/ [C3c3] z [^D2-^d2-] |
+[^D^d] z +fff+ [G,G-] G/ z/ +ffff+ [^A,^A] z +fff+ [C2-c2-] [C/-c/] C/ z [A,3/2A3/2] z/ |
++ff+ [^A,^A] z [G,G] z +f+ [A,A] z [C2-c2-] [C2c2] +ff+ [^G,^G] z |
++f+ [G,G] z +ff+ [^D,^D] z +f+ [G,G] z +ff+ [F,F] z [=D,=D] z [F,F] z |
+[^A,^A] z [G,G] z [A,A] z [Cc] z [^G,^G] z +fff+ [Cc] z |
+[^D^d] z [=D=d] z [^A,^A] z [Dd] z +ffff+ [^D^d] z [Ff] z |
+[^D^d] z [G,2G2] +fff+ [^A,^A] z +ffff+ [C3c3] z [D2-d2-] |
+[^D^d] z +fff+ [G,3/2G3/2] z/ [^A,^A] z [C3c3] z [A,2-A2-] |
+[^A,/-^A/] A,/ z [G,3/2G3/2] z/ +ffff+ [A,A-] A/ z/ [C3c3] z [^D2-^d2-] |
+[^D^d] z +fff+ [G,G-] G/ z/ +ffff+ [^A,^A] z +fff+ [C2-c2-] [C/-c/] C/ z [A,3/2A3/2] z/ |
+% Bar 60 (3:41)
+z2 +ffff+ [G,3/2G3/2] z/ +fff+ [^A,^A] z +ffff+ [C3c3] z [^D2-^d2-] |
+[^D/^d/] z3/2 +fff+ [G,3/2G3/2] z/ [^A,^A] z [C3c3] z [A,2-A2-] |
+[^A,/-^A/] A,/ z [G,3/2G3/2] z/ +ffff+ [A,A-] A/ z/ [C3c3] z [^D2-^d2-] |
+[^D^d] z +fff+ [G,G-] G/ z/ +ffff+ [^A,^A] z +fff+ [C2-c2-] [C/-c/] C/ z [A,3/2A3/2] z/ |
+[^A,3^A3] z +ff+ [G3/4g3/4] z5/4 [G2-g2-] [G2-g2-] [G3/4g3/4] z5/4 |
+[^A2-^a2-] [A-a-] [A//a//] z3/4 [Gg] z [G2-g2-] [G3g3] z |
+[G12-g12-] |
+[G4-g4-] [G2-g2-] [G/g/] z11/2 |
+z12 |]

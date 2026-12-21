@@ -1,0 +1,47 @@
+X: 9
+T: We Wish You a Merry Christmas (1:05) - Traveller's Trusty Fiddle
+%%part-name Traveller's Trusty Fiddle
+Z: Raymiond of Gladden
+M: 4/4
+Q: 120
+K: C maj
+
++mf+ z4 z2 z z3/4 [A,//C//F//] |
+z z// +p+ [A,//C//F//] z5/4 [A,//C//F//] z z// +mf+ [^A,//D//F//] z5/4 +p+ [A,//D//F//] z z// +pp+ [A,//D//F//] z/ |
+z3/4 +mf+ [B,//D//G//] z z// +p+ [B,//D//G//] z5/4 [B,//D//G//] z z// +mf+ [C//E//G//] z5/4 +mp+ [C//E//G//] z |
+z// +p+ [C//E//G//] z5/4 +mf+ [^C//E//A//] z +pp+ C//- [C//E//A//] z5/4 +p+ [C//E//A//] z +mf+ D//- +f+ [D//F//A//] z +pp+ F// [D//A//] |
+z +p+ A//- [C//F//A//] z F//- [^A,//D//F//] z +pp+ A,// +p+ [D//F//] z C//- [C//E//G//] z +pp+ F//- [=A,3/4-C3/4-F3/4-] |
+[A,-C-F-] [A,//C//F//] z9/4 +mf+ A//- [C//F//A//] z +pp+ C//- [C//F//A//] z +p+ F//- [C//F//A//] z |
++mp+ ^A//- +mf+ [D//F//A//] z +p+ D//- [D//F//A//] z A//- [D//F//A//] z +f+ B//- +mf+ [D//G//B//] z +mp+ B//- [D//G//B//] z +p+ D//- [D//G//B//] |
+z +mp+ G//- +mf+ [E//G//c//] z +p+ c//- +pp+ [E//G//c//] z +p+ E//- [E//G//c//] z ^c//- +mp+ [E//A//c//] z +pp+ c//- +p+ [E//A//c//] z/ |
+z/ +pp+ ^c//- +p+ [E//A//c//] z +mf+ d//- +mp+ [F//A//d//] z +p+ d//- [F//A//d//] z A//- [F//A//=c//] z +pp+ ^A//- +p+ [F//A//d//] z |
+% Bar 10 (0:18)
++pp+ ^A//- +p+ [F//A//d//] z E// [G//c//] z +pppp+ =A//- [F3/4-A3/4-c3/4-] [F5/4A5/4-c5/4] A// z5/2 |
+z// +ppp+ F/ z// +pp+ c/ z// A/ z// c/ z// A// z5/4 E/ z// +p+ c/ z// G/ z// c/ z// +pp+ G//- |
+G// z// F/ z// c3/4 E/ z// c/ z// D/ z// B/ z// E3/4 +p+ G/ z// c3/4 +pp+ d/ z// |
+e/ z// c/ z// +p+ f3/4 +ppp+ A/ z// +p+ e3/4 +ppp+ G/ z// +p+ d3/4 +pppp+ F/ z// +pp+ c/ z// E/ z// A/ |
+z// c3/4 +ppp+ A/ z// +pp+ E/ z// +p+ D/ z// +ppp+ ^A/ z// +p+ F/ z// +pp+ A/ z// E/ z// G/ z// +ppp+ [C-F-] |
+[CF] z z3/2 +p+ [F//-c//-] [F//A//c//] z [F//-c//-] +pp+ [F//A//c//] z [F//A//-] [A//c//] z |
++mp+ [F//^A//-] [A//d//] z +pp+ [F//A//-] +p+ [A//d//] z [F//A//-d//] A// z +mp+ [G//-B//d//-] [G//d//] z +p+ [G//-B//d//-] [G//d//] z [G//B//d//] z// |
+z +mf+ [G//c//e//-] e// z +p+ [G//c//-e//] c// z [G//-c//e//-] [G//e//] z [A/^c/e/] z [A/c/e/] z/ |
+z/ [A/^c/e/] z [A//-d//f//-] [A//f//] z [A//-d//f//-] [A//f//] z +pp+ A//- +p+ [A//=c//f//] z [^A//d//f//-] f// z |
+[^A//-d//f//-] [A//f//] z +pp+ [G//-c//e//-] [G//e//] z [=A-c-f-] [A-c-f-] [A//c//f//] z9/4 +ppp+ F/- |
+% Bar 20 (0:38)
+F z z2 [C3E3] z |
+z/ [D3/2F3/2-] +pp+ [C//-E//-F//] [C3/4-E3/4-] [C//E//-] E// [G,5/4D5/4-] D// +ppp+ [E,-C-] [E,2-C2-] |
+[E,-C-] [E,//C//-] C//- [F,3/2-C3/2-A3/2-] +p+ [E,//-F,//C//-G//-A//] [E,3/4-C3/4-G3/4-] [E,/C/-G/-] +pp+ [D,//-C//-F//-G//] [D,//-C//F//-] [D,3/4F3/4-] F//
+	+ppp+ [A,2-E2-c2-] |
+[A,2-E2-c2-] [A,/E/-c/] [^A,//-D//-E//] [A,5/4-D5/4-] +pp+ [A,//-D//G//-] [A,3/4-G3/4-] [A,/-G/-] [A,//C//-E//-G//] [CE-] E// +pppp+ [F,-C-F-] |
+[F,-C-F-] [F,/-C/F/-] [F,//-F//] F,// z3/2 +p+ [A/c/f/] z [A//-c//f//-] [A//f//] z +pp+ [A//-c//f//] A// z |
+[^A//-d//f//] A// z +p+ [A//d//-f//-] [d//f//] z [A/d/f/] z [G//B//d//] z5/4 [G//B//-d//-] [B//d//] z [G//B//d//] z// |
+z [G/c/e/] z [G//c//e//] z5/4 +pp+ [G//c//-e//-] [c//e//] z +mp+ [A//^c//-e//-] [c//e//] z +pp+ [A//c//-e//] c// z/ |
+z/ +mp+ [A//^c//-e//] c// z +p+ [A/d/f/] z [A//-d//f//-] [A//f//] z [A//-=c//f//-] [A//f//] z [^A//-d//f//-] [A//f//] z |
+[^A//-d//f//-] [A//f//] z [G//-c//e//-] [G//e//] z +pp+ [=A-c-f-] [A-c-f-] [A3/4c3/4f3/4] z7/4 [F,/-A,/-] |
+[F,4-A,4] [F,//^A,//-D//-] [A,15/4-D15/4-] |
+% Bar 30 (0:58)
+[^A,/-D/-] [G,//-A,//B,//-D//] [G,17/4B,17/4] +p+ [C,-E-] [C,2-E2] |
+C,// z5/4 [^C/-G/-a/] [C-G-] [C/-G/-a/] [C//-G//-] +pp+ [C/-G/-^a/] [C//-G//-] +p+ [A,//-C//G//=a//-] [A,/-a/] +pp+ [A,//g//-] g/ [D-F-f] [D/-F/-] +mp+
+	[D//-F//d//-] [D//-d//] |
+D// z3/4 [A,//-F//-c//] [A,/-F/-] +p+ [A,//-F//c//] A,// z// +mf+ [^A,//F//-^A//d//-] [F//d//] z [A,//-F//] [A,//A//d//g//] z5/4 [C,/G,/C/G/c/e/] z3/2 +p+
+	[F,//-C//-=A//-c//-f//-] |
+[F,2-C2-A2-c2-f2-] [F,CA-cf] A// z19/4 |]

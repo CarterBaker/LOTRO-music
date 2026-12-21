@@ -1,0 +1,195 @@
+X: 61
+T: Faith5 [Horn] (3:15)
+%%part-name Horn
+C: George Michael
+Z: Larksong of Crickhollow
+M: 4/4
+Q: 187
+K: C maj
+
+%%Q: 93
++fff+ z1496/93 |
+z1496/93 |
+z374/93
+	%%Q: 88
+	z17/4 z17/32
+	%%Q: 84
+	z187/48
+	%%Q: 91
+	z187/364
+	%%Q: 93
+	z1309/372 |
+z1496/93 |
+z1496/93 |
+z374/93 z187/124
+	%%Q: 89
+	z187/356
+	%%Q: 90
+	z187/90 z187/90
+	%%Q: 88
+	z17/8 z17/4 |
+%%Q: 94
+z187/47 z561/188
+	%%Q: 85
+	z11/20
+	%%Q: 86
+	z561/86
+	%%Q: 90
+	z187/72 |
+z187/45 z187/360
+	%%Q: 92
+	z935/368
+	%%Q: 86
+	z187/344
+	%%Q: 87
+	z935/116
+	%%Q: 93
+	z187/186 |
+z1496/93 |
+% Bar 10 (0:23)
+z1496/93 |
+z1496/93 |
+z748/93 z374/93 z187/372
+	%%Q: 89
+	z1309/356 |
+z748/89 z374/89 z561/178
+	%%Q: 187
+	z/ |
+z8 |
+z8 |
+z8 |
+z2 ^F F ^G B B G |
+^d2- d/ z11/2 |
+z2 ^d ^c2 z B z |
+% Bar 20 (0:41)
+^c2 ^d c5/2 z/ B z |
+z2 ^d z ^c2 B3/2 z/ |
+^c3/2 z/ ^d c3 B3/2 z/ |
+z ^G B G B G B z |
+B ^G ^F2 z2 ^A/ B3/2- |
+B2 ^F F ^G B B z |
+^d2- d/ z11/2 |
+z2 ^d ^c5/2 z/ B z |
+^c3/2 z/ ^d c z c B3/2 z/ |
+z2 ^d2 ^c2 B z |
+% Bar 30 (0:54)
+^c3/2 z/ ^d c/ z3/2 c B z |
+z ^G B G B z ^d3/2 z/ |
+^c B2 z5 |
+^d4 ^c B z2 |
+^G3 B3 ^c2- |
+^c3/2 z/ B2- B3/2 z/ ^G z |
+^d2 z d2 z =d/ ^c3/2- |
+^c2 B c B2- B/ z3/2 |
+^G3/2 z/ B B2 B z ^c- |
+^c B z B2 ^G ^d2- |
+% Bar 40 (1:07)
+^d2 z2 z4 |
+z2 ^d2 ^c2 B z |
+^G3 B2 z ^c2- |
+^c3/2 z/ B2- B2 z2 |
+^f3 ^g3/2 z3/2 d/ ^c3/2- |
+^c2 [B/-d/] B5/2 z ^G B |
+e3/2 z/ ^d d3/2 z/ ^c z/ d3/2- |
+^d d5/2 z/ ^c B z2 |
+^c/ B3/2 z c z B/ z/ ^d2- |
+^d/ z3/2 ^F F ^G B B z |
+% Bar 50 (1:20)
+B3/2 z13/2 |
+z2 ^d3/2 z/ ^c B B z |
+^c2 [B/-d/] B z9/2 |
+z ^F F F ^G B B z |
+B3/2 z3/2 B z2 B z |
+z2 ^d2 ^c B B z |
+B z ^G ^F2 G B3/2 z/ |
+B,3/2 z9/2 ^f2 |
+^d2- d/ z11/2 |
+z2 ^d2 ^c2 B z |
+% Bar 60 (1:33)
+^c2 ^d c z c B z |
+z2 ^d2 ^c3/2 z/ B z |
+^c2 ^d c z c B z |
+z ^G B G B G B G |
+B ^G ^F3/2 z9/2 |
+^f6 ^d2- |
+^d/ z15/2 |
+z2 ^d2 ^c2- c/ z3/2 |
+^c2 ^d c z c B z |
+z2 ^d2 ^c2 B z |
+% Bar 70 (1:45)
+^c2 ^d c z c B z |
+z ^G B G B G B z |
+^d2 ^c z B3/2 z/ ^G/ z/ ^F/ z/ |
+^d B/ z/ ^c z B2 B3/2 z/ |
+^G3 B5/2 z/ ^c2- |
+^c3/2 z/ B2- B3/2 z/ B z |
+^d2 z d2 z =d/ ^c3/2- |
+^c2 B c B2- B/ z/ B |
+^G3/2 z/ B B2 B z ^c- |
+^c B z B2 ^G ^d2- |
+% Bar 80 (1:58)
+^d2 z2 z2 d2- |
+^d2 d3/2 z/ ^c B ^G ^F |
+^G2 z B2 z ^c2- |
+^c3/2 z/ B2- B2 B3/2 z/ |
+^f3 ^g3/2 z3/2 d/ ^c3/2- |
+^c2 [B/-d/] B5/2 z ^G B |
+e3/2 z/ ^d d3/2 z/ ^c z/ d3/2- |
+^d d5/2 z/ ^c B z2 |
+^c2 B c z B/ z/ ^d2- |
+^d/ z3/2 ^F F ^G B B z |
+% Bar 90 (2:11)
+B3/2 z13/2 |
+z2 ^d3/2 z/ ^c B B2- |
+B z B2- B/ z7/2 |
+z ^F F F ^G B B z |
+B3/2 z3/2 B z2 B z |
+z2 ^d3/2 z/ ^c/ z/ B B z |
+B z ^G B2 G B3/2 z/ |
+B,3/2 z13/2 |
+z2 ^d2 z B2 [B/c/] z/ |
+^d z2 B3 d3/2 z/ |
+% Bar 100 (2:24)
+z2 ^d3/2 z3/2 B3 |
+[^A/^d/-] d z3/2 B3 d3/2 z/ |
+z2 d2 z B3 |
+d2- d/ z/ B3/2 z3/2 ^d2 |
+B z ^G B z G B z |
+z ^G B G B G ^d z |
+^d2- d/ z11/2 |
+z8 |
+z8 |
+z2 ^d2 ^c B B z |
+% Bar 110 (2:37)
+z2 ^c3 B [B/-d/] B3/2- |
+B/ z15/2 |
+z8 |
+z B B2 B2 B3/2 z/ |
+^G3 B5/2 z/ ^c2- |
+^c3/2 z/ B2- B3/2 z/ B z |
+^d2 z d2 z =d/ ^c3/2- |
+^c2 B c B2- B/ z/ B |
+^G3/2 z/ B B2 B z ^c- |
+^c B z B2 ^G ^d2- |
+% Bar 120 (2:50)
+^d2 z2 z2 d2- |
+^d2 d3/2 z/ ^c B ^G ^F |
+^G2 z B2 z ^c2- |
+^c3/2 z/ B2- B2 z B |
+^f3 ^g3/2 z3/2 d/ ^c3/2- |
+^c2 [B/-d/] B5/2 z ^G B |
+e3/2 z/ ^d d3/2 z/ ^c z/ d3/2- |
+^d d5/2 z/ ^c B z2 |
+^c2 B c z B/ z/ ^d2- |
+^d/ z15/2 |
+% Bar 130 (3:02)
+z8 |
+z2 ^F F ^G B B z |
+B3/2 z5 ^d3/2- |
+^d z d3/2 z/ ^c B B2- |
+B z B2- B/ z7/2 |
+z ^F F F ^G B B z |
+B3/2 z3/2 B z2 B z |
+z2 ^d3/2 z/ ^c/ z/ B B z |
+B z ^G B2 G B3/2 z/ |
+B,4 z4 |]

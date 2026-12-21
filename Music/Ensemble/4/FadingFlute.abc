@@ -1,0 +1,29 @@
+X:1
+T:The Fading - Flute
+C:Composer:Alana Cook
+N:Remarks:
+Q:200
+M:6/8
+L:1/8
+K:C
+%Intro
+| z6 | z6 | z6 | z6 |
+%Verse
+| e4 e2 | f4 g2 | e4 d2 | c6 | d4 c2 | B3 c B2 | A6 | B2 c2 d2 |
+| e4 e2 | f2 g2 a2 | e f e2 d2 | c6 | z2 A2 c2 | B3 A G2 | A6- | A3 z3|
+| e4 e2 | f4 g2 | e5 d | c6 | d4 c2 | B3 c B2 | A3 B c2 | B c d c d g |
+| e4 e2 | f3 g a2 | e f e d c d | c6 | A4 c2 | d3 c B2 | A4 B2 | ^c2 d2 e2 |
+%Dm break
+| f e d3 e | f e d3 f | e3 d c2 | A4 c2 | d4 c2 | B3 c B2 | A4 B2 | ^c2 d2 e2 |
+| f e d3 e | f g f e d f | e f e d c2 | A4 c2 | d3 e f2 | e6- | e z c2 B2 |
+| A6- | A6- | A6- | A4 z2 | 
+%Verse
+| e4 e2 | f4 g2 | e3 f e d | c6 | d4 c2 | B3 c B2 | A3 B c2 | B2 c2 d2 |
+| e4 e2 | f2 g2 a2 | e f e2 d2 | c6 | z2 A B c A | B A G E G B | A6- | A3 z3|
+| e4 e2 | f4 g2 | e5 d | c6 | d4 c2 | B3 c B2 |  A B c3 A |B c d e f g |
+| a6 | a g f e f g | e f e d c d | c6 | A4 c2 | d3 c B2 | A4 B2 | ^c2 d2 e2 |
+%Dm break
+| f e d3 e | f e d3 f | e3 d c2 | A4 c2 | d4 c2 | B3 c B2 | A4 B2 | ^c2 d2 e2 |
+| f e d3 e | f g f e d f | e f e d c2 | A4 c2 | d3 e f2 | e6- | e z ^f2 ^g2 |
+| a6- | a6- | a6 | f6 | e3 d c2 | d3 c3 | B5 ^c- | ^c6- | ^c3 z3 |
+%End of file

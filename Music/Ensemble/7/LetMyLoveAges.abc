@@ -1,0 +1,79 @@
+%abc-2.1
+%%song-title       LetMyLoveOpenTheDoor
+%%song-duration    2:41
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 1
+T: LetMyLoveOpenTheDoor (2:41) - Lute of Ages
+%%part-name Lute of Ages
+Z: Faninreth of Gladden
+M: 4/4
+Q: 82
+K: C maj
+
++mf+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:26)
+C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ C/ |
+C/ C/ C/ C/ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ C/ C/ C/ C/ C/ |
+C/ C/ C/ C// z// C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ |
+C/ C/ C/ z/ C// z// C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ |
+C/ C/ C/ C// z// C/ C/ C/ C/ C/ C/ C/ C// z// C/ C/ C/ C/ |
+C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ |
+C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ |
+C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ C/ |
+C/ C/ C/ C/ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ C/ C/ C/ C/ C/ |
+C/ C/ C/ C// z// C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ |
+% Bar 20 (0:55)
+C/ C/ C/ z/ C// z// C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ |
+C/ C/ C/ C// z// C/ C/ C/ C/ C/ C/ C/ C// z// C/ C/ C/ C/ |
+z/ C// z// C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ |
+C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ |
+C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ |
++mp+ [ac'] [a3/4-c'3/4] a// [g-b-] [g//b//] z// [f13/4a13/4-c'13/4-] [a//c'//] [gb] |
+[ac'] [a3/4-c'3/4] a// [g-b-] [g//b//] z// [f13/4a13/4-c'13/4-] [a//c'//] [gb] |
+[ac'] [a3/4-c'3/4] a// [g-b-] [g//b//] z// [f13/4a13/4-c'13/4-] [a//c'//] [gb] |
++mf+ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ |
+z/ C/ C// z3/4 C// z// C/ C/ C/ C/ C/ C/ C// z// C/ C/ C/ C/ |
+% Bar 30 (1:24)
+z/ C// z// C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ |
+C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ C/ |
++ff+ [c8e8a8] |
+[d8f8a8] |
+[^A4c4-f4-] [=A4c4f4] |
+[B8d8g8] |
+[c8e8a8] |
+[c8e8a8] |
+[d8f8a8] |
+[c4d4-g4-] [B4d4g4] |
+% Bar 40 (1:54)
+z/ +mp+ C// z// +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ |
+C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ |
+z/ +mp+ C// z// +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ |
+C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ |
+z/ +mp+ C// z// +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ |
+C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ |
+z/ +mp+ C// z// +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ |
+C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ |
+z/ +mp+ C// z// +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ |
+C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ C/ +mp+ C/ +mf+ C/ C/ |
+% Bar 50 (2:23)
++mp+ [ac'] [a3/4-c'3/4] a// [g-b-] [g//b//] z// [f13/4a13/4-c'13/4-] [a//c'//] [gb] |
+[ac'] [a3/4-c'3/4] a// [g-b-] [g//b//] z// [f13/4a13/4-c'13/4-] [a//c'//] [gb] |
+[ac'] [a3/4-c'3/4] a// [g-b-] [g//b//] z// [f13/4a13/4-c'13/4-] [a//c'//] [gb] |
++f+ [C//-c//] [^A,//C//d//] [^G,//e//] [F,//^F,//^f//] [^C,//^D,//g//] [a//b//] c'// z25/4 |
+[C//-c//] [^A,//C//d//] [^G,//e//] [F,//^F,//^f//] [^C,//^D,//g//] [a//b//] c'// z25/4 |
+[C//-c//] [^A,//C//d//] [^G,//e//] [F,//^F,//^f//] [^C,//^D,//g//] [a//b//] c'// z25/4 |
+[C8-c8-e8-g8-] |
+[C3/2c3/2e3/2g3/2] z13/2 |]
+
+
+

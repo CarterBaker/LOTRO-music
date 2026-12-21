@@ -1,0 +1,174 @@
+%abc-2.1
+%%song-title       Name(2)
+%%song-duration    3:51
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 80
+T: Name(2) (3:51) - Basic Drum
+%%part-name Basic Drum
+M: 4/4
+Q: 150
+K: C maj
+
++mf+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+% Bar 10 (0:14)
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+% Bar 20 (0:30)
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+% Bar 30 (0:46)
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+% Bar 40 (1:02)
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] [=A,2^A,2F2] |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+% Bar 50 (1:18)
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,8^A,8^C8G8] |
+z8 |
+z8 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+% Bar 60 (1:34)
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+% Bar 70 (1:50)
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+% Bar 80 (2:06)
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] [=A,2^A,2F2] |
+% Bar 90 (2:22)
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+% Bar 100 (2:38)
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,8^A,8^C8G8] |
+z8 |
+z8 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+% Bar 110 (2:54)
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+% Bar 120 (3:10)
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] =A,2 |
+[^D,2A,2^C2] A,2 [A,2^A,2^F2] [=A,2^A,2F2] |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+% Bar 130 (3:26)
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+% Bar 140 (3:42)
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,A,^C] A, [A,^A,^F] =A, [D,A,C] [D,A,C] [A,^A,F] =A, |
+[^D,8^A,8^C8G8] |
+z8 |]
+

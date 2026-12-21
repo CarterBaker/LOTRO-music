@@ -1,0 +1,63 @@
+X: 3
+T: Miami Vice Theme (1:24) - Basic Theorbo 1
+%%part-name Basic Theorbo 1
+C: Jan Hammer
+Z: Raymiond of Gladden
+M: 4/4
+Q: 122
+K: C maj
+
+%%Q: 140
++f+ z244/35 |
+z61/35 z183/140
+	%%Q: 125
+	z1037/250
+	%%Q: 122
+	z// |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:17)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:36)
+A,3 A, A,4 |
+A,3 A, A, A- A A, |
+A,3 A, A,4 |
+A,6 A,2 |
+A,3 A, A,4 |
+A,3 A, A, A- A A, |
+A,3 A, A,4 |
+A,8 |
+G,3 G, G,4 |
+G,3 G, G, G- G G, |
+% Bar 30 (0:56)
+G,3 G, G,4 |
+G,3 G, G,2 G,/ ^A,/ D |
+C3 C C4 |
+C3 C C, C- C C, |
+C3 C C4 |
+C3 C, C4 |
+A,3 A, A,4 |
+A,3 A, A, A,- A, A, |
+A,2 A,2- A,3 A, |
+A,3 A, A,4 |
+% Bar 40 (1:16)
+G,2 G,2- G,3 G, |
+G,3 G, z2 +ffff+ A,/ G,/ E,/ D,/ |
+[C,8-C8-] |
+[C,4-C4-] [C,2-C2-] [C,-C-] [C,3/4-C3/4-]
+	%%Q: 120
+	[C,61/240C61/240] |]

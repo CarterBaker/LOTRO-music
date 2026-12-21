@@ -1,0 +1,223 @@
+%abc-2.1
+%%song-title       Metallica_-_Memory Remains
+%%song-duration    4:30
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 5
+T: Metallica_-_Memory Remains (4:30) - Basic Clarinet
+%%part-name Basic Clarinet
+Z: Turinthi of Gladden
+M: 4/4
+Q: 145
+K: C maj
+
++fff+ ^C ^D z D- D2 z2 |
+^F ^D z D- D2 z2 |
+^F ^D z D- D2 D D |
+E E- E ^F- F2 F2 |
+^F/3 z/3 =F/3 ^D- D2- D4- |
+^D4 z4 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:14)
+z8 |
+z8 |
+z8 |
+z8 |
+z4 [^D,^D^d] [D,-D-d-] [D,Dd] [D,-D-d-] |
+[^D,^D^d] [D,-D-d-] [D,Dd] [^F,-^F-^f-] [F,Ff] [^G,-^G-^g-] [G,Gg] [D,-D-d-] |
+[^D,2^D2^d2] z [D,Dd] [D,Dd] [D,-D-d-] [D,Dd] [D,-D-d-] |
+[^D,2^D2^d2] [D,Dd] [^F,-^F-^f-] [F,Ff] [^G,-^G-^g-] [G,Gg] [^A,-^A-^a-] |
+[^A,^A^a] z z2 z2 [^D,^D^d] [D,Dd] |
+[^D,^D^d] [D,-D-d-] [D,Dd] [^F,-^F-^f-] [F,Ff] z [^G,^G^g] [F,Ff] |
+% Bar 20 (0:31)
+[^A,^A^a] [^G,-^G-^g-] [G,Gg] [G,-G-g-] [G,2G2g2] [^F,^F^f] [F,-F-f-] |
+[^F,^F^f] [^D,-^D-^d-] [D,3D3d3] z [D,2D2d2] |
+[^D,2^D2^d2] [D,Dd] [^F,-^F-^f-] [F,Ff] [^G,-^G-^g-] [G,Gg] [^A,-^A-^a-] |
+[^A,2^A2^a2] z2 z2 [A,^D^d] [A,Dd] |
+[^A,^D^d] [A,-D-d-] [A,Dd] [^C-^F-^f-] [CFf] [A,-D-d-] [A,Dd] [A,-D-d-] |
+[^A,3^D3^d3] z [A,2D2d2] [A,Dd] [A,-D-d-] |
+[^A,2^D2^d2] [A,Dd] [A,Dd] [^C2^F2^f2] [D^G^g] [DFf] |
+[^F2^A2] [F2^G2] [F2G2] F F- |
+^F [^A,-^D-] [A,2-D2-] [A,4-D4-] |
+[^A,4-^D4-] [A,D] z z2 |
+% Bar 30 (0:47)
+^C ^D z D- D2 z2 |
+^F ^D z D- D2 z2 |
+^F ^D- D ^A,- A, =A, ^G,2 |
+z8 |
+[^G,^C] [^A,^D] z [A,-D-] [A,2D2] z2 |
+[^G,^F] [^A,^D] z [A,-D-] [A,2D2] z2 |
+[^G,^F] [^A,^D] z [A,-D-] [A,2D2] D D |
+E E- E ^F- F2 F2 |
+^F/3 z/3 =F/3 ^D- D2- D4- |
+^D4 z4 |
+% Bar 40 (1:04)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z4 [^D,^D^d] [D,-D-d-] [D,Dd] [D,-D-d-] |
+[^D,^D^d] [D,-D-d-] [D,Dd] [^F,-^F-^f-] [F,Ff] [^G,-^G-^g-] [G,Gg] [D,-D-d-] |
+[^D,2^D2^d2] z [D,Dd] [D,Dd] [D,-D-d-] [D,Dd] [D,-D-d-] |
+% Bar 50 (1:21)
+[^D,2^D2^d2] [D,Dd] [^F,-^F-^f-] [F,Ff] [^G,-^G-^g-] [G,Gg] [^A,-^A-^a-] |
+[^A,^A^a] z z2 z2 [^D,^D^d] [D,Dd] |
+[^D,^D^d] [D,-D-d-] [D,Dd] [^F,-^F-^f-] [F,Ff] z [^G,^G^g] [F,Ff] |
+[^A,^A^a] [^G,-^G-^g-] [G,Gg] [G,-G-g-] [G,2G2g2] [^F,^F^f] [F,-F-f-] |
+[^F,^F^f] [^D,-^D-^d-] [D,3D3d3] z [D,2D2d2] |
+[^D,2^D2^d2] [D,Dd] [^F,-^F-^f-] [F,Ff] [^G,-^G-^g-] [G,Gg] [^A,-^A-^a-] |
+[^A,2^A2^a2] z2 z2 [A,^D^d] [A,Dd] |
+[^A,^D^d] [A,-D-d-] [A,Dd] [^C-^F-^f-] [CFf] [A,-D-d-] [A,Dd] [A,-D-d-] |
+[^A,3^D3^d3] z [A,2D2d2] [A,Dd] [A,-D-d-] |
+[^A,2^D2^d2] z2 [A,2D2d2] [A,Dd^g] [A,-D-d-] |
+% Bar 60 (1:37)
+[^A,2^D2^d2] z2 [^F,2^F2] [F,F] [F,-F-] |
+[^F,8^F8] |
+z8 |
+^C ^D z D- D2 z2 |
+^F ^D z D- D2 z2 |
+^F ^D- D ^A,- A, =A, ^G,2 |
+z8 |
+[^G,^C] [^A,^D] z [A,-D-] [A,2D2] z2 |
+[^G,^F] [^A,^D] z [A,-D-] [A,2D2] z2 |
+[^G,^F] [^A,^D] z [A,-D-] [A,3D3] [B,-E-] |
+% Bar 70 (1:54)
+[B,4E4] z2 E2 |
+^F F F2 F ^D- D z |
+z4 ^D2 F ^F |
+F4 ^F2 =F2 |
+^C8 |
+^G2 G2 ^F =F ^D2- |
+^D3 z D2 F ^F |
+F4 ^F2 =F2 |
+^F8 |
+^G2 G2 ^A G ^F =F |
+% Bar 80 (2:10)
+^D3 z D2 F ^F |
+F4 ^F2 =F2 |
+^C8 |
+^G2 G2 ^F =F ^D2- |
+^D3 z D2 F ^F |
+F4 ^F2 =F2 |
+^F8 |
+^G2 G2 ^A G ^F =F |
+^F2 ^D F- F2 z2 |
+^F2 ^D D ^C2 z2 |
+% Bar 90 (2:27)
+^F F F2 F ^D- D z |
+z8 |
+^F2 ^D F- F2 z2 |
+^F- F/3 z2/3 ^D- D/3 z2/3 ^C- C/3 z8/3 |
+^F2 ^D2 F4 |
+z8 |
+[^G,^C] [^A,^D] z [A,-D-] [A,2D2] z2 |
+[^G,^F] [^A,^D] z [A,-F-] [A,2F2] z2 |
+[^G,^F] [^A,^D] z [^C-F-] [C2F2] [D^G] [A,D] |
+[^G,2^C2-] C2 z4 |
+% Bar 100 (2:43)
+^C ^D z D- D2 z2 |
+^F ^D z F- F2 z2 |
+^F ^D z D- D2 D D |
+E E- E ^F- F2 F2 |
+^F/3 z/3 =F/3 ^D- D2- D4 |
+^C8 |
+^F2 F F- F z z2 |
+^F2 F F- F z z2 |
+^F2 F F- F z z F |
+^F F- F F- F2 F F |
+% Bar 110 (3:00)
+^D8- |
+^D6 z2 |
+^D3 z z2 D D |
+^F2 F2 ^G2 ^A F- |
+^F ^D- D2 D4 |
+^D4 D4 |
+^D3 z z4 |
+z8 |
+z8 |
+z8 |
+% Bar 120 (3:16)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z6 ^D2 |
+^F F F2 F ^G- G ^D- |
+^D2 z2 D2 F ^F |
+F4 ^F2 =F2 |
+^C8 |
+% Bar 130 (3:33)
+^G2 G2 ^F =F ^D2- |
+^D3 z D2 F ^F |
+F4 ^F2 =F2 |
+^F8 |
+^G2 G2 ^A G ^F =F |
+^D3 z D2 F ^F |
+F4 ^F2 =F2 |
+^C8 |
+^G2 G2 ^F =F ^D2- |
+^D3 z D2 F ^F |
+% Bar 140 (3:50)
+F4 ^F2 =F2 |
+^F8 |
+^G2 G2 ^A G ^F =F |
+z4 ^D2 F ^F |
+F4 ^F2 =F2 |
+^C8 |
+^G2 G2 ^F =F ^D2- |
+^D3 z D2 F ^F |
+F4 ^F2 =F2 |
+^F8 |
+% Bar 150 (4:06)
+^G2 G2 ^A G ^F =F |
+^D3 z D2 F ^F |
+F4 ^F2 =F2 |
+^C8 |
+^G2 G2 ^F =F ^D2- |
+^D3 z D2 F ^F |
+F4 ^F2 =F2 |
+^F8 |
+^G2 G2 ^A G ^F =F |
+^F4 ^D2 =F ^F |
+% Bar 160 (4:23)
+F4
+	%%Q: 140
+	^F29/84-
+	%%Q: 134
+	F145/402-
+	%%Q: 128
+	F145/384-
+	%%Q: 121
+	F145/363-
+	%%Q: 115
+	F29/69-
+	%%Q: 109
+	F145/327
+	%%Q: 103
+	=F145/309-
+	%%Q: 96
+	F145/288-
+	%%Q: 90
+	F29/54-
+	%%Q: 84
+	F145/252-
+	%%Q: 81
+	F145/486-
+	%%Q: 78
+	F145/468-
+	%%Q: 74
+	F145/444-
+	%%Q: 71
+	F145/426
+	%%Q: 70
+	^D116/7- |
+^D58/7 |
+z58/7 |]

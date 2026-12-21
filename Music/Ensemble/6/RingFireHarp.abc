@@ -1,0 +1,78 @@
+X: 21
+T: Ring Of Fire [Harp] (2:29)
+%%part-name Harp
+M: 4/4
+Q: 104
+K: C maj
+
++ff+ z6 G/4 z3/4 +mf+ D/4 z3/4 |
+D/ E/ +f+ G/4 z/4 +p+ ^C/4 z/4 +f+ =C/ z/ A,/4 z3/4 G,/ z/ +mf+ D/4 z3/4 D/4 z5/4 +p+ D/4 z/4 |
++f+ G/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ E/4 z/4 +ff+ G/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ D/4 z/4 |
++f+ D/4 z3/4 A,/4 z3/4 +ff+ G,/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z3/4 +ff+ G/4 z3/4 +mf+ D/4 z3/4 |
++f+ C/4 z3/4 D/4 z3/4 G/4 z3/4 D/4 z3/4 D/4 z/4 +mf+ G/4 z/4 +f+ G/4 z3/4 +mf+ G,/4 z3/4 G/4 z/4 +mp+ D/4 z/4 |
++f+ A/4 z3/4 +mf+ A/ z/ +f+ G/4 z3/4 D/4 z3/4 D/4 z/4 +mf+ G/4 z/4 +f+ G/4 z/4 +mf+ B,/4 z/4 +f+ [C/4D/4] z3/4 +ff+ A,/4 z/4 +p+ D/4 z/4 |
++f+ [G,/4G/4] z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ E/4 z/4 +ff+ G/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ D/4 z/4 |
++f+ G/4 z3/4 D/4 z3/4 D/4 z/4 +mf+ G/4 z/4 +f+ G/4 z3/4 +mf+ G,/4 z3/4 G/4 z/4 +mp+ D/4 z/4 +f+ A/4 z3/4 +mf+ A/ z/ |
++f+ G/4 z3/4 D/4 z3/4 D/4 z/4 +mf+ G/4 z/4 +f+ G/4 z/4 +mf+ B,/4 z/4 +f+ [C/4D/4] z3/4 +ff+ A,/4 z/4 +p+ D/4 z/4 +f+ [G,/4G/4] z3/4 +mf+ D/4 z3/4 |
+% Bar 10 (0:20)
+D/ E/ +f+ G/4 z/4 +p+ E/4 z/4 +ff+ G/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ D/4 z/4 +f+ G/4 z3/4 D/4 z3/4 |
+D/4 z/4 +mf+ G/4 z/4 +f+ G/4 z3/4 +mf+ G,/4 z3/4 G/4 z/4 +mp+ D/4 z/4 +f+ A/4 z3/4 +mf+ A/ z/ +f+ G/4 z3/4 D/4 z3/4 |
+D/4 z/4 +mf+ G/4 z/4 +f+ G/4 z/4 +mf+ B,/4 z/4 +f+ [C/4D/4] z3/4 +ff+ A,/4 z/4 +p+ D/4 z/4 +f+ [G,/4G/4] z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ E/4 z/4 |
++ff+ G/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ D/4 z/4 +f+ G/4 z3/4 D/4 z3/4 D/4 z/4 +mf+ G/4 z/4 +f+ G/4 z3/4 |
++mf+ G,/4 z3/4 G/4 z/4 +mp+ D/4 z/4 +f+ A/4 z3/4 +mf+ A/ z/ +f+ G/4 z3/4 D/4 z3/4 D/4 z/4 +mf+ G/4 z/4 +f+ G/4 z/4 +mf+ B,/4 z/4 |
+G/4 z3/4 B,/4 z3/4 +f+ C/4 z3/4 ^C/4 z3/4 D/4 z7/4 A,/4 z7/4 |
+D/4 z7/4 A,/4 z7/4 C/4 z5/4 +mp+ C/4 z/4 +f+ G/4 z3/4 +mf+ E/4 z3/4 |
+G,/4 z/4 +p+ G,/4 z/4 +f+ B,/4 z3/4 C/4 z3/4 +mf+ B,/4 z3/4 +f+ D/4 z7/4 A,/4 z7/4 |
+D/4 z7/4 A,/4 z7/4 C/4 z5/4 +mp+ C/4 z/4 +f+ G/4 z3/4 +mf+ E/4 z3/4 |
+G,/4 z/4 +p+ G,/4 z/4 +f+ B,/4 z3/4 C/4 z3/4 +mf+ B,/4 z3/4 +f+ G/4 z3/4 +mp+ D/4 z3/4 +f+ D/4 z7/4 |
+% Bar 20 (0:43)
+G/4 z3/4 +mp+ D/4 z3/4 +f+ D/4 z7/4 G/4 z3/4 +mp+ D/4 z3/4 +f+ D/4 z7/4 |
+G/4 z3/4 +mp+ D/4 z3/4 +f+ D/4 z7/4 G/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ E/4 z/4 |
++ff+ G/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ D/4 z/4 +f+ G/4 z3/4 B,/4 z3/4 C/4 z3/4 D/4 z3/4 |
++ff+ G/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ ^C/4 z/4 +f+ =C/ z/ A,/4 z3/4 G,/ z/ +mf+ D/4 z3/4 |
+D/4 z5/4 +p+ D/4 z/4 +f+ G/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ E/4 z/4 +ff+ G/4 z3/4 +mf+ D/4 z3/4 |
+D/ E/ +f+ G/4 z/4 +p+ D/4 z/4 +f+ D/4 z3/4 A,/4 z3/4 +ff+ G,/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z3/4 |
++ff+ G/4 z3/4 +mf+ D/4 z3/4 +f+ C/4 z3/4 D/4 z3/4 D/4 z7/4 A,/4 z7/4 |
+D/4 z7/4 A,/4 z7/4 C/4 z5/4 +mp+ C/4 z/4 +f+ G/4 z3/4 +mf+ E/4 z3/4 |
+G,/4 z/4 +p+ G,/4 z/4 +f+ B,/4 z3/4 C/4 z3/4 +mf+ B,/4 z3/4 +f+ D/4 z7/4 A,/4 z7/4 |
+D/4 z7/4 A,/4 z7/4 C/4 z5/4 +mp+ C/4 z/4 +f+ G/4 z3/4 +mf+ E/4 z3/4 |
+% Bar 30 (1:06)
+G,/4 z/4 +p+ G,/4 z/4 +f+ B,/4 z3/4 C/4 z3/4 +mf+ B,/4 z3/4 +f+ G/4 z3/4 +mp+ D/4 z3/4 +f+ D/4 z7/4 |
+G/4 z3/4 +mp+ D/4 z3/4 +f+ D/4 z7/4 G/4 z3/4 +mp+ D/4 z3/4 +f+ D/4 z7/4 |
+G/4 z3/4 +mp+ D/4 z3/4 +f+ D/4 z7/4 G/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ E/4 z/4 |
++ff+ G/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ D/4 z/4 +f+ G/4 z3/4 B,/4 z3/4 C/4 z3/4 D/4 z3/4 |
+G/4 z3/4 D/4 z3/4 D/4 z/4 +mf+ G/4 z/4 +f+ G/4 z3/4 +mf+ G,/4 z3/4 G/4 z/4 +mp+ D/4 z/4 +f+ A/4 z3/4 +mf+ A/ z/ |
++f+ G/4 z3/4 D/4 z3/4 D/4 z/4 +mf+ G/4 z/4 +f+ G/4 z/4 +mf+ B,/4 z/4 +f+ [C/4D/4] z3/4 +ff+ A,/4 z/4 +p+ D/4 z/4 +f+ [G,/4G/4] z3/4 +mf+ D/4 z3/4 |
+D/ E/ +f+ G/4 z/4 +p+ E/4 z/4 +ff+ G/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ D/4 z/4 +f+ G/4 z3/4 D/4 z3/4 |
+D/4 z/4 +mf+ G/4 z/4 +f+ G/4 z3/4 +mf+ G,/4 z3/4 G/4 z/4 +mp+ D/4 z/4 +f+ A/4 z3/4 +mf+ A/ z/ +f+ G/4 z3/4 D/4 z3/4 |
+D/4 z/4 +mf+ G/4 z/4 +f+ G/4 z/4 +mf+ B,/4 z/4 +f+ [C/4D/4] z3/4 +ff+ A,/4 z/4 +p+ D/4 z/4 +f+ [G,/4G/4] z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ E/4 z/4 |
++ff+ G/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ D/4 z/4 +f+ G/4 z3/4 D/4 z3/4 D/4 z/4 +mf+ G/4 z/4 +f+ G/4 z3/4 |
+% Bar 40 (1:29)
++mf+ C/4 z3/4 C/4 z/4 +mp+ D/4 z/4 +f+ G/4 z3/4 +mf+ D/ z/ G/4 z/4 +f+ G/4 z/4 D/4 z3/4 D/4 z/4 +mf+ G/4 z/4 +f+ G/4 z/4 +mf+ B,/4 z/4 |
++f+ [C/4D/4] z3/4 +ff+ A,/4 z/4 +p+ D/4 z/4 +f+ [G,/4G/4] z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ E/4 z/4 +ff+ G/4 z3/4 +mf+ D/4 z3/4 |
+D/ E/ +f+ G/4 z/4 +p+ D/4 z/4 +f+ G/4 z3/4 D/4 z3/4 D/4 z/4 +mf+ G/4 z/4 +f+ G/4 z3/4 +mf+ G,/4 z3/4 G/4 z/4 +mp+ D/4 z/4 |
++f+ A/4 z3/4 +mf+ A/ z/ +f+ G/4 z3/4 D/4 z3/4 D/4 z/4 +mf+ G/4 z/4 +f+ G/4 z/4 +mf+ B,/4 z/4 G/4 z3/4 B,/4 z3/4 |
++f+ C/4 z3/4 ^C/4 z3/4 D/4 z7/4 A,/4 z7/4 D/4 z7/4 |
+A,/4 z7/4 C/4 z5/4 +mp+ C/4 z/4 +f+ G/4 z3/4 +mf+ E/4 z3/4 G,/4 z/4 +p+ G,/4 z/4 +f+ B,/4 z3/4 |
+C/4 z3/4 +mf+ B,/4 z3/4 +f+ D/4 z7/4 A,/4 z7/4 D/4 z7/4 |
+A,/4 z7/4 C/4 z5/4 +mp+ C/4 z/4 +f+ G/4 z3/4 +mf+ E/4 z3/4 G,/4 z/4 +p+ G,/4 z/4 +f+ B,/4 z3/4 |
+C/4 z3/4 +mf+ B,/4 z3/4 +f+ G/4 z3/4 +mp+ D/4 z3/4 +f+ D/4 z7/4 G/4 z3/4 +mp+ D/4 z3/4 |
++f+ D/4 z7/4 G/4 z3/4 +mp+ D/4 z3/4 +f+ D/4 z7/4 G/4 z3/4 +mp+ D/4 z3/4 |
+% Bar 50 (1:53)
++f+ D/4 z7/4 G/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ E/4 z/4 +ff+ G/4 z3/4 +mf+ D/4 z3/4 |
+D/ E/ +f+ G/4 z/4 +p+ D/4 z/4 +f+ G/4 z3/4 B,/4 z3/4 C/4 z3/4 D/4 z3/4 D/4 z7/4 |
+A,/4 z7/4 D/4 z7/4 A,/4 z7/4 C/4 z5/4 +mp+ C/4 z/4 |
++f+ G/4 z3/4 +mf+ E/4 z3/4 G,/4 z/4 +p+ G,/4 z/4 +f+ B,/4 z3/4 C/4 z3/4 +mf+ B,/4 z3/4 +f+ D/4 z7/4 |
+A,/4 z7/4 D/4 z7/4 A,/4 z7/4 C/4 z5/4 +mp+ C/4 z/4 |
++f+ G/4 z3/4 +mf+ E/4 z3/4 G,/4 z/4 +p+ G,/4 z/4 +f+ B,/4 z3/4 C/4 z3/4 +mf+ B,/4 z3/4 +f+ G/4 z3/4 +mp+ D/4 z3/4 |
++f+ D/4 z7/4 G/4 z3/4 +mp+ D/4 z3/4 +f+ D/4 z7/4 G/4 z3/4 +mp+ D/4 z3/4 |
++f+ D/4 z7/4 G/4 z3/4 +mp+ D/4 z3/4 +f+ D/4 z7/4 G/4 z3/4 +mf+ D/4 z3/4 |
+D/ E/ +f+ G/4 z/4 +p+ E/4 z/4 +ff+ G/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ D/4 z/4 +f+ G/4 z3/4 B,/4 z3/4 |
+C/4 z3/4 D/4 z3/4 G/4 z3/4 +mp+ D/4 z3/4 +f+ D/4 z7/4 G/4 z3/4 +mp+ D/4 z3/4 |
+% Bar 60 (2:16)
++f+ D/4 z7/4 G/4 z3/4 +mp+ D/4 z3/4 +f+ D/4 z7/4 G/4 z3/4 +mp+ D/4 z3/4 |
++f+ D/4 z7/4 G/4 z3/4 +mf+ D/4 z3/4 D/ E/ +f+ G/4 z/4 +p+ E/4 z/4 +ff+ G/4 z3/4 +mf+ D/4 z3/4 |
+D/ E/ +f+ G/4 z/4 +p+ D/4 z/4 +f+ G/4 z3/4 B,/4 z3/4 C/4 z3/4 D/4 z3/4 +ff+ G/4 z3/4 +mf+ D/4 z3/4 |
+D +f+ F/4 z/4 +p+ C/4 z/4 +f+ G/4 z3/4 B,/4 z3/4 C/4 z3/4 D/4 z3/4 +ff+ G/4 z3/4 +mf+ D/4 z3/4 |
+D/ E/ +f+ G/4 z/4 +p+ D/4 z/4 +mf+ G/4 z3/4 +mp+ B,/4 z3/4 C/4 z3/4 D/4 z3/4 +p+ G/4 z3/4 +pp+ D/4 z3/4 |
+z8 |]

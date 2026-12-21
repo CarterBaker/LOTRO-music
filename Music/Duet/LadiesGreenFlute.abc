@@ -1,0 +1,117 @@
+%abc-2.1
+%%song-title       Ladies Dressed in Garments So Green
+%%song-composer    Barry Taylor
+%%song-duration    2:56
+%%song-transcriber Kellinore of Gladden
+%%abc-creator Maestro v4.1.3
+%%export-timestamp 2025-07-14 18:23:35
+%%swing-rhythm false
+%%mix-timings false
+%%organic             true
+%%organic-multi-stage false
+%%skip-silence-at-start true
+%%delete-minimal-notes false
+%%abc-version 2.1
+
+X: 4
+T: Ladies Dressed in Garments So Green (2:56) - Basic Flute
+%%part-name Basic Flute
+%%made-for Basic Flute
+C: Barry Taylor
+Z: Kellinore of Gladden
+M: 3/4
+Q: 160
+K: C maj
+L: 1/8
+
++f+ z22 ^F E D2 F2 A2 G2 |
+%  (0:06)
+^F2 E2 D2 F2 A2 D4 ^c d |
+%  (0:09)
+B2 G2 E2 ^F2 G2 A2 D10 F |
+%  (0:14)
+E D2 ^F2 A2 G2 F2 E2 D2 |
+%  (0:17)
+^F2 A2 d4 ^c d B2 G2 E2 |
+%  (0:20)
+^F2 G2 A2 D10 ^c d e496093/187500 z66407/187500 |
+%  (0:24)
+^c A2 A4 B c d2 A2 ^F2 |
+%  (0:26)
+D4 E ^F G2 F2 G2 A2 F2 |
+%  (0:29)
+D2 E10 ^F E D2 F2 A2 G2 |
+%  (0:33)
+^F2 E2 D2 F2 A2 d4 ^c d |
+%  (0:36)
+B2 G2 E2 ^F2 G2 A2 D1871093/187500 z4503907/187500 |
+%  (0:45)
+[A,^F] [G,E] [^F,2D2] [A,2F2] [D2A2] [B,2G2] [A,2F2] [G,2E2] |
+%  (0:48)
+[^F,2D2] [A,2^F2] [D2A2] [B,4D4] [E^c] [Fd] [D2B2] [B,2G2] |
+%  (0:51)
+[G,2E2] [A,2^F2] [B,2G2] [D2A2] [A,10D10] [A,F] [G,E] [^F,2D2] |
+%  (0:55)
+[A,2^F2] [D2A2] [B,2G2] [A,2F2] [G,2E2] [^F,2D2] [A,2F2] [D2A2] |
+%  (0:58)
+[B,4d4] [E^c] [^Fd] [D2B2] [B,2G2] [G,2E2] [A,2F2] [B,2G2] |
+%  (1:01)
+[D2A2] [A,10D10] [E^c] [^Fd] [G496093/187500-e496093/187500] G66407/187500 [Ec] [^C2A2] |
+%  (1:05)
+[^C4A4] [DB] [E^c] [^F2d2] [D2A2] [A,2F2] [^F,4D4] [G,E] |
+%  (1:08)
+[A,^F] [B,2G2] [A,2F2] [B,2G2] [D2A2] [A,2F2] [^F,2D2] [A,10E10] |
+%  (1:12)
+[A,^F] [G,E] [^F,2D2] [A,2F2] [D2A2] [B,2G2] [A,2F2] [G,2E2] |
+%  (1:15)
+[^F,2D2] [A,2^F2] [D2A2] [B,4d4] [E^c] [Fd] [D2B2] [B,2G2] |
+%  (1:18)
+[G,2E2] [A,2^F2] [B,2G2] [D2A2] [A,1871093/187500D1871093/187500] z4503907/187500 [A,DF] [G,B,E] |
+%  (1:26)
+[^F,2A,2D2] [A,2D2^F2] [D2F2A2] [B,2E2G2] [A,2D2F2] [G,2B,2E2] [F,2A,2D2] [A,2D2F2] |
+%  (1:29)
+[D2^F2A2] [B,4D4F4] [EG^c] [FAd] [D2G2B2] [B,2D2G2] [G,2B,2E2] [A,2^C2F2] |
+%  (1:32)
+[B,2D2G2] [D2^F2A2] [^F,10A,10D10] [A,DF] [G,B,E] [F,2A,2D2] [A,2D2F2] [D2F2A2] |
+%  (1:36)
+[B,2E2G2] [A,2D2^F2] [G,2B,2E2] [^F,2A,2D2] [A,2D2F2] [D2F2A2] [B,4F4d4] [EG^c] |
+%  (1:39)
+[^FAd] [D2G2B2] [B,2D2G2] [G,2B,2E2] [A,2^C2F2] [B,2D2G2] [D2F2A2] [A,10D10F10] |
+%  (1:44)
+[A,E^c] [B,^Fd] [^C496093/187500-G496093/187500-e496093/187500] [C66407/187500G66407/187500] [A,Ec] [E,2C2A2] [E,4C4A4]
+	[^F,DB] |
+%  (1:46)
+[G,E^c] [A,2^F2d2] [^F,2D2A2] [D,2A,2F2] [F,4A,4D4] [G,B,E] [A,^CF] [B,2D2G2] |
+%  (1:49)
+[A,2^C2^F2] [B,2D2G2] [D2F2A2] [A,2D2F2] [^F,2A,2D2] [A,10C10E10] [A,DF] [G,B,E] |
+%  (1:53)
+[^F,2A,2D2] [A,2D2^F2] [D2F2A2] [B,2E2G2] [A,2D2F2] [G,2B,2E2] [F,2A,2D2] [A,2D2F2] |
+%  (1:56)
+[D2^F2A2] [B,4F4d4] [EG^c] [FAd] [D2G2B2] [B,2D2G2] [G,2B,2E2] [A,2^C2F2] |
+%  (1:59)
+[B,2D2G2] [D2^F2A2] [^F,1871093/187500A,1871093/187500D1871093/187500] z395752/15625 z4254883/187500 [^A,^DG] [^G,C=F]
+	[=G,2A,2D2] |
+%  (2:11)
+[^A,2^D2G2] [D2G2^A2] [C2F2^G2] [A,2D2=G2] [^G,2C2F2] [=G,2A,2D2] [A,2D2G2] [D2G2A2] |
+%  (2:14)
+[C4^D4G4] [F^Gd] [=G^A^d] [D2^G2c2] [C2D2G2] [^G,2C2F2] [^A,2=D2=G2] [C2^D2^G2] |
+%  (2:17)
+[^D2G2^A2] [G,10^A,10D10] [A,DG] [^G,CF] [=G,2A,2D2] [A,2D2G2] [D2G2A2] [C2F2^G2] |
+%  (2:21)
+[^A,2^D2G2] [^G,2C2F2] [=G,2A,2D2] [A,2D2G2] [D2G2^A2] [C4G4^d4] [F^G=d] [=GA^d] |
+%  (2:24)
+[^D2^G2c2] [C2D2G2] [^G,2C2F2] [^A,2=D2=G2] [C2^D2^G2] [D2=G2^A2] [A,10D10G10] [A,Fd] |
+%  (2:29)
+[CG^d] [D496093/187500-^G496093/187500-f496093/187500] [D66407/187500G66407/187500] [^A,F=d] [F,2D2^A2] [F,4D4A4]
+	[G,^Dc] [^G,Fd] |
+%  (2:31)
+[^A,2G2^d2] [G,2^D2^A2] [^D,2A,2G2] [G,4A,4D4] [^G,CF] [A,=DG] [C2^D2^G2] [A,2=D2=G2] |
+%  (2:34)
+[C2^D2^G2] [D2=G2^A2] [^A,2D2G2] [G,2A,2D2] [A,10=D10F10] [A,^DG] [^G,CF] [=G,2A,2D2] |
+%  (2:38)
+[^A,2^D2G2] [D2G2^A2] [C2F2^G2] [A,2D2=G2] [^G,2C2F2] [=G,2A,2D2] [A,2D2G2] [D2G2A2] |
+%  (2:41)
+[C4G4^d4] [F^G=d] [=G^A^d] [^D2^G2c2] [C2D2G2] [^G,2C2F2] [^A,2=D2=G2] [C2^D2^G2] |
+%  (2:44)
+[^D2G2^A2] [G,1871093/187500^A,1871093/187500D1871093/187500] |]
+

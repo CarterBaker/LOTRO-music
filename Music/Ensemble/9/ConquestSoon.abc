@@ -1,0 +1,143 @@
+%abc-2.1
+%%song-title       Conquest Of Paradise
+%%song-duration    4:52
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 7
+T: Conquest Of Paradise (4:52) - Basic Bassoon
+%%part-name Basic Bassoon
+Z: Kaoss of Gladden
+M: 3/4
+Q: 72
+K: C maj
+
++f+ z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 10 (0:22)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z4 z3/2 E/- |
++mf+ [E2-A2-] +fff+ [A,2-E2-A2-] [A,-E-A-] [A,3/4-E3/4-A3/4] [A,//E//] |
+z6 |
+% Bar 20 (0:47)
+z3/2 +ff+ E/- [A,2-E2-A2-] [A,2-E2-A2-] |
+[A,3/2E3/2A3/2] z9/2 |
+z3/2 +f+ G/- [G2-c2-] [G2-c2-] |
+[G3/2c3/2] z9/2 |
+z3/2 G/- [G2-c2-] [G2c2] |
+z3/2 +ff+ F/- +f+ [F2-^A2-] [F2A2] |
+z3/2 +ff+ E/- +f+ [E2-A2-] [E2A2] |
+z6 |
+z6 |
+z6 |
+% Bar 30 (1:12)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 40 (1:37)
+z6 |
+z6 |
+z6 |
+z4 +mp+ e2- |
+e15/4- +fff+ [e9/4a9/4] |
+d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// |
+g// z// g// z// +ff+ g// z// +fff+ g// z// g// z// g// z// g// z// g// z// g// z// g// z// g// z// g// z// |
+d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// |
+g// z// g// z// g// z// g// z// g// z// g// z// g// z// g// z// g// z// +ff+ g// z// +fff+ g// z// g// z// |
+d// z// d// z// d// z// +ff+ d// z// +fff+ d// z// +ff+ d// z// +fff+ d// z// d// z// d// z// d// z// d// z// d// z// |
+% Bar 50 (2:02)
+g// z// g// z// g// z// g// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// |
+d// z// d// z// d// z// d// z// d// z// +ff+ d// z// +fff+ d// z// d// z// d// z// d// z// +ff+ d// z// +f+ d// z// |
++fff+ A// z// A// z// +ff+ A// z// +fff+ A// z// A// z// +ff+ A// z// A// z// A// z// +fff+ A// z// +ff+ A// z// A// z// +fff+ A// z// |
+d// z// d// z// d// z// d// z// d// z// +ff+ d// z// +fff+ d// z// d// z// d// z// d// z// d// z// d// z// |
+G// z// G// z// G// z// G// z// G// z// G// z// G// z// +ff+ G// z// +fff+ G// z// G// z// G// z// G// z// |
+d// z// +ff+ d// z// +fff+ d// z// d// z// D// z// D// z// D// z// D// z// D// z// D// z// D// z// D// z// |
+G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// +ff+ G// z// +fff+ G// z// G// z// |
+d// z// d// z// d// z// d// z// d// z// +ff+ d// z// +fff+ d// z// d// z// d// z// d// z// d// z// d// z// |
+G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// |
+A// z// A// z// A// z// A// z// A// z// A// z// A// z// A// z// A// z// A// z// A// z// +ff+ A// z// |
+% Bar 60 (2:27)
++fff+ A// z// +ff+ A// z// +f+ A// z// A// z// +mf+ A// z// A// z// A// z// A// z// A// z// A// z5/4 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 70 (2:52)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
++fff+ A2- [A2-e2-] [A2-e2-] |
+[A6e6a6] |
+d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// |
+g// z// g// z// +ff+ g// z// +fff+ g// z// g// z// g// z// g// z// g// z// g// z// g// z// g// z// g// z// |
+% Bar 80 (3:17)
+d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// |
+g// z// g// z// g// z// g// z// g// z// g// z// g// z// g// z// g// z// +ff+ g// z// +fff+ g// z// g// z// |
+d// z// d// z// d// z// d// z// d// z// +ff+ d// z// +fff+ d// z// d// z// d// z// d// z// d// z// d// z// |
+g// z// g// z// g// z// g// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// |
+d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// d// z// +ff+ d// z// d// z// |
++fff+ A// z// A// z// +ff+ A// z// +fff+ A// z// A// z// +ff+ A// z// A// z// A// z// +fff+ A// z// +ff+ A// z// A// z// +fff+ A// z// |
+d// z// d// z// d// z// d// z// d// z// +ff+ d// z// +fff+ d// z// d// z// d// z// d// z// d// z// d// z// |
+G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// |
+d// z// +ff+ d// z// +fff+ d// z// d// z// D// z// D// z// D// z// D// z// D// z// D// z// D// z// D// z// |
+G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// |
+% Bar 90 (3:42)
+d// z// d// z// d// z// d// z// d// z// +ff+ d// z// +fff+ d// z// d// z// d// z// d// z// d// z// d// z// |
+G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// G// z// |
+A// z// A// z// A// z// A// z// A// z// A// z// A// z// A// z// A// z// A// z// A// z// +ff+ A// z// |
++fff+ A// z// +ff+ A// z// +f+ A// z// A// z// +mf+ A// z// A// z// A// z// A// z// A// z// A// z5/4 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 100 (4:07)
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+z6 |
+% Bar 110 (4:32)
+z6 |
+z6 |
+z6 |
+z +f+ E- +fff+ [E2-A2-] [E2A2-] |
+A6- |
+[^F2-A2] +ff+ [F2-A2-] [F2-A2-] |
++mf+ [^F6-A6-^f6-] |
+[^F4-A4-^f4-] [F-A-f-] [F/-A/f/-] [F//f//] z// |]
+

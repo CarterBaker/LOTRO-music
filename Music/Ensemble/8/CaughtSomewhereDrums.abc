@@ -1,0 +1,385 @@
+%abc-2.1
+%%song-title       Iron Maiden_-_Caught Somewhere In Time
+%%song-duration    8:06
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 8
+T: Iron Maiden_-_Caught Somewhere In Time (8:06) - Basic Drum
+%%part-name Basic Drum
+Z: Turinthi of Gladden
+M: 4/4
+Q: 166
+K: C maj
+
+%%Q: 106
++fff+ z664/53 |
+z664/53 |
+z664/53 |
+z664/53 |
+z664/53 |
+z664/53 |
+z664/53 |
+z332/53 [E83/53-A83/53-^A83/53-] [E249/212=A249/212^A249/212] z83/212 [^D83/53-E83/53-=A83/53-] [D249/212E249/212A249/212] z83/212 |
+%%Q: 124
+[^C,83/62^A83/62] C,83/62 [C,83/62E83/62] C,83/62 [C,83/62A83/62] C,83/62 [C,83/62E83/62] C,83/62 |
+% Bar 10 (0:20)
+[^C,83/62^A83/62] C,83/62 [C,83/62E83/62] [C,83/124-E83/124] [C,83/124E83/124] [C,83/124-A83/124] [C,83/124E83/124] [C,83/124-A83/124] [C,83/124A83/124]
+	[C,83/62E83/62] [C,83/124-E83/124] [C,83/124E83/124] |
+[^C,83/62^A83/62] C,83/62 [C,83/62E83/62] C,83/62 [C,83/62A83/62] C,83/62 [C,83/62E83/62] C,83/62 |
+[^C,83/62^A83/62] C,83/62 [C,83/62E83/62] [C,83/124-E83/124] [C,83/124E83/124] [C,83/124-A83/124] [C,83/124E83/124] [C,83/124-A83/124] [C,83/124A83/124]
+	[C,83/62E83/62] [C,83/124-E83/124] [C,83/124E83/124] |
+[^C,83/62^A83/62] C,83/62 [C,83/62E83/62] C,83/62 [C,83/62A83/62] C,83/62 [C,83/62E83/62] C,83/62 |
+[^C,83/62^A83/62] C,83/62 [C,83/62E83/62] [C,83/124-E83/124] [C,83/124E83/124] [C,83/124-A83/124] [C,83/124E83/124] [C,83/124-A83/124] [C,83/124A83/124]
+	[C,83/62E83/62] [C,83/124-E83/124] [C,83/124E83/124] |
+[^C,83/62^A83/62] C,83/62 [C,83/62E83/62] C,83/62 [C,83/62A83/62] C,83/62 [C,83/62E83/62] C,83/62 |
+[^C,83/62^A83/62] C,83/62 [C,83/62E83/62] [C,83/124-E83/124] [C,83/124E83/124] [C,83/124-A83/124] [C,83/124E83/124] [C,83/124-A83/124] [C,83/124A83/124]
+	[C,83/62E83/62] [C,83/124-E83/124] [C,83/124E83/124] |
+[^C,83/62^A83/62] C,83/62 [C,83/62E83/62] C,83/62 [C,83/62A83/62] C,83/62 [C,83/62E83/62] C,83/62 |
+[^C,83/62^A83/62] C,83/62 [C,83/62E83/62] [C,83/124-E83/124] [C,83/124E83/124] [C,83/124-A83/124] [C,83/124E83/124] [C,83/124-A83/124] [C,83/124A83/124]
+	[C,83/62E83/62] [C,83/124-E83/124] [C,83/124E83/124] |
+[^C,83/62^A83/62] C,83/62 [C,83/62E83/62] C,83/62 [C,83/62A83/62] C,83/62 [C,83/62E83/62] C,83/62 |
+% Bar 20 (0:39)
+[^C,83/62^A83/62] C,83/62 [C,83/62E83/62] [C,83/124-E83/124] [C,83/124E83/124] [C,83/124-A83/124] [C,83/124E83/124] [C,83/124-A83/124] [C,83/124A83/124]
+	[C,83/62E83/62] [C,83/124-E83/124] [C,83/124E83/124] |
+[^C,83/62^A83/62] C,83/62 [C,83/62E83/62] C,83/62 [C,83/62A83/62] C,83/62 [C,83/62E83/62] C,83/62 |
+[^C,83/62^A83/62] C,83/62 [C,83/62E83/62] [C,83/124-E83/124] [C,83/124E83/124] [C,83/124-A83/124] [C,83/124E83/124] [C,83/124-A83/124] [C,83/124A83/124]
+	[C,83/62E83/62] [C,83/124-E83/124] [C,83/124E83/124] |
+[^C,83/62^A83/62] C,83/62 [C,83/62E83/62] C,83/62 [C,83/62A83/62] C,83/62 [C,83/62E83/62] C,83/62 |
+[^C,83/62^A83/62] C,83/62 [C,83/62E83/62] [C,83/124-E83/124] [C,83/124E83/124] [C,83/124-A83/124] [C,83/124E83/124] [C,83/124-A83/124] [C,83/124A83/124]
+	[C,83/62E83/62] [C,83/124-E83/124] [C,83/124E83/124] |
+%%Q: 166
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+% Bar 30 (0:56)
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+% Bar 40 (1:10)
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,=A] [C,EA] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E=A] [C,A] |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+% Bar 50 (1:25)
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,=A^A] C, [C,G,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,=A^A] C, [C,E=A] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+% Bar 60 (1:39)
+[^C,^A] C, [C,E] C, [C,A] [C,=A] [C,EA] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E=A] [C,A] |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,=A^A] C, [C,G,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+% Bar 70 (1:54)
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,=A^A] C, [C,E=A] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+% Bar 80 (2:08)
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+% Bar 90 (2:23)
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+% Bar 100 (2:37)
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+% Bar 110 (2:51)
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,A^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+% Bar 120 (3:06)
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] C, [C,E] [C,G,] |
+[^C,A^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[E/A/^A/] E/ E/ E/ E/ E/ [^DE=A] E/ E/ E/ E/ E/ E/ E/ E/ |
+% Bar 130 (3:20)
+[EA^A] E/ E/ E/ E/ [^DE=A] E/ E/ E/ E/ E/ E/ E |
+[E/A/^A/] E/ E/ E/ E/ E/ [^DE=A] E/ E/ E/ E/ E E/ E/ |
+[EA^A] E/ E/ [^DE=A] [DEA] [DEA] [DEA] [DEA] [DEA] |
+[E/A/^A/] E/ E/ E/ E/ E/ [^DE=A] E/ E/ E/ E/ E/ E/ E/ E/ |
+[EA^A] E/ E/ E/ E/ [^DE=A] E/ E/ E/ E/ E/ E/ E |
+[E/A/^A/] E/ E/ E/ E/ E/ [^DE=A] E/ E/ E/ E/ E E/ E/ |
+[EA^A] E/ E/ [^DE=A] [DEA] [DEA] [DEA] [DEA] [DEA] |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+% Bar 140 (3:35)
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,E^A] [C,E] [C,EA] [C,E=A^A] C, [C,^D] [C,E] C, |
+[^C,E^A] [C,E] [C,EA] [C,E=A^A] C, [C,^D] [C,E] C, |
+[^C,E^A] [C,E] [C,EA] [C,E=A^A] C, [C,^D] [C,E] C, |
+[^C,E^A] [C,E] [C,EA] [C,E=A^A] C, [C,^D] [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+% Bar 150 (3:49)
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,E^A] [C,E] [C,EA] [C,E=A^A] C, [C,^D] [C,E] C, |
+[^C,E^A] [C,E] [C,EA] [C,E=A^A] C, [C,^D] [C,E] C, |
+[^C,E^A] [C,E] [C,EA] [C,E=A^A] C, [C,^D] [C,E] C, |
+% Bar 160 (4:04)
+[^C,E^A] [C,E] [C,EA] [C,E=A^A] C, [C,^D] [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+% Bar 170 (4:18)
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+% Bar 180 (4:33)
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+% Bar 190 (4:47)
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] [C,E=A] [C,EA] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] [C,E] [C,E] [C,A] [C,A] [C,E] [C,E] [C,A] |
+[^C,E] [C,E] [C,^A] z [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+% Bar 200 (5:02)
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+% Bar 210 (5:16)
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] [C,=A] [C,EA] C, [C,A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+% Bar 220 (5:31)
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E=A] [C,A] [C,A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,A^A] C, [C,G,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,A^A] C, [C,E=A] C, [C,A^A] C, [C,E] C, |
+% Bar 230 (5:45)
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+% Bar 240 (5:59)
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+% Bar 250 (6:14)
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+% Bar 260 (6:28)
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,=A^A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+% Bar 270 (6:43)
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+% Bar 280 (6:57)
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,=A^A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+% Bar 290 (7:12)
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+% Bar 300 (7:26)
+[^C,^A] C, [C,E] [C,G,] [C,=A^A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+% Bar 310 (7:41)
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,A] C, [C,E] C, |
+[^C,^A] C, [C,E] C, [C,=A^A] C, [C,E] C, |
+[^C,^A] C, [C,E] [C,G,] [C,=A^A] C, [C,E] C, |
+[^C,A^A] C, [C,E] C, [C,A] E/ E/ [C,A] E/ E/ |
+[^C,^A] E/ E/ [C,A] E/ E/ [C,A] E/ E/ [C,A] E/ E/ |
+[^C,^A] [C,E] [C,A] [C,E=A] [C,^A] E/ E/ [C,A] E/ E/ |
+% Bar 320 (7:55)
+[^C,^A] E/ E/ [C,A] E/ E/ [C,A] E/ E/ [C,A] E/ E/ |
+[^C,^A] [C,E] [C,A] [C,E=A] [C,^A] E/ E/ [C,A] E/ E/ |
+[^C,^A] E/ E/ [C,A] E/ E/ [C,A] E/ E/ [C,A] E/ E/ |
+[^C,^A] [C,E] [C,A] [C,E=A] [C,^A] E/ E/ [C,A] E/ E/ |
+[^C,^A] E/ E/ [C,A] E/ E/ [C,A] [C,E] [C,E] [C,A] |
+[^C,^A] [C,E] [C,E] [C,A] [C,E] [C,E] [C,A] z |
+[^C,3/2E3/2^A3/2] z5/2 [C,4-E4-=A4-^A4-] |
+[^C,2-E2-A2-^A2-] [C,3/2E3/2=A3/2^A3/2] z9/2 |]

@@ -1,0 +1,109 @@
+X: 1
+T: Ave Maria (2:44) - Lute of Ages
+%%part-name Lute of Ages
+Z: Turinthi of Gladden
+M: 4/4
+Q: 118
+K: C maj
+
++mp+ C +mf+ E- [E//G//-] G3/4 c e- [G//-e//] G3/4 c e |
+C E3/4- [E//G//-] G c e G c e |
+C D A +mp+ d +mf+ f A d f |
+C D A d f A d f |
+B, D G d f G +mp+ d +mf+ f |
+B, D G- [G//d//-] d3/4 f G d f |
++mp+ C3/4- +mf+ [C//E//-] E3/4- [E//G//-] G c e +mp+ G +mf+ c e |
+C E G c e G c e |
+C E G c e G c e |
+% Bar 10 (0:18)
++mp+ C3/4- +mf+ [C//E//-] E3/4 G- [G//c//-] c e G c e |
+C +mp+ D +mf+ A d f A d f |
+C D A d f A d f |
+B,3/4 z// D3/4 G- [G//d//-] d f G- [G//d//-] d3/4 f |
+B, D G d f +mp+ G +mf+ d f |
+C E G3/4- [G//c//-] c e G c3/4 e5/4 |
+C E3/4- [E//G//-] G c e G c e |
+C E A +mp+ e +mf+ a A e a |
+C E A e +mp+ a +mf+ A3/4 z// e a |
+C D ^F A d F3/4 A5/4 d |
+% Bar 20 (0:38)
+C3/4 z// D ^F3/4 A5/4 d F A +mp+ d |
++mf+ B, D G d g G d g |
+B, D3/4 z// G d g G d g |
++mp+ B, +mf+ C- [C//E//-] E3/4 G c- [E//-c//] E3/4 G c |
+B, C3/4- [C//E//-] E G c E G c |
+A, C E +mp+ G +mf+ c E G c |
+A, C E G c E G c |
+D A d ^f +mp+ c' +mf+ d +mp+ f +mf+ c' |
+D A d- [d//^f//-] f3/4 c' d f +mp+ c' |
+G3/4- +mf+ [G//B//-] B3/4- [B//d//-] d g b +mp+ d +mf+ g +mp+ b |
+% Bar 30 (0:58)
++mf+ G B d g +mp+ b +mf+ d g b |
+G ^A e g +mp+ ^c +mf+ e g +mp+ c |
+G3/4- +mf+ [G//^A//-] A3/4 e- [e//g//-] g +mp+ ^c +mf+ e g +mp+ c |
++mf+ F +mp+ A +mf+ d a d d a +mp+ d |
++mf+ F A d a d d a d |
+F3/4 z// ^G3/4 d- [d//f//-] f b d- [d//f//-] f3/4 b |
+F ^G d f b +mp+ d +mf+ f +mp+ b |
++mf+ E G c3/4- [c//g//-] g +mp+ c' +mf+ c g3/4 +mp+ c'5/4 |
++mf+ E G3/4- [G//c//-] c g c' c g +mp+ c' |
++mf+ E F A +mp+ c +mf+ f A c f |
+% Bar 40 (1:19)
+E F A c f A c f |
+D F A c f A3/4 c5/4 f |
+D F A3/4 c5/4 f A c +mp+ f |
++mf+ G, D G B f G B f |
+G, D G B f3/4 z// G B f |
++mp+ C +mf+ E- [E//G//-] G3/4 c e- [G//-e//] G3/4 c e |
+C E3/4- [E//G//-] G c e G c e |
+C G ^A +mp+ c +mf+ e A c e |
+C G ^A c e A c e |
+F, F A c e A +mp+ c +mf+ e |
+% Bar 50 (1:39)
+F, F A c e A c e |
++mp+ ^F,3/4- +mf+ [F,//C//-] C3/4- [C//A//-] A c ^d +mp+ A +mf+ c d |
+^F, C A c ^d A c d |
+G, G B c ^d B c d |
++mp+ G,3/4- +mf+ [G,//G//-] G3/4 B- [B//c//-] c ^d B c d |
+^G, F B c d B c d |
++mp+ ^G,3/4- +mf+ [G,//F//-] F3/4 B- [B//c//-] c d B c d |
+G, +mp+ F +mf+ G B d G B d |
+G, F G B d G B d |
+G,3/4 z// E3/4 G- [G//c//-] c e G c e |
+% Bar 60 (2:00)
+G, E G c e +mp+ G +mf+ c e |
+G, D G3/4- [G//c//-] c f G c3/4 f5/4 |
+G, D3/4- [D//G//-] G c f G c f |
+G, D G +mp+ B +mf+ f G B f |
+G, D G B f G B f |
+G, ^D A c ^f A3/4 c5/4 f |
+G, ^D A3/4 c5/4 ^f A3/4 z// c +mp+ f |
++mf+ G, E G c g G c g |
+G, E G c g G c g |
++mp+ G, +mf+ D- [D//G//-] G3/4 c f- [G//-f//] G3/4 c f |
+% Bar 70 (2:20)
+G, D3/4- [D//G//-] G c f G c f |
+G, D G +mp+ B +mf+ f G B f |
+G, D G B f G B f |
++mp+ C,- [C,-C-] +mf+ [C,-C-G] [C,-C-^A] [C,-C-e] [C,-C-G] +mp+ [C,-C-A] +mf+ [C,//C//e//-] e3/4 |
+C,- +mp+ [C,-C-] +mf+ [C,-C-G-] [C,//-C//-G//^A//-] [C,3/4-C3/4-A3/4] [C,-C-e] [C,-C-G] [C,-C-A] [C,/C/e/-] e/ |
++mp+ C,- [C,-C-] +f+ [C,-C-F-] [C,//-C//-F//A//-] [C,3/4-C3/4-A3/4-] +mf+ [C,//-C//-A//c//-] [C,3/4-C3/4-c3/4] +f+ [C,-C-f-] +mf+ [C,//-C//-c//-f//]
+	[C,3/4-C3/4-c3/4] [C,-C-A-] |
+[C,//-C//-A//c//-] [C,3/4-C3/4-c3/4-] +f+ [C,/-C/-A/-c/] [C,/-C/-A/] [C,-C-F] [C,-C-A] +mf+ [C,-C-F-] +f+ [C,//-C//-D//-F//] [C,3/4-C3/4-D3/4-] +mf+
+	[C,//-C//-D//F//-] [C,3/4-C3/4-F3/4-] [C,//-C//-D//-F//] [C,/C/D/-] D//- |
++mp+ [B,//-D//] B,- [C,11/4-B,11/4-]
+	%%Q: 112
+	[C,59/14-B,59/14-] |
+%%Q: 108
+[C,59/27-B,59/27-]
+	%%Q: 104
+	[C,59/26-B,59/26-]
+	%%Q: 86
+	[C,118/43-B,118/43-]
+	%%Q: 74
+	[C,118/37-B,118/37-] |
+%%Q: 110
+[C,59/55-B,59/55-] [C,177/220B,177/220] z59/220 +p+ C,118/55- C,236/55- |
+% Bar 80 (2:41)
+C,472/55- |
+C,118/55 z118/55 z236/55 |]

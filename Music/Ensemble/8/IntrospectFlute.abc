@@ -1,0 +1,108 @@
+%abc-2.1
+%%song-title       Epica_-_Introspect
+%%song-duration    4:00
+%%song-transcriber Turinthi of Gladden
+%%abc-creator Maestro v3.1.5
+%%export-timestamp 2024-03-23 16:25:39
+%%swing-rhythm true
+%%mix-timings true
+%%abc-version 2.1
+
+X: 4
+T: Epica_-_Introspect (4:00) - Basic Flute
+%%part-name Basic Flute
+%%made-for Basic Flute
+Z: Turinthi of Gladden
+M: 4/4
+Q: 80
+K: C maj
+L: 1/8
+
++mp+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:27)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:57)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:27)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+G3 ^F3 E2 |
+% Bar 40 (1:57)
+z E/ ^F/ G/ A/ B/ c/ d2 c/ B/ A |
+z G/ ^F/ G3 E/ F/ G/ A/ B/ c/ |
+d3/2 e// d// c/ B/ A3/2 B// A// G/ ^F/ G2 |
+E/ ^F/ G A B c4 |
+z2 B/ z5/2 B A B |
+c3 e3 d2 |
+z E,3 e z3 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (2:27)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (2:57)
+z8 |
+z8 |
+z8 |
+z8 |
+z4 c4 |
+B A B6 |
+c4 B A B2 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (3:27)
+z4 +mf+ [^C,3A,3A3] [^G,^G] |
+z2 [^F,3-^F3] [F,/-F/] [F,/^G/] A/ B/ ^c/ d/ |
+[^C2-e2] [C/-d/] [C/-^c/] [C2-B2] [C/-A/] [C/^G/] [C2A2] |
+z ^F/ ^G/ A/ B/ ^c/ d/ [^C3/2-e3/2] [E,//C//-] [C//-e//] [C/-d/] [C/-c/] [CB] |
+z/ ^c// B// A/ ^G/ A2 ^F/ G/ A B c |
+[A,6d6] [A,/-^c/] A,/ z |
+z [A,^c] [^G,B] [A,c] [A,3-d3] [E,A,] |
+z2 [^C3E3e3] [E,3C3F3] |
+z3 [E,4^C4^F4] z |
+z [E,3A,3^F3A3] [E,4^G,4E4^G4] |
+% Bar 80 (3:57)
+z5 [E,3^A,3^F3^A3] |]

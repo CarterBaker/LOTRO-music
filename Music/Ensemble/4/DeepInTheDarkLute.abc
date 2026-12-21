@@ -1,0 +1,122 @@
+X: 1
+T: Deep in the Dark (3:07) - Lute of Ages
+%%part-name Lute of Ages
+C: Richard & Robert Sherman
+Z: Jacob Patrick Rourke
+M: 4/4
+Q: 135
+K: C maj
+
+%%Q: 75
++pp+ z72/5 |
+z72/5 |
+z72/5 |
+z72/5 |
+z72/5 |
+z36/5
+	%%Q: 90
+	z6 |
+z12 |
+z12 |
+z12 |
+% Bar 10 (0:26)
+z12 |
+z12 |
+z6
+	%%Q: 120
+	z9/2 |
+z9 |
+z9 |
+z9 |
+z9 |
+z9 |
+z9/2
+	%%Q: 135
+	[C,c'] [^D,^d] [G,C^Dcdg] [D,c] |
+[G,C^Dc^dg] [^D,g] [C,c'] [D,d] [G,CDcdg] [D,c] [G,CDcdg] [D,g] |
+% Bar 20 (0:48)
+[C,c'] [F,f] [^G,CFcf^g] [F,c] [G,CFcfg] [F,g] [C,c'] [F,f] |
+[^G,CFcf^g] [F,c] [G,CFcfg] [F,g] [C,c'] [^D,^d] [=G,C^Dcd=g] [D,c] |
+[G,C^Dc^dg] [^D,g] [C,c'] [D,d] [G,CDcdg] [D,c] [G,CDcdg] [D,g] |
+[C,c'] [F,f] [^G,CFcf^g] [F,c] [G,CFcfg] [F,g] [C,c'] [^D,^d] |
+[G,C^Dc^dg] [^D,c] [G,CDcdg] [D,g] [C,c'] [D,d] [G,CDcdg] [D,c] |
+[G,C^Dc^dg] [^D,g] [C,c'] [D,d] [G,CDcdg] [D,c] [G,CDcdg] [D,g] |
+[G,B] [B,d] [DFGfg] [B,d] [DFGfg] [B,d] [G,B] [B,d] |
+[DFGfg] [B,d] [DFGfg] [B,d] [C,c'] [^D,^d] [G,C^Dcdg] [D,c] |
+[G,C^Dc^dg] [^D,g] [C,c'] [D,d] [G,CDcdg] [D,c] [G,CDcdg] [D,g] |
+[C,c'] [F,f] [^G,CFcf^g] [F,c] [G,CFcfg] [F,g] [C,c'] [F,f] |
+% Bar 30 (1:06)
+[^G,CFcf^g] [F,c] [G,CFcfg] [F,g] [=G,B] [B,d] [DFGf=g] [B,d] |
+[DFGfg] [B,d] [G,B] [B,d] [DFGfg] [B,d] [DFGfg] [B,d] |
+[C,c'] [^D,^d] [G,C^Dcdg] [D,c] [G,CDcdg] [D,g] [C,c'] [D,d] |
+[G,C^Dc^dg] [^D,c] [G,CDcdg] [D,g] [C,c'] [F,f] [^G,CFcf^g] [F,c] |
+[^G,CFcf^g] [F,g] [C,c'] [F,f] [G,CFcfg] [F,c] [G,CFcfg] [F,g] |
+[C,c'] [^D,^d] [G,C^Dcdg] [D,c] [G,CDcdg] [D,g] [C,c'] [D,d] |
+[G,C^Dc^dg] [^D,c] [G,CDcdg] [D,g] [C,c'] [F,f] [^G,CFcf^g] [F,c] |
+[^G,CFcf^g] [F,g] [C,c'] [^D,^d] [=G,C^Dcd=g] [D,c] [G,CDcdg] [D,g] |
+[C,c'] [^D,^d] [G,C^Dcdg] [D,c] [G,CDcdg] [D,g] [C,c'] [D,d] |
+[G,C^Dc^dg] [^D,c] [G,CDcdg] [D,g] [G,B] [B,=d] [=DFGfg] [B,d] |
+% Bar 40 (1:23)
+[DFGfg] [B,d] [G,B] [B,d] [DFGfg] [B,d] [DFGfg] [B,d] |
+[C,c'] [^D,^d] [G,C^Dcdg] [D,c] [G,CDcdg] [D,g] [C,c'] [D,d] |
+[G,C^Dc^dg] [^D,c] [G,CDcdg] [D,g] [C,c'] [F,f] [^G,CFcf^g] [F,c] |
+[^G,CFcf^g] [F,g] [C,c'] [F,f] [G,CFcfg] [F,c] [G,CFcfg] [F,g] |
+[G,B] [B,d] [DFGfg] [B,d] [DFGfg] [B,d] [G,B] [B,d] |
+[DFGfg] [B,d] [DFGfg] [B,d] [C,c'] [^D,^d] [G,C^Dcdg] [D,c] |
+[G,C^Dc^dg] [^D,g] [C,c'] [D,d] [G,CDcdg] [D,c] [G,CDcdg] [D,g] |
+[^A,^a] [F,f] [F,A,DF^Ad] [F,f] [F,A,DFAd] [F,f] [A,a] [F,f] |
+[F,^A,DF^Ad] [F,f] [F,A,DFAd] [F,f] [A,^a] [F,f] [F,A,DFAd] [F,f] |
+[F,^A,DF^Ad] [F,f] [A,^a] [G,g] [G,A,^DGA^d] [G,g] [G,A,DGAd] [G,g] |
+% Bar 50 (1:41)
+[^A,^a] [G,g] [G,A,^DG^A^d] [G,g] [G,A,DGAd] [G,g] [A,a] [G,g] |
+[G,^A,^DG^A^d] [G,g] [G,A,DGAd] [G,g] [A,^a] [G,g] [G,A,DGAd] [G,g] |
+[G,^A,^DG^A^d] [G,g] [A,^a] [G,g] [G,A,DGAd] [G,g] [G,A,DGAd] [G,g] |
+[^A,^a] [F,f] [F,A,DF^Ad] [F,f] [F,A,DFAd] [F,f] [A,a] [F,f] |
+[F,^A,DF^Ad] [F,f] [F,A,DFAd] [F,f] [A,^a] [F,f] [F,A,DFAd] [F,f] |
+[F,^A,DF^Ad] [F,f]
+	%%Q: 105
+	[G,18/7-D18/7-F18/7-^G18/7-] [G,18/7-D18/7-F18/7-G18/7-] [G,9/7-D9/7-F9/7-G9/7-] [G,27/28D27/28F27/28G27/28] z9/28 |
+%%Q: 90
+z12 |
+z12 |
+z12 |
+z12 |
+% Bar 60 (2:03)
+z12 |
+z12 |
+z12 |
+z12 |
+z12 |
+z12 |
+z12 |
+z12 |
+z12 |
+z12 |
+% Bar 70 (2:29)
+z12 |
+%%Q: 135
+[C,c'] [^D,^d] [G,C^Dcdg] [D,c] [G,CDcdg] [D,g] [C,c'] [D,d] |
+[G,C^Dc^dg] [^D,c] [G,CDcdg] [D,g] [C,c'] [F,f] [^G,CFcf^g] [F,c] |
+[^G,CFcf^g] [F,g] [C,c'] [F,f] [G,CFcfg] [F,c] [G,CFcfg] [F,g] |
+[C,c'] [^D,^d] [G,C^Dcdg] [D,c] [G,CDcdg] [D,g] [C,c'] [D,d] |
+[G,C^Dc^dg] [^D,c] [G,CDcdg] [D,g] [C,c'] [F,f] [^G,CFcf^g] [F,c] |
+[^G,CFcf^g] [F,g] [C,c'] [^D,^d] [=G,C^Dcd=g] [D,c] [G,CDcdg] [D,g] |
+[C,c'] [^D,^d] [G,C^Dcdg] [D,c] [G,CDcdg] [D,g] [C,c'] [D,d] |
+[G,C^Dc^dg] [^D,c] [G,CDcdg] [D,g] [G,B] [B,=d] [=DFGfg] [B,d] |
+[DFGfg] [B,d] [G,B] [B,d] [DFGfg] [B,d] [DFGfg] [B,d] |
+% Bar 80 (2:48)
+[C,c'] [^D,^d] [G,C^Dcdg] [D,c] [G,CDcdg] [D,g] [C,c'] [D,d] |
+[G,C^Dc^dg] [^D,c] [G,CDcdg] [D,g]
+	%%Q: 105
+	[C,9/7c'9/7] [F,9/7f9/7] [^G,9/7C9/7F9/7c9/7f9/7^g9/7] [F,9/7c9/7] |
+[^G,9/7C9/7F9/7c9/7f9/7^g9/7] [F,9/7g9/7] [C,9/7c'9/7] [F,9/7f9/7] [G,9/7C9/7F9/7c9/7f9/7g9/7] [F,9/7c9/7] [G,9/7C9/7F9/7c9/7f9/7g9/7] [F,9/7g9/7] |
+%%Q: 90
+[G,3/2B3/2] [B,3/2d3/2] [D3/2F3/2G3/2f3/2g3/2] [B,3/2d3/2] [D3/2F3/2G3/2f3/2g3/2] [B,3/2d3/2] [G,3/2B3/2] [B,3/2d3/2] |
+[D3/2F3/2G3/2f3/2g3/2] [B,3/2d3/2] [D3/2F3/2G3/2f3/2g3/2] [B,3/2d3/2]
+	%%Q: 82
+	[C,135/82c'135/82] [^D,135/82^d135/82] [G,135/82C135/82^D135/82c135/82d135/82g135/82] [D,135/82c135/82] |
+[G,135/82C135/82^D135/82c135/82^d135/82g135/82] [^D,135/82g135/82] [C,135/82c'135/82] [F,135/82f135/82] [^G,135/82C135/82F135/82c135/82f135/82^g135/82]
+	[F,135/82c135/82] [G,135/82C135/82F135/82c135/82f135/82g135/82] [F,135/82g135/82] |
+[C,135/82c'135/82] [^D,135/82^d135/82] [G,135/82C135/82^D135/82c135/82d135/82g135/82] [D,135/82c135/82] [G,135/82C135/82D135/82c135/82d135/82g135/82]
+	[D,135/82g135/82] [C135/41-d135/41-g135/41-c'135/41-] |
+[C135/41-^d135/41-g135/41-c'135/41-] [C135/82-d135/82-g135/82-c'135/82-] [C405/328d405/328g405/328c'405/328] z2295/328 |]

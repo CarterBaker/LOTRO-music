@@ -1,0 +1,99 @@
+X: 21
+T: The Mewlips (2:42) - Lute of Ages
+%%part-name Lute of Ages
+%%made-for Lute of Ages
+Z: k&r
+M: 4/4
+Q: 120
+K: C maj
+L: 1/8
+
++mf+ [^D,/^d/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+b/ z/ z [^A,/D/^a/] z/ z a/ z/ z [^D,/^D/^d/] z/ z |
+[G,/g/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+b/ z/ z [^A,/D/^a/] z/ z [^G,/^g/] z/ z [=G,/^D/=g/] z/ z |
+[^D,/^d/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+b/ z/ z [^A,/D/^a/] z/ z a/ z/ z [^D,/^D/^d/] z/ z |
+[B,/b/] z/ z [^A,/^a/] z/ z [^D,/^d/] z/ z [G,/g/] z/ z |
+[^A,/^a/] z/ z [^G,/^g/] z/ z [A,/a/] z/ z [B,/b/] z/ z |
+[^D,/^d/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+% Bar 10 (0:18)
+b/ z/ z [^A,/D/^a/] z/ z a/ z/ z [^D,/^D/^d/] z/ z |
+[G,/g/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+b/ z/ z [^A,/D/^a/] z/ z [^G,/^g/] z/ z [=G,/^D/=g/] z/ z |
+[^D,/^d/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+b/ z/ z [^A,/D/^a/] z/ z a/ z/ z [^D,/^D/^d/] z/ z |
+[B,/b/] z/ z [^A,/^a/] z/ z [^D,/^d/] z/ z [G,/g/] z/ z |
+[^A,/^a/] z/ z [^G,/^g/] z/ z [A,/a/] z/ z [B,/b/] z/ z |
+[^D,/^d/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+b/ z/ z [^A,/D/^a/] z/ z a/ z/ z [^D,/^D/^d/] z/ z |
+[G,/g/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+% Bar 20 (0:38)
+b/ z/ z [^A,/D/^a/] z/ z [^G,/^g/] z/ z [=G,/^D/=g/] z/ z |
+[^D,/^d/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+b/ z/ z [^A,/D/^a/] z/ z a/ z/ z [^D,/^D/^d/] z/ z |
+[B,/b/] z/ z [^A,/^a/] z/ z [^D,/^d/] z/ z [G,/g/] z/ z |
+[^A,/^a/] z/ z [^G,/^g/] z/ z [A,/a/] z/ z [B,/b/] z/ z |
+[^D/g/] z/ z [^G/^g/] z/ D/ z/ [G/^a/] z/ ^A/ z/ [B/b/] z/ D/ z/ |
+[B/^d/] z/ ^A/ z/ [G/=d/] z/ ^D/ z/ [G/b/] z/ B/ z/ [A/^a/] z/ G/ z/ |
+[^D/b/] z/ G/ z/ [^G/^g/] z/ D/ z/ [G/^d/] z/ ^A/ z/ [B/g/] z/ D/ z/ |
+[B/^a/] z/ ^A/ z/ [G/g/] z/ ^D/ z/ [A/^d/] z/ D/ z/ [B/=d/] z/ D/ z/ |
+[^A/g/] z/ ^D/ z/ [^G/^g/] z/ D/ z/ [G/^a/] z/ A/ z/ [B/b/] z/ D/ z/ |
+% Bar 30 (0:58)
+[B/^d/] z/ ^A/ z/ [G/=d/] z/ ^D/ z/ [G/b/] z/ B/ z/ [A/^a/] z/ G/ z/ |
+[^D/b/] z/ G/ z/ [^G/^g/] z/ D/ z/ [^A/^a/] z/ D/ z/ [B/b/] z/ D/ z/ |
+[^A/^a/] z/ ^D/ z/ [^G/^g/] z/ D/ z/ [=G/=g/] z/ D/ z/ [D/^d/] z/ D/ z/ |
+[^D/g/] z/ z [^G/^g/] z/ D/ z/ [G/^a/] z/ ^A/ z/ [B/b/] z/ D/ z/ |
+[B/^d/] z/ ^A/ z/ [G/=d/] z/ ^D/ z/ [G/b/] z/ B/ z/ [A/^a/] z/ G/ z/ |
+[^D/b/] z/ G/ z/ [^G/^g/] z/ D/ z/ [G/^d/] z/ ^A/ z/ [B/g/] z/ D/ z/ |
+[B/^a/] z/ ^A/ z/ [G/g/] z/ ^D/ z/ [A/^d/] z/ D/ z/ [B/=d/] z/ D/ z/ |
+[^A/g/] z/ ^D/ z/ [^G/^g/] z/ D/ z/ [G/^a/] z/ A/ z/ [B/b/] z/ D/ z/ |
+[B/^d/] z/ ^A/ z/ [G/=d/] z/ ^D/ z/ [G/b/] z/ B/ z/ [A/^a/] z/ G/ z/ |
+[^D/b/] z/ G/ z/ [^G/^g/] z/ D/ z/ [^A/^a/] z/ D/ z/ [B/b/] z/ D/ z/ |
+% Bar 40 (1:18)
+[^A/^a/] z/ ^D/ z/ [^G/^g/] z/ D/ z/ [=G/=g/] z/ D/ z/ [D/^d/] z/ D/ z/ |
+[^D,/^d/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+b/ z/ z [^A,/D/^a/] z/ z a/ z/ z [^D,/^D/^d/] z/ z |
+[G,/g/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+b/ z/ z [^A,/D/^a/] z/ z [^G,/^g/] z/ z [=G,/^D/=g/] z/ z |
+[^D,/^d/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+b/ z/ z [^A,/D/^a/] z/ z a/ z/ z [^D,/^D/^d/] z/ z |
+[B,/b/] z/ z [^A,/^a/] z/ z [^D,/^d/] z/ z [G,/g/] z/ z |
+[^A,/^a/] z/ z [^G,/^g/] z/ z [A,/a/] z/ z [B,/b/] z/ z |
+[^D,/^d/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+% Bar 50 (1:38)
+b/ z/ z [^A,/D/^a/] z/ z a/ z/ z [^D,/^D/^d/] z/ z |
+[G,/g/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+b/ z/ z [^A,/D/^a/] z/ z [^G,/^g/] z/ z [=G,/^D/=g/] z/ z |
+[^D,/^d/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+b/ z/ z [^A,/D/^a/] z/ z a/ z/ z [^D,/^D/^d/] z/ z |
+[B,/b/] z/ z [^A,/^a/] z/ z [^D,/^d/] z/ z [G,/g/] z/ z |
+[^A,/^a/] z/ z [^G,/^g/] z/ z [A,/a/] z/ z [B,/b/] z/ z |
+[^D,/^d/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+b/ z/ z [^A,/D/^a/] z/ z a/ z/ z [^D,/^D/^d/] z/ z |
+[G,/g/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+% Bar 60 (1:58)
+b/ z/ z [^A,/D/^a/] z/ z [^G,/^g/] z/ z [=G,/^D/=g/] z/ z |
+[^D,/^d/] z/ z [^G,/^D/^g/] z/ z g/ z/ z [B,/D/b/] z/ z |
+b/ z/ z [^A,/D/^a/] z/ z a/ z/ z [^D,/^D/^d/] z/ z |
+[B,/b/] z/ z [^A,/^a/] z/ z [^D,/^d/] z/ z [G,/g/] z/ z |
+[^A,/^a/] z/ z [^G,/^g/] z/ z [A,/a/] z/ z [B,/b/] z/ z |
+[^D/g/] z/ z [^G/^g/] z/ D/ z/ [G/^a/] z/ ^A/ z/ [B/b/] z/ D/ z/ |
+[B/^d/] z/ ^A/ z/ [G/=d/] z/ ^D/ z/ [G/b/] z/ B/ z/ [A/^a/] z/ G/ z/ |
+[^D/b/] z/ G/ z/ [^G/^g/] z/ D/ z/ [G/^d/] z/ ^A/ z/ [B/g/] z/ D/ z/ |
+[B/^a/] z/ ^A/ z/ [G/g/] z/ ^D/ z/ [A/^d/] z/ D/ z/ [B/=d/] z/ D/ z/ |
+[^A/g/] z/ ^D/ z/ [^G/^g/] z/ D/ z/ [G/^a/] z/ A/ z/ [B/b/] z/ D/ z/ |
+% Bar 70 (2:18)
+[B/^d/] z/ ^A/ z/ [G/=d/] z/ ^D/ z/ [G/b/] z/ B/ z/ [A/^a/] z/ G/ z/ |
+[^D/b/] z/ G/ z/ [^G/^g/] z/ D/ z/ [^A/^a/] z/ D/ z/ [B/b/] z/ D/ z/ |
+[^A/^a/] z/ ^D/ z/ [^G/^g/] z/ D/ z/ [=G/=g/] z/ D/ z/ [D/^d/] z/ D/ z/ |
+[^D/g/] z/ z [^G/^g/] z/ D/ z/ [G/^a/] z/ ^A/ z/ [B/b/] z/ D/ z/ |
+[B/^d/] z/ ^A/ z/ [G/=d/] z/ ^D/ z/ [G/b/] z/ B/ z/ [A/^a/] z/ G/ z/ |
+[^D/b/] z/ G/ z/ [^G/^g/] z/ D/ z/ [G/^d/] z/ ^A/ z/ [B/g/] z/ D/ z/ |
+[B/^a/] z/ ^A/ z/ [G/g/] z/ ^D/ z/ [A/^d/] z/ D/ z/ [B/=d/] z/ D/ z/ |
+[^A/g/] z/ ^D/ z/ [^G/^g/] z/ D/ z/ [G/^a/] z/ A/ z/ [B/b/] z/ D/ z/ |
+[B/^d/] z/ ^A/ z/ [G/=d/] z/ ^D/ z/ [G/b/] z/ B/ z/ [A/^a/] z/ G/ z/ |
+[^D/b/] z/ G/ z/ [^G/^g/] z/ D/ z/ [^A/^a/] z/ D/ z/ [B/b/] z/ D/ z/ |
+% Bar 80 (2:38)
+[^A/^a/] z/ ^D/ z/ [^G/^g/] z/ D/ z/ [=G/=g/] z/ D/ z/ [D/^d/] z/ D/ z/ |
+z5 |]

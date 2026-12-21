@@ -1,0 +1,122 @@
+%abc-2.1
+%%song-title       My Last Resort
+%%song-duration    3:17
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 1
+T: My Last Resort (3:17) - Basic Lute
+%%part-name Basic Lute
+Z: Kaoss of Gladden
+M: 4/4
+Q: 92
+K: C maj
+
++fff+ z8 |
+z8 |
+z8 |
+[E-G-B-] [E//G//B//] z11/4 +ff+ [D-^F-A-] [D//F//A//] z11/4 |
++fff+ [C-E-G-] [C//E//G//] z11/4 +ff+ [B,-^F-] [B,//F//] z3/4 +fff+ [D-F-A-] [D//F//A//] z3/4 |
+[E-G-B-] [E//G//B//] z11/4 [D-^F-A-] [D//F//A//] z11/4 |
+[C-E-G-] [C//E//G//] z11/4 +ff+ [B,-^F-] [B,//F//] z3/4 [D-F-A-] [D//F//A//] z3/4 |
+[E-G-B-] [E//G//B//] z11/4 +fff+ [D-^F-A-] [D//F//A//] z11/4 |
+[C-E-G-] [C//E//G//] z11/4 [B,-^F-] [B,//F//] z3/4 +ff+ [D-F-A-] [D//F//A//] z3/4 |
+% Bar 10 (0:23)
++fff+ [E-G-B-] [E//G//B//] z11/4 [D-^F-A-] [D//F//A//] z11/4 |
+[C-E-G-] [C//E//G//] z11/4 [B,-^F-] [B,//F//] z3/4 [D-F-A-] [D//F//A//] z3/4 |
++ff+ [E-G-B-] [E//G//B//] z11/4 [D-^F-A-] [D//F//A//] z11/4 |
++fff+ [C-E-G-] [C//E//G//] z11/4 +ff+ [B,-^F-] [B,//F//] z3/4 +fff+ [D-F-A-] [D//F//A//] z3/4 |
+[E-G-B-] [E//G//B//] z11/4 [D-^F-A-] [D//F//A//] z11/4 |
++ff+ [C-E-G-] [C//E//G//] z11/4 [B,-^F-] [B,//F//] z3/4 [D-F-A-] [D//F//A//] z3/4 |
++fff+ [E-G-B-] [E//G//B//] z11/4 +ff+ [D-^F-A-] [D//F//A//] z11/4 |
++fff+ [C-E-G-] [C//E//G//] z11/4 +ff+ [B,-^F-] [B,//F//] z3/4 [D-F-A-] [D//F//A//] z3/4 |
+%%Q: 184
+[E4B4] |
++f+ [C4G4] |
+% Bar 20 (0:46)
++ff+ [D2-A2-^f2] +fff+ [D2-A2-g2] |
++ff+ [D2-A2-a2] [D2A2^f2] |
+[E4B4] |
++fff+ [C4G4] |
++ff+ [D2-A2-^f2] [D2-A2-g2] |
++fff+ [D4A4a4] |
+%%Q: 92
+[E-G-B-] [E//G//B//] z11/4 +ff+ [D-^F-A-] [D//F//A//] z11/4 |
++fff+ [C-E-G-] [C//E//G//] z11/4 [B,-^F-] [B,//F//] z3/4 +ff+ [D-F-A-] [D//F//A//] z3/4 |
+[E-G-B-] [E//G//B//] z11/4 +fff+ [D-^F-A-] [D//F//A//] z11/4 |
+[C-E-G-] [C//E//G//] z11/4 +ff+ [B,-^F-] [B,//F//] z3/4 +fff+ [D-F-A-] [D//F//A//] z3/4 |
+% Bar 30 (1:05)
+[E-G-B-] [E//G//B//] z11/4 +ff+ [D-^F-A-] [D//F//A//] z11/4 |
++fff+ [C-E-G-] [C//E//G//] z11/4 [B,-^F-] [B,//F//] z3/4 +ff+ [D-F-A-] [D//F//A//] z3/4 |
++fff+ [E-G-B-] [E//G//B//] z11/4 [D-^F-A-] [D//F//A//] z11/4 |
++ff+ [C-E-G-] [C//E//G//] z11/4 +fff+ [B,-^F-] [B,//F//] z3/4 +ff+ [D-F-A-] [D//F//A//] z3/4 |
++fff+ [E-G-B-] [E//G//B//] z11/4 +ff+ [D-^F-A-] [D//F//A//] z11/4 |
+[C-E-G-] [C//E//G//] z11/4 +fff+ [B,-^F-] [B,//F//] z3/4 +ff+ [D-F-A-] [D//F//A//] z3/4 |
+%%Q: 184
+[E4B4] |
++fff+ [C4G4] |
++ff+ [D2-A2-^f2] [D2-A2-g2] |
++f+ [D2-A2-a2] +fff+ [D2A2^f2] |
+% Bar 40 (1:26)
+[E4B4] |
++ff+ [C4G4] |
++fff+ [D2-A2-^f2] +ff+ [D2-A2-g2] |
+[D2-A2-a2] [D2A2^f2] |
+%%Q: 92
+[E4G4B4] [C4G4] |
++fff+ [G,4D4] +ff+ [B,4D4^F4] |
++fff+ [E4G4B4] [C4G4] |
+[G,4D4] +ff+ [B,4E4^F4] |
+[E4G4B4] [G,4D4] |
++fff+ [C4G4] [B,4^F4] |
+% Bar 50 (1:46)
+[E4G4B4] [G,4D4] |
++ff+ [C4G4] +fff+ [B,4^F4] |
++ff+ [E-G-B-] [E//G//B//] z11/4 +fff+ [D-^F-A-] [D//F//A//] z11/4 |
++ff+ [C-E-G-] [C//E//G//] z11/4 [B,-^F-] [B,//F//] z3/4 [D-F-A-] [D//F//A//] z3/4 |
+[E-G-B-] [E//G//B//] z11/4 +fff+ [D-^F-A-] [D//F//A//] z11/4 |
++f+ [C-E-G-] [C//E//G//] z11/4 +ff+ [B,-^F-] [B,//F//] z3/4 +fff+ [D-F-A-] [D//F//A//] z3/4 |
+[E-G-B-] [E//G//B//] z11/4 [D-^F-A-] [D//F//A//] z11/4 |
++ff+ [C-E-G-] [C//E//G//] z11/4 [B,-^F-] [B,//F//] z3/4 +fff+ [D-F-A-] [D//F//A//] z3/4 |
++f+ [E-G-B-] [E//G//B//] z11/4 +fff+ [D-^F-A-] [D//F//A//] z11/4 |
++ff+ [C-E-G-] [C//E//G//] z11/4 +fff+ [B,-^F-] [B,//F//] z3/4 [D-F-A-] [D//F//A//] z3/4 |
+% Bar 60 (2:13)
++ff+ [E-G-B-] [E//G//B//] z11/4 [D-^F-A-] [D//F//A//] z11/4 |
++fff+ [C-E-G-] [C//E//G//] z11/4 [B,-^F-] [B,//F//] z3/4 +ff+ [D-F-A-] [D//F//A//] z3/4 |
++fff+ [E-G-B-] [E//G//B//] z11/4 [D-^F-A-] [D//F//A//] z11/4 |
+[C-E-G-] [C//E//G//] z11/4 +ff+ [B,-^F-] [B,//F//] z3/4 +fff+ [D-F-A-] [D//F//A//] z3/4 |
+%%Q: 184
+[E4B4] |
++ff+ [C4G4] |
++fff+ [D2-A2-^f2] +ff+ [D2-A2-g2] |
++fff+ [D2-A2-a2] +ff+ [D2A2^f2] |
+[E4B4] |
++fff+ [C4G4] |
+% Bar 70 (2:31)
+[D2-A2-^f2] +f+ [D2-A2-g2] |
++ff+ [D4A4a4] |
+[E4G4B4] |
++fff+ [C4G4] |
+[G,4D4] |
++ff+ [B,4D4^F4] |
++fff+ [E4G4B4] |
+[C4G4] |
++ff+ [G,4D4] |
++fff+ [B,4E4^F4] |
+% Bar 80 (2:44)
+%%Q: 92
+[E4G4B4] [C4G4] |
+[D2-^F2-A2-^f2] [D2-F2-A2-g2] [D2-F2-A2-a2] [D2F2A2f2] |
+[E4G4B4] [C4G4] |
++ff+ [D2-^F2-A2-^f2] +fff+ [D2-F2-A2-g2] +ff+ [D2-F2-A2-a2] [D2F2A2f2] |
+[E4G4B4] [C4G4] |
+[D4^F4A4] +fff+ [E4G4B4] |
+[C4G4] +ff+ [D2-^F2-A2-^f2] [D2-F2-A2-g2] |
+[D2-^F2-A2-a2] [D2F2A2^f2] +fff+ [E4G4B4] |
++ff+ [C4G4] +fff+ [D2-^F2-A2-^f2] +ff+ [D2-F2-A2-g2] |
++fff+ [D2-^F2-A2-a2] [D2F2A2^f2] [E4G4B4] |
+% Bar 90 (3:10)
+[C4G4] [D2-^F2-A2-^f2] [D2-F2-A2-g2] |
++ff+ [D2-^F2-A2-a2] [D2F2A2^f2] [E4-G4-B4-] |
+[E3/2G3/2B3/2] z/ +fff+ [EGB] z z4 |]
+

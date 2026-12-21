@@ -1,0 +1,91 @@
+X: 3
+T: Leningrad (4:02) - Basic Theorbo
+%%part-name Basic Theorbo
+C: Billy Joel
+Z: Raymiond of Gladden
+M: 4/4
+Q: 68
+K: C maj
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+D2- D3/4 z// D/ z/ D2- D- D3/4 z// |
+D2- D3/4 z// D/ z/ D2- D- D3/4 z// |
+D2- D3/4 z// D/ z/ D2- D- D3/4 z// |
+% Bar 10 (0:31)
+D2- D3/4 z// D/ z/ D2- D- D3/4 z// |
+C2- C3/4 z// C/ z/ B,2- B,- B,3/4 z// |
+A,2- A,3/4 z// A,/ z/ ^G,2- G,- G,3/4 z// |
+A,2- A,3/4 z// A,/ z/ ^A,2- A,- A,3/4 z// |
+B,2- B,3/4 z// B,/ z/ G,- G,3/4 z// A,- A,3/4 z// |
+D2- D3/4 z// D/ z/ D2- D- D3/4 z// |
+D2- D3/4 z// D/ z/ D2- D3/2 +f+ A,/ |
++ff+ D2- D3/4 z// D/ z/ D2- D- D3/4 z// |
+D2- D3/4 z// D/ z/ D2 +f+ ^C2 |
++ff+ C2- C3/4 z// C/ z/ B,2- B,- B,3/4 z// |
+% Bar 20 (1:07)
+A,2- A,3/4 z// A,/ z/ ^G,2- G,- G,3/4 z// |
+A,2- A,3/4 z// A,/ z/ ^A,2- A,- A,3/4 z// |
+B,2- B,3/4 z// B,/ z/ E,- E,3/4 z// A,- A,3/4 z// |
+D2- D3/4 z// D/ z/ D4 |
+D2- D3/4 z// D/ z/ D2- D3/4 z// E |
+A,2- A,3/4 z// A,/ z/ A,2- A,- A,3/4 z// |
+G,2- G,3/4 z// G,/ z/ G,2- G,- G,3/4 z// |
+A,2- A,3/4 z// A,/ z/ A,2- A,3/4 z// C/ +f+ ^C/ |
++ff+ D2- D3/4 z// D/ z/ D2 +f+ D2 |
++ff+ A,2- A,3/4 z// A,/ z/ A,2 A,2 |
+% Bar 30 (1:42)
+G,2- G,3/4 z// G,/ z/ G,2- G,- G,3/4 z// |
+A,2- A,3/4 z// ^C/ +f+ E/ +ff+ A4- |
+A2- A- A3/4 z// D2- D3/4 z// D/ z/ |
+D2- D- D3/4 z// D2- D3/4 z// D/ z/ |
+D2- D- D3/4 z// D2- D3/4 z// D/ z/ |
+D2- D- D3/4 z// D2- D3/4 z// D/ z/ |
+D2 ^C2 =C2- C3/4 z// ^A// [B//c//-] c/ |
+B2- B- B3/4 z// A2- A3/4 z// A/ z/ |
+^G2 E2 A,2- A,3/4 z// A,/ z/ |
+^A,2- A,- A,3/4 z// B,2- B,3/4 z// B,/ z/ |
+% Bar 40 (2:17)
+G,- G,3/4 z// A,- A,3/4 z// D2- D3/4 z// D/ z/ |
+D4 +fff+ D2- D3/4 z// +ff+ D/ z/ |
+D2- D3/4 z// D/ +f+ E/ +fff+ A,2- A,3/4 z// +ff+ A,/ z/ |
+A,2- A,- A,3/4 z// +fff+ G,2- G,3/4 z// +ff+ G,/ z/ |
+G,2- G,- G,3/4 z// +fff+ A,2- A,3/4 z// +ff+ A,/ z/ |
+A,2- A,3/4 z// C/ ^C/ +fff+ D2- D3/4 z// +ff+ D/ z/ |
+D2 D2 +fff+ A,2- A,3/4 z// +ff+ A,/ z/ |
+A,2 A,2 +fff+ G,2- G,3/4 z// +ff+ G,/ z/ |
+G,2- G,- G,3/4 z// +fff+ A,2- A,3/4 z// +ff+ ^C/ E/ |
++fff+ A4- A2- A- A3/4 z// |
+% Bar 50 (2:52)
+D2- D3/4 z// +ff+ D/ z/ D2- D- D3/4 z// |
++fff+ D2- D3/4 z// +ff+ D/ z/ D2- D3/2 A,/ |
++fff+ D2- D3/4 z// +ff+ D/ z/ D2- D- D3/4 z// |
++fff+ D2- D3/4 z// +ff+ D/ z/ D2 ^C2 |
++fff+ C2- C3/4 z// +ff+ ^A// [B//c//-] c/ B2- B- B3/4 z// |
++fff+ A2- A3/4 z// +ff+ A/ z/ ^G2 E2 |
++fff+ A,2- A,3/4 z// +ff+ A,/ z/ ^A,2- A,- A,3/4 z// |
++fff+ B,2- B,3/4 z// +ff+ B,/ z/ E,- E,3/4 z// A,- A,3/4 z// |
++fff+ D2- D3/4 z// +ff+ D/ z/ D2 E2 |
+A,2- A,3/4 z// A,/ z/ A,2- A,- A,/- +f+ [A,//^A,//-] A,// |
+% Bar 60 (3:28)
++ff+ B,2- B,3/4 z// B,/ z/ B,4 |
+^F,2- F,3/4 z// F,/ z/ ^C2- C- C3/4 z// |
+B,2- B,3/4 z// B,/ z/ ^G,2 E,2 |
+A,2- A,3/4 z// A,/ z/ A,2- A,- A,/- +f+ [A,//^A,//-] A,// |
++ff+ B,2- B,3/4 z// B,/ z/ B,4 |
+^F,2- F,3/4 z// F,/ z/ ^C2- C- C3/4 z// |
+B,2- B,3/4 z// B,/ z/ ^G,2 E,2 |
+%%Q: 65
+^F,136/65
+	%%Q: 62
+	D,34/31- D,17/31- D,51/124 z17/124
+	%%Q: 59
+	E,68/59- E,34/59- E,51/118 z17/118
+	%%Q: 50
+	E,34/25- E,17/25- E,51/100 z17/100 |
+%%Q: 42
+A,136/21- A,68/21- A,34/21- A,17/21- A,17/28 z17/84 |]

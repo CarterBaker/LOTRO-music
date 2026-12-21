@@ -1,0 +1,109 @@
+X: 41
+T: The Jolly Beggarman [Bagpipe] (3:03)
+%%part-name Bagpipe
+Z: A Pontin Production
+M: 4/4
+Q: 120
+K: C maj
+
++f+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:18)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:38)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:58)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:18)
+z8 |
+z8 |
+z8 |
+z7 [D,D] |
++ff+ [D,3/2D3/2] [E,/E/] [^F,^F] [G,G] [A,A] [F,F] [E,E] [D,D] |
+[D,D] [Dd] [D3/2d3/2] +f+ [E/e/] +ff+ [Dd] [^C^c] z [A,A] |
+[D3/2d3/2] [^F/^f/] [Ee] [Dd] [B,B] [^C^c] [D3/2d3/2] [B,/B/] |
+[A,A] +f+ [^F,^F] [E,E] +ff+ [D,D] [F,F] [E,E] z B, |
+[D,3/2D3/2] [E,/E/] [^F,^F] [G,G] [A,A] [F,F] [E,E] [D,D] |
+[D,D] [Dd] [Dd] [Ee] [Dd] [^C^c] z [A,A] |
+% Bar 50 (1:38)
+[D3/2d3/2] [^F/^f/] [Ee] [Dd] [B,B] [^C^c] [Dd] [B,B] |
+[A,A] [^F,^F] [E,E] [D,D] [F,F] [E,E] z B, |
++f+ [D,3/2D3/2] +ff+ [^F,/^F/] [F,F] [G,G] [A,A] [F,F] [E,E] [D,D] |
+[D,D] [Dd] [D3/2d3/2] [E/e/] [Dd] [^C^c] z [A,A] |
+[D3/2d3/2] [^F/^f/] [Ee] [Dd] +f+ [B,B] +ff+ [^C^c] [D3/2d3/2] [B,/B/] |
+[A,A] +f+ [^F,^F] +ff+ [E,3/2E3/2] [D,/D/] [F,F] [E,E] z B, |
+[D,3/2D3/2] [E,/E/] +f+ [^F,3/2^F3/2] +ff+ [G,/G/] [A,A] [D,2D2] +f+ [D,D] |
++ff+ [D,3/2D3/2] [E,/E/] [^F,^F] [G,G] [A,A] [F,F] [E,E] [D,D] |
+[D,D] [Dd] [D3/2d3/2] +f+ [E/e/] +ff+ [Dd] [^C^c] z [A,A] |
+[D3/2d3/2] [^F/^f/] [Ee] [Dd] [B,B] [^C^c] [D3/2d3/2] [B,/B/] |
+% Bar 60 (1:58)
+[A,A] +f+ [^F,^F] [E,E] +ff+ [D,D] [F,F] [E,E] z B, |
+[D,3/2D3/2] [E,/E/] [^F,^F] [G,G] [A,A] [F,F] [E,E] [D,D] |
+[D,D] [Dd] [Dd] [Ee] [Dd] [^C^c] z [A,A] |
+[D3/2d3/2] [^F/^f/] [Ee] [Dd] [B,B] [^C^c] [Dd] [B,B] |
+[A,A] [^F,^F] [E,E] [D,D] [F,F] [E,E] z B, |
++f+ [D,3/2D3/2] +ff+ [^F,/^F/] [F,F] [G,G] [A,A] [F,F] [E,E] [D,D] |
+[D,D] [Dd] [D3/2d3/2] [E/e/] [Dd] [^C^c] z [A,A] |
+[D3/2d3/2] [^F/^f/] [Ee] [Dd] +f+ [B,B] +ff+ [^C^c] [D3/2d3/2] [B,/B/] |
+[A,A] +f+ [^F,^F] +ff+ [E,3/2E3/2] [D,/D/] [F,F] [E,E] z B, |
+[D,3/2D3/2] [E,/E/] +f+ [^F,3/2^F3/2] +ff+ [G,/G/] [A,A] [D,2D2] +f+ [D,D] |
+% Bar 70 (2:18)
++ff+ [D,3/2D3/2] [E,/E/] [^F,^F] [G,G] [A,A] [F,F] [E,E] [D,D] |
+[D,D] [Dd] [D3/2d3/2] +f+ [E/e/] +ff+ [Dd] [^C^c] z [A,A] |
+[D3/2d3/2] [^F/^f/] [Ee] [Dd] [B,B] [^C^c] [D3/2d3/2] [B,/B/] |
+[A,A] +f+ [^F,^F] [E,E] +ff+ [D,D] [F,F] [E,E] z B, |
++f+ [D,3/2D3/2] +ff+ [^F,/^F/] [F,F] [G,G] [A,A] [F,F] [E,E] [D,D] |
+[D,D] [Dd] [D3/2d3/2] [E/e/] [Dd] [^C^c] z [A,A] |
+[D3/2d3/2] [^F/^f/] [Ee] [Dd] +f+ [B,B] +ff+ [^C^c] [D3/2d3/2] [B,/B/] |
+[A,A] +f+ [^F,^F] +ff+ [E,3/2E3/2] [D,/D/] [F,F] [E,E] z B, |
+[D,3/2D3/2] [E,/E/] +f+ [^F,3/2^F3/2] +ff+ [G,/G/] [A,A] [D,2D2] +f+ [D,D] |
++ff+ [D,3/2D3/2] [E,/E/] [^F,^F] [G,G] [A,A] [F,F] [E,E] [D,D] |
+% Bar 80 (2:38)
+[D,D] [Dd] [D3/2d3/2] +f+ [E/e/] +ff+ [Dd] [^C^c] z [A,A] |
+[D3/2d3/2] [^F/^f/] [Ee] [Dd] [B,B] [^C^c] [D3/2d3/2] [B,/B/] |
+[A,A] +f+ [^F,^F] [E,E] +ff+ [D,D] [F,F] [E,E] z B, |
+[D,3/2D3/2] [E,/E/] [^F,^F] [G,G] [A,A] [F,F] [E,E] [D,D] |
+[D,D] [Dd] [Dd] [Ee] [Dd] [^C^c] z [A,A] |
+[D3/2d3/2] [^F/^f/] [Ee] [Dd] [B,B] [^C^c] [Dd] [B,B] |
+[A,A] [^F,^F] [E,E] [D,D] [F,F] [E,E] z B, |
++f+ [D,3/2D3/2] +ff+ [^F,/^F/] [F,F] [G,G] [A,A] [F,F] [E,E] [D,D] |
+[D,D] [Dd] [D3/2d3/2] [E/e/] [Dd] [^C^c] z [A,A] |
+[D3/2d3/2] [^F/^f/] [Ee] [Dd] +f+ [B,B] +ff+ [^C^c] [D3/2d3/2] [B,/B/] |
+% Bar 90 (2:58)
+[A,A] +f+ [^F,^F] +ff+ [E,3/2E3/2] [D,/D/] [F,F] [E,E] z B, |
+[D,3/2D3/2] [E,/E/] +f+ [^F,3/2^F3/2] +ff+ [G,/G/] [A,A] [D,2D2] +f+ [D,-D-] |
+[D,15/2D15/2] z/ |]

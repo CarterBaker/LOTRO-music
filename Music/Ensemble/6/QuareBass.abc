@@ -1,0 +1,183 @@
+%abc-2.1
+%%song-title       Quare Bungle Rye
+%%song-duration    2:31
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 3
+T: Quare Bungle Rye (2:32) - Basic Theorbo
+%%part-name Basic Theorbo
+Z: Kaoss of Gladden
+M: 3/4
+Q: 180
+K: C maj
+
++f+ z6 |
+z6 |
+G2- G3/2 z/ D2 |
+G6 |
+D4- D z |
+G6 |
+D4- D z |
+G,4- G,3/2 z/ |
+C4- C3/2 z/ |
+% Bar 10 (0:08)
+G6 |
++ff+ c2 +f+ G2 C3/2 z/ |
+D4 ^F3/2 z/ |
+G2- G3/2 z/ D2 |
+G6 |
+D4- D z |
+B,6 |
+C4- C3/2 z/ |
+G,4- G,3/2 z/ |
++ff+ c2 +f+ G2 C3/2 z/ |
+% Bar 20 (0:18)
+G6 |
+D2- D3/2 z/ A,2 |
+D2- D3/2 z/ A,2 |
++ff+ D6 |
++f+ A,4- A, z |
++ff+ D4 +f+ ^F3/2 z/ |
++ff+ G2- G3/2 z/ +f+ D2 |
++ff+ G6 |
++f+ D4- D z |
++ff+ G6 |
+% Bar 30 (0:28)
++f+ D4- D z |
+G,4- G,3/2 z/ |
+C4- C3/2 z/ |
+G,4- G,3/2 z/ |
++ff+ c2 +f+ G2 C3/2 z/ |
++ff+ D4 +f+ ^F3/2 z/ |
++ff+ G2- G3/2 z/ +f+ D2 |
+G,4- G,3/2 z/ |
++ff+ G,6 |
++f+ B,6 |
+% Bar 40 (0:38)
+C6 |
+G6 |
++ff+ c2 +f+ G2 C3/2 z/ |
+G,4- G,3/2 z/ |
++ff+ D2- D3/2 z/ +f+ A,2 |
++ff+ D2- D3/2 z/ +f+ A,2 |
++ff+ D6 |
++f+ A,4- A, z |
+D4- D3/2 z/ |
++ff+ G2- G3/2 z/ +f+ D2 |
+% Bar 50 (0:48)
+G6 |
+D4- D z |
+G6 |
+D4- D z |
+G,4- G,3/2 z/ |
+C4- C3/2 z/ |
+G,4- G,3/2 z/ |
+C4- C3/2 z/ |
+D4 ^F3/2 z/ |
+G2- G3/2 z/ D2 |
+% Bar 60 (0:58)
+G,4- G,3/2 z/ |
+G,4- G, z |
+B,4- B,3/2 z/ |
+C4- C3/2 z/ |
+G,4- G,3/2 z/ |
+C4- C3/2 z/ |
+G,4- G,3/2 z/ |
+D2- D3/2 z/ A,2 |
+D2- D3/2 z/ A,2 |
++ff+ D6 |
+% Bar 70 (1:08)
++f+ A,4- A, z |
+D4- D3/2 z/ |
++ff+ G2- G3/2 z/ +f+ D2 |
+G3 z +ff+ D2 |
+E6 |
++f+ B,4- B, z |
+E4- E3/2 z/ |
++ff+ A2- A3/2 z/ +f+ E2 |
+A3 z3 |
+E/ z11/2 |
+% Bar 80 (1:18)
+A6 |
+E4- E z |
+A,4- A,3/2 z/ |
+D4- D3/2 z/ |
+A6 |
++ff+ d2 +f+ A2 D3/2 z/ |
+E4 ^G3/2 z/ |
+A2- A3/2 z/ E2 |
+A6 |
+E4- E z |
+% Bar 90 (1:28)
+^C6 |
+D4- D3/2 z/ |
+A,4- A,3/2 z/ |
++ff+ d2 +f+ A2 D3/2 z/ |
+A6 |
+E2- E3/2 z/ B,2 |
+E2- E3/2 z/ B,2 |
++ff+ E6 |
++f+ B,4- B, z |
++ff+ E4 +f+ ^G3/2 z/ |
+% Bar 100 (1:38)
++ff+ A2- A3/2 z/ +f+ E2 |
++ff+ A6 |
++f+ E4- E z |
++ff+ A6 |
++f+ E4- E z |
+A,4- A,3/2 z/ |
+D4- D3/2 z/ |
+A,4- A,3/2 z/ |
++ff+ d2 +f+ A2 D3/2 z/ |
++ff+ E4 +f+ ^G3/2 z/ |
+% Bar 110 (1:48)
++ff+ A2- A3/2 z/ +f+ E2 |
+A,4- A,3/2 z/ |
++ff+ A,6 |
++f+ ^C6 |
+D6 |
+A6 |
++ff+ d2 +f+ A2 D3/2 z/ |
+A,4- A,3/2 z/ |
++ff+ E2- E3/2 z/ +f+ B,2 |
++ff+ E2- E3/2 z/ +f+ B,2 |
+% Bar 120 (1:58)
++ff+ E6 |
++f+ B,4- B, z |
+E4- E3/2 z/ |
++ff+ A2- A3/2 z/ +f+ E2 |
+A6 |
+E4- E z |
+A6 |
+E4- E z |
+A,4- A,3/2 z/ |
+D4- D3/2 z/ |
+% Bar 130 (2:08)
+A,4- A,3/2 z/ |
+D4- D3/2 z/ |
+E4 ^G3/2 z/ |
+A2- A3/2 z/ E2 |
+A,4- A,3/2 z/ |
+A,4- A, z |
+^C4- C3/2 z/ |
+D4- D3/2 z/ |
+A,4- A,3/2 z/ |
+D4- D3/2 z/ |
+% Bar 140 (2:18)
+A,4- A,3/2 z/ |
+E2- E3/2 z/ B,2 |
+E2- E3/2 z/ B,2 |
++ff+ E6 |
++f+ B,4- B, z |
+E4- E3/2 z/ |
++ff+ A2- A3/2 z/ +f+ E2 |
++ff+ A2- A3/2 z/ +f+ E2 |
++ff+ E6 |
++f+ B,4- B, z |
+% Bar 150 (2:28)
+E4- E3/2 z/ |
++ff+ A2- A3/2 z/ +f+ E2 |
++ff+ A6 |
+z6 |]
+

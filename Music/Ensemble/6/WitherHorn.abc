@@ -1,0 +1,173 @@
+%abc-2.1
+%%song-title       03-dream_theater_2009-wither
+%%song-duration    5:00
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 6
+T: Dream Theater - Wither (5:20) - Basic Horn
+%%part-name Basic Horn
+Z: Kaoss of Gladden
+M: 4/4
+Q: 115
+K: C maj
+
++mp+ z8 |
+z8 |
+z8 |
+z8 |
+^A, F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ |
+^F,/ z/ ^C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ |
+^A, F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ |
+^F,/ z/ ^C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ |
+^A, F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ |
+% Bar 10 (0:18)
+^F,/ z/ ^C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ |
+^C/ z/ ^G/ z/ C/ z/ G/ z/ C/ z/ G/ z/ C/ z/ G/ z/ |
+^G,/ z/ ^D/ z/ G,/ z/ D/ z/ G,/ z/ D/ z/ G,/ z/ D/ z/ |
+^A, F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ |
+^F,/ z/ ^C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ |
+^A, F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ |
+^F,/ z/ ^C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ |
+^A, F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ |
+^F,/ z/ ^C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ |
+^C/ z/ ^G/ z/ C/ z/ G/ z/ C/ z/ G/ z/ C/ z/ G/ z/ |
+% Bar 20 (0:39)
+^G,/ z/ ^D/ z/ G,/ z/ D/ z/ G,/ z/ D/ z/ G,/ z/ D/ z/ |
++ff+ [^F,2-^C2^F2] [F,-C-] [F,-C-F-] [F,4-C4-F4-] |
+[^F,8^C8^F8] |
+[^A,2F2] A,- [A,-F-] [A,-F-] [A,-F-^A-] [A,2-F2-A2-] |
+[^A,8F8^A8] |
+[^F,2-^C2^F2] [F,-C-] [F,-C-F-] [F,4-C4-F4-] |
+[^F,8^C8^F8] |
+[F,2-C2F2] [F,-C] [F,-F-] [F,2-F2] F,2 |
+[^G,2-^D2^G2] [G,-D-] [G,-D-G-] [G,4D4G4] |
+[^C8^G8^c8] |
+% Bar 30 (1:00)
+[^G,8^D8^G8] |
+[^A,8F8^A8] |
+[^F,8^C8^F8] |
+[^C8^G8^c8] |
+[^G,8^D8^G8] |
+[^A,8F8^A8] |
+[^F,8^C8^F8] |
+[^C^G-^c-] [CG-c-] [CG-c-] [CGc] [CG-c] [CG-] [CG-] [CG] |
+[^G,^D-^G-] [G,D-G-] [G,D-G-] [G,DG] [G,D-G] [G,D-] [G,D-] [G,D] |
+[^F,8-^C8-^F8-] |
+% Bar 40 (1:21)
+[^F,8^C8^F8] |
++mp+ ^A, F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ |
+^F,/ z/ ^C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ |
+^A, F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ |
+^F,/ z/ ^C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ |
+^A, F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ |
+^F,/ z/ ^C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ |
+^C/ z/ ^G/ z/ C/ z/ G/ z/ C/ z/ G/ z/ C/ z/ G/ z/ |
+^G,/ z/ ^D/ z/ G,/ z/ D/ z/ G,/ z/ D/ z/ G,/ z/ D/ z/ |
+^A, F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ |
+% Bar 50 (1:42)
+^F,/ z/ ^C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ |
+^A, F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ |
+^F,/ z/ ^C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ |
+^A, F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ A,/ z/ F/ z/ |
+^F,/ z/ ^C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ F,/ z/ C/ z/ |
+^C/ z/ ^G/ z/ C/ z/ G/ z/ C/ z/ G/ z/ C/ z/ G/ z/ |
+^G,/ z/ ^D/ z/ G,/ z/ D/ z/ G,/ z/ D/ z/ G,/ z/ D/ z/ |
++ff+ [^F,2-^C2^F2] [F,-C-] [F,-C-F-] [F,4-C4-F4-] |
+[^F,8^C8^F8] |
+[^A,2F2] A,- [A,-F-] [A,-F-] [A,-F-^A-] [A,2-F2-A2-] |
+% Bar 60 (2:03)
+[^A,8F8^A8] |
+[^F,2-^C2^F2] [F,-C-] [F,-C-F-] [F,4-C4-F4-] |
+[^F,8^C8^F8] |
+[F,2-C2F2] [F,-C] [F,-F-] [F,4F4] |
+[^G,2-^D2^G2] [G,-D-] [G,-D-G-] [G,4D4G4] |
+[^C8^G8^c8] |
+[^G,8^D8^G8] |
+[^A,8F8^A8] |
+[^F,8^C8^F8] |
+[^C8^G8^c8] |
+% Bar 70 (2:23)
+[^G,8^D8^G8] |
+[^A,8F8^A8] |
+[^F,8^C8^F8] |
+[^C^G-^c-] [CG-c-] [CG-c-] [CGc] [CG-c] [CG-] [CG-] [CG] |
+[^G,^D-^G-] [G,D-G-] [G,D-G-] [G,DG] [G,D-G] [G,D-] [G,D-] [G,D] |
+[^F,^C-^F-] [F,C-F-] [F,C-F-] [F,CF] [F,C-F] [F,C-] [F,C-] [F,C] |
+[^F,8^C8^F8] |
+[^C8^G8^c8] |
+[^G,8^D8^G8] |
+[^A,8F8^A8] |
+% Bar 80 (2:44)
+[^F,8^C8^F8] |
+[^A,8^D8] |
+[^A,8^D8] |
+[^F,8^C8^F8] |
+[^G,8^D8^G8] |
+[^F,8^C8^F8] |
+[^G,8^D8^G8] |
+[^A,8F8^A8] |
+[^A,8F8^A8] |
+[^F,8^C8^F8] |
+% Bar 90 (3:05)
+[^G,8^D8^G8] |
+[^A,8F8^A8] |
+[^A,8F8^A8] |
+[^F,8^C8^F8] |
+[^G,8^D8^G8] |
+[^A,8F8^A8] |
+[^A,8F8^A8] |
+[^F,8^C8^F8] |
+[F,8^C8F8] |
+[^A,F-^A-] [A,F-A-] [A,F-A-] [A,FA] [A,F-A] [A,F-] [A,F-] [A,F] |
+% Bar 100 (3:26)
+[^A,F-^A-] [A,F-A-] [A,F-A-] [A,FA] [A,F-A] [A,F-] [A,F-] [A,F] |
+[^F,8^C8^F8] |
+[^G,8^D8^G8] |
+[^C4^G4^c4] [=C4G4=c4] |
+[^A,8F8^A8] |
+[^F,8^C8^F8] |
+[F,8^C8F8] |
+[^G,8-^D8-^G8-] |
+[^G,8^D8^G8] |
+z8 |
+% Bar 110 (3:47)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+[^C8^G8^c8] |
+[^G,8^D8^G8] |
+[^A,8F8^A8] |
+% Bar 120 (4:08)
+[^F,8^C8^F8] |
+[^C8^G8^c8] |
+[^G,8^D8^G8] |
+[^A,8F8^A8] |
+[^F,8^C8^F8] |
+[^C8^G8^c8] |
+[^G,8^D8^G8] |
+[^A,8F8^A8] |
+[^F,8^C8^F8] |
+[^C8^G8^c8] |
+% Bar 130 (4:29)
+[^G,8^D8^G8] |
+[^A,8F8^A8] |
+[^F,8^C8^F8] |
+[^C^G-^c-] [CG-c-] [CG-c-] [CGc] [CG-c] [CG-] [CG-] [CG] |
+[^G,^D-^G-] [G,D-G-] [G,D-G-] [G,DG] [G,D-G] [G,D-] [G,D-] [G,D] |
+[^A,F-^A-] [A,F-A-] [A,F-A-] [A,FA] [A,F-A] [A,F-] [A,F-] [A,F] |
+[^F,8^C8^F8] |
+[^C8^G8^c8] |
+[^G,8^D8^G8] |
+[^A,8F8^A8] |
+% Bar 140 (4:50)
+[^F,8^C8^F8] |
+[^A,8^D8] |
+[^A,8^D8] |
+[^F,8^C8^F8] |
+[^G,8^D8^G8] |]
+

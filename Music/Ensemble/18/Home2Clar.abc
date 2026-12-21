@@ -1,0 +1,240 @@
+X: 71
+T: Home_Multi11.abc [Clarinet] (3:58)
+%%part-name Clarinet
+C: Phillip Phillips
+Z: Arranged by Fin
+M: 2/4
+Q: 105
+K: C maj
+
++ppp+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:10)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:21)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (0:33)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (0:44)
+z8 |
+z8 |
+z8 |
+z8 |
+z4 z [CEG] z2 |
+z4 z +pp+ [G,CEG] z [G,CEG] |
+z4 z +ppp+ [CGA] z2 |
+z4 z +pp+ [CGA] z [CGA] |
+z4 z +ppp+ [CEG] z2 |
+z4 z +pp+ [G,CEG] z [G,CEG] |
+% Bar 50 (0:56)
+z4 z [CGA] z2 |
+z4 z +ppp+ [CGA] z +pp+ [CGA] |
+z4 z [CEG] z2 |
+z4 z [G,CEG] z +ppp+ [G,CEG] |
+z4 z +pp+ [CGA] z2 |
+z4 z +ppp+ [CGA] z [CGA] |
+z4 z +pp+ [CEG] z2 |
+z4 z [G,CEG] z [G,CEG] |
+z4 z [CGA] z2 |
+z4 z [CGA] z [CGA] |
+% Bar 60 (1:07)
+z4 z [A,CE] z2 |
+z4 z +ppp+ [A,CE] z [A,CE] |
+z4 z +pp+ [CGA] z2 |
+z4 z +ppp+ [CGA] z [CGA] |
+z4 z +pp+ [CEG] z2 |
+z4 z +ppp+ [G,CEG] z +pp+ [G,CEG] |
+z4 z [EGB] z2 |
+z4 z [DGB] z +ppp+ [DGB] |
+z2 [C,G,CEG] z3 +pp+ [G,B,DG] z |
+z2 [E,A,CEA] z3 [D,G,B,DG] z |
+% Bar 70 (1:18)
+z4 z [A,CE] z2 |
+z4 z +ppp+ [A,CE] z +pp+ [A,CE] |
+z4 z [A,CE] z2 |
+z2 +ppp+ [C,A,CFG] z3 +pp+ [E,G,CEG] z |
+z2 [G,B,DG] z3 +ppp+ [G,B,DG] z |
+z4 z +pp+ [CEG] z2 |
+z4 z [G,CEG] z [G,CEG] |
+z4 z [CEG] z2 |
+z4 z [G,CEG] z [G,CEG] |
+z4 z +ppp+ [CGA] z2 |
+% Bar 80 (1:30)
+z4 z +pp+ [CGA] z [CGA] |
+z4 z [CEG] z2 |
+z4 z [G,CEG] z +ppp+ [G,CEG] |
+z4 z +pp+ [A,CE] z2 |
+z4 z +ppp+ [A,CE] z +pp+ [A,CE] |
+z4 z [EGB] z2 |
+z4 z [DGB] z [DGB] |
+z4 z [CGA] z2 |
+z4 z +ppp+ [CGA] z +pp+ [CGA] |
+z4 z [CEG] z2 |
+% Bar 90 (1:41)
+z4 z [G,CEG] z [G,CEG] |
+z4 z +ppp+ [EGB] z2 |
+z4 z [DGB] z +pp+ [DGB] |
+z4 z +ppp+ [EGB] z2 |
+z4 z +pp+ [DGB] z [DGB] |
+z4 z [CGA] z2 |
+z4 z +ppp+ [CGA] z +pp+ [CGA] |
+z4 z +ppp+ [CEG] z2 |
+z4 z +pp+ [G,CEG] z [G,CEG] |
+z4 z [A,CE] z2 |
+% Bar 100 (1:53)
+z4 z [A,CE] z [A,CE] |
+z4 z [EGB] z2 |
+z4 z [DGB] z +ppp+ [DGB] |
+z4 z [CGA] z2 |
+z4 z +pp+ [CGA] z [CGA] |
+z4 z +ppp+ [CEG] z2 |
+z4 z +pp+ [G,CEG] z [G,CEG] |
+z4 z [EGB] z2 |
+z4 z [DGB] z [DGB] |
+z4 z +ppp+ [EAB] z2 |
+% Bar 110 (2:04)
+z4 z [DGB] z +pp+ [DGB] |
+z4 z [CGA] z2 |
+z4 z [CGA] z +ppp+ [CGA] |
+z4 z +pp+ [CEG] z2 |
+z4 z [G,CEG] z [G,CEG] |
+z4 z [A,CE] z2 |
+z4 z [A,CE] z +ppp+ [A,CE] |
+z4 z [EGB] z2 |
+z4 z [DGB] z +pp+ [DGB] |
+z4 z [CGA] z2 |
+% Bar 120 (2:16)
+z4 z [CGA] z [CGA] |
+z4 z +ppp+ [CEG] z2 |
+z4 z +pp+ [G,CEG] z [G,CEG] |
+z4 z [EGB] z2 |
+z4 z [DGB] z [DGB] |
+z4 z +ppp+ [EAB] z2 |
+z4 z +pp+ [DGB] z [DGB] |
+z4 z +ppp+ [CEG] z2 |
+z4 z +pp+ [G,CEG] z [G,CEG] |
+z4 z [CGA] z2 |
+% Bar 130 (2:27)
+z4 z +ppp+ [CGA] z +pp+ [CGA] |
+z4 z [CEG] z2 |
+z4 z [G,CEG] z +ppp+ [G,CEG] |
+z4 z +pp+ [CGA] z2 |
+z4 z +ppp+ [CGA] z [CGA] |
+z4 z [CEG] z2 |
+z4 z +pp+ [G,CEG] z [G,CEG] |
+z4 z [CGA] z2 |
+z4 z [CGA] z [CGA] |
+z4 z +ppp+ [CEG] z2 |
+% Bar 140 (2:38)
+z4 z +pp+ [G,CEG] z [G,CEG] |
+z4 z [CGA] z2 |
+z4 z +ppp+ [CGA] z +pp+ [CGA] |
+z4 z +ppp+ [A,CE] z2 |
+z4 z [A,CE] z [A,CE] |
+z4 z [CGA] z2 |
+z4 z [CGA] z +pp+ [CGA] |
+z4 z [CEG] z2 |
+z4 z [G,CEG] z [G,CEG] |
+z4 z [EGB] z2 |
+% Bar 150 (2:50)
+z4 z [DGB] z [DGB] |
+z2 [C,G,CEG] z3 [G,B,DG] z |
+z2 [E,A,CEA] z3 [D,G,B,DG] z |
+z4 z [A,CE] z2 |
+z4 z [A,CE] z [A,CE] |
+z4 z [A,CE] z2 |
+z2 [C,A,CFG] z3 +ppp+ [E,G,CEG] z |
+z2 +pp+ [G,B,DG] z3 [G,B,DG] z |
+z4 z +ppp+ [CEG] z2 |
+z4 z +pp+ [G,CEG] z [G,CEG] |
+% Bar 160 (3:01)
+z4 z [CEG] z2 |
+z4 z [G,CEG] z [G,CEG] |
+z4 z [CGA] z2 |
+z4 z [CGA] z +ppp+ [CGA] |
+z4 z [CEG] z2 |
+z4 z +pp+ [G,CEG] z [G,CEG] |
+z4 z +ppp+ [A,CE] z2 |
+z4 z +pp+ [A,CE] z [A,CE] |
+z4 z +ppp+ [EGB] z2 |
+z4 z +pp+ [DGB] z +ppp+ [DGB] |
+% Bar 170 (3:13)
+z4 z +pp+ [CGA] z2 |
+z4 z [CGA] z [CGA] |
+z4 z [CEG] z2 |
+z4 z +ppp+ [G,CEG] z +pp+ [G,CEG] |
+z4 z [EGB] z2 |
+z4 z +ppp+ [DGB] z +pp+ [DGB] |
+z4 z +ppp+ [EAB] z2 |
+z4 z +pp+ [DGB] z [DGB] |
+z4 z +ppp+ [CGA] z2 |
+z4 z +pp+ [CGA] z +ppp+ [CGA] |
+% Bar 180 (3:24)
+z4 z +pp+ [CEG] z2 |
+z4 z [G,CEG] z [G,CEG] |
+z4 z [A,CE] z2 |
+z4 z [A,CE] z [A,CE] |
+z4 z [EGB] z2 |
+z4 z +ppp+ [DGB] z [DGB] |
+z4 z +pp+ [CGA] z2 |
+z4 z +ppp+ [CGA] z +pp+ [CGA] |
+z4 z [CEG] z2 |
+z4 z [G,CEG] z +ppp+ [G,CEG] |
+% Bar 190 (3:36)
+z4 z +pp+ [EGB] z2 |
+z4 z +ppp+ [DGB] z +pp+ [DGB] |
+z4 z +ppp+ [EAB] z2 |
+z4 z +pp+ [DGB] z [DGB] |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 200 (3:47)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 210 (3:58)
+z8 |]

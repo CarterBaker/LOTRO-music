@@ -1,0 +1,82 @@
+X: 11
+T: PlayMinstrelPlay [Lute] (3:56)
+%%part-name Lute
+M: 4/4
+Q: 70
+K: C maj
+
++p+ c/ ^d/ g/ c'/ =d/ ^d/ c'/ =d/ c' g ^g ^a |
+c' g3 ^g3/2 =g/ f/ ^d/ =d |
+^d f g3/2 f/ d/ =d/ c3 |
+c/ ^d/ g/ c'/ =d/ ^d/ c'/ =d/ c' g ^g ^a |
+c' g3 ^g3/2 =g/ f/ ^d/ =d |
+^d f g3/2 f/ d/ =d/ c3- |
+c3 z5 |
+z C/ D/ ^D/ F/ D/ =D/ C3 z |
+z8 |
+% Bar 10 (0:30)
+z8 |
+z C/ D/ ^D/ F/ D/ =D/ C3 z |
+z8 |
+z8 |
+z [^A3^d3g3] ^a/ ^g/ =g/ f/ d/ =d/ f- |
+f ^A/ ^G/ =G/ F/ ^D/ =D/ C [^DGA^dg] [D/G/A/d/g/] [D/G/A/d/g/] [DGAdg] |
+[^DG^A^dg] F D =D C B, [C3/2G3/2c3/2] G/ |
+c/ ^d/ [^A3d3g3] ^a/ ^g/ =g/ f/ d/ =d/ f- |
+f ^A/ ^G/ =G/ F/ ^D/ =D/ C [^DGA^dg] [D/G/A/d/g/] [D/G/A/d/g/] [DGAdg] |
+[^DG^A^dg] F D =D C B, [C3/2G3/2c3/2] G/ |
+% Bar 20 (1:05)
+c/ ^d/ [^DG^Adg] [DGAdg] [D/G/A/d/g/] [D/G/A/d/g/] [DGAdg] F D =D |
+C B, [C3G3c3] [C3G3c3] |
+[C3G3c3] [C3G3c3] c/ ^d/ g/ c'/ |
+d/ ^d/ c'/ =d/ c' g ^g ^a c' =g- |
+g2 ^g3/2 =g/ f/ ^d/ =d ^d f |
+g3/2 f/ ^d/ =d/ c3 c/ ^d/ g/ c'/ |
+d/ ^d/ c'/ =d/ c' g ^g ^a c' =g- |
+g2 ^g3/2 =g/ f/ ^d/ =d ^d f |
+g3/2 f/ ^d/ =d/ c5- |
+c z6 C/ D/ |
+% Bar 30 (1:39)
+^D/ F/ D/ =D/ C3 z3 |
+z8 |
+z7 C/ D/ |
+^D/ F/ D/ =D/ C3 z3 |
+z8 |
+z7 [^A-^d-g-] |
+[^A2^d2g2] ^a/ ^g/ =g/ f/ d/ =d/ f2 A/ ^G/ |
+G/ F/ ^D/ =D/ C [^DG^A^dg] [D/G/A/d/g/] [D/G/A/d/g/] [DGAdg] [DGAdg] F |
+^D =D C B, [C3/2G3/2c3/2] G/ c/ ^d/ [^A-d-g-] |
+[^A2^d2g2] ^a/ ^g/ =g/ f/ d/ =d/ f2 A/ ^G/ |
+% Bar 40 (2:13)
+G/ F/ ^D/ =D/ C [^DG^A^dg] [D/G/A/d/g/] [D/G/A/d/g/] [DGAdg] [DGAdg] F |
+^D =D C B, [C3/2G3/2c3/2] G/ c/ ^d/ [^DG^Adg] |
+[^DG^A^dg] [D/G/A/d/g/] [D/G/A/d/g/] [DGAdg] F D =D C B, |
+[C3G3c3] [C3G3c3] [C2-G2-c2-] |
+[CGc] [C2G2c2] z C/4 D/4 ^D/4 F/4 D/4 =D/4 C D/4 ^D/4 F/4 G/4 ^G/4 =G/4 |
+F/4 ^D/4 =D/4 ^D/ =D/ C/ C/ D/4 ^D/4 F/4 D/4 =D/4 C/ ^D/ =D/ C3/4 D/4 ^A,3/4 C3/4- |
+C3/4 C/4 D/4 ^D/4 F/4 D/4 =D/4 C3/4 D/ ^D/4 F/4 G/4 ^G/4 =G/4 F/4 D/4 =D/4 ^D/ =D/ C/ C/4 D/4 ^D/ |
+F/4 ^D/4 =D/4 C/ ^D/ =D/ C3/4 D/4 ^A,/ C7/4 G/ G/4 F/4 G/4 ^G/4 =G |
+G3/4 ^A/4 ^G/4 =G/4 F/4 ^D/4 =D/4 ^D/ =D/ C/ G/ G/4 F/ G/4 ^G/4 =G/ F/ ^D/ C/4 =D/4 C/ |
+^A,/ C7/4 G/ G/4 F/4 G/4 ^G/4 =G G/ ^A/ ^G/4 =G/4 F/4 ^D/4 =D/4 ^D/ =D/ |
+% Bar 50 (2:47)
+C/ G/ G/4 F/4 G/4 ^G/ =G/ F/ ^D/ C/4 =D/4 C/ ^A,/ C7/4 c/4 d/4 ^d/4 f/4 |
+^d/4 =d/4 c3/4 d/4 ^d/4 f/4 g/4 ^g/4 =g/ f/4 d/4 =d/4 ^d/ =d/ c/ c/4 d/4 ^d/4 f/4 d/4 =d/4 c3/4 ^d/ |
+d/ c3/4 d/4 ^A/ c7/4 c/4 d/4 ^d/4 f/4 d/4 =d/4 c3/4 d/4 ^d/4 f/4 g/4 ^g/4 =g/4 f/ |
+^d/4 =d/4 ^d/ =d/ c/ c/4 d/4 ^d/4 f/4 d/4 =d/4 c/ ^d3/4 =d/ c3/4 d/4 ^A/ c5/4- |
+c/4 g3/4 g/4 f/4 g/4 ^g/4 =g g/ ^a/4 ^g/4 =g/4 f/4 ^d/4 =d/ d/4 ^d/4 =d/ c/ g/ g/4 f/4 g/4 |
+^g/4 =g/ f3/4 ^d/ c/4 =d/4 c/ ^A/ c3/2 g/ g/ f/4 g/4 ^g/4 =g g/4- |
+g/4 ^a/4 ^g/4 =g/4 f/4 ^d/4 =d/4 d/ ^d/4 =d/ c/ g/ g/4 f/4 g/4 ^g/4 =g/ f/ ^d3/4 c/4 =d/4 c/ ^A/4- |
+^A/4 c3/2 [G,3/4D3/4G3/4] [G,/D/G/] [G,/D/G/] [G,/D/G/] [G/c/] [B/d/] [c/^d/] [B/=d/] [G/c/] [G/B/] [G3/4c3/4] [B/4-d/4-] |
+[B/4d/4] [c/^d/] [B/=d/] [c/^d/] [=d/f/] [c/^d/] [B/=d/] [c3/4^d3/4] [B/=d/] [c/^d/] [=d/f/] [c/^d/] [B/=d/] [G,3/4D3/4G3/4] [G,/4D/4G/4] [G,/-D/-G/-] |
+[G,/4D/4G/4] [G,/D/G/] [G/c/] [B/d/] [c/^d/] [B/=d/] [c/^d/] [=d/f/] [c3/4^d3/4] [=d/f/] [c/^d/] [B/=d/] [c/^d/] [=d/f/] [c/^d/] [=d/f/] |
+% Bar 60 (3:22)
+[^d/g/] [=d3/4f3/4] [c/^d/] [B3/2=d3/2] c3/2 z13/4 |
+z8 |
+z8 |
+z19/4 c/4 d/4 ^d/4 f/4 d/4 =d/4 c3/4 d/ ^d/4 f/4 |
+g/4 ^g/4 =g/4 f/4 ^d/4 =d/4 ^d/ =d/ c/ c/4 d/ ^d/4 f/4 d/4 =d/4 c/ ^d/ =d/ c3/4 d/4 ^A/ c/4- |
+c3/2 c/4 d/4 ^d/4 f/4 d/4 =d/4 c3/4 d/4 ^d/ f/4 g/4 ^g/4 =g/4 f/4 d/4 =d/4 ^d/ =d/ c/ c/4 |
+d/4 ^d/4 f/ d/4 =d/4 c/ ^d/ =d/ c3/4 d/4 ^A/ c7/4 g/ g/4 f/4 g/4 ^g/4 =g/4- |
+g3/4 g/ ^a/ ^g/4 =g/4 f/4 ^d/4 =d/4 d/4 ^d/4 =d/ c/ g/ g/4 f/4 g/ ^g/4 =g/ f/ ^d/ c/4 |
+d/4 c/ ^A/ c7/4 g/ g/4 f/4 g/4 ^g/4 =g g/ ^a/4 ^g/ =g/4 f/4 ^d/4 =d/4 d/4 |
+^d/4 =d/ c/ g/ g/4 f/4 g/4 ^g/4 =g3/4 f/ d/4 ^d/4 =d/ c/ ^A/ c7/4 z/4 |]

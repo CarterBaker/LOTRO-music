@@ -1,0 +1,53 @@
+X: 1
+T: Christmas Eve (1/6:Clarinet)
+C: Tatsuro Yamashita
+N: Adapted and Arranged in ABC format for LotRO by Dolory,Elendilmir server(US)
+N: Instrument Channel 1 ... [Clarinet]
+N: Instrument Channel 2 ... [Flute]
+N: Instrument Channel 3 ... [Liuto]
+N: Instrument Channel 4 ... [Harp]
+N: Instrument Channel 5 ... [Theorbo]
+N: Instrument Channel 6 ... [Drum]
+Z: Transcribed using LotRO MIDI Player: http://lotro.acasylum.com/midi
+%  Original file: XmasEve6.MID (3:44)
+L: 1/4
+Q: 116
+K: C
++f+
+z123/8 z123/8 z123/8 z123/8 z15/2 ^c/2 ^c3/8 z/8 ^c3/8 z/8 ^c3/8 z/8
+^c3/8 z/8 A/2 ^c/2 B7/8 z/8 B13/8 z15/8 A3/8 z/8 A3/8 z/8 A/4 z/4
+A3/8 z/8 B3/8 z/8 ^c3/8 z/8 A/2 ^G5/8 z3/8 ^G3/2 z3 ^c3/8 z/8 ^c7/8
+z/8 B2 z9/2 ^c3/8 z/8 ^c7/8 z/8 B2 z7/2 ^c3/8 z/8 ^c3/8 z/8 ^c3/8 z/8
+^c3/8 z/8 ^c3/8 z/8 A/2 ^c3/8 z/8 B7/8 z/8 B3/2 z2 A3/8 z/8 A3/8 z/8
+A/4 z/4 A3/8 z/8 B3/8 z/8 ^c3/8 z/8 A/2 ^G3/4 z/4 ^G A/2 ^G/2 ^F/2 z2
+^c3/8 z/8 ^c7/8 z/8 B2 z9/2 ^c3/8 z/8 ^c7/8 z/8 B2 z4 ^c3/8 z/8 ^c/2
+=c3/8 z/8 ^c3/8 z/8 ^g7/8 z/8 ^f5/4 z15/4 ^c3/8 z/8 ^c3/8 z/8 =c3/8
+z/8 ^c3/8 z/8 e7/8 z/8 ^c5/4 z15/4 ^F/2 ^F/2 =F3/8 z/8 ^F3/8 z/8
+^c13/8 z3/8 A7/8 z/8 ^F3/8 z/8 ^F/2 ^F15/8 z/8 ^G/4 ^F/4 E15/8 z41/8
+^c3/8 z/8 ^c3/8 z/8 ^c/4 z/4 ^c3/8 z/8 ^c3/8 z/8 A3/8 z/8 ^c3/8 z/8
+B7/8 z/8 B7/4 z7/4 A3/8 z/8 A3/8 z/8 A3/8 z/8 A/2 B3/8 z/8 ^c3/8 z/8
+A3/8 z/8 ^G3/4 z/4 ^G A/2 ^G/2 ^F/2 z2 ^c3/8 z/8 ^c7/8 z/8 B15/8 z5/8
+e2 ^c/4 B/4 A z/2 ^c3/8 z/8 ^c B27/8 z123/8 z123/8 z51/8
++p+[A,15/8E31/8] z/8 E,15/8 z/8 [E29/8^F,15/8] z/8 ^C7/4 z/4
+[D15/8D,7/4] z/4 [A,7/4E7/4] z/4 [D15/8D,15/8] z/8 [E,7/4B,7/4] z/4
+[A,7/4A7/4] z/4 [E,15/8^G15/8] z/8 [A7/4^F,7/4] z/4 [e15/8^C15/8] z/8
+[A,13/8d7/4] z3/8 [A,7/4^c15/8] z/4 [A7/4A,7/4D7/4] z/4
+[E,7/4E7/4^G7/4] z5/4 +f+^c3/8 z/8 =c/2 ^c3/8 z/8 =c/2 ^c3/8 z/8 ^g7/8
+z/8 ^f13/8 z23/8 ^g3/8 z/8 ^g3/8 z/8 ^g/2 e/2 ^c3/8 z/8 e7/8 z/8
+^c11/8 z33/8 ^F/2 =F/2 ^F/2 ^c15/8 z/8 A ^F/2 ^F/2 ^F2 ^G/4 ^F/4
+E15/8 z41/8 ^c3/8 z/8 ^c3/8 z/8 ^c3/8 z/8 ^c3/8 z/8 ^c3/8 z/8 A/2
+^c/2 B7/8 z/8 B3/2 z2 A/2 A3/8 z/8 A/2 A3/8 z/8 B3/8 z/8 ^c3/8 z/8
+A3/8 z/8 ^G7/8 z/8 ^G A/2 ^G/2 ^F/2 z2 ^c3/8 z/8 ^c7/8 z/8 B15/8 z5/8
+e2 ^c/4 B/4 A3/4 z3/4 ^c3/8 z/8 ^c7/8 z/8 B27/8 z17/8 ^c3/8 z/8 ^c3/8
+z/8 ^c/2 ^c/2 ^c/2 A/2 ^c3/8 z/8 B B3/2 z2 A/2 A/2 A3/8 z/8 A/2 B3/8
+z/8 ^c/2 A/2 ^G3/4 z/4 ^G A/2 ^G/2 ^F/2 z2 ^c/2 ^c7/8 z/8 B2 z/2
+^f5/8 z/8 a3/4 ^f/2 ^c/4 B/4 A9/8 z3/8 ^c/2 ^c B13/4 z9/4 ^c/2 ^c3/8
+z/8 ^c/2 ^c/2 ^c/2 A3/8 z/8 ^c3/8 z/8 B B3/2 z2 A3/8 z/8 A3/8 z/8
+A3/8 z/8 A/2 B3/8 z/8 ^c3/8 z/8 A3/8 z/8 ^G7/8 z/8 ^G A/2 ^G/2 ^F/2
+z2 ^c3/8 z/8 ^c B15/8 z5/8 e2 ^c/4 B/4 A9/8 z3/8 ^c3/8 z/8 ^c7/8 z/8
+B4 z3/2 +p+[^C5/8E5/8A5/8] z3/8 [^C/8E/4A/8] z3/8 [^C5/8E5/8B5/8] z3/8
+[B,9/2E35/8^G35/8] z9/8 [^C5/8E5/8A5/8] z3/8 [^C/8E/8A/8] z3/8
+[^C5/8E5/8B5/8] z3/8 [B,13/4E13/4^G13/4] z9/4 [^C5/8E5/8A5/8] z3/8
+[^C/8E/8A/4] z3/8 [^C/2E/2B/2] z/2 [B,4E4^G4] z3/2 [D5/8E5/8A5/8]
+z3/8 [D/8E/8A/8] z3/8 [D5/8E3/4A5/8] z3/8 [B,33/8E33/8A33/8] z3/8
+[E67/8A17/2]

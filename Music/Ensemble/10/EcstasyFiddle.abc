@@ -1,0 +1,55 @@
+X: 9
+T: Ecstasy of Gold (10 parts) (1:59) - Basic Fiddle
+%%part-name Basic Fiddle
+C: Ennio Morricone
+Z: Raymiond of Gladden
+M: 4/4
+Q: 82
+K: C maj
+
++mp+ [A,8-A8-] |
+[A,8A8] |
+[A,8A8] |
++mf+ [C8-G8-c8-] |
+[C8G8c8] |
++f+ [D2-A2-d2-] +mf+ [D2-A2-d2-g2-] [D4A4d4g4] |
++f+ [F,8F8c8] |
+[A,8-A8-c8] |
+[A,8A8] |
+% Bar 10 (0:26)
+[G,8-G8-d8-] |
+[G,8G8d8] |
+[C6-G6-c6] +ff+ [C-G-c] [C-G-d] |
++f+ [C4G4e4-] [E,4E4A4B4e4-] |
+[E,4E4^G4B4e4] [A,4-A4-c4-] |
+[A,4A4c4] +mf+ [C4-G4-c4-] |
+[C8-G8-c8-] |
+[C4G4c4] +f+ [D2-A2-] +mf+ [D2-A2-g2-] |
+[D4A4g4] +f+ [F,4-F4-c4-] |
+[F,4F4c4] [A,4-A4-c4-] |
+% Bar 20 (0:55)
+[A,4A4c4] [G,4-G4-d4-] |
+[G,8-G8-d8-] |
+[G,4G4d4] [C4-G4-c4-] |
+[C2-G2-c2] +ff+ [C-G-c] [C-G-d] +f+ [C4G4e4-] |
+[E,4E4A4B4e4-] [E,4E4^G4B4e4] |
+[A,8A8c8] |
++mf+ [C8-G8-c8-] |
+[C8G8c8] |
++f+ [D2-A2-] +mf+ [D2-A2-g2-] [D4A4g4] |
++f+ [F,8F8c8] |
+% Bar 30 (1:24)
+[C4c4e4c'4] [D4-E4^G4-B4-e4-b4-] |
+[D4^G4B4e4b4] [A,2-E2-A2-c2-e2] [A,2E2A2c2e2] |
+[F,2-C2-F2-c2-d2f2-] [F,2C2F2c2f2a2] [A,4-E4-A4-c4-a4-] |
+[A,3E3-A3c3-a3-] [A,EAca] [C4-G4-c4-e4-c'4-] |
+[C3G3-c3e3-c'3-] [CGcec'] [D4-A4-d4-a4-] |
+[D3A3-d3a3-] [DAda] [F,4-C4-F4-c4-f4-a4-] |
+[F,3C3-F3c3-f3-a3-] [F,CFcfa] [A,4-E4-A4-c4-a4-] |
+[A,3E3-A3c3-a3-] [A,EAca] [C4-G4-c4-e4-c'4-] |
+[C3G3-c3e3-c'3-] [CGcec'] [D4-A4-d4-a4-] |
+[D3A3-d3a3-] [DAda] [F,4-C4-F4-c4-f4-a4-] |
+% Bar 40 (1:54)
+[F,3C3-F3c3-f3-a3-] [F,CFcfa] [A,4-E4-A4-c4-e4-a4-] |
+[A,3E3-A3c3-e3-a3-] [A,EAcea] [A,2E2A2c2e2a2] z2 |
+z8 |]
